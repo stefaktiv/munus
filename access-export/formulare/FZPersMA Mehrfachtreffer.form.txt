@@ -1465,9 +1465,15 @@ End Sub
 
 Public Sub Button_löschen_Click()
 
-If Freizeitanmeldung_löschen(Me.PersFZ_ID.Value, 3) = False Then
+Dim lngPersFZ_ID As Long
+
+lngPersFZ_ID = Me.PersFZ_ID.Value
+
+'Erfolg nur melden, wenn die Anmeldung wirklich gelöscht wurde. Bei einem Hinderungsgrund
+'(z. B. Buchung für die EÜR) oder einem Abbruch bleibt der Hinweis aus Freizeitanmeldung_löschen stehen.
+If Freizeitanmeldung_löschen(lngPersFZ_ID, 3) = False Then
    Call Erfolgsmeldung(2, "Fehler beim Löschen der Freizeitanmeldung!", 1, True, False, vbExclamation, "Fehlermeldung")
-   Else
+   ElseIf Nz(SPCount("PersFZ_ID", "PersFZ", "PersFZ_ID=" & lngPersFZ_ID), 0) = 0 Then
    Call Erfolgsmeldung(2, "Die Mitarbeiteranmeldung wurde erfolgreich gelöscht!", 0, True, False, vbInformation, "Mitarbeiteranmeldung erfolgreich gelöscht")
    End If
 

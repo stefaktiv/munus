@@ -1064,7 +1064,9 @@ With rst
                             " ist der Gruppenleiter der Gruppe " & .Fields("Gruppe_Titel").Value & " (ID: " & .Fields("Gruppe_ID").Value & ")" & vbCrLf & vbCrLf & _
                             "Soll die Freizeitanmeldung trotzdem gelöscht werden?", vbExclamation + vbYesNo, "Gruppenanmeldung - Löschen des Gruppenleiters")
                Case vbNo
-                    Exit Function
+                    'Abbruch durch den Benutzer ist kein Fehler
+                    Freizeitanmeldung_löschen = True
+                    GoTo sprAusstieg
                     
                End Select
    
