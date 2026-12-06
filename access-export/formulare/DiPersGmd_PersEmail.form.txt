@@ -1,0 +1,442 @@
+Version =20
+VersionRequired =20
+Checksum =-294084010
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    TabularCharSet =162
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =8107
+    DatasheetFontHeight =11
+    ItemSuffix =10
+    Right =16140
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0x6a5da4e57487e440
+    End
+    GUID = Begin
+        0xbb9ab420003701449e20a116585a601e
+    End
+    RecordSource ="ptProd_Aufruf_Emailadressen_GX"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010400039c00a00203030000010009009a0b3408640001000501580201000100 ,
+        0x580200000000413420323130207820323937206d6d007d002441170000000000 ,
+        0x0000000090c30000000000000000000000000000000000000000000001000000 ,
+        0x00000000000000000000000000000000000000000000000000000000a0020000 ,
+        0x000002000000160058025802000000002c01010034089a0b010034089a0b0000 ,
+        0x6400640009000100040001000000000000000000000006002200000000000000 ,
+        0x0000000001000200580258020100020003000300000000000000000000000000 ,
+        0x0000040000000000000000000000000000000300000000000000000000000000 ,
+        0x0000030001002b00010000000000000000000f00000000000000000001000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000444c4c4e616d6533323d455054554943372e444c4c000000 ,
+        0x0000000000000000020000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000030001000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040003dc00a00203030000010009009a0b3408640001000501580201000100 ,
+        0x5802000000004100340020003200310030002000780020003200390037002000 ,
+        0x6d006d0000000000080000001015010f949618002edc15770800000000000000 ,
+        0x00ff00008c970000000000000000000000000000000000000000000001000000 ,
+        0x00000000000000000000000000000000000000000000000000000000a0020000 ,
+        0x000002000000160058025802000000002c01010034089a0b010034089a0b0000 ,
+        0x6400640009000100040001000000000000000000000006002200000000000000 ,
+        0x0000000001000200580258020100020003000300000000000000000000000000 ,
+        0x0000040000000000000000000000000000000300000000000000000000000000 ,
+        0x0000030001002b00010000000000000000000f00000000000000000001000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000444c4c4e616d6533323d455054554943372e444c4c000000 ,
+        0x0000000000000000020000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000030001000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            SpecialEffect =3
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin Image
+            BackStyle =0
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin CheckBox
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            SpecialEffect =3
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ComboBox
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin UnboundObjectFrame
+            SpecialEffect =2
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+        End
+        Begin Tab
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Page
+            Width =1701
+            Height =1701
+        End
+        Begin Section
+            Height =2664
+            Name ="Detailbereich"
+            GUID = Begin
+                0xa4018b9fad62ab42a10ffc3c38a030f9
+            End
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2128
+                    Top =453
+                    Width =5805
+                    Height =315
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Email_Adresse"
+                    ControlSource ="Email_Adresse"
+                    GUID = Begin
+                        0xe1cfb35ac7eaf2438a190bbf9a8301d9
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2128
+                    LayoutCachedTop =453
+                    LayoutCachedWidth =7933
+                    LayoutCachedHeight =768
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =453
+                            Width =1725
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Email_Adresse_Bezeichnungsfeld"
+                            Caption ="Emailadresse"
+                            GUID = Begin
+                                0x529c4174b700a24bbad1d9d44d00e360
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =453
+                            LayoutCachedWidth =2008
+                            LayoutCachedHeight =768
+                        End
+                    End
+                End
+                Begin CheckBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    Left =2128
+                    Top =973
+                    Width =225
+                    Height =225
+                    TabIndex =1
+                    Name ="Email_dienstlich"
+                    ControlSource ="Email_Dienstlich"
+                    GUID = Begin
+                        0xf90b226e81cf2e4b862ebc08440a42c5
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2128
+                    LayoutCachedTop =973
+                    LayoutCachedWidth =2353
+                    LayoutCachedHeight =1198
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =897
+                            Width =1725
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Email_Dienstlich_Bezeichnung"
+                            Caption ="Dienstlich"
+                            GUID = Begin
+                                0x4dc230ca47d4ae4c85d55711c61762d3
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =897
+                            LayoutCachedWidth =2008
+                            LayoutCachedHeight =1212
+                        End
+                    End
+                End
+                Begin CheckBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    Left =2128
+                    Top =1426
+                    Width =225
+                    Height =225
+                    TabIndex =2
+                    Name ="Email_Privat"
+                    ControlSource ="Email_Privat"
+                    GUID = Begin
+                        0xebc31e05b86bb245960c7ce51a55eb2d
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2128
+                    LayoutCachedTop =1426
+                    LayoutCachedWidth =2353
+                    LayoutCachedHeight =1651
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =1341
+                            Width =1725
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Email_Privat_Bezeichnung"
+                            Caption ="Privat"
+                            GUID = Begin
+                                0x622915b1a2aeb14eb94cb6d6f0a1976e
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1341
+                            LayoutCachedWidth =2008
+                            LayoutCachedHeight =1656
+                        End
+                    End
+                End
+                Begin CheckBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    Left =2128
+                    Top =1823
+                    Width =225
+                    Height =225
+                    TabIndex =3
+                    Name ="Email_Aktuell"
+                    ControlSource ="Email_Aktuell"
+                    GUID = Begin
+                        0x03375ff644c4ac439a81b4940db3beca
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2128
+                    LayoutCachedTop =1823
+                    LayoutCachedWidth =2353
+                    LayoutCachedHeight =2048
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =1785
+                            Width =1725
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Email_Aktuell_Bezeichnungsfeld"
+                            Caption ="Aktuell"
+                            GUID = Begin
+                                0x384d55e7d7372849aac9c9d840211dbc
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1785
+                            LayoutCachedWidth =2008
+                            LayoutCachedHeight =2100
+                        End
+                    End
+                End
+                Begin CheckBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    Left =2128
+                    Top =2277
+                    Width =225
+                    Height =225
+                    TabIndex =4
+                    Name ="Email_Newslettersperre"
+                    ControlSource ="Email_Newslettersperre"
+                    GUID = Begin
+                        0xa20356917c98384190f5d2484e21551e
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2128
+                    LayoutCachedTop =2277
+                    LayoutCachedWidth =2353
+                    LayoutCachedHeight =2502
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =2229
+                            Width =1725
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld8"
+                            Caption ="Newslettersperre"
+                            GUID = Begin
+                                0xa9f6d07159911345ae0d60b7f3b95a3e
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =2229
+                            LayoutCachedWidth =2008
+                            LayoutCachedHeight =2544
+                        End
+                    End
+                End
+                Begin Label
+                    FontUnderline = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =285
+                    Top =60
+                    Width =2865
+                    Height =315
+                    FontWeight =700
+                    BorderColor =-2147483633
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld5"
+                    Caption ="Vorher aktuelle Emailadresse:"
+                    GUID = Begin
+                        0x38e2f84335409c49876d28fcd4fc8ce3
+                    End
+                    LayoutCachedLeft =285
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =3150
+                    LayoutCachedHeight =375
+                End
+            End
+        End
+    End
+End

@@ -1,0 +1,319 @@
+Version =20
+VersionRequired =20
+PublishOption =1
+Checksum =-1334937080
+Begin Form
+    RecordSelectors = NotDefault
+    MaxButton = NotDefault
+    MinButton = NotDefault
+    ControlBox = NotDefault
+    NavigationButtons = NotDefault
+    CloseButton = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =4139
+    DatasheetFontHeight =11
+    ItemSuffix =6
+    Right =16140
+    Bottom =12510
+    DatasheetGridlinesColor =15132391
+    RecSrcDt = Begin
+        0x7eab3a99dd7fe440
+    End
+    GUID = Begin
+        0xda1fd618bca2ac47a0c3d69d1f15f3d2
+    End
+    RecordSource ="ptProd_Aufruf_Gemeinde_Mitglieder_Eckdaten"
+    DatasheetFontName ="Calibri"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =850
+            Name ="Detailbereich"
+            GUID = Begin
+                0x4be3ddc0780df841b5461ad0e205b302
+            End
+            AlternateBackColor =15921906
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            BackThemeColorIndex =1
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Top =56
+                    Width =1110
+                    Height =315
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld56"
+                    Caption ="Mitglieder:"
+                    GUID = Begin
+                        0xe5325dd4741c5c4d91709c6d97e5c897
+                    End
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =1110
+                    LayoutCachedHeight =371
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =1191
+                    Top =56
+                    Width =568
+                    Height =315
+                    BorderColor =-2147483609
+                    Name ="AnzahlInsgesamtTNuBP"
+                    ControlSource ="Mitgliederzahl"
+                    GUID = Begin
+                        0x5dd36b40d089ad40b9cf9d3e305aa95b
+                    End
+
+                    LayoutCachedLeft =1191
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =1759
+                    LayoutCachedHeight =371
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Top =452
+                    Width =1110
+                    Height =315
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld0"
+                    Caption ="Freunde:"
+                    GUID = Begin
+                        0x0197229d225d924e89b0065e0733a5d5
+                    End
+                    LayoutCachedTop =452
+                    LayoutCachedWidth =1110
+                    LayoutCachedHeight =767
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =1191
+                    Top =452
+                    Width =568
+                    Height =315
+                    TabIndex =1
+                    BorderColor =-2147483609
+                    Name ="Text1"
+                    ControlSource ="Freundeszahl"
+                    GUID = Begin
+                        0xf909de03f735744bbd523805b3a9111e
+                    End
+
+                    LayoutCachedLeft =1191
+                    LayoutCachedTop =452
+                    LayoutCachedWidth =1759
+                    LayoutCachedHeight =767
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =1927
+                    Top =56
+                    Width =1545
+                    Height =315
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld2"
+                    Caption ="Dauerbesucher:"
+                    GUID = Begin
+                        0xf180eda7ae1ff548b8daeb96bf8330de
+                    End
+                    LayoutCachedLeft =1927
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =3472
+                    LayoutCachedHeight =371
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =3514
+                    Top =56
+                    Width =568
+                    Height =315
+                    TabIndex =2
+                    BorderColor =-2147483609
+                    Name ="Text3"
+                    ControlSource ="Besucherzahl"
+                    GUID = Begin
+                        0x89a35fd3b2bf794b838dc96dab61a7a8
+                    End
+
+                    LayoutCachedLeft =3514
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =4082
+                    LayoutCachedHeight =371
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =1927
+                    Top =452
+                    Width =1545
+                    Height =315
+                    FontWeight =700
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld4"
+                    Caption ="Gesamt:"
+                    GUID = Begin
+                        0x7ec9472fc7834a4896a805dd7e0c0c80
+                    End
+                    LayoutCachedLeft =1927
+                    LayoutCachedTop =452
+                    LayoutCachedWidth =3472
+                    LayoutCachedHeight =767
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =3514
+                    Top =452
+                    Width =568
+                    Height =315
+                    FontWeight =700
+                    TabIndex =3
+                    BorderColor =-2147483609
+                    Name ="Text5"
+                    ControlSource ="Gesamtzahl"
+                    GUID = Begin
+                        0xdbe412a2f635164b958babc85b3c7c99
+                    End
+
+                    LayoutCachedLeft =3514
+                    LayoutCachedTop =452
+                    LayoutCachedWidth =4082
+                    LayoutCachedHeight =767
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+            End
+        End
+    End
+End

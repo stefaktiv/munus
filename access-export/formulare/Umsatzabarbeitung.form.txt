@@ -1,0 +1,452 @@
+Version =20
+VersionRequired =20
+Checksum =-608231546
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =12132
+    DatasheetFontHeight =11
+    Right =15435
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0x0854b05c6ed6e440
+    End
+    GUID = Begin
+        0x132eea22f404204da3c565e9a954b81d
+    End
+    RecordSource ="ptProd_Aufruf_Umsätze_AA"
+    DatasheetFontName ="Calibri"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =1587
+            Name ="Detailbereich"
+            GUID = Begin
+                0xabc96a9d76c1ef409b8f6a24bb6d1ce1
+            End
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =870
+                    Top =420
+                    Width =1095
+                    Height =1104
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Ums_Buchungsdatum"
+                    ControlSource ="Ums_Buchungsdatum"
+                    GUID = Begin
+                        0x1dad8d2cb2cb8747a097fc9da33270fa
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =870
+                    LayoutCachedTop =420
+                    LayoutCachedWidth =1965
+                    LayoutCachedHeight =1524
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    GroupTable =1
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =2040
+                    Top =420
+                    Width =1296
+                    Height =1104
+                    TabIndex =1
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Ums_Betrag"
+                    ControlSource ="Ums_Betrag"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    ConditionalFormat = Begin
+                        0x0100000066000000010000000000000005000000000000000200000001000000 ,
+                        0xff000000ffffff00000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x300000000000
+                    End
+                    GUID = Begin
+                        0x4840a3534986da46af324817e15f9da1
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =2040
+                    LayoutCachedTop =420
+                    LayoutCachedWidth =3336
+                    LayoutCachedHeight =1524
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    ConditionalFormat14 = Begin
+                        0x010001000000000000000500000001000000ff000000ffffff00010000003000 ,
+                        0x000000000000000000000000000000000000000000
+                    End
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    GroupTable =1
+                    CurrencySymbol ="€"
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5790
+                    Top =420
+                    Width =6165
+                    Height =1104
+                    TabIndex =2
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Ums_Verwendungszweck"
+                    ControlSource ="Ums_Verwendungszweck"
+                    GUID = Begin
+                        0x46a101fa6955d44db8e72e44618ed93d
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =5790
+                    LayoutCachedTop =420
+                    LayoutCachedWidth =11955
+                    LayoutCachedHeight =1524
+                    ColumnStart =4
+                    ColumnEnd =4
+                    LayoutGroup =1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    GroupTable =1
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =105
+                    Top =420
+                    Width =690
+                    Height =1104
+                    TabIndex =3
+                    BorderColor =-2147483609
+                    ForeColor =-2147483614
+                    Name ="Ums_ID"
+                    ControlSource ="Ums_ID"
+                    GUID = Begin
+                        0x4eb9bedc3b623c4b808e7df7fa8a8dc8
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =105
+                    LayoutCachedTop =420
+                    LayoutCachedWidth =795
+                    LayoutCachedHeight =1524
+                    LayoutGroup =1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    GroupTable =1
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =3405
+                    Top =420
+                    Width =2310
+                    Height =1104
+                    TabIndex =4
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Ums_Auftraggeber"
+                    ControlSource ="Ums_Auftraggeber"
+                    GUID = Begin
+                        0xf2077ac61fdd414c8acd858eb00b482e
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =3405
+                    LayoutCachedTop =420
+                    LayoutCachedWidth =5715
+                    LayoutCachedHeight =1524
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GroupTable =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =870
+                    Top =60
+                    Width =1095
+                    Height =336
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Ums_Buchungsdatum_Bez"
+                    Caption ="Datum"
+                    GUID = Begin
+                        0x28e5bc59837d5e48b1686710165596a2
+                    End
+                    GroupTable =2
+                    RightPadding =38
+                    LayoutCachedLeft =870
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =1965
+                    LayoutCachedHeight =396
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =2
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    GroupTable =2
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =2
+                    Left =2040
+                    Top =60
+                    Width =1296
+                    Height =336
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Ums_Betrag_Bez"
+                    Caption ="Betrag"
+                    GUID = Begin
+                        0x603310fee2c5bc4fbf2ebfe830041d90
+                    End
+                    GroupTable =2
+                    RightPadding =38
+                    LayoutCachedLeft =2040
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =3336
+                    LayoutCachedHeight =396
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =2
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    GroupTable =2
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =5790
+                    Top =60
+                    Width =6165
+                    Height =336
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Ums_Verwendungszweck_Bez"
+                    Caption ="Verwendungszweck"
+                    GUID = Begin
+                        0x2b72d83b0cf94d41962895c5991046d3
+                    End
+                    GroupTable =2
+                    RightPadding =38
+                    LayoutCachedLeft =5790
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =11955
+                    LayoutCachedHeight =396
+                    ColumnStart =4
+                    ColumnEnd =4
+                    LayoutGroup =2
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    GroupTable =2
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =105
+                    Top =60
+                    Width =690
+                    Height =336
+                    BorderColor =-2147483609
+                    ForeColor =-2147483614
+                    Name ="Ums_ID_Bez"
+                    Caption ="ID"
+                    GUID = Begin
+                        0xe86e7f5395ad95439682af2efba19e1a
+                    End
+                    GroupTable =2
+                    RightPadding =38
+                    LayoutCachedLeft =105
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =795
+                    LayoutCachedHeight =396
+                    LayoutGroup =2
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    GroupTable =2
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =3405
+                    Top =60
+                    Width =2310
+                    Height =336
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Ums_Auftraggeber_Bez"
+                    Caption ="Absender"
+                    GUID = Begin
+                        0xbbffd840957fd24bb12f6d9789e07021
+                    End
+                    GroupTable =2
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =3405
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =5715
+                    LayoutCachedHeight =396
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =2
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GroupTable =2
+                End
+            End
+        End
+    End
+End

@@ -1,0 +1,1556 @@
+Version =20
+VersionRequired =20
+Checksum =1948793358
+Begin Form
+    PopUp = NotDefault
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    AllowDeletions = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    OrderByOn = NotDefault
+    AllowDesignChanges = NotDefault
+    ScrollBars =2
+    ViewsAllowed =1
+    TabularCharSet =162
+    PictureSizeMode =1
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =15026
+    DatasheetFontHeight =11
+    ItemSuffix =81
+    Left =4344
+    Top =2412
+    Right =22788
+    Bottom =11784
+    DatasheetGridlinesColor =15062992
+    OrderBy ="FÜZ_Tage_bis_nächste_FZ, Pers_Nachname, Pers_Vorname"
+    RecSrcDt = Begin
+        0x149188033f71e440
+    End
+    GUID = Begin
+        0x3b7c0ba21ddcc14e973a610af132c6ef
+    End
+    RecordSource ="ptProd_Aufruf_FÜZ_offene_FZ"
+    Caption ="Person Mehrfachtreffer"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb00403000100413400000000d007f10084dabd750000f1000000000020f22230 ,
+        0x0000f1009b500000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe230000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    PictureSizeMode =4
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb00403000100410034000000882057010000000050b02f01a4af2f0168d10c1d ,
+        0xd8feaa1500000000e0cf0c1d0b000000640000004035f1000000000050b02f01 ,
+        0x50b02f0100000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe230000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =0
+            FontSize =11
+            BorderColor =-2147483609
+            ForeColor =-2147483615
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+            BorderColor =-2147483609
+        End
+        Begin Image
+            BackStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin CommandButton
+            TextFontCharSet =0
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =-2147483609
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            BackStyle =1
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin BoundObjectFrame
+            SizeMode =3
+            BorderLineStyle =0
+            BackStyle =0
+            Width =4536
+            Height =2835
+            LabelX =-1701
+            BorderColor =-2147483609
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ListBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            Height =1417
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin ComboBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin UnboundObjectFrame
+            BackStyle =0
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin ToggleButton
+            TextFontCharSet =0
+            Width =283
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Tab
+            TextFontCharSet =0
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Attachment
+            BackStyle =0
+            BorderLineStyle =0
+            PictureSizeMode =3
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+            LabelX =-1701
+        End
+        Begin EmptyCell
+            Height =240
+            GridlineColor =12632256
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin FormHeader
+            Height =630
+            Name ="Formularkopf"
+            GUID = Begin
+                0x926b397003cba849b0b8876ce5d55ad5
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =60
+                    Top =60
+                    Width =690
+                    Height =315
+                    ForeColor =-2147483614
+                    Name ="Pers_ID_Bez"
+                    Caption ="ID"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x2034f5346048d14f95d9c7633d1cde9c
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =750
+                    LayoutCachedHeight =375
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =828
+                    Top =60
+                    Width =2172
+                    Height =315
+                    Name ="Pers_Nachname_Bez"
+                    Caption ="Name"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x3ad1e6a32c0cee49b6d2fbb92757a64a
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    LayoutCachedLeft =828
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =3000
+                    LayoutCachedHeight =375
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =3072
+                    Top =60
+                    Width =1800
+                    Height =315
+                    Name ="Pers_Vorname_Bez"
+                    Caption ="Vorname"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x374d803576173d44a59c9d9c94b1fae0
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    LayoutCachedLeft =3072
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =4872
+                    LayoutCachedHeight =375
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =4944
+                    Top =60
+                    Width =1416
+                    Height =315
+                    Name ="Pers_Geburtsdatum_Bez"
+                    Caption ="Geburtsdatum"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xa33153f7c5b23c41a266da5d6bb17081
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    LayoutCachedLeft =4944
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =6360
+                    LayoutCachedHeight =375
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =6852
+                    Top =60
+                    Width =1752
+                    Height =315
+                    Name ="FÜZ_Datum_letztes_Bez"
+                    Caption ="Datum letztes FÜZ"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x2906c09c7b71e340bf0421bfcb2cb700
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    LayoutCachedLeft =6852
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =8604
+                    LayoutCachedHeight =375
+                    LayoutGroup =2
+                    GroupTable =5
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =9912
+                    Top =60
+                    Width =1488
+                    Height =315
+                    Name ="FÜZ_Tage_bis_nächste_FZ_Bez"
+                    Caption ="Tage b. Freizeit"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x7ca24470fb4d0c4988409584ad67b578
+                    End
+                    GroupTable =6
+                    RightPadding =38
+                    LayoutCachedLeft =9912
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =11400
+                    LayoutCachedHeight =375
+                    LayoutGroup =3
+                    GroupTable =6
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =8676
+                    Top =60
+                    Width =1188
+                    Height =315
+                    Name ="Restlaufzeit_Bez"
+                    Caption ="Restlaufzeit"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x662517cd01274b4dbee7f387b11c2342
+                    End
+                    GroupTable =7
+                    RightPadding =38
+                    LayoutCachedLeft =8676
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =9864
+                    LayoutCachedHeight =375
+                    LayoutGroup =4
+                    GroupTable =7
+                End
+            End
+        End
+        Begin Section
+            Height =453
+            Name ="Detailbereich"
+            GUID = Begin
+                0x2c1b523c4720424e8aa8ac6ac5ff2ea2
+            End
+            AlternateBackColor =15527148
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =828
+                    Top =60
+                    Width =2172
+                    Height =330
+                    ColumnWidth =3000
+                    ForeColor =-2147483615
+                    Name ="Pers_Nachname"
+                    ControlSource ="Pers_Nachname"
+                    GUID = Begin
+                        0x7cdd922be24a1848bc4058c3ac12739a
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =828
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =3000
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =3072
+                    Top =60
+                    Width =1800
+                    Height =330
+                    ColumnWidth =3000
+                    TabIndex =1
+                    ForeColor =-2147483615
+                    Name ="Pers_Vorname"
+                    ControlSource ="Pers_Vorname"
+                    GUID = Begin
+                        0x8abf590e248a5645af3a6ffa5104f72d
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =3072
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =4872
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4944
+                    Top =60
+                    Width =1416
+                    Height =330
+                    TabIndex =2
+                    ForeColor =-2147483615
+                    Name ="Pers_Geburtsdatum"
+                    ControlSource ="Pers_Geburtsdatum"
+                    GUID = Begin
+                        0xe99c94591092e347aaf58967d61e4c88
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =4944
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =6360
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =60
+                    Top =60
+                    Width =690
+                    Height =330
+                    TabIndex =3
+                    ForeColor =-2147483614
+                    Name ="Pers_ID"
+                    ControlSource ="Pers_ID"
+                    GUID = Begin
+                        0x09b20308350e1d469027be0bb08c9cb3
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =750
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =6406
+                    Top =56
+                    Width =330
+                    Height =330
+                    TabIndex =4
+                    ForeColor =0
+                    Name ="Button_Person_Aufruf"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xd761ae741b34d24d8dfba1aadc60dafa
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000b0482050 ,
+                        0xb048200000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0xb050205000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0x904820ffa0482040000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07040ff ,
+                        0xd07040ff904820ffb05020400000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07840ff ,
+                        0xe08850ffd05820ff904820ffb050205000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07850ff ,
+                        0xf0a070fff07830ffd05820ff904820ffb0502050000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08050ff ,
+                        0xf0b080ffff9860fff07830ffd05820ffa05830ffd0704060e090600000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08860ff ,
+                        0xffb890ffffa870ffff9860ffd07040ffe0906040e09060000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09060ff ,
+                        0xffc0a0ffffb890ffd07840ffe0906040e0906000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xffc0a0ffe08050f0e0906040e090600000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xe08860fff0906030e09060000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xf0906020e0906000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906020 ,
+                        0xe090600000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =6406
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =6736
+                    LayoutCachedHeight =386
+                    WebImagePaddingLeft =3
+                    WebImagePaddingTop =3
+                    WebImagePaddingRight =2
+                    WebImagePaddingBottom =2
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =11734
+                    Top =59
+                    Width =453
+                    Height =331
+                    FontSize =9
+                    TabIndex =5
+                    ForeColor =-2147483630
+                    Name ="Button_Log_FÜZ"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xbabf4aee6dc8fd4db3b92fe9b0f0eb76
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000e0e8e000e0c8b000 ,
+                        0xe0d8d000e0d0c010e0d0c010d0d0c010d0d0c000d0d0d000e0e0e00000000000 ,
+                        0x0000000000000000000000000000000000000000f0e8e0009068303080582080 ,
+                        0x905010c0804820e0804820c0804810b06040108050381030d0c8c01000000000 ,
+                        0x000000000000000000000000e0780000e0a05010a0683070c08860f0e0c8b0ff ,
+                        0xf0f0f0fffffffffffffffffff0f0f0ffe0c8c0ffa07850c040301060d0c8c010 ,
+                        0xe0d8d0000000000000000000e0882000b0703070e0a880fffff0e0ffe0b8a0ff ,
+                        0xd08050ffc05820ffc05820ffd08050ffe0b8a0fff0e8e0ffb09070f050301060 ,
+                        0xd0c8c000e0e0e00000000000b0783030d09870f0fff0e0ffe0a890ffc05010ff ,
+                        0xc05010ffe0a890ffffffffffb04810ffb04810ffd0a080fff0f0e0ffa07050d0 ,
+                        0x50381030d0d0d000f0f0f000b0784080f0d8c0fff0c8b0ffe05820ffd05810ff ,
+                        0xd05010ffe08050ffe0a880ffc05010ffb04810ffb04810ffe0b8a0ffe0c8c0ff ,
+                        0x50401080d0d0d010f0f0f000d08040e0fff8f0fff09870fff06020ffe05820ff ,
+                        0xe05820fff0a890ffffffffffd05010ffc05010ffb05010ffc07850fff0f0f0ff ,
+                        0x804020c0e0d0c000f0f0f000d08040f0ffffffffff7840ffff6830fff06820ff ,
+                        0xf06020fff08850fffffffffff0c0b0ffc05820ffb05010ffb05820ffffffffff ,
+                        0x804820e0e0d0c010f0f0f000d08850f0ffffffffff8050ffff7030ffff6830ff ,
+                        0xff6830ffff6820fff09060fffff8f0fff0d8c0ffc05020ffc05820ffffffffff ,
+                        0x804820e0e0d8d010f0f0f000d08050c0fff8f0ffffa880ffff7040ffff8850ff ,
+                        0xffb090ffff7030fff06820fff09070fffffffffff08050ffd08860fffff0f0ff ,
+                        0x805820b0e0d8d010f0f0f000c0804070f0d8c0ffffd0c0ffff7840ffff9870ff ,
+                        0xffffffffffc8b0ffff9060ffffc8b0fffff8f0fff07840fff0c8b0ffe0c8b0ff ,
+                        0x90602070e0c8b00000000000c0884030e0a070f0fff8f0ffffc0a0ffff7840ff ,
+                        0xffb8a0fffff8f0fffffffffffff0e0ffff9870fff0b8a0fffff0e0ffc08850e0 ,
+                        0xa0682030f0e8e0000000000000000000c0884060e0b8a0f0fff8f0ffffd0c0ff ,
+                        0xffa880ffff8850ffff8850ffffa880fff0d0c0fffff0e0ffd0a880f0a0683060 ,
+                        0xe0c0a00000000000000000000000000000000000c0884060e0a070f0f0d8c0ff ,
+                        0xfff8f0fffffffffffffffffffff8f0fff0d8c0ffc09060e0a0703050f0b89000 ,
+                        0x0000000000000000000000000000000000000000f0f0f000c0884030c0804070 ,
+                        0xe0a070c0d09870e0d09860f0d09870d0b0784070b0784020f0e8f00000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0xf0f0f000f0f0f000f0f0f000f0f0f000f0f0f00000000000f0f0f00000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =11734
+                    LayoutCachedTop =59
+                    LayoutCachedWidth =12187
+                    LayoutCachedHeight =390
+                    WebImagePaddingLeft =3
+                    WebImagePaddingTop =3
+                    WebImagePaddingRight =2
+                    WebImagePaddingBottom =2
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =12304
+                    Top =59
+                    Width =390
+                    Height =331
+                    TabIndex =6
+                    ForeColor =0
+                    Name ="Button_Erinnerung_versenden"
+                    Caption ="m"
+                    OnClick ="[Event Procedure]"
+                    ControlTipText ="Verschickt eine Führungszeugniserinnerung"
+                    GUID = Begin
+                        0x600307b7d7d7e547afcadf968ffc9ae2
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000b3b3b3ffb3b3b3ffb3b3b3ffb3b3b3ffb3b3b3ffb3b3b3ff ,
+                        0xb3b3b3ffb3b3b3ffb3b3b3ff0000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000b3b3b3c300000000b3b3b318b3b3b372b3b3b3d2b3b3b3ff ,
+                        0xb3b3b3ffb3b3b3ffb3b3b3ff000000000000000000000000000000003255d696 ,
+                        0x3255d6f03255d6a20000000000000000b17d4af9b17d4a78b17d4a1800000000 ,
+                        0x000000000000000000000000000000000000000000000000000000003255d6cc ,
+                        0x3255d6ff3255d6e1b3b3b3ffb3b3b378b17d4a81b17d4affb17d4af300000000 ,
+                        0xb3b3b336b3b3b3edb3b3b3ff0000000000000000000000000000000000000000 ,
+                        0x3255d62a000000000000000000000000b17d4a27b17d4af6b17d4a03b17d4ab7 ,
+                        0xb17d4a6c0000000000000000000000000000000000000000000000003255d618 ,
+                        0x3255d6333255d61bb3b3b3ffb3b3b3ffb3b3b33fb17d4a0cb17d4ab7b17d4aff ,
+                        0xb17d4affb17d4a7bb3b3b327000000000000000000000000000000003255d67e ,
+                        0x3255d6ff3255d68d00000000000000000000000000000000b17d4a87b17d4aff ,
+                        0xb17d4affb17d4affb17d4a87000000000000000000000000000000003255d687 ,
+                        0x3255d6ff3255d696b3b3b3ffb3b3b3ffb3b3b3ffb3b3b3eab3b3b32db17d4a8d ,
+                        0xb17d4affb17d4affb17d4affb17d4a930000000000000000000000003255d693 ,
+                        0x3255d6ff3255d6a5000000000000000000000000000000000000000000000000 ,
+                        0xb17d4a90b17d4affb17d4affb17d4aabb17d4a12b17d4a03000000003255d699 ,
+                        0x3255d6ff3255d6b1000000000000000000000000000000000000000000000000 ,
+                        0x00000000b17d4a96b17d4aabb17d4a15b17d4acfb17d4aa5000000003255d6a5 ,
+                        0x3255d6ff3255d6ba000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000b17d4a12b17d4acfb17d4affb17d4af0000000003255d6b1 ,
+                        0x3255d6ff3255d6c3000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000b17d4a03b17d4aa2b17d4afcb17d4a2a000000003255d6b7 ,
+                        0x3255d6ff3255d6d2000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000003255d6c3 ,
+                        0x3255d6ff3255d6db000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =12304
+                    LayoutCachedTop =59
+                    LayoutCachedWidth =12694
+                    LayoutCachedHeight =390
+                    WebImagePaddingLeft =3
+                    WebImagePaddingTop =3
+                    WebImagePaddingRight =2
+                    WebImagePaddingBottom =2
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =6852
+                    Top =60
+                    Width =1752
+                    Height =330
+                    TabIndex =7
+                    ForeColor =-2147483615
+                    Name ="FÜZ_Datum_letztes"
+                    ControlSource ="FÜZ_Datum_letztes"
+                    ConditionalFormat = Begin
+                        0x01000000ea000000010000000100000000000000000000004400000001000000 ,
+                        0xff000000ffffff00000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x28005b004600dc005a005f0054006100670065005f0073006500690074005f00 ,
+                        0x6c00650074007a00740065006d005d003e003100380032003500290020004f00 ,
+                        0x720020002800490073004e0075006c006c0028005b004600dc005a005f005400 ,
+                        0x6100670065005f0073006500690074005f006c00650074007a00740065006d00 ,
+                        0x5d002900290000000000
+                    End
+                    GUID = Begin
+                        0x3c16972b78332d48a07e6feac13e036f
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =6852
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =8604
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =2
+                    ConditionalFormat14 = Begin
+                        0x010001000000010000000000000001000000ff000000ffffff00430000002800 ,
+                        0x5b004600dc005a005f0054006100670065005f0073006500690074005f006c00 ,
+                        0x650074007a00740065006d005d003e003100380032003500290020004f007200 ,
+                        0x20002800490073004e0075006c006c0028005b004600dc005a005f0054006100 ,
+                        0x670065005f0073006500690074005f006c00650074007a00740065006d005d00 ,
+                        0x29002900000000000000000000000000000000000000000000
+                    End
+                    GroupTable =5
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =9912
+                    Top =60
+                    Width =1488
+                    Height =330
+                    TabIndex =8
+                    ForeColor =-2147483615
+                    Name ="FÜZ_Tage_bis_nächste_FZ"
+                    ControlSource ="FÜZ_Tage_bis_nächste_FZ"
+                    ConditionalFormat = Begin
+                        0x0100000068000000010000000000000005000000000000000300000001000000 ,
+                        0xff000000ffff9900000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x3200310000000000
+                    End
+                    GUID = Begin
+                        0x7a35553234dea24e9efff953c3df3602
+                    End
+                    GroupTable =6
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =9912
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =11400
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =3
+                    ConditionalFormat14 = Begin
+                        0x010001000000000000000500000001000000ff000000ffff9900020000003200 ,
+                        0x3100000000000000000000000000000000000000000000
+                    End
+                    GroupTable =6
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =8676
+                    Top =60
+                    Width =1188
+                    Height =330
+                    TabIndex =9
+                    ForeColor =-2147483615
+                    Name ="Restlaufzeit"
+                    ControlSource ="Restlaufzeit"
+                    ConditionalFormat = Begin
+                        0x01000000ea000000010000000100000000000000000000004400000001000000 ,
+                        0xff000000ffffff00000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x28005b004600dc005a005f0054006100670065005f0073006500690074005f00 ,
+                        0x6c00650074007a00740065006d005d003e003100380032003500290020004f00 ,
+                        0x720020002800490073004e0075006c006c0028005b004600dc005a005f005400 ,
+                        0x6100670065005f0073006500690074005f006c00650074007a00740065006d00 ,
+                        0x5d002900290000000000
+                    End
+                    GUID = Begin
+                        0x1eca38094d6ca942b6b6b4ada65834a6
+                    End
+                    GroupTable =7
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =8676
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =9864
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =4
+                    ConditionalFormat14 = Begin
+                        0x010001000000010000000000000001000000ff000000ffffff00430000002800 ,
+                        0x5b004600dc005a005f0054006100670065005f0073006500690074005f006c00 ,
+                        0x650074007a00740065006d005d003e003100380032003500290020004f007200 ,
+                        0x20002800490073004e0075006c006c0028005b004600dc005a005f0054006100 ,
+                        0x670065005f0073006500690074005f006c00650074007a00740065006d005d00 ,
+                        0x29002900000000000000000000000000000000000000000000
+                    End
+                    GroupTable =7
+                End
+            End
+        End
+        Begin FormFooter
+            Height =964
+            Name ="Formularfuß"
+            GUID = Begin
+                0xcea85f0a1e2b0a42a82766a99cd3c20d
+            End
+            Begin
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2567
+                    Top =113
+                    Width =2640
+                    Height =317
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Filter_Nachname"
+                    GUID = Begin
+                        0x5925eadc348d4743beadccbf3b8e221f
+                    End
+
+                    LayoutCachedLeft =2567
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =5207
+                    LayoutCachedHeight =430
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =850
+                            Top =120
+                            Width =1665
+                            Height =315
+                            BorderColor =-2147483633
+                            Name ="Gmd_Name_Bezeichnungsfeld"
+                            Caption ="Filter Nachname:"
+                            GUID = Begin
+                                0x022c74ef973e2846a2f9d21f281bb38f
+                            End
+                            LayoutCachedLeft =850
+                            LayoutCachedTop =120
+                            LayoutCachedWidth =2515
+                            LayoutCachedHeight =435
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2567
+                    Top =510
+                    Width =2640
+                    Height =317
+                    TabIndex =1
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Filter_Vorname"
+                    GUID = Begin
+                        0x0317a3fe22e6494ea9de282bfc31ad5c
+                    End
+
+                    LayoutCachedLeft =2567
+                    LayoutCachedTop =510
+                    LayoutCachedWidth =5207
+                    LayoutCachedHeight =827
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =850
+                            Top =517
+                            Width =1665
+                            Height =315
+                            BorderColor =-2147483633
+                            Name ="Bezeichnungsfeld82"
+                            Caption ="Filter Vorname:"
+                            GUID = Begin
+                                0xff42331319d3f9499c4a4ba5e77b968e
+                            End
+                            LayoutCachedLeft =850
+                            LayoutCachedTop =517
+                            LayoutCachedWidth =2515
+                            LayoutCachedHeight =832
+                        End
+                    End
+                End
+                Begin CommandButton
+                    Visible = NotDefault
+                    OverlapFlags =85
+                    Left =10318
+                    Top =340
+                    Width =330
+                    Height =330
+                    TabIndex =5
+                    ForeColor =0
+                    Name ="Button_Filter_löschen"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xdc0b5b355b8520488ca0a2496845036b
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000030ff501020e0ff0028ff3000000000000000000000000000000000 ,
+                        0x0020f05000000000000000000000000000000000000000000000000000000000 ,
+                        0x2048ff100028ffff1028f0ff4050d0ff0000000000000000000000000020e0c0 ,
+                        0x0010b0ff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000002048fff01030ffff0028ffff1038ff10000000000020ff800018c0ff ,
+                        0x0020f090000000000000000000000000000000000000000070707000707070ff ,
+                        0x404040ff101020ff3050ffff2040ffff2040ff801038ff500028f0ff4058f0ff ,
+                        0x00000000000000000000000000000000000000000000000070687000707070ff ,
+                        0x505050ff100810ff5068ff304060fff03050ffff2040ffff3050ffff2040ff10 ,
+                        0x00000000000000000000000000000000000000000000000000000000707070ff ,
+                        0x707070ff404040ff000000005070ff404068ffff4060ffff3058ff4000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000707070ff ,
+                        0x909890ff504850ff5070e0605078ffff5078ffff5070ffe04068fff04060ff20 ,
+                        0x00000000000000000000000000000000000000000000000090989060909090ff ,
+                        0xd0c8c0ff5068a0ff5078ffff5078ffff5078ff605078ff005078ffe05070fff0 ,
+                        0x5068ff400000000000000000000000000000000090909050808880fff0f0f0ff ,
+                        0x8098f0ff5078ffff5078ffff5068b0600000000000000000000000005078ff70 ,
+                        0x5078ffc0000000000000000000000000a098a040707070fff0e8f0fffff8ffff ,
+                        0x8098ffff6080ffff707890ff404840ff50505030000000000000000000000000 ,
+                        0x000000000000000000000000a098a050707070ffc0c8c0fffffffffff0f8f0ff ,
+                        0xf0f0f0ffd0d8d0ffb0a8b0ff606060ff404840ff505050400000000000000000 ,
+                        0x0000000000000000d0d8d000c0b8c0ffc0c0c0ffd0c8d0ffc0c0c0ffb0b8b0ff ,
+                        0xb0b0b0ffb0b0b0ffa0a0a0ff808080ff606060ff404840ff3030300000000000 ,
+                        0x00000000000000000000000090909000fff8ff00ffffff000000000000000000 ,
+                        0x0000000000000000000000000000000050585000404840100000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =10318
+                    LayoutCachedTop =340
+                    LayoutCachedWidth =10648
+                    LayoutCachedHeight =670
+                    WebImagePaddingLeft =3
+                    WebImagePaddingTop =3
+                    WebImagePaddingRight =2
+                    WebImagePaddingBottom =2
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =9921
+                    Top =340
+                    Width =330
+                    Height =330
+                    TabIndex =4
+                    ForeColor =0
+                    Name ="Button_Filter"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x68d97d5cdf003846ba819738eac46faf
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x505050f0404040ff202820ff000800ff00000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x606060ff706870ff404040ff000800ff00000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x605860ff909090ff606060ff302830ff00000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x505850ffb0a8b0ff808080ff404840ff00000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000002018200020182020 ,
+                        0x605850ffc0c0c0ffa0a0a0ff404040ff20182030201820000000000000000000 ,
+                        0x00000000000000000000000000000000000000002018200020182020505850ff ,
+                        0xa0a0a0ffd0d0d0ffb0b0b0ff707070ff201820ff201820302018200000000000 ,
+                        0x000000000000000000000000000000002018200020182020706870ffc0b8c0ff ,
+                        0xe0e8e0ffe0e0e0ffc0c0c0ff909890ff605860ff201820ff2018203020182000 ,
+                        0x0000000000000000000000002018200020182020707070ffc0c0c0fff0e8f0ff ,
+                        0xfff8fffff0f0f0ffd0d8d0ffc0c0c0ffa098a0ff605860ff101810ff20182030 ,
+                        0x20182000000000000000000020182020808080ffd0d0d0fff0f0f0ffffffffff ,
+                        0xfffffffffff8ffffe0e8e0ffd0d8d0ffc0b8c0ff909090ff505050ff201820ff ,
+                        0x201820300000000000000000808080ffd0d0d0fff0f0f0fffff8fffffff8ffff ,
+                        0xf0f8f0fff0f0f0ffe0e8e0ffd0d0d0ffc0c0c0ffa098a0ff606860ff505850ff ,
+                        0x101810ff0000000000000000b0b8b0ffc0c8c0ffd0d0d0ffd0d0d0ffc0c0c0ff ,
+                        0xc0b8c0ffb0b0b0ffa0a8a0ffa0a0a0ffa098a0ff909090ff707870ff606060ff ,
+                        0x504850ff00000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =9921
+                    LayoutCachedTop =340
+                    LayoutCachedWidth =10251
+                    LayoutCachedHeight =670
+                    WebImagePaddingLeft =3
+                    WebImagePaddingTop =3
+                    WebImagePaddingRight =2
+                    WebImagePaddingBottom =2
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =5782
+                    Top =170
+                    Width =235
+                    Height =220
+                    TabIndex =2
+                    Name ="Filter_abgelaufene"
+                    DefaultValue ="0"
+                    GUID = Begin
+                        0xbc4f809ed6b4174dabad6aea24af840a
+                    End
+
+                    LayoutCachedLeft =5782
+                    LayoutCachedTop =170
+                    LayoutCachedWidth =6017
+                    LayoutCachedHeight =390
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =6015
+                            Top =120
+                            Width =3765
+                            Height =285
+                            Name ="Bezeichnungsfeld80"
+                            Caption ="Nur Abgelaufene anzeigen (> 5 Jahre)"
+                            GUID = Begin
+                                0x357bc0c6efef1d4ea37a7ae249c08620
+                            End
+                            LayoutCachedLeft =6015
+                            LayoutCachedTop =120
+                            LayoutCachedWidth =9780
+                            LayoutCachedHeight =405
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =5782
+                    Top =510
+                    Width =235
+                    Height =265
+                    TabIndex =3
+                    Name ="Filter_angeschriebene"
+                    DefaultValue ="0"
+                    GUID = Begin
+                        0x07748a74cc12e74aa85716b54d0fa10b
+                    End
+
+                    LayoutCachedLeft =5782
+                    LayoutCachedTop =510
+                    LayoutCachedWidth =6017
+                    LayoutCachedHeight =775
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =6008
+                            Top =510
+                            Width =3765
+                            Height =285
+                            Name ="Bezeichnungsfeld79"
+                            Caption ="Angeschriebene ausblenden (< 20 Tage)"
+                            GUID = Begin
+                                0x4e1216763b0bea4a84b62e46e27f1b07
+                            End
+                            LayoutCachedLeft =6008
+                            LayoutCachedTop =510
+                            LayoutCachedWidth =9773
+                            LayoutCachedHeight =795
+                        End
+                    End
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+Public Sub Button_Person_Aufruf_Click()
+On Error GoTo sprFehler
+
+
+'Änderungsmodus einstellen
+intPersonAufrufart = 1
+
+
+'Jetzt das Personenmenü mit der Person öffnen
+If Aufruf_Personenmenü(Me.Pers_ID.Value, intPersonAufrufart) = False Then Exit Sub
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ offen FZ", "Button_Person_Aufruf_Click")
+
+End Sub
+
+
+Public Sub Button_Log_FÜZ_Click()
+
+Call FÜZ_Log_aufrufen(Me.Pers_ID)
+
+End Sub
+
+
+
+
+Public Sub Button_Erinnerung_versenden_Click()
+On Error GoTo sprFehler
+
+
+'Funktion zur Anforderung des Führungszeugnis aufrufen
+If Funktion_Führungszeugnis_anfordern(Me.Pers_ID.Value, Me.Pers_Vorname.Value, Me.Pers_Nachname.Value, 2) = True Then
+   
+   'Formular erneuern
+   If Me.FilterOn = True Then
+      Me.Filter = "Anforderung IS NULL"
+      End If
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ offen FZ", "Button_Erinnerung_versenden_Click")
+
+End Sub
+
+
+
+Public Sub Pers_ID_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Pers_ID" Then
+   Me.OrderBy = "Pers_ID DESC"
+   Else
+   Me.OrderBy = "Pers_ID"
+   End If
+
+Me.OrderByOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ offen FZ", "Pers_ID_Bez_Click")
+
+End Sub
+
+Public Sub Pers_Nachname_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Pers_Nachname, Pers_Vorname" Then
+   Me.OrderBy = "Pers_Nachname DESC, Pers_Vorname"
+   Else
+   Me.OrderBy = "Pers_Nachname, Pers_Vorname"
+   End If
+
+Me.OrderByOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ offen FZ", "Pers_Nachname_Bez_Click")
+
+End Sub
+
+Public Sub Pers_Vorname_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Pers_Vorname, Pers_Nachname" Then
+   Me.OrderBy = "Pers_Vorname DESC, Pers_Nachname"
+   Else
+   Me.OrderBy = "Pers_Vorname, Pers_Nachname"
+   End If
+
+Me.OrderByOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ offen FZ", "Pers_Vorname_Bez_Click")
+
+End Sub
+
+
+Public Sub Pers_Geburtsdatum_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Pers_Geburtsdatum, Pers_Nachname" Then
+   Me.OrderBy = "Pers_Geburtsdatum DESC, Pers_Nachname"
+   Else
+   Me.OrderBy = "Pers_Geburtsdatum, Pers_Nachname"
+   End If
+
+Me.OrderByOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ offen FZ", "Pers_Geburtsdatum_Bez_Click")
+
+End Sub
+
+
+
+Public Sub FÜZ_Datum_letztes_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "FÜZ_Datum_letztes, Pers_Nachname, Pers_Vorname" Then
+   Me.OrderBy = "FÜZ_Datum_letztes DESC, Pers_Nachname, Pers_Vorname"
+   Else
+   Me.OrderBy = "FÜZ_Datum_letztes, Pers_Nachname, Pers_Vorname"
+   End If
+
+Me.OrderByOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ offen FZ", "FÜZ_Datum_letztes_Bez_Click")
+
+End Sub
+
+
+Public Sub Restlaufzeit_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Restlaufzeit, Pers_Nachname, Pers_Vorname" Then
+   Me.OrderBy = "Restlaufzeit DESC, Pers_Nachname, Pers_Vorname"
+   Else
+   Me.OrderBy = "Restlaufzeit, Pers_Nachname, Pers_Vorname"
+   End If
+
+Me.OrderByOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ offen FZ", "Restlaufzeit_Bez_Click")
+
+End Sub
+
+
+Public Sub FÜZ_Tage_bis_nächste_FZ_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "FÜZ_Tage_bis_nächste_FZ, Pers_Nachname, Pers_Vorname" Then
+   Me.OrderBy = "FÜZ_Tage_bis_nächste_FZ DESC, Pers_Nachname, Pers_Vorname"
+   Else
+   Me.OrderBy = "FÜZ_Tage_bis_nächste_FZ, Pers_Nachname, Pers_Vorname"
+   End If
+
+Me.OrderByOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ offen FZ", "FÜZ_Tage_bis_nächste_FZ_Bez_Click")
+
+End Sub
+
+
+
+Public Sub Button_Filter_Click()
+
+Call Filter_zusammenstellen(True)
+
+End Sub
+
+
+Public Sub Button_Filter_löschen_Click()
+On Error GoTo sprFehler
+
+
+Me.Filter_Nachname.Value = vbNullString
+Me.Filter_Vorname.Value = vbNullString
+
+
+Call Filter_zusammenstellen(False)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ offen FZ", "Button_Filter_löschen_Click")
+
+End Sub
+
+
+
+Private Sub Filter_zusammenstellen(bFilterSetzen As Boolean)
+
+On Error GoTo sprFehler
+
+Dim strFilter As String
+
+
+'Filter auf Angeschriebene / nicht angeschriebene
+If Me.Filter_angeschriebene.Value = True Then
+   strFilter = "Anforderung IS NULL"
+   Else
+   strFilter = "Pers_ID>0"
+   End If
+
+
+'Filter auf abgelaufene
+If Me.Filter_abgelaufene.Value = True Then
+   strFilter = strFilter & " AND Restlaufzeit = 0"
+   End If
+
+
+'Filter nach Nachnamen
+If Me.Filter_Nachname.Value <> "" Then
+   'Suche mit Sternchen
+   If Mid$(Me.Filter_Nachname.Value, Len(Me.Filter_Nachname.Value), 1) = "*" Then
+      strFilter = strFilter & " AND (Pers_Nachname" & " LIKE '" & Mid$(Me.Filter_Nachname.Value, 1, Len(Me.Filter_Nachname.Value) - 1) & "%')"
+      Else
+      strFilter = strFilter & " AND (Pers_Nachname='" & Me.Filter_Nachname.Value & "')"
+      End If
+   End If
+
+
+'Filter nach Vornamen
+If Me.Filter_Vorname.Value <> "" Then
+   'Suche mit Sternchen
+   If Mid$(Me.Filter_Vorname.Value, Len(Me.Filter_Vorname.Value), 1) = "*" Then
+      strFilter = strFilter & " AND (Pers_Vorname" & " LIKE '" & Mid$(Me.Filter_Vorname.Value, 1, Len(Me.Filter_Vorname.Value) - 1) & "%')"
+      Else
+      strFilter = strFilter & " AND (Pers_Vorname='" & Me.Filter_Vorname.Value & "')"
+      End If
+   End If
+
+
+
+'Buttons korrekt einstellen
+If bFilterSetzen = True Then
+   Me.Button_Filter_löschen.visible = True
+   Me.Button_Filter_löschen.SetFocus
+   Me.Button_Filter.visible = False
+   Else
+   Me.Button_Filter.visible = True
+   Me.Button_Filter.SetFocus
+   Me.Button_Filter_löschen.visible = False
+   End If
+
+
+'Jetzt filtern
+Me.Filter = strFilter
+Me.FilterOn = True
+
+
+
+
+On Error GoTo 0
+Exit Sub
+
+sprFehler:
+
+
+If Fehler_Entwickler() = True Then Stop: Resume
+
+
+   
+Call Fehler("Form_FÜZ offen FZ", "Filter_zusammenstellen", 0, Err.Description)
+
+
+End Sub

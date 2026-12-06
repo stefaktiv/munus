@@ -1,0 +1,199 @@
+Bereich;Formular;Aktion;Aufruf;Parameter;Steuerelement;Wert;Antworten;Bild;Bemerkung
+Handbuch Menüband;Hauptmenü;Menüband;;;;tab_ver1;;Menüband_Standardfunktionen;Reiter Standardfunktionen des Menübands (Access-Fenster)
+Handbuch Menüband;Hauptmenü;Menüband;;;;tab_ver2;;Menüband_Benutzer;Reiter Benutzer des Menübands (Access-Fenster)
+Handbuch Menüband;Hauptmenü;Menüband;;;;tab_ver3;;Menüband_Sonderfunktionen;Reiter Sonderfunktionen des Menübands (Access-Fenster)
+Handbuch Menüband;Hauptmenü;Menüband;;;;tab_ver4;;Menüband_Administration;Reiter Administration des Menübands (Access-Fenster)
+Handbuch Menüband;Hauptmenü;Menüband;;;;tab_ver1;;;zurück auf Standardfunktionen
+Handbuch Fenster;Infotext;Formular;;;;;;Info_und_Handbuch;Menüband: Info und Handbuch
+Handbuch Fenster;Infotext;Schließen;;;;;;;
+Handbuch Fenster;Notfallmenü;Formular;;;;;;Notfallmenü;
+Handbuch Fenster;Notfallmenü;Klick;Button_Komplettexport_Click;;Button_Komplettexport;;Nein;Notfallmenü_Komplettexport;nur die Sicherheitsfrage (Nein)
+Handbuch Fenster;Notfallmenü;Klick;Button_Superuser_KW_setzen_Click;;Button_Superuser_KW_setzen;;;Notfallmenü_Superuser_Kennwort;Eingabe abbrechen
+Handbuch Fenster;Notfallmenü;Schließen;;;;;;;
+Handbuch Fenster;Excelimport;Formular;;;;;;Excelimport;
+Handbuch Fenster;Excelimport;Schließen;;;;;;;
+Handbuch Fenster;Manueller Logsyseintrag;Formular;;;;;;Manueller_Logeintrag;
+Handbuch Fenster;Manueller Logsyseintrag;Schließen;;;;;;;
+Handbuch Fenster;Benutzer Menü;Prozedur;Aufruf_Benutzermenü;1;;;;;
+Handbuch Fenster;Benutzer Menü;Klick;Button_Kennwort_ändern_Click;;Button_Kennwort_ändern;;;Benutzer_Kennworteingabe;
+Handbuch Fenster;Benutzer Kennworteingabe;Schließen;;;;;;;
+Handbuch Fenster;Benutzer Menü;Schließen;;;;;;;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;0;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Allgemeine_Suche_Click;;Button_Allgemeine_Suche;;;Anmeldungen_Standardsuche;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Anmeldungen_Standardsuche_Treffer;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;0;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Elternbestätigungen_Click;;Button_Elternbestätigungen;;;Anmeldungen_Fehlende_Elternbestätigungen;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Anmeldungen_Fehlende_Elternbestätigungen_Treffer;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;0;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Teilnahmebestätigungen_Click;;Button_Teilnahmebestätigungen;;;Anmeldungen_TN-Bestätigungen_Postversand;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Anmeldungen_TN-Bestätigungen_Postversand_Treffer;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;0;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_offene_Zahlungen_Click;;Button_offene_Zahlungen;;;Anmeldungen_Offene_Zahlungen;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Anmeldungen_Offene_Zahlungen_Treffer;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;0;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_offene_Stornokosten_Click;;Button_offene_Stornokosten;;;Anmeldungen_Offene_Stornokosten;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Anmeldungen_Offene_Stornokosten_Treffer;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;0;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_offene_Rückzahlungen_Click;;Button_offene_Rückzahlungen;;;Anmeldungen_Offene_Rückzahlungen;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Anmeldungen_Offene_Rückzahlungen_Treffer;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;0;;;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;2;;;
+Handbuch Hauptmenü;Hauptmenü;Wert;;;FZ_Titel;Sommer*;;Freizeit_Suchfelder;
+Handbuch Hauptmenü;Hauptmenü;Klick;FZ_erstellen_Click;;FZ_erstellen;;;Freizeit_erstellen_Treffer;Suche vor dem Anlegen, Treffer zeigen, nichts anlegen
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Freizeit_Treffer;
+Handbuch Hauptmenü;Hauptmenü;Klick;FZ_Suchfelder_leeren_Click;;FZ_Suchfelder_leeren;;;;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;9;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Adresse_Click;;Button_Adresse;;;Recherche_Adresse_Suche;
+Handbuch Hauptmenü;Hauptmenü;Wert;;;Unterformular_Recherche.Adr_Straße;Kirchweg;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Suchen_Click;;Unterformular_Recherche.Button_Suchen;;;Recherche_Adresse_Treffer;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Recherche_Adresse_Trefferliste;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;9;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Email_Click;;Button_Email;;;Recherche_Email_Suche;
+Handbuch Hauptmenü;Hauptmenü;Wert;;;Unterformular_Recherche.Email_Adresse;*@example.org;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Suchen_Click;;Unterformular_Recherche.Button_Suchen;;;Recherche_Email_Treffer;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Recherche_Email_Trefferliste;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;9;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Konto_Click;;Button_Konto;;;Recherche_Konto_Suche;
+Handbuch Hauptmenü;Hauptmenü;Wert;;;Unterformular_Recherche.Kto_Nr;0000123456;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Suchen_Click;;Unterformular_Recherche.Button_Suchen;;;Recherche_Konto_Treffer;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Recherche_Konto_Trefferliste;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;9;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Telefon_Click;;Button_Telefon;;;Recherche_Telefon_Suche;
+Handbuch Hauptmenü;Hauptmenü;Wert;;;Unterformular_Recherche.Tel_Rufnummer;*;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Suchen_Click;;Unterformular_Recherche.Button_Suchen;;;Recherche_Telefon_Treffer;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Recherche_Telefon_Trefferliste;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;9;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Komplettliste_Click;;Button_Komplettliste;;Nein;Recherche_Komplettliste;nur die Sicherheitsfrage (Nein)
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;10;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_NL_an_allg_Personenkreis_Click;;Button_NL_an_allg_Personenkreis;;;Versand_Nach_Alter;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;10;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_NL_Gemeindemitarbeiter_Click;;Button_NL_Gemeindemitarbeiter;;;Versand_An_Gemeindemitarbeiter;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;10;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_NL_an_Gmd_Click;;Button_NL_an_Gmd;;;Versand_An_Gemeinden;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;10;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_NL_an_Abo_Click;;Button_NL_an_Abo;;;Versand_Abonnierte_Newsletter;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;10;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_NL_an_VER_MA_Click;;Button_NL_an_VER_MA;;;Versand_An_Verbandsmitarbeiter;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;10;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Geburtstagsliste_Click;;Button_Geburtstagsliste;;;Versand_Geburtstagsgrüße;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;10;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_NL_Postversand_Click;;Button_NL_Postversand;;;Versand_Postversand;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;10;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_NL_Postversand_MA_Click;;Button_NL_Postversand_MA;;;Versand_Postversand_Gmd-Mitarbeiter;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;10;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_NL_an_allg_Personenkreis_Click;;Button_NL_an_allg_Personenkreis;;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Suchen_Click;;Unterformular_Newsletter.Button_Suchen;;;Versand_Nach_Alter_Suchtreffer;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;11;;Versand_Nach_Alter_Trefferliste;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;7;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_nicht_importierte_Click;;Button_nicht_importierte;;;Import_Freizeitanmeldungen;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;7;;;
+Handbuch Hauptmenü;Hauptmenü;Klick;Button_Gemeindemitarbeiter_Click;;Button_Gemeindemitarbeiter;;;Import_Gemeindemitarbeiter;
+Handbuch Hauptmenü;Hauptmenü;Reiter;;;Hauptmenü_Register;0;;;
+Handbuch Person;Person Menü;Prozedur;Aufruf_Personenmenü;4001|1;;;;Person_ändern;Aufrufart ändern
+Handbuch Person;Person Menü;Reiter;;;Personenmenü;1;;;
+Handbuch Person;Person Menü;Klick;Button_Neu_Click;;Person_Unterformular_Adressen.Button_Neu;;;Adresse_Suche;
+Handbuch Person;Person Menü;Wert;;;Person_Unterformular_Adressen.Adr_Straße;Kirchweg;;;
+Handbuch Person;Person Menü;Klick;Button_Suchen_Click;;Person_Unterformular_Adressen.Button_Suchen;;;Adresse_Suchtreffer;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Adressen.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Klick;Button_ändern_Click;;Person_Unterformular_Adressen.Button_ändern;;;Adresse_ändern;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Adressen.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Reiter;;;Personenmenü;5;;;
+Handbuch Person;Person Menü;Klick;Button_Neu_Click;;Person_Unterformular_Email.Button_Neu;;;Email_Suche;
+Handbuch Person;Person Menü;Wert;;;Person_Unterformular_Email.Email_Adresse;*@example.org;;;
+Handbuch Person;Person Menü;Klick;Button_Suchen_Click;;Person_Unterformular_Email.Button_Suchen;;;Email_Suchtreffer;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Email.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Klick;Button_ändern_Click;;Person_Unterformular_Email.Button_ändern;;;Email_ändern;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Email.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Reiter;;;Personenmenü;10;;;
+Handbuch Person;Person Menü;Klick;Button_Neu_Click;;Person_Unterformular_Konto.Button_Neu;;;Konto_Suche;
+Handbuch Person;Person Menü;Wert;;;Person_Unterformular_Konto.Kto_Nr;0000123456;;;
+Handbuch Person;Person Menü;Klick;Button_Suchen_Click;;Person_Unterformular_Konto.Button_Suchen;;;Konto_Suchtreffer;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Konto.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Klick;Button_ändern_Click;;Person_Unterformular_Konto.Button_ändern;;;Konto_ändern;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Konto.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Reiter;;;Personenmenü;12;;;
+Handbuch Person;Person Menü;Klick;Button_Neu_Click;;Person_Unterformular_Telefon.Button_Neu;;;Telefon_Suche;
+Handbuch Person;Person Menü;Wert;;;Person_Unterformular_Telefon.Tel_Rufnummer;*;;;
+Handbuch Person;Person Menü;Klick;Button_Suchen_Click;;Person_Unterformular_Telefon.Button_Suchen;;;Telefon_Suchtreffer;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Telefon.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Klick;Button_ändern_Click;;Person_Unterformular_Telefon.Button_ändern;;;Telefon_ändern;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Telefon.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Reiter;;;Personenmenü;2;;;
+Handbuch Person;Person Menü;Klick;Button_Neu_Click;;Person_Unterformular_Beziehung.Button_Neu;;;Beziehung_neu;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Beziehung.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Klick;Button_ändern_Click;;Person_Unterformular_Beziehung.Button_ändern;;;Beziehung_ändern;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Beziehung.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Reiter;;;Personenmenü;6;;;
+Handbuch Person;Person Menü;Klick;Button_neu_Click;;Person_Unterformular_Freizeiten.Button_neu;;;Freizeit_Suche;
+Handbuch Person;Person Menü;Wert;;;Person_Unterformular_Freizeiten.FZ_Titel;*;;;
+Handbuch Person;Person Menü;Klick;Button_Suchen_Click;;Person_Unterformular_Freizeiten.Button_Suchen;;;Freizeit_Suchtreffer;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Freizeiten.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Reiter;;;Personenmenü;9;;;
+Handbuch Person;Person Menü;Klick;Button_ändern_Click;;Person_Unterformular_VER.Button_ändern;;;Verband_ändern;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_VER.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Reiter;;;Personenmenü;11;;;
+Handbuch Person;Person Menü;Klick;Button_ändern_Click;;Person_Unterformular_Qualifikationen.Button_ändern;;;Qualifikation_ändern;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Qualifikationen.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Reiter;;;Personenmenü;7;;;
+Handbuch Person;Person Menü;Klick;Button_ändern_Click;;Person_Unterformular_Führungszeugnis.Button_ändern;;;Führungszeugnis_ändern;
+Handbuch Person;Person Menü;Klick;Button_Abbrechen_Click;;Person_Unterformular_Führungszeugnis.Button_Abbrechen;;Ja;;
+Handbuch Person;Person Menü;Schließen;;;;;Nein;;
+Handbuch Freizeit;Freizeit Menü;Prozedur;Aufruf_Freizeitmenü;1001|1;;;;;
+Handbuch Freizeit;Freizeit Menü;Reiter;;;Register_Freizeitmenü;3;;;
+Handbuch Freizeit;Freizeit Menü;Klick;Button_FZO_neu_Vorlage_Click;;Button_FZO_neu_Vorlage;;;Option_aus_Vorlage;
+Handbuch Freizeit;Freizeit Menü;Klick;Button_schließen_Click;;Unterformular_Optionen.Button_schließen;;;;die Vorlage liegt im Unterformular
+Handbuch Freizeit;Freizeit Menü;Klick;Button_Ändern_Click;;Unterformular_Optionen.Button_Ändern;;;Option_ändern;
+Handbuch Freizeit;Freizeit Menü;Reiter;;;Register_Freizeitmenü;4;;;
+Handbuch Freizeit;Freizeit Menü;Klick;Button_Link_mit_Quellinfo_Click;;Button_Link_mit_Quellinfo;;;Anmeldelink_mit_Quellinformation;
+Handbuch Freizeit;Infofenster Onlinelink;Schließen;;;;;;;
+Handbuch Freizeit;Freizeit Menü;Reiter;;;Register_Freizeitmenü;5;;;
+Handbuch Freizeit;Freizeit Menü;Klick;Button_ändern_Click;;Freizeit_Unterformular_Buchhaltung.Button_ändern;;;;
+Handbuch Freizeit;Finanzmenü;Bild;;;;;;Buchung_ändern;das Finanzmenü wurde mit der Buchung geöffnet
+Handbuch Freizeit;Finanzmenü;Schließen;;;;;;;
+Handbuch Freizeit;Freizeit Menü;Reiter;;;Register_Freizeitmenü;7;;;
+Handbuch Freizeit;Freizeit Menü;Klick;Button_ändern_Click;;Freizeit_Unterformular_Gruppen.Button_Ändern;;;Gruppe_ändern;
+Handbuch Freizeit;Freizeit Menü;Reiter;;;Register_Freizeitmenü;9;;;
+Handbuch Freizeit;Freizeit Menü;Klick;Button_MA_neu_Click;;Button_MA_neu;;;Mitarbeiter_neu_Suche;
+Handbuch Freizeit;Freizeit Menü;Klick;Button_Datenübernahme_MA_Click;;Button_Datenübernahme_MA;;;Mitarbeiter_Datenübernahme;
+Handbuch Freizeit;FZ Datenübernahme;Schließen;;;;;;;
+Handbuch Freizeit;Freizeit Menü;Reiter;;;Register_Freizeitmenü;11;;;
+Handbuch Freizeit;Freizeit Menü;Klick;Button_TN_neu_Click;;Button_TN_neu;;;Teilnehmer_neu_Suche;
+Handbuch Freizeit;Freizeit Menü;Klick;Button_FZ_Brief_Click;;Button_FZ_Brief;;Nein;Freizeitbrief_versandt;nur die Sicherheitsfrage (Nein)
+Handbuch Freizeit;Freizeit Menü;Schließen;;;;;Nein;;
+Handbuch Freizeit;Freizeit Menü;Prozedur;Aufruf_Freizeitmenü;1003|1;;;;;Schulung
+Handbuch Freizeit;Freizeit Menü;Reiter;;;Register_Freizeitmenü;10;;Schulung_Qualifikationen;Reiter Qualifikationen (nur bei Schulungen)
+Handbuch Freizeit;Freizeit Menü;Schließen;;;;;Nein;;
+Handbuch Anmeldung;Anmeldung Menü;Prozedur;Aufruf_Anmeldemenü;7001|1;;;;;
+Handbuch Anmeldung;Anmeldung Menü;Reiter;;;Anmeldung_Menü_Register;2;;;
+Handbuch Anmeldung;Anmeldung Menü;Klick;Button_ändern_Click;;Unterformular_Buchhaltung.Button_ändern;;;;
+Handbuch Anmeldung;Finanzmenü;Bild;;;;;;Buchung_ändern;das Finanzmenü wurde mit der Buchung geöffnet
+Handbuch Anmeldung;Finanzmenü;Schließen;;;;;;;
+Handbuch Anmeldung;Anmeldung Menü;Reiter;;;Anmeldung_Menü_Register;3;;Gruppe;Reiter Gruppe (nur bei Freizeiten mit Gruppen sichtbar)
+Handbuch Anmeldung;Anmeldung Menü;Klick;Button_Log_Eintragen_Click;;Button_Log_Eintragen;;Anruf der Mutter: Lena braucht besondere Betreuung.;Manueller_Logeintrag;Beispieltext für das Handbuch
+Handbuch Anmeldung;Anmeldung Menü;Schließen;;;;;Nein;;
+Handbuch Datenschutz;Datenschutzmenü;Prozedur;Aufruf_Datenschutzmenü;;;;;;
+Handbuch Datenschutz;Datenschutzmenü;Klick;Button_anonymisieren_Click;;Button_anonymisieren;;4001|Nein;Anonymisieren;ID eingeben, Rückfrage mit Nein beenden
+Handbuch Datenschutz;Datenschutzmenü;Klick;Button_Datenschutzauskunft_Click;;Button_Datenschutzauskunft;;4001|Nein;Datenschutzauskunft;ID eingeben, Rückfrage mit Nein beenden
+Handbuch Datenschutz;Datenschutzmenü;Schließen;;;;;;;
+Handbuch Finanzen;Finanzmenü;Prozedur;Aufruf_Finanzmenü;;;;;;
+Handbuch Finanzen;Finanzmenü;Klick;Button_Buchung_suchen_Click;;Button_Buchung_suchen;;;Buchung_suchen;
+Handbuch Finanzen;Finanzmenü;Reiter;;;Finanzmenü_Register;8;;;
+Handbuch Finanzen;Finanzmenü;Klick;Button_Buchungsjahr_abschließen_Click;;Button_Buchungsjahr_abschließen;;;Jahresabschluss_Infofenster;
+Handbuch Finanzen;Infofenster Jahresabschluss;Schließen;;;;;;;
+Handbuch Finanzen;Finanzmenü;Klick;Button_Buchungsjahr_entsperren_Click;;Button_Buchungsjahr_entsperren;;;Jahr_entsperren_Infofenster;
+Handbuch Finanzen;Infofenster Jahresaufschluss;Schließen;;;;;;;
+Handbuch Finanzen;Finanzmenü;Klick;Button_KR_übernehmen_Click;;Button_KR_übernehmen;;;Kostenrahmen_übernehmen;
+Handbuch Finanzen;Kostenrahmen übernehmen;Schließen;;;;;;;
+Handbuch Finanzen;Finanzmenü;Schließen;;;;;;;
+Handbuch Finanzen;Barkasse Menü;Prozedur;Aufruf_Barkasse_Menü;701;;;;;
+Handbuch Finanzen;Barkasse Menü;Reiter;;;Barkasse_Menü;2;;;
+Handbuch Finanzen;Barkasse Menü;Klick;Button_Neu_Click;;Unterformular_Umsätze.Button_Neu;;;Neuer_Umsatz;
+Handbuch Finanzen;Barkasse Menü;Schließen;;;;;Nein;;
+Handbuch Sonstiges;Katalogverwaltung Menü;Prozedur;Button_Katalogverwaltung;Nothing;;;;;
+Handbuch Sonstiges;Katalogverwaltung Menü;Klick;Button_neu_Click;;Button_neu;;;Neuer_Katalogwert;
+Handbuch Sonstiges;Katalogverwaltung Menü;Schließen;;;;;Nein;;
+Handbuch Sonstiges;Newsletter Menü;Prozedur;Button_Newsletterliste;Nothing;;;;;
+Handbuch Sonstiges;Newsletter Menü;Klick;Button_Neu_Click;;Unterformular_Newsletterliste.Button_Neu;;;Newsletter_neu;
+Handbuch Sonstiges;Newsletter Menü;Schließen;;;;;Nein;;
+Handbuch Sonstiges;Datenbankmenü;Prozedur;Aufruf_Datenbankmenue;;;;;Datenbankmenü_Logo;Reiter Verband mit Logo
+Handbuch Sonstiges;Datenbankmenü;Schließen;;;;;Nein;;

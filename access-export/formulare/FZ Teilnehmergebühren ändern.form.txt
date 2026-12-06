@@ -1,0 +1,432 @@
+Version =20
+VersionRequired =20
+Checksum =381515884
+Begin Form
+    RecordSelectors = NotDefault
+    MaxButton = NotDefault
+    MinButton = NotDefault
+    NavigationButtons = NotDefault
+    CloseButton = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    TabularCharSet =186
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =9807
+    DatasheetFontHeight =11
+    ItemSuffix =10
+    Right =13662
+    Bottom =9282
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xa98822e6f478e340
+    End
+    GUID = Begin
+        0xc2f77a8fc7f87c43848e067de6766124
+    End
+    Caption ="FZ Teilnehmergebühren ändern"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f0030fbf0002010009009a0b3408640001000700fdff02000100 ,
+        0xfdff03000100413400dd991fac4b3701707c826e60dd991f60dd991fb84b3701 ,
+        0x917c826ed83e0000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f0030fbf0002010009009a0b3408640001000700fdff02000100 ,
+        0xfdff030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =8163
+            Name ="Detailbereich"
+            GUID = Begin
+                0xdcdc9ca344eeb94a9b04983cde646186
+            End
+            Begin
+                Begin Label
+                    BackStyle =1
+                    OldBorderStyle =1
+                    OverlapFlags =93
+                    Left =120
+                    Top =6585
+                    Width =9525
+                    Height =1410
+                    BackColor =14083579
+                    Name ="Bezeichnungsfeld5"
+                    Caption ="3. Vorgang abbrechen. Die vorherigen  TN-Gebühren gelten weiterhin. Es ergeben s"
+                        "ich keine Änderungen.\015\012\015\012\015\012\015\012"
+                    GUID = Begin
+                        0xf4eb3fd5f6340e419cb72fb5b860e69b
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =6585
+                    LayoutCachedWidth =9645
+                    LayoutCachedHeight =7995
+                    BackThemeColorIndex =5
+                    BackTint =20.0
+                    ForeThemeColorIndex =0
+                End
+                Begin Label
+                    BackStyle =1
+                    OldBorderStyle =1
+                    OverlapFlags =93
+                    Left =120
+                    Top =2040
+                    Width =9525
+                    Height =2550
+                    BackColor =13431551
+                    Name ="Bezeichnungsfeld2"
+                    Caption ="1. Der neue Preis soll bei allen bereits bestehenden Anmeldungen von Teilnehmern"
+                        " nachgetragen werden. Alle vorherigen Buchungen zu Teilnehmergebühren werden gel"
+                        "öscht.\015\012\015\012ACHTUNG: diese Option hat eine direkte Auswirkung auf die "
+                        "Buchhaltung. In jedem Fall müssen die Teilnehmer über die Preisänderung informie"
+                        "rt werden. Dies gilt insbesondere dann, wenn zuvor bereits die Zahlung eines and"
+                        "eren Betrags mit einer Bestätigung angefordert wurde.\015\012\015\012"
+                    GUID = Begin
+                        0x0fd97d8e9b856d4294de37f5066bb0f3
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =2040
+                    LayoutCachedWidth =9645
+                    LayoutCachedHeight =4590
+                    BackThemeColorIndex =7
+                    BackTint =20.0
+                    ForeThemeColorIndex =0
+                End
+                Begin CommandButton
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    Left =226
+                    Top =3911
+                    Width =2837
+                    Height =510
+                    ForeColor =0
+                    Name ="Button_Nachtragen"
+                    Caption ="TN-Gebühren nachtragen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xd66dd3999e9b3542993f2b037220f371
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =226
+                    LayoutCachedTop =3911
+                    LayoutCachedWidth =3063
+                    LayoutCachedHeight =4421
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                    Overlaps =1
+                End
+                Begin Label
+                    BackStyle =1
+                    OldBorderStyle =1
+                    OverlapFlags =93
+                    Left =120
+                    Top =4710
+                    Width =9525
+                    Height =1755
+                    BackColor =14282978
+                    Name ="Bezeichnungsfeld3"
+                    Caption ="2. Die neuen Teilnehmergebühren sollen nur für neue Anmeldungen gelten und nicht"
+                        " bei bestehenden Anmeldungen nachgetragen werden. Die bestehende Buchhaltung wir"
+                        "d dadurch nicht geändert. Ggf. sollten Sie jedoch die Unterschiede bei den Gebüh"
+                        "ren transparent kommunizieren.\015\012\015\012\015\012\015\012"
+                    GUID = Begin
+                        0x456b490bfee6504083866bf948784b56
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =4710
+                    LayoutCachedWidth =9645
+                    LayoutCachedHeight =6465
+                    BackThemeColorIndex =9
+                    BackTint =20.0
+                    ForeThemeColorIndex =0
+                End
+                Begin CommandButton
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    Left =226
+                    Top =5725
+                    Width =2837
+                    Height =510
+                    TabIndex =1
+                    ForeColor =0
+                    Name ="Button_nur_für_Neue"
+                    Caption ="Preis gilt nur für neue TN"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xc0547e67f2317449a999d0ad151da270
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =226
+                    LayoutCachedTop =5725
+                    LayoutCachedWidth =3063
+                    LayoutCachedHeight =6235
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    Left =233
+                    Top =7322
+                    Width =2837
+                    Height =510
+                    TabIndex =2
+                    ForeColor =0
+                    Name ="Button_Abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x95d073cd62ab6c4c8a5746ac86c9e08e
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =233
+                    LayoutCachedTop =7322
+                    LayoutCachedWidth =3070
+                    LayoutCachedHeight =7832
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                    Overlaps =1
+                End
+                Begin Label
+                    OldBorderStyle =1
+                    OverlapFlags =85
+                    Left =113
+                    Top =56
+                    Width =9525
+                    Height =510
+                    FontSize =16
+                    FontWeight =700
+                    ForeColor =255
+                    Name ="Bezeichnungsfeld1"
+                    Caption ="Sicherheitsabfrage vor der Änderung der Teilnehmergebühren"
+                    GUID = Begin
+                        0x1c40be905d3e9e4ea37aefb388ac3533
+                    End
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =9638
+                    LayoutCachedHeight =566
+                End
+                Begin Label
+                    OldBorderStyle =1
+                    OverlapFlags =85
+                    Left =113
+                    Top =691
+                    Width =9525
+                    Height =1230
+                    Name ="Bezeichnungsfeld45"
+                    Caption ="Die Teilnehmergebühren wurde  neu eingetragen oder geändert, obwohl bereits Teil"
+                        "nehmer bei der Freizeit eingetragen sind. \015\012\015\012Es stehen mehrere Mögl"
+                        "ichkeiten zur Verfügung:"
+                    GUID = Begin
+                        0x56d4abcf0db01843aa13e339c935b437
+                    End
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =691
+                    LayoutCachedWidth =9638
+                    LayoutCachedHeight =1921
+                    ForeThemeColorIndex =0
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+
+Public Sub Button_Nachtragen_Click()
+On Error GoTo sprFehler
+
+
+intFormular_Rückgabewert = 1
+
+'Formular einfach schließen
+DoCmd.Close acForm, "FZ Teilnehmergebühren ändern", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ Teilnehmergebühren ändern", "Button_Nachtragen_Click")
+
+End Sub
+
+Public Sub Button_nur_für_Neue_Click()
+On Error GoTo sprFehler
+
+
+intFormular_Rückgabewert = 2
+
+'Formular einfach schließen
+DoCmd.Close acForm, "FZ Teilnehmergebühren ändern", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ Teilnehmergebühren ändern", "Button_nur_für_Neue_Click")
+
+End Sub
+
+
+
+Public Sub Button_Abbrechen_Click()
+On Error GoTo sprFehler
+
+
+intFormular_Rückgabewert = 3
+
+'Formular einfach schließen
+DoCmd.Close acForm, "FZ Teilnehmergebühren ändern", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ Teilnehmergebühren ändern", "Button_Abbrechen_Click")
+
+End Sub

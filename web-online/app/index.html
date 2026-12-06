@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'self' https:; form-action 'self' https:; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Munus Freizeitanmeldung</title>
+<meta name="description" content="Freizeiten finden und mit gespeicherten Angaben schnell anmelden. Alle Angaben bleiben auf dem Gerät.">
+<meta name="theme-color" content="#8c5e1a">
+<!-- Adresse der zentralen Verbandsliste (relativ zu dieser Seite oder vollständig mit https://) -->
+<meta name="munus-verbandsliste" content="../verbandsliste.php">
+<!-- Ersatz, falls diese Onlinekomponente keine Verbandsliste führt: nur die eigene Freizeitliste -->
+<meta name="munus-freizeitliste" content="../freizeitliste.php">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="bilder/symbol-192.png">
+<link rel="apple-touch-icon" href="bilder/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="kopf">
+  <img src="bilder/logo-96.png" alt="" class="kopf-logo">
+  <h1 id="seitentitel">Munus Freizeitanmeldung</h1>
+</header>
+
+<main id="inhalt" tabindex="-1">
+  <noscript><p class="hinweis">Für diese App muss JavaScript eingeschaltet sein.</p></noscript>
+</main>
+
+<nav class="leiste" aria-label="Hauptmenü">
+  <a href="#/freizeiten" data-seite="freizeiten"><span class="sym" aria-hidden="true">⌂</span>Freizeiten</a>
+  <a href="#/personen" data-seite="personen"><span class="sym" aria-hidden="true">☺</span>Personen</a>
+  <a href="#/verbaende" data-seite="verbaende"><span class="sym" aria-hidden="true">☰</span>Verbände</a>
+  <a href="#/mehr" data-seite="mehr"><span class="sym" aria-hidden="true">⋯</span>Mehr</a>
+</nav>
+
+<div id="meldung" class="meldung" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

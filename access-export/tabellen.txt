@@ -1,0 +1,59 @@
+﻿[Frontendeinstellungen]  lokale Tabelle
+    FE_ID  Long
+    FE_gesperrt  Ja/Nein
+
+[Officeversionen]  lokale Tabelle
+    Office_ID  Long
+    Office_Outlook  Long
+    Office_Winword  Long
+    Office_Excel  Long
+    Office_Access  Long
+
+[PLZVorwahl]  lokale Tabelle
+    PLZ_ID  Long
+    VER_ID  Long
+    PLZ_PLZ  Text(10)
+    PLZ_Ort  Text(50)
+    PLZ_Bundesland_Schlüssel  Text(2)
+    PLZ_Bundesland_Klartext  Text(50)
+    PLZ_Bezirk_Schlüssel  Text(3)
+    PLZ_Bezirk_Klartext  Text(100)
+    PLZ_Kreis_Schlüssel  Text(5)
+    PLZ_Kreis_Klartext  Text(100)
+    PLZ_Gemeinde_Schlüssel  Text(15)
+    PLZ_Gemeinde_Klartext  Text(100)
+    PLZ_Gemeindeteil_Schlüssel  Text(15)
+    PLZ_Tel_Vorwahl  Text(10)
+    PLZ_Straße  Text(50)
+    PLZ_Timestamp  Typ 9
+
+[Tickerverlauf]  lokale Tabelle
+    Ticker_ID  Long
+    Ticker_Datum  Datum/Zeit
+    Ticker_Uhrzeit  Datum/Zeit
+    Ticker_Text  Memo
+    Ticker_Warnhinweis  Long
+    Ticker_Ursprungsmenü  Text(255)
+    Ticker_Dateiaufruf  Text(250)
+
+[Verbindungseinstellungen]  lokale Tabelle
+    Verb_ID  Long
+    Verb_Server  Text(255)
+    Verb_Server_MySQL  Text(255)
+    Verb_Port  Long
+    Verb_Port_MySQL  Long
+    Verb_UID  Text(255)
+    Verb_Passwort  Text(255)
+    Verb_Datenbank  Text(255)
+    Verb_Datenbank_MySQL  Text(255)
+    Verb_Standardverbindung  Ja/Nein
+    Verb_Aktiv  Ja/Nein
+    Verb_Löschung_gesperrt  Ja/Nein
+
+[Versionsnummer]  lokale Tabelle
+    Versionsnr_ID  Long
+    Versionsnr_Nr  Long
+    Versionsnr_Datum  Datum/Zeit
+    Versionsnr_Zusatz  Memo
+    Versionsnr_Gelesen  Ja/Nein
+

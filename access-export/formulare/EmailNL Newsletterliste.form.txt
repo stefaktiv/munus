@@ -1,0 +1,535 @@
+Version =20
+VersionRequired =20
+Checksum =978025067
+Begin Form
+    PopUp = NotDefault
+    RecordSelectors = NotDefault
+    AutoCenter = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    AllowUpdating =2
+    ScrollBars =2
+    ViewsAllowed =1
+    TabularCharSet =162
+    BorderStyle =1
+    PictureSizeMode =1
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =12758
+    DatasheetFontHeight =11
+    ItemSuffix =110
+    Left =5730
+    Top =2505
+    Right =21660
+    Bottom =15015
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0x91d231859d6ae440
+    End
+    GUID = Begin
+        0xe473da0cfb793341a1a75f33b1d41c05
+    End
+    RecordSource ="ptProd_Aufruf_Newsletter"
+    Caption ="Liste der Newsletter"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb004030001004134004000000000000000000000000000e0fe3f000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe220000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x410064006f00620065002000500044004600200043006f006e00760065007200 ,
+        0x74006500720000005265736f6c7574696f6e0031323030647069005061676553 ,
+        0x697a65004c65747465720050616765526567696f6e00004c656164696e674564 ,
+        0x67650000496e707574536c6f74004f6e6c794f6e650000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    OrderByOnLoad =0
+    OrderByOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    PictureSizeMode =4
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =255
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb004030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe220000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x410064006f00620065002000500044004600200043006f006e00760065007200 ,
+        0x74006500720000005265736f6c7574696f6e0031323030647069005061676553 ,
+        0x697a65004c65747465720050616765526567696f6e00004c656164696e674564 ,
+        0x67650000496e707574536c6f74004f6e6c794f6e650000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =0
+            FontSize =11
+            BorderColor =-2147483609
+            ForeColor =-2147483615
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+            BorderColor =-2147483609
+        End
+        Begin Image
+            BackStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin CommandButton
+            TextFontCharSet =0
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =-2147483609
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            BackStyle =1
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin BoundObjectFrame
+            SizeMode =3
+            BorderLineStyle =0
+            BackStyle =0
+            Width =4536
+            Height =2835
+            LabelX =-1701
+            BorderColor =-2147483609
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ListBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            Height =1417
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin ComboBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin UnboundObjectFrame
+            BackStyle =0
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin ToggleButton
+            TextFontCharSet =0
+            Width =283
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Tab
+            TextFontCharSet =0
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Attachment
+            BackStyle =0
+            BorderLineStyle =0
+            PictureSizeMode =3
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+            LabelX =-1701
+        End
+        Begin EmptyCell
+            Height =240
+            GridlineColor =12632256
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin FormHeader
+            Height =397
+            Name ="Formularkopf"
+            GUID = Begin
+                0x369b94e7408ac840ad3c24b50c8eb817
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =45
+                    Top =60
+                    Width =6315
+                    Height =315
+                    FontWeight =700
+                    Name ="NL_Titel_Bez"
+                    Caption ="Newsletterabos"
+                    GUID = Begin
+                        0x56debbaf5cf5e94aac699ad10d7467fe
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    LayoutCachedLeft =45
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =6360
+                    LayoutCachedHeight =375
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin EmptyCell
+                    Left =6435
+                    Top =60
+                    Width =1582
+                    Height =315
+                    Name ="EmptyCell108"
+                    GUID = Begin
+                        0x87bd51ec48a1434c8c8d9b4c4620c98f
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    GridlineColor =0
+                    LayoutCachedLeft =6435
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =8017
+                    LayoutCachedHeight =375
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    GroupTable =4
+                End
+            End
+        End
+        Begin Section
+            CanGrow = NotDefault
+            CanShrink = NotDefault
+            Height =510
+            Name ="Detailbereich"
+            GUID = Begin
+                0x7ba6becabe9d1645b5967061449f3958
+            End
+            AutoHeight =255
+            AlternateBackColor =14277081
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =85.0
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =45
+                    Top =60
+                    Width =6315
+                    Height =390
+                    ForeColor =-2147483615
+                    Name ="NL_Titel"
+                    ControlSource ="NL_Titel"
+                    GUID = Begin
+                        0xb10f0ad2471e29428ea89a26d15f7b3e
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =45
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =6360
+                    LayoutCachedHeight =450
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =6435
+                    Top =60
+                    Width =1582
+                    Height =390
+                    TabIndex =1
+                    ForeColor =-2147483615
+                    Name ="Button_übernehmen"
+                    Caption ="übernehmen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xcf47b3e6a4ab2c42a3ff4eb3ae193180
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000090a46869 ,
+                        0x90a4686000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000090a4684e90a468fc ,
+                        0x90a468f690a4682d000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000090a4683690a468f690a468ff ,
+                        0x90a468ff90a468db90a4680f0000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000090a4682d90a468ea90a468ff90a468ff ,
+                        0x90a468ff90a468ff90a468b40000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000090a4681b90a468e490a468ff90a468ff90a468ae ,
+                        0x90a468ba90a468ff90a468ff90a4687e00000000000000000000000000000000 ,
+                        0x000000000000000090a4680f90a468d290a468ff90a468ff90a468bd90a46806 ,
+                        0x90a4681590a468e790a468ff90a468fc90a46848000000000000000000000000 ,
+                        0x000000000000000090a4684290a468ff90a468ff90a468c990a4680f00000000 ,
+                        0x0000000090a4683c90a468fc90a468ff90a468ed90a468210000000000000000 ,
+                        0x00000000000000000000000090a4685790a468cc90a468150000000000000000 ,
+                        0x000000000000000090a4687b90a468ff90a468ff90a468cc90a4680600000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000090a468b790a468ff90a468ff90a4689c00000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000090a4681590a468e190a468ff90a468ff90a46863 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000090a4683c90a468f990a468ff90a468f9 ,
+                        0x90a4683300000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000090a4687590a468ff90a468ff ,
+                        0x90a4689300000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000090a468ab90a46887 ,
+                        0x90a4680300000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =6435
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =8017
+                    LayoutCachedHeight =450
+                    PictureCaptionArrangement =5
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =4
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =2
+                    WebImagePaddingBottom =2
+                End
+            End
+        End
+        Begin FormFooter
+            CanShrink = NotDefault
+            DisplayWhen =1
+            Height =0
+            Name ="Formularfuß"
+            GUID = Begin
+                0x77fdd18707ab7e4fa8baf1157e1e81c0
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+
+
+
+Public Sub Button_übernehmen_Click()
+
+Dim varParameter(5) As Variant
+
+On Error GoTo sprFehler
+
+varParameter(1) = Forms("Email Menü").Email_ID.Value
+varParameter(2) = CInt(Me!NL_ID.Value)
+varParameter(3) = 0
+varParameter(5) = TempVars("Benutzer_ID").Value
+
+If SPAktionsabfrage("Prod_Insert_EmailNL", 0, varParameter) = 0 Then GoTo sprFehler
+
+
+'Jetzt noch das Formular aktualisieren & ausblenden
+Forms("Email Menü").Email_Unterformular_Newsletterabos.Form.Requery
+Forms("Email Menü").Email_Unterformular_Newsletterabos.Form.Repaint
+Forms("Email Menü").Email_Seite_Newsletterabos.SetFocus
+Forms("Email Menü").Email_Seite_Treffer.visible = False
+
+
+On Error GoTo 0
+Exit Sub
+
+
+sprFehler:
+
+Call Fehler("Form_EmailNL Newsletterliste", "Button_übernehmen_Click", 0, Err.Description)
+
+End Sub

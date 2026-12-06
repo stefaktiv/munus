@@ -1,0 +1,381 @@
+Version =20
+VersionRequired =20
+Checksum =1074023325
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    AllowDeletions = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =12871
+    DatasheetFontHeight =11
+    Right =16500
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    ShortcutMenuBar ="MeinKontextmenü"
+    RecSrcDt = Begin
+        0x3bd650bb15cce340
+    End
+    GUID = Begin
+        0x0c80e72b9c67cd44b3ccf2faf65e560f
+    End
+    RecordSource ="Versionsnummer"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010400039c00a00203030000010009009a0b3408640001000501580201000100 ,
+        0x580200000000413420323130207820323937206d6d00580198f2580178473401 ,
+        0x4046340118460000000000000000000000000000000000000000000001000000 ,
+        0x00000000000000000000000000000000000000000000000000000000a0020000 ,
+        0x000002000000160058025802000000002c01010034089a0b010034089a0b0000 ,
+        0x6400640009000100040001000000000000000000000006002200000000000000 ,
+        0x0000000001000200580258020100020003000300000000000000000000000000 ,
+        0x0000040000000000000000000000000000000300000000000000000000000000 ,
+        0x0000030001002b00010000000000000000000f00000000000000000001000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000444c4c4e616d6533323d455054554943372e444c4c000000 ,
+        0x0000000000000000020000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000030001000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040003dc00a00203030000010009009a0b3408640001000501580201000100 ,
+        0x5802000000004100340020003200310030002000780020003200390037002000 ,
+        0x6d006d00000083770800000000000000a004e20da004e20db09b3501f96f0f00 ,
+        0x0000e20d08000000000000000000000000000000000000000000000001000000 ,
+        0x00000000000000000000000000000000000000000000000000000000a0020000 ,
+        0x000002000000160058025802000000002c01010034089a0b010034089a0b0000 ,
+        0x6400640009000100040001000000000000000000000006002200000000000000 ,
+        0x0000000001000200580258020100020003000300000000000000000000000000 ,
+        0x0000040000000000000000000000000000000300000000000000000000000000 ,
+        0x0000030001002b00010000000000000000000f00000000000000000001000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000444c4c4e616d6533323d455054554943372e444c4c000000 ,
+        0x0000000000000000020000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000030001000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin CheckBox
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin Section
+            Height =6009
+            Name ="Detailbereich"
+            GUID = Begin
+                0x184cc08129d5eb40b3f4ea2bdcdd75dc
+            End
+            Begin
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2170
+                    Top =113
+                    Width =1515
+                    Height =359
+                    LeftMargin =22
+                    TopMargin =22
+                    RightMargin =22
+                    BottomMargin =22
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Versionsnr_ID"
+                    ControlSource ="Versionsnr_ID"
+                    GUID = Begin
+                        0xa30df98d6187114295197209af7a585e
+                    End
+
+                    LayoutCachedLeft =2170
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =3685
+                    LayoutCachedHeight =472
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =56
+                            Top =113
+                            Width =2054
+                            Height =359
+                            LeftMargin =22
+                            TopMargin =22
+                            RightMargin =22
+                            BottomMargin =22
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld1"
+                            Caption ="Versionsnr_ID:"
+                            GUID = Begin
+                                0x6eba5ab5ae22114e963d6fa5d1acb3ee
+                            End
+                            LayoutCachedLeft =56
+                            LayoutCachedTop =113
+                            LayoutCachedWidth =2110
+                            LayoutCachedHeight =472
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2170
+                    Top =547
+                    Width =1515
+                    Height =359
+                    TabIndex =1
+                    LeftMargin =22
+                    TopMargin =22
+                    RightMargin =22
+                    BottomMargin =22
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Versionsnr_Nr"
+                    ControlSource ="Versionsnr_Nr"
+                    StatusBarText ="Enthält die aktuelle Versionsnummer des vorliegenden Frontends"
+                    GUID = Begin
+                        0x381c3a8f458481478095f61dbba4d362
+                    End
+
+                    LayoutCachedLeft =2170
+                    LayoutCachedTop =547
+                    LayoutCachedWidth =3685
+                    LayoutCachedHeight =906
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =56
+                            Top =547
+                            Width =2054
+                            Height =359
+                            LeftMargin =22
+                            TopMargin =22
+                            RightMargin =22
+                            BottomMargin =22
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld3"
+                            Caption ="Versionsnr_Nr:"
+                            GUID = Begin
+                                0x459819374249784cb33118ce605f6b07
+                            End
+                            LayoutCachedLeft =56
+                            LayoutCachedTop =547
+                            LayoutCachedWidth =2110
+                            LayoutCachedHeight =906
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2170
+                    Top =981
+                    Width =1515
+                    Height =359
+                    TabIndex =2
+                    LeftMargin =22
+                    TopMargin =22
+                    RightMargin =22
+                    BottomMargin =22
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Versionsnr_Datum"
+                    ControlSource ="Versionsnr_Datum"
+                    StatusBarText ="Enthält das Datum, an dem die Versionsnummer erstellt wurde"
+                    GUID = Begin
+                        0xd02c4b49372a264f8ab8cf6a571ab533
+                    End
+
+                    LayoutCachedLeft =2170
+                    LayoutCachedTop =981
+                    LayoutCachedWidth =3685
+                    LayoutCachedHeight =1340
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =56
+                            Top =981
+                            Width =2054
+                            Height =359
+                            LeftMargin =22
+                            TopMargin =22
+                            RightMargin =22
+                            BottomMargin =22
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld5"
+                            Caption ="Versionsnr_Datum:"
+                            GUID = Begin
+                                0xcd647b7e91b83442bdc4c58523d4491a
+                            End
+                            LayoutCachedLeft =56
+                            LayoutCachedTop =981
+                            LayoutCachedWidth =2110
+                            LayoutCachedHeight =1340
+                        End
+                    End
+                End
+                Begin TextBox
+                    EnterKeyBehavior = NotDefault
+                    ScrollBars =2
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2170
+                    Top =1415
+                    Width =10545
+                    Height =4426
+                    TabIndex =3
+                    LeftMargin =22
+                    TopMargin =22
+                    RightMargin =22
+                    BottomMargin =22
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Versionsnr_Zusatz"
+                    ControlSource ="Versionsnr_Zusatz"
+                    StatusBarText ="Hier steht ggf. noch ein kurzer Text zum Inhalt des Updates"
+                    GUID = Begin
+                        0xb9649c040992d04db2c65d1cdfed0421
+                    End
+                    TextFormat =1
+
+                    LayoutCachedLeft =2170
+                    LayoutCachedTop =1415
+                    LayoutCachedWidth =12715
+                    LayoutCachedHeight =5841
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =56
+                            Top =1415
+                            Width =2054
+                            Height =359
+                            LeftMargin =22
+                            TopMargin =22
+                            RightMargin =22
+                            BottomMargin =22
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld7"
+                            Caption ="Versionsnr_Zusatz:"
+                            GUID = Begin
+                                0x86595f52a0121249bb709972319ae903
+                            End
+                            LayoutCachedLeft =56
+                            LayoutCachedTop =1415
+                            LayoutCachedWidth =2110
+                            LayoutCachedHeight =1774
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =6092
+                    Top =622
+                    Width =240
+                    Height =239
+                    TabIndex =4
+                    Name ="Versionsnr_Gelesen"
+                    ControlSource ="Versionsnr_Gelesen"
+                    StatusBarText ="Hier wird eingetragen, ob der Hinweistext schon gelesen wurde"
+                    GUID = Begin
+                        0x21ed2f3f3d06c241894ffdbf74eb4e12
+                    End
+
+                    LayoutCachedLeft =6092
+                    LayoutCachedTop =622
+                    LayoutCachedWidth =6332
+                    LayoutCachedHeight =861
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =3968
+                            Top =566
+                            Width =2054
+                            Height =359
+                            LeftMargin =22
+                            TopMargin =22
+                            RightMargin =22
+                            BottomMargin =22
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld9"
+                            Caption ="Versionsnr_Gelesen:"
+                            GUID = Begin
+                                0x7de5945d7388e8468d296ffd892a3cee
+                            End
+                            LayoutCachedLeft =3968
+                            LayoutCachedTop =566
+                            LayoutCachedWidth =6022
+                            LayoutCachedHeight =925
+                        End
+                    End
+                End
+            End
+        End
+    End
+End

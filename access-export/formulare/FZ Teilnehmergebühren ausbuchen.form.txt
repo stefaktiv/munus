@@ -1,0 +1,608 @@
+Version =20
+VersionRequired =20
+Checksum =-569161033
+Begin Form
+    RecordSelectors = NotDefault
+    MaxButton = NotDefault
+    MinButton = NotDefault
+    NavigationButtons = NotDefault
+    CloseButton = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    TabularCharSet =186
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =9807
+    DatasheetFontHeight =11
+    ItemSuffix =11
+    Right =13662
+    Bottom =9282
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xa98822e6f478e340
+    End
+    GUID = Begin
+        0x5e3562756ac2e64fa2d1004a9af5195d
+    End
+    Caption ="FZ Teilnehmergebühren schließen"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f0030fbf0002010009009a0b3408640001000700fdff02000100 ,
+        0xfdff03000100413400638620ac453701707c826ea0638620a0638620b8453701 ,
+        0x917c826e50fb0000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f0030fbf0002010009009a0b3408640001000700fdff02000100 ,
+        0xfdff030001004100340000007f0000000900000020c3380100000000a0000000 ,
+        0x8ed200000c3f8a00b6a6540009000000000000006115000000000000acea8900 ,
+        0xc000dc0d48000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =8163
+            Name ="Detailbereich"
+            GUID = Begin
+                0xdcdc9ca344eeb94a9b04983cde646186
+            End
+            Begin
+                Begin Label
+                    BackStyle =1
+                    OldBorderStyle =1
+                    OverlapFlags =93
+                    Left =120
+                    Top =6585
+                    Width =9525
+                    Height =1410
+                    BackColor =14083579
+                    Name ="Bezeichnungsfeld5"
+                    Caption ="3. Vorgang abbrechen. Es ergeben sich keine Änderungen.\015\012\015\012\015\012\015"
+                        "\012"
+                    GUID = Begin
+                        0xf4eb3fd5f6340e419cb72fb5b860e69b
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =6585
+                    LayoutCachedWidth =9645
+                    LayoutCachedHeight =7995
+                    BackThemeColorIndex =5
+                    BackTint =20.0
+                    ForeThemeColorIndex =0
+                End
+                Begin Label
+                    BackStyle =1
+                    OldBorderStyle =1
+                    OverlapFlags =93
+                    Left =120
+                    Top =2040
+                    Width =9525
+                    Height =2550
+                    BackColor =13431551
+                    Name ="Bezeichnungsfeld2"
+                    Caption ="1. Ausbuchen und alle Buchungen mit einem Umsatz eines Finanzkontos / einer Bark"
+                        "asse verknüpfen.\015\012\015\012ID des Umsatzes:\015\012"
+                    GUID = Begin
+                        0x0fd97d8e9b856d4294de37f5066bb0f3
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =2040
+                    LayoutCachedWidth =9645
+                    LayoutCachedHeight =4590
+                    BackThemeColorIndex =7
+                    BackTint =20.0
+                    ForeThemeColorIndex =0
+                End
+                Begin CommandButton
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    Left =226
+                    Top =3911
+                    Width =2837
+                    Height =510
+                    ForeColor =0
+                    Name ="Button_auf_Umsatz"
+                    Caption ="Ausbuchen auf Umsatz"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xd66dd3999e9b3542993f2b037220f371
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =226
+                    LayoutCachedTop =3911
+                    LayoutCachedWidth =3063
+                    LayoutCachedHeight =4421
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                    Overlaps =1
+                End
+                Begin Label
+                    BackStyle =1
+                    OldBorderStyle =1
+                    OverlapFlags =93
+                    Left =114
+                    Top =4704
+                    Width =9522
+                    Height =1758
+                    BackColor =14282978
+                    Name ="Bezeichnungsfeld3"
+                    Caption ="2. Ausbuchen und die neu erstellten Buchungen mit KEINEM Umsatz verknüpfen.\015\012"
+                        "\015\012ACHTUNG: die Option hat eine Auswirkung auf die EÜR, ohne mit einem Umsa"
+                        "tz verknüpft zu sein!\015\012\015\012\015\012\015\012"
+                    GUID = Begin
+                        0x456b490bfee6504083866bf948784b56
+                    End
+                    LayoutCachedLeft =114
+                    LayoutCachedTop =4704
+                    LayoutCachedWidth =9636
+                    LayoutCachedHeight =6462
+                    BackThemeColorIndex =9
+                    BackTint =20.0
+                    ForeThemeColorIndex =0
+                End
+                Begin CommandButton
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    Left =228
+                    Top =5784
+                    Width =2837
+                    Height =510
+                    TabIndex =1
+                    ForeColor =0
+                    Name ="Button_ohne_Umsatz"
+                    Caption ="Ausbuchen ohne Umsatz"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xc0547e67f2317449a999d0ad151da270
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =228
+                    LayoutCachedTop =5784
+                    LayoutCachedWidth =3065
+                    LayoutCachedHeight =6294
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    Left =233
+                    Top =7322
+                    Width =2837
+                    Height =510
+                    TabIndex =2
+                    ForeColor =0
+                    Name ="Button_Abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x95d073cd62ab6c4c8a5746ac86c9e08e
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =233
+                    LayoutCachedTop =7322
+                    LayoutCachedWidth =3070
+                    LayoutCachedHeight =7832
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                    Overlaps =1
+                End
+                Begin Label
+                    OldBorderStyle =1
+                    OverlapFlags =85
+                    Left =114
+                    Top =54
+                    Width =9606
+                    Height =510
+                    FontSize =16
+                    FontWeight =700
+                    ForeColor =255
+                    Name ="Bezeichnungsfeld1"
+                    Caption ="Sicherheitsabfrage - Automatisches Ausbuchen von Teilnehmergebühren"
+                    GUID = Begin
+                        0x1c40be905d3e9e4ea37aefb388ac3533
+                    End
+                    LayoutCachedLeft =114
+                    LayoutCachedTop =54
+                    LayoutCachedWidth =9720
+                    LayoutCachedHeight =564
+                End
+                Begin Label
+                    OldBorderStyle =1
+                    OverlapFlags =93
+                    Left =113
+                    Top =691
+                    Width =9525
+                    Height =1230
+                    FontWeight =700
+                    Name ="Bezeichnungsfeld45"
+                    Caption ="Durch das automatische Ausbuchen von Teilnehmer- und Mitarbeitergebühren wird au"
+                        "tomatisch pro Teilnehmer / Mitarbeiter eine Buchung in Höhe des offenen Betrags "
+                        "erzeugt. Der Vorgang kann nicht mehr rückgängig gemacht werden und wirkt sich au"
+                        "f die Buchhaltung aus! Wenn Sie sich bzgl. der Anwendung unsicher sind, dann geh"
+                        "en Sie auf \"Abbrechen\"."
+                    GUID = Begin
+                        0x56d4abcf0db01843aa13e339c935b437
+                    End
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =691
+                    LayoutCachedWidth =9638
+                    LayoutCachedHeight =1921
+                    ForeThemeColorIndex =0
+                End
+                Begin TextBox
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =215
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =1758
+                    Top =2550
+                    Width =1302
+                    Height =372
+                    TabIndex =3
+                    BorderColor =-2147483614
+                    ForeColor =-2147483615
+                    Name ="Ums_ID"
+                    Format ="General Number"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0xa99960abe2d61345b931ec6167ef6a67
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =1758
+                    LayoutCachedTop =2550
+                    LayoutCachedWidth =3060
+                    LayoutCachedHeight =2922
+                    LayoutGroup =1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GroupTable =1
+                End
+                Begin Label
+                    Visible = NotDefault
+                    OverlapFlags =215
+                    TextAlign =1
+                    Left =3174
+                    Top =2550
+                    Width =6294
+                    Height =1871
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Ums_Auftraggeber_Bez"
+                    Caption ="Auftraggeber / Verwendungszweck"
+                    GUID = Begin
+                        0xf72a4ba0cf0cb447b1925751d2d77aab
+                    End
+                    GroupTable =2
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =3174
+                    LayoutCachedTop =2550
+                    LayoutCachedWidth =9468
+                    LayoutCachedHeight =4421
+                    LayoutGroup =2
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =2
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =215
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =9186
+                    Top =1530
+                    Width =480
+                    Height =372
+                    TabIndex =4
+                    BorderColor =-2147483614
+                    ForeColor =-2147483615
+                    Name ="FZ_ID"
+                    Format ="General Number"
+                    GUID = Begin
+                        0xf2dbfe5240b1124e93c7597eb46c6eb3
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =9186
+                    LayoutCachedTop =1530
+                    LayoutCachedWidth =9666
+                    LayoutCachedHeight =1902
+                    LayoutGroup =3
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GroupTable =3
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+
+Public Sub Button_auf_Umsatz_Click()
+On Error GoTo sprFehler
+
+
+
+'Prüfen, ob die eingetragene
+If UMS_ID_prüfen = False Then Exit Sub
+
+'Die Funktion starten - mit Umsatz-ID
+If Freizeit_Buchungen_schließen(Me.FZ_ID.Value, Me.Ums_ID.Value, True) = False Then Exit Sub
+
+'Formular einfach schließen
+DoCmd.Close acForm, "FZ Teilnehmergebühren ausbuchen", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ Teilnehmergebühren ausbuchen", "Button_auf_Umsatz_Click")
+
+End Sub
+
+Public Sub Button_ohne_Umsatz_Click()
+On Error GoTo sprFehler
+
+
+
+'Die Funktion starten - ohne Umsatz-ID
+If Freizeit_Buchungen_schließen(Me.FZ_ID.Value, Null, True) = False Then Exit Sub
+
+'Formular einfach schließen
+DoCmd.Close acForm, "FZ Teilnehmergebühren ausbuchen", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ Teilnehmergebühren ausbuchen", "Button_ohne_Umsatz_Click")
+
+End Sub
+
+
+
+Public Sub Button_Abbrechen_Click()
+On Error GoTo sprFehler
+
+
+
+'Formular einfach schließen
+DoCmd.Close acForm, "FZ Teilnehmergebühren ausbuchen", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ Teilnehmergebühren ausbuchen", "Button_Abbrechen_Click")
+
+End Sub
+
+
+Public Sub Ums_ID_AfterUpdate()
+On Error GoTo sprFehler
+
+
+Dim strUmsatzinfo As String
+
+
+If UMS_ID_prüfen = False Then Exit Sub
+
+
+Me.Ums_Auftraggeber_Bez.visible = True
+strUmsatzinfo = strUmsatzinfo & "Umsatzdatum: " & vbTab & SPLookup("Ums_Buchungsdatum", "Umsätze", "Ums_ID=" & Me.Ums_ID.Value) & vbCrLf
+strUmsatzinfo = strUmsatzinfo & "Auftraggeber: " & vbTab & SPLookup("Ums_Auftraggeber", "Umsätze", "Ums_ID=" & Me.Ums_ID.Value) & vbCrLf
+strUmsatzinfo = strUmsatzinfo & "Betrag: " & vbTab & SPLookup("Ums_Betrag", "Umsätze", "Ums_ID=" & Me.Ums_ID.Value) & vbCrLf
+strUmsatzinfo = strUmsatzinfo & "Verwendungszweck: " & vbTab & SPLookup("Ums_Verwendungszweck", "Umsätze", "Ums_ID=" & Me.Ums_ID.Value) & vbCrLf
+Me.Ums_Auftraggeber_Bez.Caption = strUmsatzinfo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ Teilnehmergebühren ausbuchen", "Ums_ID_AfterUpdate")
+
+End Sub
+
+
+
+
+
+Private Function UMS_ID_prüfen() As Boolean
+On Error GoTo sprFehler
+
+
+
+'Wenn die UMS-ID leer ist, dann auch das Textfeld mit der Erklärung ausblenden
+If Leer(Me.Ums_ID.Value) = True Or Me.Ums_ID.Value = 0 Then
+   Me.Ums_Auftraggeber_Bez.visible = False
+   Call Erfolgsmeldung(2, "Im Feld Umsatz-ID ist keine gültige ID eingetragen", 0, True)
+   Exit Function
+   End If
+
+
+'Es darf nur eine gültige ID eingetragen werden
+If IsNumeric(Me.Ums_ID.Value) = False Then
+   Me.Ums_Auftraggeber_Bez.visible = False
+   Call Erfolgsmeldung(2, "Sie müssen eine Zahl im Feld Ums_ID eingeben!", 2, True)
+   Me.Ums_ID.SetFocus
+   Exit Function
+   End If
+
+
+'Prüfen, ob die UMS-ID überhaupt vorhanden ist
+If SPCount("Ums_ID", "Umsätze", "Ums_ID=" & Me.Ums_ID.Value) = 0 Then
+   Me.Ums_Auftraggeber_Bez.visible = False
+   Call Erfolgsmeldung(2, "Die eingetragene UMS_ID ist nicht vorhanden!", 2, True)
+   Me.Ums_ID.SetFocus
+   Exit Function
+   End If
+
+
+
+UMS_ID_prüfen = True
+
+Exit Function
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+UMS_ID_prüfen = False
+Call Fehler("Form_FZ Teilnehmergebühren ausbuchen", "UMS_ID_prüfen")
+
+End Function

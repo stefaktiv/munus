@@ -1,0 +1,67 @@
+﻿USE [Munus]
+GO
+/****** Objekt:  Table [dbo].[PersJUR]    Skriptdatum: 14.11.2026 23:19:07 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[PersJUR](
+	[PersJUR_ID] [int] IDENTITY(1,1) NOT NULL,
+	[Pers_ID] [int] NULL,
+	[JUR_ID] [int] NULL,
+	[PersJUR_Hauptamtlich] [bit] NOT NULL,
+	[PersJUR_Funktion] [nvarchar](100) NULL,
+	[PersJUR_VER_Vertreter] [bit] NOT NULL,
+	[PersJUR_aktuell] [bit] NOT NULL,
+	[PersJUR_Vertreter_seit] [datetime] NULL,
+	[PersJUR_Vertreter_bis] [datetime] NULL,
+	[PersJUR_Zusatz] [nvarchar](255) NULL,
+	[PersJUR_Anlagedatum] [datetime] NULL,
+	[PersJUR_angelegt_durch] [int] NULL,
+	[PersJUR_Letzte_Änderung] [datetime] NULL,
+	[PersJUR_geändert_durch] [int] NULL,
+	[PersJUR_Timestamp] [timestamp] NOT NULL,
+ CONSTRAINT [PersJUR_PK] PRIMARY KEY CLUSTERED 
+(
+	[PersJUR_ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Objekt:  Index [IX_JUR_ID]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE NONCLUSTERED INDEX [IX_JUR_ID] ON [dbo].[PersJUR]
+(
+	[JUR_ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+SET ANSI_PADDING ON
+GO
+/****** Objekt:  Index [IX_Funktion]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE NONCLUSTERED INDEX [IX_Funktion] ON [dbo].[PersJUR]
+(
+	[PersJUR_Funktion] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+/****** Objekt:  Index [IX_VER_Vertreter]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE NONCLUSTERED INDEX [IX_VER_Vertreter] ON [dbo].[PersJUR]
+(
+	[PersJUR_VER_Vertreter] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+/****** Objekt:  Index [IX_Hauptamtlich]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE NONCLUSTERED INDEX [IX_Hauptamtlich] ON [dbo].[PersJUR]
+(
+	[PersJUR_Hauptamtlich] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+/****** Objekt:  Index [IX_Pers_ID]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE NONCLUSTERED INDEX [IX_Pers_ID] ON [dbo].[PersJUR]
+(
+	[Pers_ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+ALTER TABLE [dbo].[PersJUR] ADD  CONSTRAINT [DF_PersJUR_PersJUR_Hauptamtlich]  DEFAULT ((0)) FOR [PersJUR_Hauptamtlich]
+GO
+ALTER TABLE [dbo].[PersJUR] ADD  CONSTRAINT [DF_PersJUR_PersJUR_VER_Vertreter]  DEFAULT ((1)) FOR [PersJUR_VER_Vertreter]
+GO
+ALTER TABLE [dbo].[PersJUR] ADD  CONSTRAINT [DF_PersJUR_PersJUR_aktuell]  DEFAULT ((1)) FOR [PersJUR_aktuell]
+GO

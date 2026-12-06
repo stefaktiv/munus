@@ -1,0 +1,1543 @@
+Version =20
+VersionRequired =20
+Checksum =1577797846
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    TabularCharSet =162
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =12928
+    DatasheetFontHeight =11
+    ItemSuffix =25
+    Right =13662
+    Bottom =9282
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0x2cc41056e986e440
+    End
+    GUID = Begin
+        0x311879ee1922c54694e6d106bfc9a39b
+    End
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x58020300010041340040fd23ac4cae00707c4a561840fd231840fd23b84cae00 ,
+        0x917c4a56981d0000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    OnLoad ="[Event Procedure]"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            SpecialEffect =3
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin Image
+            BackStyle =0
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin CheckBox
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            SpecialEffect =3
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ListBox
+            BorderLineStyle =0
+            Width =1701
+            Height =1417
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin ComboBox
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Tab
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Page
+            Width =1701
+            Height =1701
+        End
+        Begin Section
+            Height =3777
+            Name ="Detailbereich"
+            GUID = Begin
+                0xb5bef8a6022754408f33946cf8ddae2f
+            End
+            Begin
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =60
+                    Top =3238
+                    Width =2144
+                    Height =510
+                    TabIndex =18
+                    Name ="Button_Übernehmen"
+                    Caption ="Übernehmen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xa6f3668ec76da140a4f3dddf04adfc84
+                    End
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =3238
+                    LayoutCachedWidth =2204
+                    LayoutCachedHeight =3748
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =2265
+                    Top =3238
+                    Width =2144
+                    Height =510
+                    TabIndex =19
+                    Name ="Button_Abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x06bb0c9fa6ee614484c55b87c2bde711
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =2265
+                    LayoutCachedTop =3238
+                    LayoutCachedWidth =4409
+                    LayoutCachedHeight =3748
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2097
+                    Top =108
+                    Width =1305
+                    Height =317
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="Res_ID"
+                    GUID = Begin
+                        0x44a281ac5a5a144cba88b2f4d74f7f58
+                    End
+
+                    LayoutCachedLeft =2097
+                    LayoutCachedTop =108
+                    LayoutCachedWidth =3402
+                    LayoutCachedHeight =425
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2097
+                    Top =505
+                    Width =999
+                    Height =317
+                    TabIndex =2
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Res_max_gesamt"
+                    AfterUpdate ="[Event Procedure]"
+                    OnLostFocus ="[Event Procedure]"
+                    GUID = Begin
+                        0x95f84dcb2354f14eac19c18fd9064e5a
+                    End
+
+                    LayoutCachedLeft =2097
+                    LayoutCachedTop =505
+                    LayoutCachedWidth =3096
+                    LayoutCachedHeight =822
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =226
+                            Top =505
+                            Width =1785
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Res_max_gesamt_Bez"
+                            Caption ="Max. Personen"
+                            GUID = Begin
+                                0x55fdb8e9afa3484fa4f6e337096fcc36
+                            End
+                            LayoutCachedLeft =226
+                            LayoutCachedTop =505
+                            LayoutCachedWidth =2011
+                            LayoutCachedHeight =822
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    IMESentenceMode =3
+                    Left =3462
+                    Top =112
+                    Width =9120
+                    Height =317
+                    TabIndex =1
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Res_Titel"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x27e49ce28dedd6449f9fc8f844aaa02d
+                    End
+
+                    LayoutCachedLeft =3462
+                    LayoutCachedTop =112
+                    LayoutCachedWidth =12582
+                    LayoutCachedHeight =429
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =225
+                            Top =112
+                            Width =1785
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld24"
+                            Caption ="ID / Bezeichnung"
+                            GUID = Begin
+                                0x93f4c28e128f3a47b27f6e3768b23558
+                            End
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =112
+                            LayoutCachedWidth =2010
+                            LayoutCachedHeight =427
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =8786
+                    Top =580
+                    TabIndex =5
+                    Name ="Res_nur_männlich"
+                    AfterUpdate ="[Event Procedure]"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x203b764c8e4f5a4eb9b8b35c30b5220a
+                    End
+
+                    LayoutCachedLeft =8786
+                    LayoutCachedTop =580
+                    LayoutCachedWidth =9046
+                    LayoutCachedHeight =820
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =7426
+                            Top =505
+                            Width =1320
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Res_nur_männlich_Bez"
+                            Caption ="Nur männlich"
+                            GUID = Begin
+                                0x9235bbfe0836664d86b50fee8de86dcb
+                            End
+                            LayoutCachedLeft =7426
+                            LayoutCachedTop =505
+                            LayoutCachedWidth =8746
+                            LayoutCachedHeight =820
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =6341
+                    Top =3180
+                    Width =1131
+                    Height =256
+                    FontSize =8
+                    TabIndex =14
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="Res_Anlagedatum"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x46d78fbcc587e446ad86e94b44b4b910
+                    End
+
+                    LayoutCachedLeft =6341
+                    LayoutCachedTop =3180
+                    LayoutCachedWidth =7472
+                    LayoutCachedHeight =3436
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =4644
+                            Top =3180
+                            Width =1635
+                            Height =255
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld25"
+                            Caption ="Auswahl angelegt am:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0x20b83217137fe84da0937ab7026d9d4f
+                            End
+                            LayoutCachedLeft =4644
+                            LayoutCachedTop =3180
+                            LayoutCachedWidth =6279
+                            LayoutCachedHeight =3435
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =8333
+                    Top =3181
+                    Width =4479
+                    Height =256
+                    FontSize =8
+                    TabIndex =15
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="Res_angelegt_durch"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xb675b86d19e0a14cbc791b7556220a51
+                    End
+
+                    LayoutCachedLeft =8333
+                    LayoutCachedTop =3181
+                    LayoutCachedWidth =12812
+                    LayoutCachedHeight =3437
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =7653
+                            Top =3184
+                            Width =615
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld26"
+                            Caption ="durch:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0x53d8ed8db1beb74a8aeee62cfe9dfb75
+                            End
+                            LayoutCachedLeft =7653
+                            LayoutCachedTop =3184
+                            LayoutCachedWidth =8268
+                            LayoutCachedHeight =3440
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =6341
+                    Top =3520
+                    Width =1131
+                    Height =256
+                    FontSize =8
+                    TabIndex =16
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="Res_Letzte_Änderung"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xd9591e2210e81a47a5eb0f5e1d5f4371
+                    End
+
+                    LayoutCachedLeft =6341
+                    LayoutCachedTop =3520
+                    LayoutCachedWidth =7472
+                    LayoutCachedHeight =3776
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =4644
+                            Top =3520
+                            Width =1635
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld27"
+                            Caption ="Letzte Änderung am:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0xf493b35072308c4797172a43e414cbaf
+                            End
+                            LayoutCachedLeft =4644
+                            LayoutCachedTop =3520
+                            LayoutCachedWidth =6279
+                            LayoutCachedHeight =3776
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =8333
+                    Top =3521
+                    Width =4479
+                    Height =256
+                    FontSize =8
+                    TabIndex =17
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="Res_geändert_durch"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x1ebef3312feafa468b27933a34b02f0a
+                    End
+
+                    LayoutCachedLeft =8333
+                    LayoutCachedTop =3521
+                    LayoutCachedWidth =12812
+                    LayoutCachedHeight =3777
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =7638
+                            Top =3521
+                            Width =630
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld28"
+                            Caption ="durch:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0x85fb4065feae6a4e8ffc014bab41631d
+                            End
+                            LayoutCachedLeft =7638
+                            LayoutCachedTop =3521
+                            LayoutCachedWidth =8268
+                            LayoutCachedHeight =3777
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =6292
+                    Top =505
+                    Width =879
+                    Height =317
+                    TabIndex =4
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Res_max_männlich"
+                    AfterUpdate ="[Event Procedure]"
+                    OnLostFocus ="[Event Procedure]"
+                    GUID = Begin
+                        0xd560d29e83a6e345a630c331593b45f5
+                    End
+
+                    LayoutCachedLeft =6292
+                    LayoutCachedTop =505
+                    LayoutCachedWidth =7171
+                    LayoutCachedHeight =822
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =5442
+                            Top =505
+                            Width =795
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Res_max_männlich_Bez"
+                            Caption ="Männl."
+                            GUID = Begin
+                                0x4aaccf51b8ec1f429f6d289e0843dd74
+                            End
+                            LayoutCachedLeft =5442
+                            LayoutCachedTop =505
+                            LayoutCachedWidth =6237
+                            LayoutCachedHeight =822
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =6292
+                    Top =845
+                    Width =879
+                    Height =317
+                    TabIndex =6
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Res_max_weiblich"
+                    AfterUpdate ="[Event Procedure]"
+                    OnLostFocus ="[Event Procedure]"
+                    GUID = Begin
+                        0x2feb9a8b035c1746936042ac7019d5a7
+                    End
+
+                    LayoutCachedLeft =6292
+                    LayoutCachedTop =845
+                    LayoutCachedWidth =7171
+                    LayoutCachedHeight =1162
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =5442
+                            Top =845
+                            Width =795
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Res_max_weiblich_Bez"
+                            Caption ="Weibl."
+                            GUID = Begin
+                                0x6b8b06cf1ed0cf4e9e15a1846d5e6b05
+                            End
+                            LayoutCachedLeft =5442
+                            LayoutCachedTop =845
+                            LayoutCachedWidth =6237
+                            LayoutCachedHeight =1162
+                        End
+                    End
+                End
+                Begin TextBox
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    IMESentenceMode =3
+                    Left =2096
+                    Top =2550
+                    Width =10710
+                    Height =563
+                    TabIndex =13
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Res_Beschreibung"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0xa56c58261c3c004f883c0bdb3312719c
+                    End
+
+                    LayoutCachedLeft =2096
+                    LayoutCachedTop =2550
+                    LayoutCachedWidth =12806
+                    LayoutCachedHeight =3113
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =225
+                            Top =2550
+                            Width =1785
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld7"
+                            Caption ="Beschreibung"
+                            GUID = Begin
+                                0x42c19b7630dbaf48b23b2ecfa4bf64a6
+                            End
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =2550
+                            LayoutCachedWidth =2010
+                            LayoutCachedHeight =2865
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =8786
+                    Top =920
+                    TabIndex =7
+                    Name ="Res_nur_weiblich"
+                    AfterUpdate ="[Event Procedure]"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xbab589329d48d64a8e5eace118daacae
+                    End
+
+                    LayoutCachedLeft =8786
+                    LayoutCachedTop =920
+                    LayoutCachedWidth =9046
+                    LayoutCachedHeight =1160
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =7426
+                            Top =845
+                            Width =1320
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Res_nur_weiblich_Bez"
+                            Caption ="Nur weiblich"
+                            GUID = Begin
+                                0x1e82b2bcc846374ca4d795865702714c
+                            End
+                            LayoutCachedLeft =7426
+                            LayoutCachedTop =845
+                            LayoutCachedWidth =8746
+                            LayoutCachedHeight =1160
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =5836
+                    Top =2199
+                    TabIndex =12
+                    Name ="Res_Onlinekomponente_sperren"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x2d8a4a1b73664249ad56df0b293183f2
+                    End
+
+                    LayoutCachedLeft =5836
+                    LayoutCachedTop =2199
+                    LayoutCachedWidth =6096
+                    LayoutCachedHeight =2439
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =225
+                            Top =2143
+                            Width =5505
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Res_Onlinekomponente_sperren_Bez"
+                            Caption ="Nicht zur Onlinekomponente übertragen (online gesperrt):"
+                            GUID = Begin
+                                0x0ab2cdc747c04f478ab9080a310faac2
+                            End
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =2143
+                            LayoutCachedWidth =5730
+                            LayoutCachedHeight =2458
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =5038
+                    Top =562
+                    TabIndex =3
+                    Name ="Res_Geschlecht_egal"
+                    AfterUpdate ="[Event Procedure]"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x304d786d65ab654aa41c1a53bad02cbe
+                    End
+
+                    LayoutCachedLeft =5038
+                    LayoutCachedTop =562
+                    LayoutCachedWidth =5298
+                    LayoutCachedHeight =802
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =3458
+                            Top =505
+                            Width =1530
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Res_Geschlecht_egal_Bez"
+                            Caption ="Geschlecht egal"
+                            GUID = Begin
+                                0xdfcfb1bd1904524c86795f107f152585
+                            End
+                            LayoutCachedLeft =3458
+                            LayoutCachedTop =505
+                            LayoutCachedWidth =4988
+                            LayoutCachedHeight =820
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2096
+                    Top =1810
+                    TabIndex =10
+                    Name ="Res_Buchung"
+                    AfterUpdate ="[Event Procedure]"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xba6ef0632e01e34cad3d04394d23c7ad
+                    End
+
+                    LayoutCachedLeft =2096
+                    LayoutCachedTop =1810
+                    LayoutCachedWidth =2356
+                    LayoutCachedHeight =2050
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            Left =225
+                            Top =1753
+                            Width =1785
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Res_Buchung_Bez"
+                            Caption ="Buchung erzeugen"
+                            GUID = Begin
+                                0x004b760d654a6145bed612d6b48dc9fe
+                            End
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =1753
+                            LayoutCachedWidth =2010
+                            LayoutCachedHeight =2068
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =3
+                    IMESentenceMode =3
+                    Left =4024
+                    Top =1753
+                    Width =1725
+                    Height =315
+                    TabIndex =11
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Res_Buchung_Betrag"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x1e3194748fce2841a1ba61d3a56e9e38
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =4024
+                    LayoutCachedTop =1753
+                    LayoutCachedWidth =5749
+                    LayoutCachedHeight =2068
+                    CurrencySymbol ="€"
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =2493
+                            Top =1753
+                            Width =1479
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="BU_Betrag_Bez"
+                            Caption ="Buchungsbetrag"
+                            GUID = Begin
+                                0xb6f2b144ca86ff4bb769fe239251a228
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =2493
+                            LayoutCachedTop =1753
+                            LayoutCachedWidth =3972
+                            LayoutCachedHeight =2068
+                        End
+                    End
+                End
+                Begin ComboBox
+                    LimitToList = NotDefault
+                    AutoExpand = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    ColumnCount =2
+                    Left =2097
+                    Top =1305
+                    Width =3639
+                    Height =315
+                    TabIndex =8
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    ColumnInfo ="\"\";\"\";\"\";\"\";\"10\";\"510\""
+                    GUID = Begin
+                        0x72c309218042af49b01a95a690eb3d6b
+                    End
+                    Name ="Zielgruppe_Auswahl"
+                    RowSourceType ="Table/Query"
+                    RowSource ="SELECT Kat_Wert, Kat_Klartext FROM [ptProd_Aufruf_Katalogwerte_4] ORDER BY Kat_W"
+                        "ert"
+                    ColumnWidths ="0;2027"
+                    AfterUpdate ="[Event Procedure]"
+                    AllowValueListEdits =0
+                    InheritValueList =0
+
+                    LayoutCachedLeft =2097
+                    LayoutCachedTop =1305
+                    LayoutCachedWidth =5736
+                    LayoutCachedHeight =1620
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =226
+                            Top =1305
+                            Width =1785
+                            Height =317
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld6"
+                            Caption ="Zielgruppe:"
+                            GUID = Begin
+                                0x8acc270b552f70499ba8073f2cc21b72
+                            End
+                            LayoutCachedLeft =226
+                            LayoutCachedTop =1305
+                            LayoutCachedWidth =2011
+                            LayoutCachedHeight =1622
+                        End
+                    End
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5839
+                    Top =1303
+                    Width =1305
+                    Height =317
+                    TabIndex =9
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="Res_Zielgruppe"
+                    GUID = Begin
+                        0x8ff843bd7f6632418236cef2ae6b8e0d
+                    End
+
+                    LayoutCachedLeft =5839
+                    LayoutCachedTop =1303
+                    LayoutCachedWidth =7144
+                    LayoutCachedHeight =1620
+                End
+                Begin CheckBox
+                    Visible = NotDefault
+                    OverlapFlags =85
+                    Left =12642
+                    Top =170
+                    Width =227
+                    Height =227
+                    TabIndex =20
+                    Name ="Datenänderung"
+                    DefaultValue ="0"
+                    GUID = Begin
+                        0x37ebd7ac1f36814ea9ea6423e949f621
+                    End
+
+                    LayoutCachedLeft =12642
+                    LayoutCachedTop =170
+                    LayoutCachedWidth =12869
+                    LayoutCachedHeight =397
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =12132
+                    Top =505
+                    Width =690
+                    Height =317
+                    TabIndex =21
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="FZ_ID"
+                    GUID = Begin
+                        0x34c7c81d84171842aff3fdce01de9a63
+                    End
+
+                    LayoutCachedLeft =12132
+                    LayoutCachedTop =505
+                    LayoutCachedWidth =12822
+                    LayoutCachedHeight =822
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =11395
+                    Top =505
+                    Width =690
+                    Height =317
+                    TabIndex =22
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="FZO_ID"
+                    GUID = Begin
+                        0xc3420a78e41fae4787ff1c84abe5d7fb
+                    End
+
+                    LayoutCachedLeft =11395
+                    LayoutCachedTop =505
+                    LayoutCachedWidth =12085
+                    LayoutCachedHeight =822
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+Private Sub Form_Load()
+On Error GoTo sprFehler
+
+
+'Den Button neu entsprechend der Herkunft aus dem Hauptmenü einstellen
+If intFreizeitAufrufart = 0 Then
+   Me.Button_Übernehmen.Caption = "Schließen"
+   Else
+   Me.Button_Übernehmen.Caption = "Übernehmen"
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ FZO Res Einfachtreffer", "Form_Load")
+
+End Sub
+
+
+
+
+
+Public Sub Button_übernehmen_Click()
+On Error GoTo sprFehler
+
+
+Dim strFilter As String
+
+
+'Wenn das Formular nicht im Änderungsmodus aufgerufen wurde, dann gleich aussteigen
+If isloaded("Freizeit Menü") = True Then
+   If Forms("Freizeit Menü").Aufrufart = 0 Then
+      Call Formular_schließen
+      Exit Sub
+      End If
+   End If
+
+
+'Feldinhalte auf Plausibilität prüfen
+If Not Val(Me.Res_max_gesamt.Value) > 0 Then
+   Call Erfolgsmeldung(2, "Sie müssen eine maximale Anzahl an Personen eintragen!", 2, True, False)
+   Exit Sub
+   End If
+
+If Me.Res_Titel.Value = "" Or IsNull(Me.Res_Titel.Value) = True Then
+   Call Erfolgsmeldung(2, "Sie müssen eine Bezeichnung für die Auswahlmöglichkeit eintragen!", 2, True, False)
+   Exit Sub
+   End If
+
+If Me.Res_Zielgruppe.Value = 0 Then
+   Call Erfolgsmeldung(2, "Sie müssen eine Zielgruppe auswählen!", 2, True, False)
+   Exit Sub
+   End If
+
+If Me.Zielgruppe_Auswahl.Column(1) = vbNullString Or IsNull(Me.Zielgruppe_Auswahl.Column(1)) = True Then
+   Call Erfolgsmeldung(2, "Sie müssen eine Zielgruppe auswählen - ein Leerwert ist nicht erlaubt!", 2, True, False)
+   Exit Sub
+   End If
+
+If Val(Me.Res_max_männlich.Value) + Val(Me.Res_max_weiblich.Value) > Val(Me.Res_max_gesamt.Value) Then
+   If Me.Res_Geschlecht_egal.Value = 0 Then
+      Call Erfolgsmeldung(2, "Die Summe aus der maximalen Anzahl an Frauen und maximalen Anzahl an Männern darf nicht größer als die Gesamtzahl sein!", 2, True, False)
+      Exit Sub
+      End If
+   End If
+
+If Val(Me.Res_max_männlich.Value) + Val(Me.Res_max_weiblich.Value) <> Val(Me.Res_max_gesamt.Value) Then
+   If Me.Res_Geschlecht_egal.Value = 0 Then
+      Call Erfolgsmeldung(2, "Die Summe aus der maximalen Anzahl an Frauen und maximalen Anzahl an Männern darf muss die Gesamtzahl ergeben!", 2, True, False)
+      Exit Sub
+      End If
+   End If
+
+'Prüfen, ob für die zu erzeugende Buchung ein plausibler Betrag eingegeben wurde
+If Me.Res_Buchung.Value = True And Me.Res_Buchung_Betrag.Value = 0 Then
+   Call Erfolgsmeldung(2, "Wenn eine Buchung für die Auswahlmöglichkeit erstellt werden soll, dann muss auch ein Betrag dafür eingegeben werden!", 2, True, False)
+   Exit Sub
+   End If
+
+
+
+'Prüfen, ob mit gleicher Bezeichnung schon eine Auswahl existiert
+strFilter = "FZO_ID=" & Me!FZO_ID.Value & " AND Res_Titel='" & Me!Res_Titel.Value & "' AND " & "Res_ID<>" & Me!Res_ID.Value
+
+If SPCount("Res_ID", "Ressourcen", strFilter) > 0 Then
+   Call Erfolgsmeldung(2, "Fehler! Die Bezeichnung für die Auswahl wurde bereits für einen andere Auswahlmöglichkeit verwendet! " & _
+          "Bitte verwenden Sie eine andere Bezeichnung!", 2, True, False)
+   Exit Sub
+   End If
+
+
+
+'Prüfen, ob etwas geändert wurde, falls ja, dann die Änderungen zurückschreiben
+If Me.Datenänderung.Value = True Then
+
+   'Code zuletzt geändert am: 26.05.2020 - FZO_ID kann NULL statt 0 sein - Fremdschlüsselprüfung
+   If SPAktionsabfrage("Prod_Update_Ressource", 1, Me.Res_ID.Value, CIntOderNull(Me.FZO_ID.Value), CIntOderNull(Me.FZ_ID.Value), Null, Null, Null, CNull(Me.Res_Zielgruppe.Value), Null, _
+                       CIntNull(Me.Res_max_gesamt), CIntNull(Me.Res_max_männlich.Value), CIntNull(Me.Res_max_weiblich.Value), CInt(Me.Res_Geschlecht_egal.Value), CInt(Me.Res_nur_männlich.Value), _
+                       CInt(Me.Res_nur_weiblich.Value), Null, CNullString(Me.Res_Titel.Value), CNullString(Me.Res_Beschreibung.Value), CInt(Me.Res_Buchung.Value), Me.Res_Buchung_Betrag.Value, _
+                       CInt(Me.Res_Onlinekomponente_sperren.Value), Null, TempVars("Benutzer_ID").Value, 1) = 0 Then
+      Call Erfolgsmeldung(2, "Fehler beim Updaten der Freizeitoption!", 3, True, False)
+      End If
+   
+   End If
+
+
+
+Call Formular_schließen
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ FZO Res Einfachtreffer", "Button_übernehmen_Click")
+
+End Sub
+
+
+Public Sub Button_Abbrechen_Click()
+
+'Auf Abbrüche bei erfolgter Datenänderung reagieren
+If Abbruchwarnung(Me.Datenänderung.Value) = False Then Exit Sub
+
+Call Formular_schließen
+
+End Sub
+
+
+Private Sub Formular_schließen()
+On Error GoTo sprFehler
+
+
+'Formular schließen ohne zu speichern
+DoCmd.Close acForm, "FZ FZO Res Einfachtreffer", acSaveNo
+
+'Das Unterformular einstellen
+Forms("Freizeit Menü").Unterformular_Optionen_Auflistung.SourceObject = "FZ FZO Res Mehrfachtreffer"
+Forms("Freizeit Menü").Unterformular_Optionen_Auflistung.Form.Filter = "Res_ID>0"
+Forms("Freizeit Menü").Unterformular_Optionen_Auflistung.Form.FilterOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ FZO Res Einfachtreffer", "Formular_schließen")
+
+End Sub
+
+
+
+
+Public Sub Res_Buchung_Click()
+On Error GoTo sprFehler
+
+
+Me.Res_Buchung_Betrag.enabled = Me.Res_Buchung.Value
+If Me.Res_Buchung.Value = False Then Me.Res_Buchung_Betrag.Value = 0
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ FZO Res Einfachtreffer", "Res_Buchung_Click")
+
+End Sub
+
+
+Public Sub Res_Geschlecht_egal_Click()
+On Error GoTo sprFehler
+
+
+Me.Res_max_männlich_Bez.visible = Not Me.Res_Geschlecht_egal.Value
+Me.Res_max_männlich.visible = Not Me.Res_Geschlecht_egal.Value
+Me.Res_max_männlich.enabled = Not Me.Res_Geschlecht_egal.Value
+Me.Res_max_weiblich_Bez.visible = Not Me.Res_Geschlecht_egal.Value
+Me.Res_max_weiblich.visible = Not Me.Res_Geschlecht_egal.Value
+Me.Res_max_weiblich.enabled = Not Me.Res_Geschlecht_egal.Value
+Me.Res_nur_männlich_Bez.visible = Not Me.Res_Geschlecht_egal.Value
+Me.Res_nur_männlich.visible = Not Me.Res_Geschlecht_egal.Value
+Me.Res_nur_weiblich_Bez.visible = Not Me.Res_Geschlecht_egal.Value
+Me.Res_nur_weiblich.visible = Not Me.Res_Geschlecht_egal.Value
+
+Me.Res_max_männlich.Value = 0
+Me.Res_max_weiblich.Value = 0
+
+Me.Res_nur_männlich.Value = False
+Me.Res_nur_weiblich.Value = False
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ FZO Res Einfachtreffer", "Res_Geschlecht_egal_Click")
+
+End Sub
+
+
+Private Sub Res_max_gesamt_LostFocus()
+On Error GoTo sprFehler
+
+
+'Wenn nur Männer erlaubt sind, dann Wert anpassen
+If Me.Res_nur_männlich.Value = True Then Me.Res_max_männlich.Value = Me.Res_max_gesamt.Value
+
+'Wenn nur Frauen erlaubt sind, dann Wert anpassen
+If Me.Res_nur_weiblich.Value = True Then Me.Res_max_weiblich.Value = Me.Res_max_gesamt.Value
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ FZO Res Einfachtreffer", "Res_max_gesamt_LostFocus")
+
+End Sub
+
+
+Private Sub Res_max_männlich_LostFocus()
+On Error GoTo sprFehler
+
+
+'Wenn nur Männer erlaubt sind, dann Wert anpassen
+If Me.Res_nur_männlich.Value = True Then
+   Me.Res_max_männlich.Value = Me.Res_max_gesamt.Value
+   
+   Else
+   
+   'Wenn ein Wert bei Männern eingetragen wurde, dann bei den Frauen entsprechend anpassen
+   If Val(Me.Res_max_männlich.Value) > 0 Then
+      
+      If Val(Me.Res_max_männlich.Value) > Val(Me.Res_max_gesamt.Value) Then
+         Me.Res_max_männlich.Value = Val(Me.Res_max_gesamt.Value)
+         Me.Res_max_weiblich.Value = 0
+         Else
+         Me.Res_max_weiblich.Value = Val(Me.Res_max_gesamt.Value) - Val(Me.Res_max_männlich.Value)
+         End If
+         
+      End If
+      
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ FZO Res Einfachtreffer", "Res_max_männlich_LostFocus")
+
+End Sub
+
+
+
+Private Sub Res_max_weiblich_LostFocus()
+On Error GoTo sprFehler
+
+
+'Wenn nur Frauen erlaubt sind, dann Wert anpassen
+If Me.Res_nur_weiblich.Value = True Then
+   Me.Res_max_weiblich.Value = Me.Res_max_gesamt.Value
+   
+   Else
+   
+   'Wenn ein Wert bei Frauen eingetragen wurde, dann bei den Männern entsprechend anpassen
+   If Val(Me.Res_max_weiblich.Value) > 0 Then
+   
+      If Val(Me.Res_max_weiblich.Value) > Val(Me.Res_max_gesamt.Value) Then
+         Me.Res_max_weiblich.Value = Val(Me.Res_max_gesamt.Value)
+         Me.Res_max_männlich.Value = 0
+         Else
+         Me.Res_max_männlich.Value = Val(Me.Res_max_gesamt.Value) - Val(Me.Res_max_weiblich.Value)
+         End If
+         
+      End If
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ FZO Res Einfachtreffer", "Res_max_weiblich_LostFocus")
+
+End Sub
+
+
+Public Sub Res_nur_männlich_Click()
+On Error GoTo sprFehler
+
+
+'Es sind nur Männer zugelassen
+If Me.Res_nur_männlich.Value = True Then
+   
+   Me.Res_nur_weiblich.Value = False
+   Me.Res_max_weiblich.Value = 0
+   Me.Res_max_weiblich.enabled = False
+   Me.Res_max_männlich.enabled = True
+   Me.Res_max_männlich.Value = Me.Res_max_gesamt.Value
+   
+   
+   Else
+   
+   Me.Res_max_weiblich.enabled = True
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ FZO Res Einfachtreffer", "Res_nur_männlich_Click")
+
+End Sub
+
+
+Public Sub Res_nur_weiblich_Click()
+On Error GoTo sprFehler
+
+
+
+'Es sind nur Frauen zugelassen
+If Me.Res_nur_weiblich.Value = True Then
+   
+   Me.Res_nur_männlich.Value = False
+   Me.Res_max_männlich.Value = 0
+   Me.Res_max_männlich.enabled = False
+   Me.Res_max_weiblich.enabled = True
+   Me.Res_max_weiblich.Value = Me.Res_max_gesamt.Value
+   
+   
+   Else
+   
+   Me.Res_max_männlich.enabled = True
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ FZO Res Einfachtreffer", "Res_nur_weiblich_Click")
+
+End Sub
+
+
+
+Public Sub Res_Titel_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub Res_max_gesamt_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Res_Geschlecht_egal_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+
+Public Sub Res_max_männlich_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub Res_max_weiblich_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Res_nur_männlich_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+Public Sub Res_nur_weiblich_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+Public Sub Zielgruppe_Auswahl_AfterUpdate()
+On Error GoTo sprFehler
+
+
+'Fehler abfangen - leere Auswahl
+If Me.Zielgruppe_Auswahl.Column(1) = vbNullString Or IsNull(Me.Zielgruppe_Auswahl.Column(1)) = True Then
+   Call Erfolgsmeldung(2, "Sie müssen eine Zielgruppe auswählen - ein Leerwert ist nicht erlaubt!", 2, True, False)
+   Me.Zielgruppe_Auswahl.SetFocus
+   Exit Sub
+   End If
+
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+Me.Res_Zielgruppe.Value = Me.Zielgruppe_Auswahl.Column(0)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ FZO Res Einfachtreffer", "Zielgruppe_Auswahl_AfterUpdate")
+
+End Sub
+
+
+Public Sub Res_Buchung_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+
+Public Sub Res_Buchung_Betrag_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub Res_Onlinekomponente_sperren_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+Public Sub Res_Beschreibung_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub

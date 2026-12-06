@@ -1,0 +1,1662 @@
+Version =20
+VersionRequired =20
+Checksum =-1066924148
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    TabularCharSet =162
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =16176
+    DatasheetFontHeight =11
+    ItemSuffix =197
+    Right =23115
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0x964bd02c8991e440
+    End
+    GUID = Begin
+        0x5a4c9434dd1fd349aeaaa484c1d9ec5e
+    End
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb00403000100413400000000d007a50184dacc760000a501000000009860ec1f ,
+        0x0000a5017d9f0000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe230000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    OrderByOnLoad =0
+    OrderByOnLoad =0
+    ShowPageMargins =0
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb00403000100410034000000f8289f17e8209f1773000000d8582d2b00000000 ,
+        0x0400000098afbc0100000000b4aabc01243be16d8077f76df04ae26ddcaabc01 ,
+        0xd8582d2b00000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe230000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            SpecialEffect =3
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Image
+            BackStyle =0
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin OptionButton
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin CheckBox
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            SpecialEffect =3
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin BoundObjectFrame
+            SizeMode =3
+            SpecialEffect =2
+            BorderLineStyle =0
+            Width =4536
+            Height =2835
+            LabelX =-1701
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ComboBox
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =12632256
+        End
+        Begin Tab
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Page
+            Width =1701
+            Height =1701
+        End
+        Begin Section
+            CanGrow = NotDefault
+            Height =9637
+            Name ="Detailbereich"
+            GUID = Begin
+                0xc843dd3b25eac84eab93e6d88d00dd8c
+            End
+            AlternateBackColor =-2147483609
+            Begin
+                Begin Tab
+                    OverlapFlags =85
+                    Left =284
+                    Top =284
+                    Width =15892
+                    Height =8793
+                    Name ="Personenmenü"
+                    GUID = Begin
+                        0x0b42950ae3c9da4ca1795f7b139102dd
+                    End
+
+                    LayoutCachedLeft =284
+                    LayoutCachedTop =284
+                    LayoutCachedWidth =16176
+                    LayoutCachedHeight =9077
+                    Begin
+                        Begin Page
+                            OverlapFlags =87
+                            Left =420
+                            Top =765
+                            Width =15615
+                            Height =8175
+                            Name ="Benutzer_Seite_Grunddaten"
+                            Caption ="Eigene Einstellungen"
+                            GUID = Begin
+                                0xe181aa79c9ea754d9016063cd9b6ec60
+                            End
+                            LayoutCachedLeft =420
+                            LayoutCachedTop =765
+                            LayoutCachedWidth =16035
+                            LayoutCachedHeight =8940
+                            WebImagePaddingLeft =2
+                            WebImagePaddingTop =2
+                            WebImagePaddingRight =2
+                            WebImagePaddingBottom =2
+                            Begin
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =3557
+                                    Top =1133
+                                    Width =2826
+                                    Height =315
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Nachname"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xe0ac7ee2ab09674bbe274e87267af53f
+                                    End
+
+                                    LayoutCachedLeft =3557
+                                    LayoutCachedTop =1133
+                                    LayoutCachedWidth =6383
+                                    LayoutCachedHeight =1448
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =6437
+                                    Top =1133
+                                    Width =2451
+                                    Height =315
+                                    TabIndex =1
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Vorname"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xd38d76c598134a42860a22ba552ca172
+                                    End
+
+                                    LayoutCachedLeft =6437
+                                    LayoutCachedTop =1133
+                                    LayoutCachedWidth =8888
+                                    LayoutCachedHeight =1448
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =850
+                                            Top =1133
+                                            Width =2610
+                                            Height =315
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld0"
+                                            Caption ="Nachname, Vorname:"
+                                            GUID = Begin
+                                                0x2a38f100e628684f9dca1e4f2f6e0ddf
+                                            End
+                                            LayoutCachedLeft =850
+                                            LayoutCachedTop =1133
+                                            LayoutCachedWidth =3460
+                                            LayoutCachedHeight =1448
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =3557
+                                    Top =1552
+                                    Width =5331
+                                    Height =315
+                                    TabIndex =2
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Funktion"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x2191a293cd12134fb4eb3327e04b2dc1
+                                    End
+
+                                    LayoutCachedLeft =3557
+                                    LayoutCachedTop =1552
+                                    LayoutCachedWidth =8888
+                                    LayoutCachedHeight =1867
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =850
+                                            Top =1552
+                                            Width =2610
+                                            Height =315
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld1"
+                                            Caption ="Funktion:"
+                                            GUID = Begin
+                                                0xfc514217a8eff04f9f88ff331d645104
+                                            End
+                                            LayoutCachedLeft =850
+                                            LayoutCachedTop =1552
+                                            LayoutCachedWidth =3460
+                                            LayoutCachedHeight =1867
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =3557
+                                    Top =1971
+                                    Width =5331
+                                    Height =315
+                                    TabIndex =3
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Emailadresse"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x9bbfb05c58aaaf479f84376de8dc6366
+                                    End
+
+                                    LayoutCachedLeft =3557
+                                    LayoutCachedTop =1971
+                                    LayoutCachedWidth =8888
+                                    LayoutCachedHeight =2286
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =850
+                                            Top =1971
+                                            Width =2610
+                                            Height =315
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld2"
+                                            Caption ="Emailadresse:"
+                                            GUID = Begin
+                                                0x6ce7623ea6a3e142b740d39e062dffec
+                                            End
+                                            LayoutCachedLeft =850
+                                            LayoutCachedTop =1971
+                                            LayoutCachedWidth =3460
+                                            LayoutCachedHeight =2286
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =3557
+                                    Top =2390
+                                    Width =1146
+                                    Height =315
+                                    TabIndex =4
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Vorwahl"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xf13571f886e71048aa9e9cb4117bbe02
+                                    End
+
+                                    LayoutCachedLeft =3557
+                                    LayoutCachedTop =2390
+                                    LayoutCachedWidth =4703
+                                    LayoutCachedHeight =2705
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =854
+                                            Top =2390
+                                            Width =2610
+                                            Height =315
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld7"
+                                            Caption ="Vorwahl, Telefon, Durchw.:"
+                                            GUID = Begin
+                                                0x6455d37da55c6e418142bcdb40bf3e9c
+                                            End
+                                            LayoutCachedLeft =854
+                                            LayoutCachedTop =2390
+                                            LayoutCachedWidth =3464
+                                            LayoutCachedHeight =2705
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =4763
+                                    Top =2390
+                                    Width =1986
+                                    Height =315
+                                    TabIndex =5
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Rufnummer"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x0230f60ad74ba94fa6a4dbc8ffccb510
+                                    End
+
+                                    LayoutCachedLeft =4763
+                                    LayoutCachedTop =2390
+                                    LayoutCachedWidth =6749
+                                    LayoutCachedHeight =2705
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =6860
+                                    Top =2390
+                                    Width =1986
+                                    Height =315
+                                    TabIndex =6
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Durchwahl"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xc27c10f6ece8914da186a4b6d7b82f4a
+                                    End
+
+                                    LayoutCachedLeft =6860
+                                    LayoutCachedTop =2390
+                                    LayoutCachedWidth =8846
+                                    LayoutCachedHeight =2705
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =3557
+                                    Top =2809
+                                    Width =1146
+                                    Height =315
+                                    TabIndex =7
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Vorwahl_Fax"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xdfcb672ab5f0e7449226079af3b675bd
+                                    End
+
+                                    LayoutCachedLeft =3557
+                                    LayoutCachedTop =2809
+                                    LayoutCachedWidth =4703
+                                    LayoutCachedHeight =3124
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =854
+                                            Top =2809
+                                            Width =2610
+                                            Height =315
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld17"
+                                            Caption ="Vorwahl, Fax, Durchwahl:"
+                                            GUID = Begin
+                                                0x5e2e7c49f5b4ef4aa0c53ae8e0268bd1
+                                            End
+                                            LayoutCachedLeft =854
+                                            LayoutCachedTop =2809
+                                            LayoutCachedWidth =3464
+                                            LayoutCachedHeight =3124
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =4759
+                                    Top =2809
+                                    Width =1986
+                                    Height =315
+                                    TabIndex =8
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Rufnummer_Fax"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x262b01d8452efa44a43533c0655dbcf9
+                                    End
+
+                                    LayoutCachedLeft =4759
+                                    LayoutCachedTop =2809
+                                    LayoutCachedWidth =6745
+                                    LayoutCachedHeight =3124
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =6860
+                                    Top =2809
+                                    Width =1986
+                                    Height =315
+                                    TabIndex =9
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Durchwahl_Fax"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x3370ea532a28a74ea5d521c903cb977d
+                                    End
+
+                                    LayoutCachedLeft =6860
+                                    LayoutCachedTop =2809
+                                    LayoutCachedWidth =8846
+                                    LayoutCachedHeight =3124
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =3557
+                                    Top =3228
+                                    Width =3201
+                                    Height =315
+                                    TabIndex =10
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Ort"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x99b96db94f5ec44c8ea0a891c2db76ab
+                                    End
+
+                                    LayoutCachedLeft =3557
+                                    LayoutCachedTop =3228
+                                    LayoutCachedWidth =6758
+                                    LayoutCachedHeight =3543
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =850
+                                            Top =3228
+                                            Width =2610
+                                            Height =315
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld22"
+                                            Caption ="Ort:"
+                                            GUID = Begin
+                                                0xdbcbd5850bcb1f4da073e705c5f0aab2
+                                            End
+                                            LayoutCachedLeft =850
+                                            LayoutCachedTop =3228
+                                            LayoutCachedWidth =3460
+                                            LayoutCachedHeight =3543
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =3557
+                                    Top =3648
+                                    Width =3201
+                                    Height =315
+                                    TabIndex =11
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Systemname"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x4d9706a564edfb4b9397ccc0b207a951
+                                    End
+
+                                    LayoutCachedLeft =3557
+                                    LayoutCachedTop =3648
+                                    LayoutCachedWidth =6758
+                                    LayoutCachedHeight =3963
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =850
+                                            Top =3648
+                                            Width =2610
+                                            Height =315
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld195"
+                                            Caption ="Benutzerkontoname:"
+                                            GUID = Begin
+                                                0x0d062701ccdfb3479623325adb034a74
+                                            End
+                                            LayoutCachedLeft =850
+                                            LayoutCachedTop =3648
+                                            LayoutCachedWidth =3460
+                                            LayoutCachedHeight =3963
+                                        End
+                                    End
+                                End
+                                Begin CommandButton
+                                    OverlapFlags =215
+                                    Left =6917
+                                    Top =3741
+                                    Width =2265
+                                    Height =567
+                                    TabIndex =12
+                                    Name ="Button_Systeminfos_eintragen"
+                                    Caption ="Systeminfos eintragen"
+                                    OnClick ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xa4bca0deb44e6d4ebd4c41e4c2ef16d0
+                                    End
+                                    ImageData = Begin
+                                        0x00000000
+                                    End
+
+                                    LayoutCachedLeft =6917
+                                    LayoutCachedTop =3741
+                                    LayoutCachedWidth =9182
+                                    LayoutCachedHeight =4308
+                                    WebImagePaddingLeft =2
+                                    WebImagePaddingTop =2
+                                    WebImagePaddingRight =1
+                                    WebImagePaddingBottom =1
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =3557
+                                    Top =4081
+                                    Width =3201
+                                    Height =315
+                                    TabIndex =13
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Computername"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x51ad995ed7b4224fa58e1106951e8b23
+                                    End
+
+                                    LayoutCachedLeft =3557
+                                    LayoutCachedTop =4081
+                                    LayoutCachedWidth =6758
+                                    LayoutCachedHeight =4396
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =850
+                                            Top =4081
+                                            Width =2610
+                                            Height =315
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld28"
+                                            Caption ="Computername:"
+                                            GUID = Begin
+                                                0x774c9298dc3946418078423bafee79d3
+                                            End
+                                            LayoutCachedLeft =850
+                                            LayoutCachedTop =4081
+                                            LayoutCachedWidth =3460
+                                            LayoutCachedHeight =4396
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =3557
+                                    Top =4536
+                                    Width =8286
+                                    Height =315
+                                    TabIndex =14
+                                    BorderColor =10658208
+                                    ForeColor =-2147483614
+                                    Name ="Benutzer_Programmpfad"
+                                    GUID = Begin
+                                        0x15632bf893c2ec45bbd4e3c59bc1887a
+                                    End
+
+                                    LayoutCachedLeft =3557
+                                    LayoutCachedTop =4536
+                                    LayoutCachedWidth =11843
+                                    LayoutCachedHeight =4851
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =850
+                                            Top =4534
+                                            Width =2610
+                                            Height =315
+                                            ForeColor =-2147483614
+                                            Name ="Bezeichnungsfeld41"
+                                            Caption ="Datenbankpfad:"
+                                            GUID = Begin
+                                                0xc11ce6af18a9034189261672cdd2edc9
+                                            End
+                                            LayoutCachedLeft =850
+                                            LayoutCachedTop =4534
+                                            LayoutCachedWidth =3460
+                                            LayoutCachedHeight =4849
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =3557
+                                    Top =4989
+                                    Width =8271
+                                    Height =315
+                                    TabIndex =15
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Benutzer_Speicherpfad"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xf608dd252f99c8409dc7f5177074cd98
+                                    End
+
+                                    LayoutCachedLeft =3557
+                                    LayoutCachedTop =4989
+                                    LayoutCachedWidth =11828
+                                    LayoutCachedHeight =5304
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =850
+                                            Top =4987
+                                            Width =2610
+                                            Height =315
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld42"
+                                            Caption ="Speicherpfad:"
+                                            GUID = Begin
+                                                0xd729708359854942ad556bf017246af6
+                                            End
+                                            LayoutCachedLeft =850
+                                            LayoutCachedTop =4987
+                                            LayoutCachedWidth =3460
+                                            LayoutCachedHeight =5302
+                                        End
+                                    End
+                                End
+                                Begin CommandButton
+                                    OverlapFlags =215
+                                    Left =11962
+                                    Top =4987
+                                    Width =794
+                                    Height =317
+                                    TabIndex =16
+                                    Name ="Button_Speicherpfad_wählen"
+                                    Caption ="wählen"
+                                    OnClick ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xf34f7d1e2fafbd45b63cbadeffb61291
+                                    End
+
+                                    LayoutCachedLeft =11962
+                                    LayoutCachedTop =4987
+                                    LayoutCachedWidth =12756
+                                    LayoutCachedHeight =5304
+                                    WebImagePaddingLeft =2
+                                    WebImagePaddingTop =2
+                                    WebImagePaddingRight =1
+                                    WebImagePaddingBottom =1
+                                End
+                                Begin ComboBox
+                                    LimitToList = NotDefault
+                                    AutoExpand = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    ColumnCount =2
+                                    Left =3557
+                                    Top =5413
+                                    Width =3861
+                                    Height =331
+                                    TabIndex =17
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483615
+                                    ColumnInfo ="\"\";\"\";\"\";\"\";\"10\";\"510\""
+                                    GUID = Begin
+                                        0xab12c49d81bf6148909e36d83b45eb8a
+                                    End
+                                    Name ="Benutzer_Hinweiston_Klartext"
+                                    RowSourceType ="Table/Query"
+                                    RowSource ="SELECT Kat_Wert, Kat_Klartext FROM ptProd_Aufruf_Katalogwerte_14 ORDER BY Kat_We"
+                                        "rt"
+                                    ColumnWidths ="0;2028"
+                                    AfterUpdate ="[Event Procedure]"
+                                    TopPadding =113
+                                    AllowValueListEdits =0
+
+                                    ShowOnlyRowSourceValues =255
+                                    LayoutCachedLeft =3557
+                                    LayoutCachedTop =5413
+                                    LayoutCachedWidth =7418
+                                    LayoutCachedHeight =5744
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =850
+                                            Top =5406
+                                            Width =2610
+                                            Height =331
+                                            BorderColor =-2147483609
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld103"
+                                            Caption ="Hinweiston:"
+                                            GUID = Begin
+                                                0x986c96108a36a84299b95f75de912a66
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =850
+                                            LayoutCachedTop =5406
+                                            LayoutCachedWidth =3460
+                                            LayoutCachedHeight =5737
+                                        End
+                                    End
+                                End
+                                Begin CheckBox
+                                    Visible = NotDefault
+                                    OverlapFlags =215
+                                    Left =15703
+                                    Top =793
+                                    Width =227
+                                    Height =227
+                                    TabIndex =18
+                                    Name ="Datenänderung"
+                                    DefaultValue ="0"
+                                    GUID = Begin
+                                        0x76722b55fab5f546adbcce5007d03266
+                                    End
+
+                                    LayoutCachedLeft =15703
+                                    LayoutCachedTop =793
+                                    LayoutCachedWidth =15930
+                                    LayoutCachedHeight =1020
+                                End
+                                Begin TextBox
+                                    Visible = NotDefault
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =10808
+                                    Top =5384
+                                    Width =1020
+                                    Height =360
+                                    TabIndex =19
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483614
+                                    Name ="Benutzer_Hinweiston"
+                                    GUID = Begin
+                                        0x2cd511b95e3f1f4bb52ee62a57632fa5
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =10808
+                                    LayoutCachedTop =5384
+                                    LayoutCachedWidth =11828
+                                    LayoutCachedHeight =5744
+                                End
+                            End
+                        End
+                        Begin Page
+                            OverlapFlags =247
+                            Left =420
+                            Top =765
+                            Width =15615
+                            Height =8175
+                            Name ="Benutzer_Seite_Benutzerverwaltung"
+                            Caption ="Benutzer verwalten"
+                            GUID = Begin
+                                0xd21bb70132947d459bc80ca89237ff7e
+                            End
+                            LayoutCachedLeft =420
+                            LayoutCachedTop =765
+                            LayoutCachedWidth =16035
+                            LayoutCachedHeight =8940
+                            WebImagePaddingLeft =2
+                            WebImagePaddingTop =2
+                            WebImagePaddingRight =2
+                            WebImagePaddingBottom =2
+                            Begin
+                                Begin Subform
+                                    OverlapFlags =247
+                                    Left =567
+                                    Top =851
+                                    Width =15309
+                                    Height =7088
+                                    Name ="Benutzer_Unterformular_Benutzerverwaltung"
+                                    SourceObject ="Form.Benutzer verwalten"
+                                    GUID = Begin
+                                        0xc3ce998947675a468032ce194a1d9e2f
+                                    End
+                                    GridlineColor =16777215
+
+                                    LayoutCachedLeft =567
+                                    LayoutCachedTop =851
+                                    LayoutCachedWidth =15876
+                                    LayoutCachedHeight =7939
+                                End
+                            End
+                        End
+                        Begin Page
+                            Visible = NotDefault
+                            OverlapFlags =247
+                            Left =420
+                            Top =765
+                            Width =15615
+                            Height =8175
+                            Name ="Benutzer_Seite_Listen"
+                            Caption ="Listen"
+                            GUID = Begin
+                                0xf93749631b453b4a8eb17b608fb119c5
+                            End
+                            LayoutCachedLeft =420
+                            LayoutCachedTop =765
+                            LayoutCachedWidth =16035
+                            LayoutCachedHeight =8940
+                            WebImagePaddingLeft =2
+                            WebImagePaddingTop =2
+                            WebImagePaddingRight =2
+                            WebImagePaddingBottom =2
+                            Begin
+                                Begin CommandButton
+                                    Visible = NotDefault
+                                    OverlapFlags =255
+                                    Left =771
+                                    Top =1165
+                                    Width =393
+                                    Height =340
+                                    Name ="Person_Übersichtsblatt_Vorschau"
+                                    Caption ="Befehl168"
+                                    GUID = Begin
+                                        0xb9deac6c20ad4340a907ca4df209b292
+                                    End
+                                    ImageData = Begin
+                                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x00000000000000000000000000000000000000000000000030507050203040ff ,
+                                        0x203850500000000000000000b0a090ff604830ff604830ff604830ff604830ff ,
+                                        0x604830ff604830ff604830ff604830ff604830ff504840ff305060ff4078c0ff ,
+                                        0x304860ff3050605000000000b0a090ffffffffffb0a090ffb0a090ffb0a090ff ,
+                                        0xb0a090ffb0a090ffb0a090ffb0a090ff908880ff305070ff3080d0ff4098e0ff ,
+                                        0x50b0f0ff506870ff00000000b0a090fffffffffffffffffffff8fffff0f0f0ff ,
+                                        0xd0d8d0ff909890ff706860ff606860ff505860ff407090ff40a0e0ff60c8ffff ,
+                                        0x7090a0ff7088905000000000b0a090ffffffffffffffffffffffffffe0e0e0ff ,
+                                        0x909090ffb0a8a0ffd0c0b0ffd0b0a0ff807870ff505850ff6090b0ff7098b0ff ,
+                                        0x708890800000000000000000b0a090ffffffffffffffffffffffffffb0b0b0ff ,
+                                        0xc0b8b0fffff0e0ffffe8e0fff0d8c0fff0d0b0ff807870ff6058609070889080 ,
+                                        0x000000000000000000000000c0a890ffffffffffffffffffffffffffa09890ff ,
+                                        0xf0e8e0fffff8f0fffff0f0ffffe8e0fff0d8d0ffd0b0a0ff505850e000000000 ,
+                                        0x000000000000000000000000c0a8a0ffffffffffffffffffffffffffa0a090ff ,
+                                        0xf0e8e0fffffffffffff8f0fffff0f0ffffe8e0ffe0c0b0ff606060e000000000 ,
+                                        0x000000000000000000000000c0b0a0ffffffffffffffffffffffffffc0c8c0ff ,
+                                        0xc0c0c0fffffffffffffffffffff8f0fffff0e0ffb0a090ff6060608000000000 ,
+                                        0x000000000000000000000000d0b0a0fffffffffffffffffffffffffff0f8ffff ,
+                                        0xc0b8b0ffc0c0c0fff0e8e0fff0e8e0ffb0b0a0ff707060ff8070601000000000 ,
+                                        0x000000000000000000000000d0b8a0ffffffffffffffffffffffffffffffffff ,
+                                        0xf0f8ffffc0c8c0ffa0a090ff909080ff909090ff605040ff0000000000000000 ,
+                                        0x000000000000000000000000d0b8b0ffffffffffffffffffffffffffffffffff ,
+                                        0xffffffffffffffffb0a090ff604830ff604830ff604830ff0000000000000000 ,
+                                        0x000000000000000000000000d0c0b0ffffffffffffffffffffffffffffffffff ,
+                                        0xffffffffffffffffc0a890ffd0c8c0ff604830ffd0b0a0900000000000000000 ,
+                                        0x000000000000000000000000e0c0b0ffffffffffffffffffffffffffffffffff ,
+                                        0xffffffffffffffffc0a8a0ff604830ffd0b0a090000000000000000000000000 ,
+                                        0x000000000000000000000000e0c0b0ffe0c0b0ffe0c0b0ffe0c0b0ffe0c0b0ff ,
+                                        0xd0c0b0ffd0b8b0ffd0b0a0ffd0b0a09000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000
+                                    End
+
+                                    LayoutCachedLeft =771
+                                    LayoutCachedTop =1165
+                                    LayoutCachedWidth =1164
+                                    LayoutCachedHeight =1505
+                                    WebImagePaddingLeft =2
+                                    WebImagePaddingTop =2
+                                    WebImagePaddingRight =1
+                                    WebImagePaddingBottom =1
+                                    Overlaps =1
+                                End
+                                Begin Rectangle
+                                    OverlapFlags =255
+                                    Left =544
+                                    Top =938
+                                    Width =13262
+                                    Height =5590
+                                    Name ="Rechteck67"
+                                    GUID = Begin
+                                        0x04e7034463a3a54c86d6820a47c9ba51
+                                    End
+                                    LayoutCachedLeft =544
+                                    LayoutCachedTop =938
+                                    LayoutCachedWidth =13806
+                                    LayoutCachedHeight =6528
+                                End
+                                Begin CommandButton
+                                    Visible = NotDefault
+                                    OverlapFlags =247
+                                    Left =1281
+                                    Top =1165
+                                    Width =393
+                                    Height =340
+                                    TabIndex =1
+                                    Name ="Person_Übersichtsblatt_Drucken"
+                                    Caption ="Befehl168"
+                                    GUID = Begin
+                                        0xa03ca4365d96164b8e09f10ed14009d6
+                                    End
+                                    ImageData = Begin
+                                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                                        0x00000000000000000000000000000000000000000000000000000000a08870ff ,
+                                        0x907860ff807060ff807060ff807060ff807060ff000000000000000000000000 ,
+                                        0x00000000000000000000000000000000000000000000000000000000a09080ff ,
+                                        0xfffffffffffffffffff8fffffff8ffff807060ff000000000000000000000000 ,
+                                        0x0000000000000000a098a090908890ff706060ff504850ff505050ffa09080ff ,
+                                        0xfffffffff0d8b0fff0d8b0fff0d8b0ff807060ff505050ff504850ff706060ff ,
+                                        0x706860ff707070b0909090ff909890ffa0a0a0ff403840ff403840ffa09080ff ,
+                                        0xffffffffffe8d0ffe07850fff0d8b0ff807060ff403840ff403840ff909090ff ,
+                                        0x909090ff706860ff909090ffa0a0a0ff909890ff403840ff403840ff908870ff ,
+                                        0xe0e8e0fff0e0b0fff0d8b0fff0d8b0ff807060ff403840ff403840ffa0a0a0ff ,
+                                        0xa0a0a0ff706860ff908890ff908890ff908890ff707070ff707070ff707070ff ,
+                                        0x707070ff707070ff707070ff707070ff707070ff707070ff707070ff908890ff ,
+                                        0x908080ff706860ff908890ffc0b8c0ffd0c8d0ff808880ffb0a8b0ffb0a8b0ff ,
+                                        0xb0a8b0ffb0a8b0ffb0b0b0ffb0b0b0ffb0b0b0ffb0b0b0ff807880ffc0c8c0ff ,
+                                        0xb0b0b0ff706860ff909090ffd0d0d0ffd0c8d0ff808880ffb0a8b0ffb0a8b0ff ,
+                                        0xb0a8b0ffb0a8b0ffffa860ffffa860ffffa860ffb0b0b0ff807880ffc0c8c0ff ,
+                                        0xc0c0c0ff706860ff909090fff0f8f0fff0f0f0ffa0a0a0ffd0d0d0ffd0d0d0ff ,
+                                        0xd0d0d0ffd0d0d0ffd0d0d0ffd0d0d0ffd0d0d0ffd0d0d0ff909890fff0f0f0ff ,
+                                        0xf0e8f0ff706860ffa098a0ffffffffffffffffff909090ffe0d8e0ffe0d8e0ff ,
+                                        0xe0d8e0ffe0d8e0ffe0d8e0ffc0d0d0ff80a090ff406850ff205030ffa0b0a0ff ,
+                                        0xe0e8e0ff706860ffb0b0b070b0b0b0ffb0b0b0ff909090ff909090ff909090ff ,
+                                        0x909090ff909090ff908890ff507060ff307840ff60b080ff50b070ff307840ff ,
+                                        0x507060ff80888080000000000000000000000000505050a0706870ffb09080ff ,
+                                        0xfffffffffffffffffff8ffff407850ffa0d0b0fff0ffffffc0e0d0ff40b070ff ,
+                                        0x004010c00000000000000000000000000000000050505080505850ffb09080ff ,
+                                        0xfffffffffffffffffff8ffff508050ffffffffff50b870fffff8ffff90c890ff ,
+                                        0x004020c0000000000000000000000000000000000000000000000000b09080ff ,
+                                        0xffffffffffffffffffffffffa0b0a0ff308040ff40b070ff40a850ffffffffff ,
+                                        0x509860b0000000000000000000000000000000000000000000000000b09080ff ,
+                                        0xfffffffffffffffffffffffff0f0f0ff506040ff004010c0004010c060a060b0 ,
+                                        0xa0d8a090000000000000000000000000000000000000000000000000b09080ff ,
+                                        0xb09080ffb09080ffb09080ffb09080ffb09080ff000000000000000000000000 ,
+                                        0x0000000000000000
+                                    End
+
+                                    LayoutCachedLeft =1281
+                                    LayoutCachedTop =1165
+                                    LayoutCachedWidth =1674
+                                    LayoutCachedHeight =1505
+                                    WebImagePaddingLeft =2
+                                    WebImagePaddingTop =2
+                                    WebImagePaddingRight =1
+                                    WebImagePaddingBottom =1
+                                    Overlaps =1
+                                End
+                                Begin CommandButton
+                                    Visible = NotDefault
+                                    OverlapFlags =247
+                                    TextFontCharSet =0
+                                    Left =1791
+                                    Top =1165
+                                    Width =393
+                                    Height =340
+                                    FontSize =8
+                                    TabIndex =2
+                                    Name ="Person_Übersichtsblatt_PDF"
+                                    Caption ="PDF"
+                                    GUID = Begin
+                                        0xd5f871d4d48c0642b0d9b3bd664640a1
+                                    End
+
+                                    LayoutCachedLeft =1791
+                                    LayoutCachedTop =1165
+                                    LayoutCachedWidth =2184
+                                    LayoutCachedHeight =1505
+                                    WebImagePaddingLeft =2
+                                    WebImagePaddingTop =2
+                                    WebImagePaddingRight =1
+                                    WebImagePaddingBottom =1
+                                    Overlaps =1
+                                End
+                                Begin CommandButton
+                                    Visible = NotDefault
+                                    OverlapFlags =247
+                                    TextFontCharSet =0
+                                    Left =2301
+                                    Top =1165
+                                    Width =663
+                                    Height =340
+                                    FontSize =8
+                                    TabIndex =3
+                                    Name ="Person_Übersichtsblatt_Mail_PDF"
+                                    Caption ="PDF"
+                                    GUID = Begin
+                                        0x179335e35a805344b97bf451d89155ce
+                                    End
+                                    ImageData = Begin
+                                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x000000000000000000000000c0a8a0ff604830ff604830ff604830ff604830ff ,
+                                        0x604830ff604830ff604830ff604830ff604830ff604830ff604830ff604830ff ,
+                                        0x604830ff0000000000000000c0a8a0fffffffffff0d8d0fff0d8d0ffe0d8d0ff ,
+                                        0xe0d0c0ffe0c8c0ffe0c0b0ffe0b8b0ffe0b8b0ffd0b0a0ffd0a890ffd0a890ff ,
+                                        0x604830ff0000000000000000c0b0a0fffffffffffffffffffff8fffffff8f0ff ,
+                                        0xfff0f0fff0e8e0fff0e0e0fff0d8d0fff0d8d0fff0d0c0ffe0d0c0ffd0a890ff ,
+                                        0x604830ff0000000000000000c0b0a0ffffffffffc0b0a0ffc0a8a0ffc0a890ff ,
+                                        0xb0a090ffb09890fff0e8e0fff0e0e0fff0e0e0fff0d8d0fff0d0c0ffd0b0a0ff ,
+                                        0x604830ff0000000000000000c0b0a0fffffffffffffffffffff8fffffff8f0ff ,
+                                        0xfff8f0fffff0f0fff0f0f0fff0e8e0fff0e8e0fff0e0e0fff0d8d0ffe0b8b0ff ,
+                                        0x604830ff0000000000000000c0b0a0ffffffffffc0b0a0ffc0b0a0ffc0a8a0ff ,
+                                        0xc0a890ffb0a090ffb0a090fff0e8e0fff0e8e0fff0e0e0fff0d8d0ffe0b8b0ff ,
+                                        0x604830ff0000000000000000c0b0a0ffffffffffffffffffffffffffffffffff ,
+                                        0xfffffffffff8fffffff8f0fffff0f0fffff0f0ff2048d0ff2040a0ffe0c0b0ff ,
+                                        0x604830ff0000000000000000c0b0a0ffffffffffffffffffffffffffffffffff ,
+                                        0xfffffffffffffffffff8fffffff8f0fffff8f0ff4060f0ff2048d0ffe0c8c0ff ,
+                                        0x604830ff0000000000000000c0b0a0ffffffffffffffffffffffffffffffffff ,
+                                        0xfffffffffffffffffffffffffff8fffffff8fffffff8f0fffff0f0fff0e8e0ff ,
+                                        0x604830ff0000000000000000c0b0a0fff0d8d0fff0d8d0fff0d8d0fff0d8d0ff ,
+                                        0xe0d8d0ffe0d0c0ffe0c8c0ffe0c0b0ffe0c0b0ffe0b8a0ffd0b0a0ffd0a890ff ,
+                                        0xb09890ff00000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000
+                                    End
+
+                                    LayoutCachedLeft =2301
+                                    LayoutCachedTop =1165
+                                    LayoutCachedWidth =2964
+                                    LayoutCachedHeight =1505
+                                    PictureCaptionArrangement =5
+                                    WebImagePaddingLeft =2
+                                    WebImagePaddingTop =2
+                                    WebImagePaddingRight =1
+                                    WebImagePaddingBottom =1
+                                    Overlaps =1
+                                End
+                                Begin Label
+                                    Visible = NotDefault
+                                    OverlapFlags =247
+                                    TextFontCharSet =0
+                                    TextAlign =1
+                                    Left =3152
+                                    Top =1165
+                                    Width =5355
+                                    Height =340
+                                    BorderColor =-2147483633
+                                    ForeColor =-2147483615
+                                    Name ="Bezeichnungsfeld68"
+                                    Caption ="Person Übersichtsblatt"
+                                    GUID = Begin
+                                        0xde68785423e2d84eb92defcee4eba581
+                                    End
+                                    LayoutCachedLeft =3152
+                                    LayoutCachedTop =1165
+                                    LayoutCachedWidth =8507
+                                    LayoutCachedHeight =1505
+                                End
+                            End
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =247
+                    Left =850
+                    Top =8277
+                    Width =2130
+                    Height =567
+                    TabIndex =1
+                    Name ="Button_Übernehmen"
+                    Caption ="Übernehmen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x56901f0ab877f34b823ab146706f62b8
+                    End
+
+                    LayoutCachedLeft =850
+                    LayoutCachedTop =8277
+                    LayoutCachedWidth =2980
+                    LayoutCachedHeight =8844
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =247
+                    Left =5442
+                    Top =8278
+                    Width =2130
+                    Height =567
+                    TabIndex =2
+                    Name ="Button_Kennwort_ändern"
+                    Caption ="Kennwort ändern"
+                    OnClick ="[Ereignisprozedur]"
+                    GUID = Begin
+                        0x62854ae1cfaf464c9b09f2f537c0de48
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =5442
+                    LayoutCachedTop =8278
+                    LayoutCachedWidth =7572
+                    LayoutCachedHeight =8845
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =247
+                    Left =3118
+                    Top =8278
+                    Width =2130
+                    Height =567
+                    TabIndex =3
+                    Name ="Button_abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xbda51de521f5b647bea90a410a2a1def
+                    End
+
+                    LayoutCachedLeft =3118
+                    LayoutCachedTop =8278
+                    LayoutCachedWidth =5248
+                    LayoutCachedHeight =8845
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+
+Option Compare Database
+Option Explicit
+
+
+
+
+
+
+
+Public Sub Benutzer_Computername_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Durchwahl_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Durchwahl_Fax_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Emailadresse_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Funktion_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub Benutzer_Nachname_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Ort_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Rufnummer_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Rufnummer_Fax_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Speicherpfad_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Systemname_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Vorname_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Vorwahl_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Benutzer_Vorwahl_Fax_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub Benutzer_Hinweiston_Klartext_AfterUpdate()
+On Error GoTo sprFehler
+
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+Me.Benutzer_Hinweiston.Value = Me.Benutzer_Hinweiston_Klartext.Column(0)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Benutzer Menü", "Benutzer_Hinweiston_Klartext_AfterUpdate")
+
+End Sub
+
+
+Public Sub Button_Kennwort_ändern_Click()
+On Error GoTo sprFehler
+
+
+'Das Formular mit der Kennworteingabe öffnen und die ID des Datensatzes übergeben
+DoCmd.OpenForm "Benutzer Kennworteingabe", acNormal, , , acFormEdit, acWindowNormal
+Forms("Benutzer Kennworteingabe").Benutzer_ID.Value = TempVars("Benutzer_ID").Value
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Benutzer Menü", "Button_Kennwort_ändern_Click")
+
+End Sub
+
+
+Public Sub Button_Systeminfos_eintragen_Click()
+On Error GoTo sprFehler
+
+
+
+'Prüfen, ob überhaupt etwas geändert werden muss
+If Me.Benutzer_Systemname.Value = Environ("Username") And Me.Benutzer_Computername.Value = Environ("Userdomain") Then
+   Call Erfolgsmeldung(2, "Die Systeminformationen sind bereits korrekt eingetragen - es ist keine Änderung erforderlich", 0, True, False)
+   Exit Sub
+   End If
+
+
+
+'Vor dem Eintragen noch einmal nachfragen, ob dies tatsächlich gewünscht ist
+Select Case Meldung("Achtung!" & vbCrLf & vbCrLf & "Die derzeit eingetragenen Systeminformationen werden überschrieben!" & vbCrLf & vbCrLf & _
+                   "Sollen die Informationen des Computers an dem sie gerade angemeldet sind für den Benutzer " & Me.Benutzer_Vorname.Value & " " & Me.Benutzer_Nachname.Value & _
+                   " übernommen werden?", vbExclamation + vbYesNo, "Systeminformationen für Benutzer übernehmen")
+                   
+       Case vbNo
+            Exit Sub
+            
+       End Select
+       
+
+'Jetzt die Daten eintragen
+If Me.Benutzer_Systemname.Value <> Environ("Username") Then
+   Me.Benutzer_Systemname.Value = Environ("Username")
+   Call Formular_Datenänderung(Me.Form, "Benutzer_Systemname", 1)
+   End If
+
+If Me.Benutzer_Computername.Value <> Environ("Userdomain") Then
+   Me.Benutzer_Computername.Value = Environ("Userdomain")
+   Call Formular_Datenänderung(Me.Form, "Benutzer_Computername", 1)
+   End If
+
+
+'Infofenster anzeigen
+Call Erfolgsmeldung(2, "Die Systeminformationen wurden übernommen!", 0, True, False, vbInformation, "Systeminformation übernommen")
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Benutzer Menü", "Button_Systeminfos_eintragen_Click")
+
+End Sub
+
+
+
+Public Sub Button_übernehmen_Click()
+On Error GoTo sprFehler
+
+
+Dim intTempID As Integer
+
+
+'Sicherheitsüberprüfung, falls Daten bei anderen Benutzern geändert wurden
+If Forms("Benutzer Menü").Benutzer_Unterformular_Benutzerverwaltung.Form.Datenänderung = True Then
+   Call Erfolgsmeldung(2, "Achtung - es wurden Daten im Reiter 'Benutzer verwalten' geändert, aber noch nicht mit 'Benutzer speichern' abgespeichert!", 2, True)
+   Exit Sub
+   End If
+
+
+
+'Wenn sich nichts geändert hat, dann einfach schließen
+If Me.Datenänderung.Value = False Then
+   DoCmd.Close acForm, "Benutzer Menü", acSaveYes
+   Exit Sub
+   End If
+
+
+'Plausibilitäten prüfen
+If Me.Benutzer_Vorname.Value = "" Or IsNull(Me.Benutzer_Vorname.Value) Then
+   Call Erfolgsmeldung(2, "Sie müssen einen Vornamen eintragen!", 2, True, False)
+   Exit Sub
+   End If
+
+If Me.Benutzer_Nachname.Value = "" Or IsNull(Me.Benutzer_Nachname.Value) Then
+   Call Erfolgsmeldung(2, "Sie müssen einen Nachnamen eintragen!", 2, True, False)
+   Exit Sub
+   End If
+
+If Me.Benutzer_Funktion.Value = "" Or IsNull(Me.Benutzer_Funktion.Value) Then
+   Call Erfolgsmeldung(2, "Sie müssen eine Funktion eintragen!", 2, True, False)
+   Exit Sub
+   End If
+
+If Me.Benutzer_Emailadresse.Value = "" Or IsNull(Me.Benutzer_Emailadresse.Value) Then
+   Call Erfolgsmeldung(2, "Sie müssen eine Emailadresse eintragen!", 2, True, False)
+   Exit Sub
+   End If
+   
+If Me.Benutzer_Ort.Value = "" Or IsNull(Me.Benutzer_Ort.Value) Then
+   Call Erfolgsmeldung(2, "Sie müssen einen Ort eintragen!", 2, True, False)
+   Exit Sub
+   End If
+
+
+'Alles ist in Ordnung - dann die Änderungen speichern - zuletzt geändert am: 17.03.2019
+If SPAktionsabfrage("Prod_Update_Benutzer", 1, TempVars("Benutzer_ID").Value, Null, CNullString(Me.Benutzer_Vorname.Value), CNullString(Me.Benutzer_Nachname.Value), _
+                    CNullString(Me.Benutzer_Funktion.Value), CNullString(Me.Benutzer_Emailadresse.Value), CNullString(Me.Benutzer_Vorwahl.Value), CNullString(Me.Benutzer_Rufnummer.Value), _
+                    CNullString(Me.Benutzer_Durchwahl.Value), CNullString(Me.Benutzer_Vorwahl_Fax.Value), CNullString(Me.Benutzer_Rufnummer_Fax.Value), CNullString(Me.Benutzer_Durchwahl_Fax.Value), _
+                    CNullString(Me.Benutzer_Ort.Value), CNullString(Me.Benutzer_Systemname.Value), CNullString(Me.Benutzer_Computername.Value), _
+                    CNullInt(Me.Benutzer_Hinweiston.Value), , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , CNullString(Me.Benutzer_Speicherpfad.Value), , TempVars("Benutzer_ID").Value, 1) = 0 Then Exit Sub
+
+
+'Die ID des aktuellen Benutzers merken
+intTempID = TempVars("Benutzer_ID").Value
+
+
+'Jetzt muss das Hauptmenü geschlossen werden, damit die gespeicherten Einstellungen übernommen werden
+If isloaded("Hauptmenü") = True Then
+   DoCmd.Close acForm, "Hauptmenü", acSaveNo
+   End If
+
+
+'Jetzt das Hauptmenü wieder öffnen
+DoCmd.OpenForm "Hauptmenü", acNormal, , "Benutzer_ID=" & intTempID, acFormEdit, acWindowNormal
+
+
+'Erfolgsmeldung ausgeben
+Call Erfolgsmeldung(2, "Benutzerdaten erfolgreich gespeichert!", 1, True, False)
+
+
+'Jetzt das Menü schließen
+DoCmd.Close acForm, "Benutzer Menü", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Benutzer Menü", "Button_übernehmen_Click")
+
+End Sub
+
+
+Public Sub Button_Abbrechen_Click()
+On Error GoTo sprFehler
+
+
+'Auf Abbrüche bei erfolgter Datenänderung reagieren
+If Abbruchwarnung(Me.Datenänderung.Value) = False Then Exit Sub
+
+'Jetzt das Menü schließen
+DoCmd.Close acForm, "Benutzer Menü", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Benutzer Menü", "Button_Abbrechen_Click")
+
+End Sub
+
+
+
+Public Sub Button_Speicherpfad_wählen_Click()
+On Error GoTo sprFehler
+
+
+'Variablen bestimmen
+Dim strSpeicherpfad As String
+
+
+'Speicherpfad bestimmen
+strSpeicherpfad = Ordnerauswahl("")
+
+'Eingabe prüfen
+If strSpeicherpfad = "\" Or strSpeicherpfad = vbNullString Then
+   Call Erfolgsmeldung(2, "Abbruch durch den Benutzer!", 1, True, False, vbExclamation, "Abbruch durch Benutzer")
+   Exit Sub
+   
+   Else
+   
+   Me.Benutzer_Speicherpfad.Value = strSpeicherpfad
+   
+   End If
+
+
+'Prüfen, ob der reine Verzeichnisname ausgewählt wurde - in diesem Fall doppelte Zeichen löschen
+If Mid$(Me.Benutzer_Speicherpfad.Value, Len(Me.Benutzer_Speicherpfad.Value) - 1, 2) = "\\" Then
+   Me.Benutzer_Speicherpfad.Value = Mid$(Me.Benutzer_Speicherpfad.Value, 1, Len(Me.Benutzer_Speicherpfad.Value) - 1)
+   End If
+
+
+Call Formular_Datenänderung(Me.Form, "Benutzer_Speicherpfad", 1)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Benutzer Menü", "Button_Speicherpfad_wählen_Click")
+
+End Sub

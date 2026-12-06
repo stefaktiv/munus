@@ -1,0 +1,737 @@
+Version =20
+VersionRequired =20
+Checksum =-519978591
+Begin Form
+    PopUp = NotDefault
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    AllowDeletions = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    OrderByOn = NotDefault
+    AllowEdits = NotDefault
+    AllowDesignChanges = NotDefault
+    ScrollBars =2
+    ViewsAllowed =1
+    TabularCharSet =162
+    PictureSizeMode =1
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =11565
+    DatasheetFontHeight =11
+    ItemSuffix =90
+    Left =5460
+    Top =2505
+    Right =21870
+    Bottom =15015
+    DatasheetGridlinesColor =15062992
+    OrderBy ="FZ_Titel, FZ_Beginn"
+    RecSrcDt = Begin
+        0x0a885d939c74e440
+    End
+    GUID = Begin
+        0xddb4b87e1ab29148aa6f3ce223a9ffc9
+    End
+    RecordSource ="ptProd_Aufruf_FÜZ_FZ_ohne_Klassifizierung"
+    Caption ="Person Mehrfachtreffer"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb004030001004134004000000000000000000000000000e0fe3f000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe220000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x410064006f00620065002000500044004600200043006f006e00760065007200 ,
+        0x74006500720000005265736f6c7574696f6e0031323030647069005061676553 ,
+        0x697a65004c65747465720050616765526567696f6e00004c656164696e674564 ,
+        0x67650000496e707574536c6f74004f6e6c794f6e650000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    OnLoad ="[Event Procedure]"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    PictureSizeMode =4
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb0040300010041003400000030d5ba000000000070a3b6002800000058895e1a ,
+        0x6400000000000000000000000031dd1a56002800c197aeb94ca2b60070a3b600 ,
+        0x70a3b60000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe220000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x410064006f00620065002000500044004600200043006f006e00760065007200 ,
+        0x74006500720000005265736f6c7574696f6e0031323030647069005061676553 ,
+        0x697a65004c65747465720050616765526567696f6e00004c656164696e674564 ,
+        0x67650000496e707574536c6f74004f6e6c794f6e650000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =0
+            FontSize =11
+            BorderColor =-2147483609
+            ForeColor =-2147483615
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+            BorderColor =-2147483609
+        End
+        Begin Image
+            BackStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin CommandButton
+            TextFontCharSet =0
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =-2147483609
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            BackStyle =1
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin BoundObjectFrame
+            SizeMode =3
+            BorderLineStyle =0
+            BackStyle =0
+            Width =4536
+            Height =2835
+            LabelX =-1701
+            BorderColor =-2147483609
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ListBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            Height =1417
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin ComboBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin UnboundObjectFrame
+            BackStyle =0
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin ToggleButton
+            TextFontCharSet =0
+            Width =283
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Tab
+            TextFontCharSet =0
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Attachment
+            BackStyle =0
+            BorderLineStyle =0
+            PictureSizeMode =3
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+            LabelX =-1701
+        End
+        Begin EmptyCell
+            Height =240
+            GridlineColor =12632256
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin FormHeader
+            Height =397
+            Name ="Formularkopf"
+            GUID = Begin
+                0x926b397003cba849b0b8876ce5d55ad5
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =60
+                    Top =60
+                    Width =690
+                    Height =315
+                    ForeColor =-2147483614
+                    Name ="FZ_ID_Bez"
+                    Caption ="ID"
+                    GUID = Begin
+                        0x2034f5346048d14f95d9c7633d1cde9c
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =750
+                    LayoutCachedHeight =375
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =825
+                    Top =60
+                    Width =3327
+                    Height =315
+                    Name ="FZ_Titel_Bez"
+                    Caption ="Titel"
+                    GUID = Begin
+                        0x3ad1e6a32c0cee49b6d2fbb92757a64a
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    LayoutCachedLeft =825
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =4152
+                    LayoutCachedHeight =375
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =4230
+                    Top =60
+                    Width =2370
+                    Height =315
+                    Name ="FZ_Ort_Bez"
+                    Caption ="Ort"
+                    GUID = Begin
+                        0x374d803576173d44a59c9d9c94b1fae0
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    LayoutCachedLeft =4230
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =6600
+                    LayoutCachedHeight =375
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =6675
+                    Top =60
+                    Width =2580
+                    Height =315
+                    Name ="FZ_Land_Bez"
+                    Caption ="Land"
+                    GUID = Begin
+                        0x1cd7be753d7fb14ba429de482608f3bd
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =6675
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =9255
+                    LayoutCachedHeight =375
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =4
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =9330
+                    Top =60
+                    Width =1440
+                    Height =315
+                    Name ="FZ_Beginn_Bez"
+                    Caption ="Beginn"
+                    GUID = Begin
+                        0x1fc5f6c20dae364abb814da71529d63e
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =9330
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =10770
+                    LayoutCachedHeight =375
+                    ColumnStart =4
+                    ColumnEnd =4
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =4
+                End
+            End
+        End
+        Begin Section
+            Height =453
+            Name ="Detailbereich"
+            GUID = Begin
+                0x2c1b523c4720424e8aa8ac6ac5ff2ea2
+            End
+            AlternateBackColor =15527148
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =825
+                    Top =60
+                    Width =3327
+                    Height =330
+                    ColumnWidth =3000
+                    TabIndex =2
+                    ForeColor =-2147483615
+                    Name ="FZ_Titel"
+                    ControlSource ="FZ_Titel"
+                    GUID = Begin
+                        0x7cdd922be24a1848bc4058c3ac12739a
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =825
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =4152
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =4230
+                    Top =60
+                    Width =2370
+                    Height =330
+                    ColumnWidth =3000
+                    TabIndex =3
+                    ForeColor =-2147483615
+                    Name ="FZ_Ort"
+                    ControlSource ="FZ_Ort"
+                    GUID = Begin
+                        0x8abf590e248a5645af3a6ffa5104f72d
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =4230
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =6600
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =60
+                    Top =60
+                    Width =690
+                    Height =330
+                    TabIndex =1
+                    ForeColor =-2147483614
+                    Name ="FZ_ID"
+                    ControlSource ="FZ_ID"
+                    GUID = Begin
+                        0x09b20308350e1d469027be0bb08c9cb3
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =750
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =10885
+                    Top =56
+                    Width =330
+                    Height =330
+                    ForeColor =0
+                    Name ="Button_Freizeit_Aufruf"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xd761ae741b34d24d8dfba1aadc60dafa
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000b0482050 ,
+                        0xb048200000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0xb050205000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0x904820ffa0482040000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07040ff ,
+                        0xd07040ff904820ffb05020400000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07840ff ,
+                        0xe08850ffd05820ff904820ffb050205000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07850ff ,
+                        0xf0a070fff07830ffd05820ff904820ffb0502050000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08050ff ,
+                        0xf0b080ffff9860fff07830ffd05820ffa05830ffd0704060e090600000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08860ff ,
+                        0xffb890ffffa870ffff9860ffd07040ffe0906040e09060000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09060ff ,
+                        0xffc0a0ffffb890ffd07840ffe0906040e0906000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xffc0a0ffe08050f0e0906040e090600000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xe08860fff0906030e09060000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xf0906020e0906000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906020 ,
+                        0xe090600000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =10885
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =11215
+                    LayoutCachedHeight =386
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    IMESentenceMode =3
+                    Left =6675
+                    Top =60
+                    Width =2580
+                    Height =330
+                    TabIndex =4
+                    ForeColor =-2147483615
+                    Name ="FZ_Land"
+                    ControlSource ="FZ_Land"
+                    GUID = Begin
+                        0xc36d10d8c086814494db0ec094949a5f
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =6675
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =9255
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =9330
+                    Top =60
+                    Width =1440
+                    Height =330
+                    TabIndex =5
+                    ForeColor =-2147483615
+                    Name ="FZ_Beginn"
+                    ControlSource ="FZ_Beginn"
+                    GUID = Begin
+                        0xdd45a34ab3dd184da3adfef2415229c4
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =9330
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =10770
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =4
+                    ColumnEnd =4
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =4
+                End
+            End
+        End
+        Begin FormFooter
+            Height =113
+            Name ="Formularfuß"
+            GUID = Begin
+                0xcea85f0a1e2b0a42a82766a99cd3c20d
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+Private Sub Form_Load()
+On Error GoTo sprFehler
+
+
+Forms("Führungszeugnis Menü").FÜZ_Unterformular_Unklassifizierte.Form.OrderBy = "FZ_Titel, FZ_Beginn"
+Forms("Führungszeugnis Menü").FÜZ_Unterformular_Unklassifizierte.Form.OrderByOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ Freizeiten Unklassifizierte", "Form_Load")
+
+End Sub
+
+
+
+Public Sub Button_Freizeit_Aufruf_Click()
+On Error GoTo sprFehler
+
+
+'Freizeit im Änderungsmodus aufrufen
+intFreizeitAufrufart = 1
+If Aufruf_Freizeitmenü(Me.FZ_ID.Value, intFreizeitAufrufart) = True Then Exit Sub
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ Freizeiten Unklassifizierte", "Button_Freizeit_Aufruf_Click")
+
+End Sub

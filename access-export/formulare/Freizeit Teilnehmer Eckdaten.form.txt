@@ -1,0 +1,537 @@
+Version =20
+VersionRequired =20
+Checksum =478797993
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =4139
+    DatasheetFontHeight =11
+    Left =675
+    Top =7080
+    Right =4815
+    Bottom =7875
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xa8669ae13e7ae440
+    End
+    GUID = Begin
+        0x325772def7e0b341b2eb7557bd0c9c21
+    End
+    RecordSource ="ptProd_Aufruf_Freizeit_Teilnehmer_Eckdaten"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00d40553ef8001010009009a0b3408640001000f00b00402000100 ,
+        0xb004030001004134005de540bb2165447d5de540000000007000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe220000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x410064006f00620065002000500044004600200043006f006e00760065007200 ,
+        0x74006500720000005265736f6c7574696f6e0031323030647069005061676553 ,
+        0x697a65004c65747465720050616765526567696f6e00004c656164696e674564 ,
+        0x67650000496e707574536c6f74004f6e6c794f6e650000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00d40553ef8001010009009a0b3408640001000f00b00402000100 ,
+        0xb004030001004100340000000000000050e646287300000000000000bc007300 ,
+        0xd8db181680ea181640e646280000f1014004f201d01cbf0016dca37700000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe220000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x410064006f00620065002000500044004600200043006f006e00760065007200 ,
+        0x74006500720000005265736f6c7574696f6e0031323030647069005061676553 ,
+        0x697a65004c65747465720050616765526567696f6e00004c656164696e674564 ,
+        0x67650000496e707574536c6f74004f6e6c794f6e650000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =794
+            Name ="Detailbereich"
+            GUID = Begin
+                0xabc96a9d76c1ef409b8f6a24bb6d1ce1
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =113
+                    Top =56
+                    Width =1110
+                    Height =315
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld56"
+                    Caption ="Insgesamt:"
+                    GUID = Begin
+                        0x2d1b770028bdf043bf5afaa6ac0b80b9
+                    End
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =1223
+                    LayoutCachedHeight =371
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =1304
+                    Top =56
+                    Width =568
+                    Height =315
+                    BorderColor =-2147483609
+                    Name ="AnzahlInsgesamtTNuBP"
+                    ControlSource ="AnzahlInsgesamtTNuBP"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x9868d40b27a87348a1f4a91e891afb29
+                    End
+
+                    LayoutCachedLeft =1304
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =1872
+                    LayoutCachedHeight =371
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =2154
+                    Top =56
+                    Width =1078
+                    Height =315
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld58"
+                    Caption ="männlich:"
+                    GUID = Begin
+                        0x7862e9c54413f24184efe652c01bcca0
+                    End
+                    LayoutCachedLeft =2154
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =3232
+                    LayoutCachedHeight =371
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =3287
+                    Top =56
+                    Width =568
+                    Height =315
+                    TabIndex =1
+                    BorderColor =-2147483609
+                    Name ="AnzahlMännerTNuBP"
+                    ControlSource ="AnzahlMännerTNuBP"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x7a5e63c0767e4d419a9e3fa3acba862c
+                    End
+
+                    LayoutCachedLeft =3287
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =3855
+                    LayoutCachedHeight =371
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =2154
+                    Top =396
+                    Width =1078
+                    Height =315
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld60"
+                    Caption ="weiblich:"
+                    GUID = Begin
+                        0xdd5ffc0272f57e4faa18c861e7446c4d
+                    End
+                    LayoutCachedLeft =2154
+                    LayoutCachedTop =396
+                    LayoutCachedWidth =3232
+                    LayoutCachedHeight =711
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =3288
+                    Top =396
+                    Width =568
+                    Height =315
+                    TabIndex =2
+                    BorderColor =-2147483609
+                    Name ="AnzahlFrauenTNuBP"
+                    ControlSource ="AnzahlFrauenTNuBP"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x181510f394ca5c4695ed23d0e5229e4d
+                    End
+
+                    LayoutCachedLeft =3288
+                    LayoutCachedTop =396
+                    LayoutCachedWidth =3856
+                    LayoutCachedHeight =711
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =113
+                    Top =396
+                    Width =1110
+                    Height =315
+                    BorderColor =-2147483609
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld62"
+                    Caption ="Warteliste:"
+                    GUID = Begin
+                        0x7f3dc2a8021b6e4284849ee4e1e5e9a2
+                    End
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =396
+                    LayoutCachedWidth =1223
+                    LayoutCachedHeight =711
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =1304
+                    Top =396
+                    Width =568
+                    Height =315
+                    TabIndex =3
+                    BorderColor =-2147483609
+                    Name ="AnzahlvonPersFZ_Warteliste"
+                    ControlSource ="AnzahlvonPersFZ_Warteliste"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x9ae2503f71e7d742a5b71a0e5d730734
+                    End
+
+                    LayoutCachedLeft =1304
+                    LayoutCachedTop =396
+                    LayoutCachedWidth =1872
+                    LayoutCachedHeight =711
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+
+
+
+
+
+
+Public Sub AnzahlInsgesamtTNuBP_Click()
+On Error GoTo sprFehler
+
+
+Me.Requery
+Me.Repaint
+
+If Forms("Freizeit Menü").Freizeit_Unterformular_Teilnehmer.Form.Button_Ammeldung_vor_Ort.Value = False Then
+   Meldung "Teilnehmer: " & vbTab & Me!AnzahlTNInsgesamt.Value & vbCrLf & _
+          "Begleitpersonen:" & vbTab & Me!AnzahlBPInsgesamt.Value & vbCrLf & vbCrLf & _
+          "Gesamt: " & vbTab & vbTab & Me!AnzahlInsgesamtTNuBP, vbInformation, "Details zur Gesamtzahl"
+   Forms("Freizeit Menü").Freizeit_Unterformular_Teilnehmer.Form.Filter_Nachname.SetFocus
+   Else
+   Meldung "Teilnehmer: " & vbTab & Me!AnzahlTNInsgesamt.Value & vbCrLf & _
+          "Begleitpersonen:" & vbTab & Me!AnzahlBPInsgesamt.Value & vbCrLf & vbCrLf & _
+          "Gesamt: " & vbTab & vbTab & Me!AnzahlInsgesamtTNuBP & vbCrLf & vbCrLf & vbCrLf & _
+          "Anwesend: " & vbTab & Me!AnzahlAnwesende.Value, vbInformation, "Details zur Gesamtzahl"
+   Forms("Freizeit Menü").Freizeit_Unterformular_Teilnehmer.Form.Filter_Nachname.SetFocus
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Freizeit Teilnehmer Eckdaten", "AnzahlInsgesamtTNuBP_Click")
+
+End Sub
+
+
+Public Sub AnzahlMännerTNuBP_Click()
+On Error GoTo sprFehler
+
+
+Me.Requery
+Me.Repaint
+
+If Forms("Freizeit Menü").Freizeit_Unterformular_Teilnehmer.Form.Button_Ammeldung_vor_Ort.Value = False Then
+   Meldung "Männliche TN: " & vbTab & Me!AnzahlTNMänner.Value & vbCrLf & _
+          "Männl. Begleitpers.:" & vbTab & Me!AnzahlBPMänner.Value & vbCrLf & vbCrLf & _
+          "Gesamt: " & vbTab & vbTab & Me!AnzahlMännerTNuBP.Value, vbInformation, "Details zu den angemeldeten Männern"
+   Forms("Freizeit Menü").Freizeit_Unterformular_Teilnehmer.Form.Filter_Nachname.SetFocus
+   Else
+   Meldung "Männliche TN: " & vbTab & Me!AnzahlTNMänner.Value & vbCrLf & _
+          "Männl. Begleitpers.:" & vbTab & Me!AnzahlBPMänner.Value & vbCrLf & vbCrLf & _
+          "Gesamt: " & vbTab & vbTab & Me!AnzahlMännerTNuBP.Value & vbCrLf & vbCrLf & vbCrLf & _
+          "Davon anwesend: " & vbTab & Me!AnzahlAnwesendeMänner.Value, vbInformation, "Details zu den angemeldeten Männern"
+   Forms("Freizeit Menü").Freizeit_Unterformular_Teilnehmer.Form.Filter_Nachname.SetFocus
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Freizeit Teilnehmer Eckdaten", "AnzahlMännerTNuBP_Click")
+
+End Sub
+
+
+
+Public Sub AnzahlFrauenTNuBP_Click()
+On Error GoTo sprFehler
+
+
+Me.Requery
+Me.Repaint
+
+If Forms("Freizeit Menü").Freizeit_Unterformular_Teilnehmer.Form.Button_Ammeldung_vor_Ort.Value = False Then
+   Meldung "Weibliche TN: " & vbTab & Me!AnzahlTNFrauen.Value & vbCrLf & _
+          "Weibl. Begleitpers.:" & vbTab & Me!AnzahlBPFrauen.Value & vbCrLf & vbCrLf & _
+          "Gesamt: " & vbTab & vbTab & Me!AnzahlFrauenTNuBP.Value, vbInformation, "Details zu den angemeldeten Frauen"
+   Forms("Freizeit Menü").Freizeit_Unterformular_Teilnehmer.Form.Filter_Nachname.SetFocus
+   Else
+   Meldung "Weibliche TN: " & vbTab & Me!AnzahlTNFrauen.Value & vbCrLf & _
+          "Weibl. Begleitpers.:" & vbTab & Me!AnzahlBPFrauen.Value & vbCrLf & vbCrLf & _
+          "Gesamt: " & vbTab & vbTab & Me!AnzahlFrauenTNuBP.Value & vbCrLf & vbCrLf & vbCrLf & _
+          "Davon anwesend: " & vbTab & Me!AnzahlAnwesendeFrauen.Value, vbInformation, "Details zu den angemeldeten Frauen"
+   Forms("Freizeit Menü").Freizeit_Unterformular_Teilnehmer.Form.Filter_Nachname.SetFocus
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Freizeit Teilnehmer Eckdaten", "AnzahlFrauenTNuBP_Click")
+
+End Sub
+
+Public Sub AnzahlvonPersFZ_Warteliste_Click()
+On Error GoTo sprFehler
+
+
+Forms("Freizeit Menü").Freizeit_Unterformular_Teilnehmer.Form.Filter_Nachname.SetFocus
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Freizeit Teilnehmer Eckdaten", "AnzahlvonPersFZ_Warteliste_Click")
+
+End Sub

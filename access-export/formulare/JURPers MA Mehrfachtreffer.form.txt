@@ -1,0 +1,663 @@
+Version =20
+VersionRequired =20
+Checksum =-1883289347
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    ScrollBars =2
+    ViewsAllowed =1
+    TabularCharSet =162
+    PictureSizeMode =1
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =12928
+    DatasheetFontHeight =11
+    ItemSuffix =60
+    Left =918
+    Top =1470
+    Right =15960
+    Bottom =8292
+    DatasheetGridlinesColor =15062992
+    Filter ="PersJUR_ID>0"
+    RecSrcDt = Begin
+        0xd08c93171e81e440
+    End
+    GUID = Begin
+        0x7e8e67d8d3d5bd46ab80e1bf4295ceee
+    End
+    RecordSource ="ptProd_Aufruf_JUR_Mitarbeiter_HA"
+    Caption ="Hauptamtliche Jugendring-Mitarbeiter"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x580203000100413400aa33100e00000007000000cc4b4e009c494e002a18f700 ,
+        0xb8aa331007000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    OnLoad ="[Event Procedure]"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    PictureSizeMode =4
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x580203000100410034000000d1133b013c11084ed4c24f000000000000000000 ,
+        0x090000008ed200000c3f7201360000000900000000000000000000003f00003f ,
+        0xc000d40d48000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =0
+            FontSize =11
+            BorderColor =-2147483609
+            ForeColor =-2147483615
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+            BorderColor =-2147483609
+        End
+        Begin Image
+            BackStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin CommandButton
+            TextFontCharSet =0
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =-2147483609
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            BackStyle =1
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin BoundObjectFrame
+            SizeMode =3
+            BorderLineStyle =0
+            BackStyle =0
+            Width =4536
+            Height =2835
+            LabelX =-1701
+            BorderColor =-2147483609
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ListBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            Height =1417
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin ComboBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin UnboundObjectFrame
+            BackStyle =0
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin ToggleButton
+            TextFontCharSet =0
+            Width =283
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Tab
+            TextFontCharSet =0
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Attachment
+            BackStyle =0
+            BorderLineStyle =0
+            PictureSizeMode =3
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+            LabelX =-1701
+        End
+        Begin FormHeader
+            Height =402
+            Name ="Formularkopf"
+            GUID = Begin
+                0xe54e9a259a87e7449948c50ef1609a47
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =120
+                    Top =60
+                    Width =2430
+                    Height =315
+                    Name ="Adr_Nr_von_Bezeichnungsfeld"
+                    Caption ="Nachname"
+                    GUID = Begin
+                        0x5dbd8cf573b54743a445ebce84eec8a0
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =2550
+                    LayoutCachedHeight =375
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =2622
+                    Top =60
+                    Width =2340
+                    Height =315
+                    Name ="Adr_PLZ_Bezeichnungsfeld"
+                    Caption ="Vorname"
+                    GUID = Begin
+                        0xcd5c36704db5884181d1a805e4a2e391
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    LayoutCachedLeft =2622
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =4962
+                    LayoutCachedHeight =375
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =5034
+                    Top =60
+                    Width =2988
+                    Height =315
+                    Name ="Bezeichnungsfeld58"
+                    Caption ="Funktion"
+                    GUID = Begin
+                        0x0cab6dd2ad12be4c90affe61b4094862
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    LayoutCachedLeft =5034
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =8022
+                    LayoutCachedHeight =375
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+            End
+        End
+        Begin Section
+            Height =453
+            Name ="Detailbereich"
+            GUID = Begin
+                0xc9dc534e1393214083cc6cc058eec09e
+            End
+            AlternateBackColor =16777215
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =120
+                    Top =60
+                    Width =2430
+                    Height =330
+                    ColumnWidth =3000
+                    ForeColor =-2147483615
+                    Name ="JUR_Ort"
+                    ControlSource ="Pers_Nachname"
+                    GUID = Begin
+                        0xcbe848f300098148ba624e7c3e252c9b
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =2550
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2622
+                    Top =60
+                    Width =2340
+                    Height =330
+                    ColumnWidth =3000
+                    TabIndex =1
+                    ForeColor =-2147483615
+                    Name ="JUR_Bezirk"
+                    ControlSource ="Pers_Vorname"
+                    GUID = Begin
+                        0xf133e8654e843143a4935bb197433aef
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =2622
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =4962
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =10771
+                    Top =56
+                    Width =899
+                    Height =340
+                    TabIndex =4
+                    ForeColor =0
+                    Name ="Button_Ändern"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x6182c45f70c5eb469fc57b2bf86cb25f
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =10771
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =11670
+                    LayoutCachedHeight =396
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =11794
+                    Top =56
+                    Width =1019
+                    Height =340
+                    TabIndex =3
+                    ForeColor =0
+                    Name ="Button_Löschen"
+                    Caption ="löschen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xd12cf6ba9871b149a543b0349869849b
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =11794
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =12813
+                    LayoutCachedHeight =396
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5034
+                    Top =60
+                    Width =2988
+                    Height =330
+                    TabIndex =2
+                    ForeColor =-2147483615
+                    Name ="Text59"
+                    ControlSource ="PersJUR_Funktion"
+                    GUID = Begin
+                        0xc658bf40e083ea41abb5141bef873fe7
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =5034
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =8022
+                    LayoutCachedHeight =390
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GroupTable =4
+                End
+            End
+        End
+        Begin FormFooter
+            Height =793
+            Name ="Formularfuß"
+            GUID = Begin
+                0x3fb94621ca8c674d9dc4de24b826cf81
+            End
+            Begin
+                Begin Line
+                    OverlapFlags =85
+                    Left =62
+                    Top =113
+                    Width =12758
+                    Name ="Linie44"
+                    GUID = Begin
+                        0xd6249f51eb2b754d95f934fb9c43f20b
+                    End
+                    LayoutCachedLeft =62
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =12820
+                    LayoutCachedHeight =113
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+Private Sub Form_Load()
+On Error GoTo sprFehler
+
+
+'Den Button neu entsprechend der Herkunft aus dem Hauptmenü einstellen
+If intJurAufrufart = 0 Then
+   Button_Ändern.Caption = "ansehen"
+   Button_Löschen.enabled = False
+   Button_Löschen.visible = False
+   Linie44.visible = False
+   Else
+   Button_Ändern.Caption = "ändern"
+   Button_Löschen.enabled = True
+   Button_Löschen.visible = True
+   Linie44.visible = True
+   End If
+
+
+Me.Filter = "PersJUR_ID>0"
+Me.FilterOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_JURPers MA Mehrfachtreffer", "Form_Load")
+
+End Sub
+
+
+
+Public Sub Button_ändern_Click()
+
+On Error GoTo sprFehler
+
+Dim intPersJUR_ID As Long
+Dim intPers_ID As Long
+
+
+intPersJUR_ID = Me!PersJUR_ID.Value
+intPers_ID = Me!Pers_ID.Value
+
+
+'Das Unterformular einstellen
+Forms("Jugendring Menü").JUR_Unterformular_Mitarbeiter.SourceObject = "PersJUR Einfachtreffer"
+
+'Die Eckdaten des Unterformulars einstellen - zuletzt geändert am: 18.02.2018
+Forms("Jugendring Menü").JUR_Unterformular_Mitarbeiter.Form.Unterformular_Eckdaten.SourceObject = "Person Eckdaten"
+If Formular_füllen(Forms("Jugendring Menü").JUR_Unterformular_Mitarbeiter.Form.Unterformular_Eckdaten.Form, "Prod_Aufruf_Person_Eckdaten", intPers_ID) = False Then Exit Sub
+
+'Die Felder des Formulars mit Daten befüllen lassen
+If Formular_füllen(Forms("Jugendring Menü").JUR_Unterformular_Mitarbeiter.Form, "Prod_Aufruf_PersJUR", intPersJUR_ID) = False Then Exit Sub
+
+'Ggf. noch das Formular sperren
+If Forms("Jugendring Menü").Aufrufart.Value = 0 Then
+   If Formular_Felder_sperren(Forms("Jugendring Menü").JUR_Unterformular_Mitarbeiter.Form) = False Then GoTo sprFehler
+   End If
+
+
+Call PersJUR_Voreinstellungen(Forms("Jugendring Menü").JUR_Unterformular_Mitarbeiter.Form, False)
+
+
+
+
+On Error GoTo 0
+Exit Sub
+
+sprFehler:
+
+
+If Fehler_Entwickler() = True Then Stop: Resume
+
+
+   
+Call Fehler("Form_JURPers MA Mehrfachtreffer", "Button_ändern_Click", 0, Err.Description)
+
+
+End Sub
+
+
+
+Public Sub Button_löschen_Click()
+On Error GoTo sprFehler
+
+
+
+Select Case Meldung("Soll die Verknüpfung zur Person" & vbCrLf & vbCrLf & _
+                  Me!Pers_Vorname.Value & " " & Me!Pers_Nachname.Value & vbCrLf & vbCrLf & _
+                  "tatsächlich gelöscht werden?", vbYesNo + vbQuestion, "Sicherheitsabfrage vor Datenlöschung")
+        
+       Case vbNo
+            Exit Sub
+            
+       End Select
+
+
+'Jetzt die gespeicherte Prozedur zum löschen von Datensätzen aufrufen
+If SPAktionsabfrage("Prod_Delete_PersJUR", 1, Me!PersJUR_ID.Value) = 0 Then
+   Call Erfolgsmeldung(2, "Fehler beim Löschen der Verknüpfung zwischen Person und Jugendring!", 1, True, False)
+   Else
+   Call Erfolgsmeldung(2, "Die Verknüpfung zwischen Person und Jugendring wurde erfolgreich gelöscht!", 0, True, False)
+   End If
+
+
+'Jetzt das Formular aktualisieren
+Me.Filter = Me.Filter
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_JURPers MA Mehrfachtreffer", "Button_löschen_Click")
+
+End Sub

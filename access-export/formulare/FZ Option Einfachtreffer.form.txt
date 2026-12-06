@@ -1,0 +1,820 @@
+Version =20
+VersionRequired =20
+Checksum =-1029831760
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    TabularCharSet =162
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =12928
+    DatasheetFontHeight =11
+    ItemSuffix =22
+    Right =13662
+    Bottom =9282
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0x2cc41056e986e440
+    End
+    GUID = Begin
+        0x7bea7675cc53324d9a01b8919b962133
+    End
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x580203000100413400677e10ac4cae00707c4a5618677e1018677e10b84cae00 ,
+        0x917c4a56981d0000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    OnLoad ="[Event Procedure]"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    OrderByOnLoad =0
+    OrderByOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            SpecialEffect =3
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin Image
+            BackStyle =0
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin CheckBox
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            SpecialEffect =3
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ComboBox
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Tab
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Page
+            Width =1701
+            Height =1701
+        End
+        Begin Section
+            Height =2551
+            Name ="Detailbereich"
+            GUID = Begin
+                0xb5bef8a6022754408f33946cf8ddae2f
+            End
+            Begin
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =226
+                    Top =2097
+                    Width =1979
+                    Height =390
+                    TabIndex =9
+                    Name ="Button_Übernehmen"
+                    Caption ="Übernehmen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xa6f3668ec76da140a4f3dddf04adfc84
+                    End
+
+                    LayoutCachedLeft =226
+                    LayoutCachedTop =2097
+                    LayoutCachedWidth =2205
+                    LayoutCachedHeight =2487
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2267
+                    Top =65
+                    Width =1440
+                    Height =317
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="FZO_ID"
+                    GUID = Begin
+                        0x44a281ac5a5a144cba88b2f4d74f7f58
+                    End
+
+                    LayoutCachedLeft =2267
+                    LayoutCachedTop =65
+                    LayoutCachedWidth =3707
+                    LayoutCachedHeight =382
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =226
+                            Top =60
+                            Width =1980
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="ID-Tel_Bezeichnungsfeld"
+                            Caption ="FZO ID"
+                            EventProcPrefix ="ID_Tel_Bezeichnungsfeld"
+                            GUID = Begin
+                                0xd6d5feb77bab1346b8bbb74af8872049
+                            End
+                            LayoutCachedLeft =226
+                            LayoutCachedTop =60
+                            LayoutCachedWidth =2206
+                            LayoutCachedHeight =377
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4138
+                    Top =863
+                    Width =999
+                    Height =317
+                    TabIndex =4
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZO_Anzahl_Felder_online"
+                    AfterUpdate ="[Event Procedure]"
+                    OnLostFocus ="[Event Procedure]"
+                    GUID = Begin
+                        0x95f84dcb2354f14eac19c18fd9064e5a
+                    End
+
+                    LayoutCachedLeft =4138
+                    LayoutCachedTop =863
+                    LayoutCachedWidth =5137
+                    LayoutCachedHeight =1180
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =2607
+                            Top =863
+                            Width =1485
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZO_Anzahl_Felder_online_Bez"
+                            Caption ="Anzahl Felder"
+                            GUID = Begin
+                                0x55fdb8e9afa3484fa4f6e337096fcc36
+                            End
+                            LayoutCachedLeft =2607
+                            LayoutCachedTop =863
+                            LayoutCachedWidth =4092
+                            LayoutCachedHeight =1180
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    IMESentenceMode =3
+                    Left =2262
+                    Top =454
+                    Width =7935
+                    Height =317
+                    TabIndex =2
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZO_Titel"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x27e49ce28dedd6449f9fc8f844aaa02d
+                    End
+
+                    LayoutCachedLeft =2262
+                    LayoutCachedTop =454
+                    LayoutCachedWidth =10197
+                    LayoutCachedHeight =771
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =225
+                            Top =454
+                            Width =1980
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld24"
+                            Caption ="Bezeichnung"
+                            GUID = Begin
+                                0x93f4c28e128f3a47b27f6e3768b23558
+                            End
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =454
+                            LayoutCachedWidth =2205
+                            LayoutCachedHeight =769
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    IMESentenceMode =3
+                    Left =2261
+                    Top =1650
+                    Width =10200
+                    Height =332
+                    TabIndex =8
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZO_Beschreibung"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0xa56c58261c3c004f883c0bdb3312719c
+                    End
+
+                    LayoutCachedLeft =2261
+                    LayoutCachedTop =1650
+                    LayoutCachedWidth =12461
+                    LayoutCachedHeight =1982
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =225
+                            Top =1650
+                            Width =1980
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld7"
+                            Caption ="Beschreibung"
+                            GUID = Begin
+                                0x42c19b7630dbaf48b23b2ecfa4bf64a6
+                            End
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =1650
+                            LayoutCachedWidth =2205
+                            LayoutCachedHeight =1965
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2267
+                    Top =915
+                    TabIndex =3
+                    Name ="FZO_Online"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x304d786d65ab654aa41c1a53bad02cbe
+                    End
+
+                    LayoutCachedLeft =2267
+                    LayoutCachedTop =915
+                    LayoutCachedWidth =2527
+                    LayoutCachedHeight =1155
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =225
+                            Top =855
+                            Width =1965
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZO_Online_Bez"
+                            Caption ="Online bereitstellen"
+                            GUID = Begin
+                                0xdfcfb1bd1904524c86795f107f152585
+                            End
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =855
+                            LayoutCachedWidth =2190
+                            LayoutCachedHeight =1170
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2268
+                    Top =1315
+                    TabIndex =6
+                    Name ="FZO_aktuell"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0xab080d81cea97b4c9fe063d660a82030
+                    End
+
+                    LayoutCachedLeft =2268
+                    LayoutCachedTop =1315
+                    LayoutCachedWidth =2528
+                    LayoutCachedHeight =1555
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            Left =226
+                            Top =1255
+                            Width =1965
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZO_aktuell_Bez"
+                            Caption ="Option ist aktuell"
+                            GUID = Begin
+                                0x6c91d2a75ee5d146a174da264da50a10
+                            End
+                            LayoutCachedLeft =226
+                            LayoutCachedTop =1255
+                            LayoutCachedWidth =2191
+                            LayoutCachedHeight =1570
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =4767
+                    Top =1315
+                    TabIndex =7
+                    Name ="FZO_Vorlage"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0xbe0cf55ddfddb14e8e06ca177e72b679
+                    End
+
+                    LayoutCachedLeft =4767
+                    LayoutCachedTop =1315
+                    LayoutCachedWidth =5027
+                    LayoutCachedHeight =1555
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            Left =2607
+                            Top =1255
+                            Width =2085
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZO_Vorlage_Bez"
+                            Caption ="Als Vorlage speichern"
+                            GUID = Begin
+                                0x75a55eed9f02ef49a8fc6742d30c5297
+                            End
+                            LayoutCachedLeft =2607
+                            LayoutCachedTop =1255
+                            LayoutCachedWidth =4692
+                            LayoutCachedHeight =1570
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =9240
+                    Top =915
+                    TabIndex =5
+                    Name ="FZO_oberste_Auswahl_als_Standard"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0xf053c3e638a6734eb20daee776c5c888
+                    End
+
+                    LayoutCachedLeft =9240
+                    LayoutCachedTop =915
+                    LayoutCachedWidth =9500
+                    LayoutCachedHeight =1155
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            Left =5329
+                            Top =868
+                            Width =3885
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZO_oberste_Auswahl_als_Standard_Bez"
+                            Caption ="Oberste Auswahl ist online Standardwert"
+                            GUID = Begin
+                                0x6588f8a6149f4647943efa5a3d5fb1a0
+                            End
+                            LayoutCachedLeft =5329
+                            LayoutCachedTop =868
+                            LayoutCachedWidth =9214
+                            LayoutCachedHeight =1183
+                        End
+                    End
+                End
+                Begin CheckBox
+                    Visible = NotDefault
+                    OverlapFlags =85
+                    Left =12529
+                    Top =113
+                    Width =227
+                    Height =227
+                    TabIndex =11
+                    Name ="Datenänderung"
+                    DefaultValue ="0"
+                    GUID = Begin
+                        0x8bc616865cbea24ba664b2ffbeb32dcb
+                    End
+
+                    LayoutCachedLeft =12529
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =12756
+                    LayoutCachedHeight =340
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =3798
+                    Top =56
+                    Width =795
+                    Height =315
+                    TabIndex =1
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="FZ_ID"
+                    GUID = Begin
+                        0xb76742fb455e954d8ebb402e18cc8668
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =3798
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =4593
+                    LayoutCachedHeight =371
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =2324
+                    Top =2097
+                    Width =1979
+                    Height =390
+                    TabIndex =10
+                    Name ="Button_abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x0fba13773ec56f4e9788acdfc3c3cdb6
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =2324
+                    LayoutCachedTop =2097
+                    LayoutCachedWidth =4303
+                    LayoutCachedHeight =2487
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+Private Sub Form_Load()
+On Error GoTo sprFehler
+
+
+'Den Button neu entsprechend der Herkunft aus dem Hauptmenü einstellen
+If intFreizeitAufrufart = 0 Then
+   Me.Button_Übernehmen.Caption = "Schließen"
+   Else
+   Me.Button_Übernehmen.Caption = "Übernehmen"
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FZ Option Einfachtreffer", "Form_Load")
+
+End Sub
+
+
+
+
+
+Public Sub Button_übernehmen_Click()
+
+
+On Error GoTo sprFehler
+
+
+'Wenn das Formular nicht im Änderungsmodus aufgerufen wurde, dann gleich aussteigen
+If isloaded("Freizeit Menü") = True Then
+   If Forms("Freizeit Menü").Aufrufart = 0 Then
+      Call Formular_schließen
+      Exit Sub
+      End If
+   End If
+
+
+'Prüfen, ob etwas geändert wurde, falls ja, dann die Änderungen zurückschreiben
+If Me.Datenänderung.Value = True Then
+
+   'Code zuletzt geändert am: 07.02.2018
+   If SPAktionsabfrage("Prod_Update_Freizeitoption", 1, Me.FZO_ID.Value, Me.FZ_ID.Value, CNullString(Me.FZO_Titel.Value), CNullString(Me.FZO_Beschreibung.Value), _
+      1, CInt(Me.FZO_Online.Value), CIntNull(Me.FZO_Anzahl_Felder_online.Value), CIntNull(Me.FZO_oberste_Auswahl_als_Standard.Value), _
+      CIntNull(Me.FZO_Vorlage.Value), CIntNull(Me.FZO_aktuell.Value), TempVars("Benutzer_ID").Value, 1, 2) = 0 Then
+      Call Erfolgsmeldung(2, "Fehler beim Updaten der Freizeitoption!", 3, True, False)
+      End If
+
+   End If
+
+  
+   
+Call Formular_schließen
+
+
+On Error GoTo 0
+Exit Sub
+
+sprFehler:
+
+
+If Fehler_Entwickler() = True Then Stop: Resume
+   
+Call Fehler("Form_FZ Option Einfachtreffer", "Button_übernehmen_Click", 0, Err.Description)
+
+
+
+End Sub
+
+
+Public Sub Button_Abbrechen_Click()
+
+'Auf Abbrüche bei erfolgter Datenänderung reagieren
+If Abbruchwarnung(Me.Datenänderung.Value) = False Then Exit Sub
+
+Call Formular_schließen
+
+
+End Sub
+
+
+Private Sub Formular_schließen()
+
+On Error GoTo sprFehler
+
+Dim intFZO_ID As Long
+
+
+intFZO_ID = Me.FZO_ID.Value
+
+
+
+'Formular schließen
+DoCmd.Close acForm, "FZ Option Einfachtreffer", acSaveNo
+
+'Das Unterformular einstellen
+If SPRecordsource("Prod_Aufruf_Freizeitoptionen", "_FZM", 1, Forms("Freizeit Menü").FZ_ID.Value, Null) = "" Then GoTo sprFehler
+Forms("Freizeit Menü").Unterformular_Optionen.SourceObject = "FZ Optionen Mehrfachtreffer"
+   
+
+'Die aktuelle Option selektieren und die Liste der zugehörigen Werte laden
+Forms("Freizeit Menü").Unterformular_Optionen.Form.FZO_aktiv.Value = intFZO_ID
+If Freizeitoption_Auswahl_anzeigen(intFZO_ID) = False Then Resume Next
+
+'Die Menübuttons noch anpassen, falls Freizeit im Lesemodus aufgerufen
+If Forms("Freizeit Menü").Aufrufart.Value = 0 Then
+   Forms("Freizeit Menü").Unterformular_Optionen.Form.Button_Löschen.visible = False
+   Forms("Freizeit Menü").Unterformular_Optionen.Form.Button_Ändern.Caption = "ansehen"
+   End If
+
+
+'Filter setzen
+Forms("Freizeit Menü").Unterformular_Optionen_Auflistung.Form.Filter = "Res_ID>0"
+If Forms("Freizeit Menü").Unterformular_Optionen_Auflistung.Form.FilterOn = False Then Forms("Freizeit Menü").Unterformular_Optionen_Auflistung.Form.FilterOn = True
+
+
+
+On Error GoTo 0
+Exit Sub
+
+sprFehler:
+
+
+If Fehler_Entwickler() = True Then Stop: Resume
+
+
+   
+Call Fehler("Form_FZ Option Einfachtreffer", "Formular_schließen", 0, Err.Description)
+
+
+End Sub
+
+
+
+
+Public Sub FZO_aktuell_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+Public Sub FZO_Anzahl_Felder_online_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub FZO_Beschreibung_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub FZO_oberste_Auswahl_als_Standard_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+Public Sub FZO_Online_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+Public Sub FZO_Titel_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub FZO_Vorlage_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+
+End Sub

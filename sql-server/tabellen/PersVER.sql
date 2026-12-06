@@ -1,0 +1,93 @@
+﻿USE [Munus]
+GO
+/****** Objekt:  Table [dbo].[PersVER]    Skriptdatum: 14.11.2026 23:19:07 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[PersVER](
+	[PersVER_ID] [int] IDENTITY(1,1) NOT NULL,
+	[VER_ID] [int] NULL,
+	[Pers_ID] [int] NULL,
+	[PersVER_Arbeitsbereich] [nvarchar](50) NULL,
+	[PersVER_Funktion] [nvarchar](50) NULL,
+	[PersVER_Vorstand] [bit] NOT NULL,
+	[PersVER_Hauptamtlich] [bit] NOT NULL,
+	[PersVER_Hauptamtlich_Stundenzahl] [int] NULL,
+	[PersVER_aktuell] [bit] NOT NULL,
+	[PersVER_aktuell_seit] [datetime] NULL,
+	[PersVER_inaktuell] [bit] NOT NULL,
+	[PersVER_inaktuell_seit] [datetime] NULL,
+	[PersVER_gewählt] [bit] NOT NULL,
+	[PersVER_letzte_Wahl] [datetime] NULL,
+	[PersVER_Anlagedatum] [datetime] NULL,
+	[PersVER_angelegt_durch] [int] NULL,
+	[PersVER_letzte_Änderung] [datetime] NULL,
+	[PersVER_geändert_durch] [int] NULL,
+	[PersVER_Timestamp] [timestamp] NOT NULL,
+ CONSTRAINT [PersVER_PK] PRIMARY KEY CLUSTERED 
+(
+	[PersVER_ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+SET ANSI_PADDING ON
+GO
+/****** Objekt:  Index [IX_Arbeitsbereich]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE NONCLUSTERED INDEX [IX_Arbeitsbereich] ON [dbo].[PersVER]
+(
+	[PersVER_Arbeitsbereich] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+/****** Objekt:  Index [IX_aktuell]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE NONCLUSTERED INDEX [IX_aktuell] ON [dbo].[PersVER]
+(
+	[PersVER_aktuell] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+SET ANSI_PADDING ON
+GO
+/****** Objekt:  Index [IX_Funktion]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE NONCLUSTERED INDEX [IX_Funktion] ON [dbo].[PersVER]
+(
+	[PersVER_Funktion] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+/****** Objekt:  Index [IX_VER_ID]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE NONCLUSTERED INDEX [IX_VER_ID] ON [dbo].[PersVER]
+(
+	[VER_ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+/****** Objekt:  Index [IX_Pers_ID]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE NONCLUSTERED INDEX [IX_Pers_ID] ON [dbo].[PersVER]
+(
+	[Pers_ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+/****** Objekt:  Index [IX_Vorstand]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE NONCLUSTERED INDEX [IX_Vorstand] ON [dbo].[PersVER]
+(
+	[PersVER_Vorstand] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+ALTER TABLE [dbo].[PersVER] ADD  CONSTRAINT [DF_PersVER_PersVER_Vorstand]  DEFAULT ((0)) FOR [PersVER_Vorstand]
+GO
+ALTER TABLE [dbo].[PersVER] ADD  CONSTRAINT [DF_PersVER_PersVER_Hauptamtlich]  DEFAULT ((0)) FOR [PersVER_Hauptamtlich]
+GO
+ALTER TABLE [dbo].[PersVER] ADD  CONSTRAINT [DF_PersVER_PersVER_aktuell]  DEFAULT ((1)) FOR [PersVER_aktuell]
+GO
+ALTER TABLE [dbo].[PersVER] ADD  CONSTRAINT [DF_PersVER_PersVER_inaktuell]  DEFAULT ((0)) FOR [PersVER_inaktuell]
+GO
+ALTER TABLE [dbo].[PersVER] ADD  CONSTRAINT [DF_PersVER_PersVER_gewählt]  DEFAULT ((0)) FOR [PersVER_gewählt]
+GO
+ALTER TABLE [dbo].[PersVER]  WITH CHECK ADD  CONSTRAINT [FK_PersVER_VER] FOREIGN KEY([VER_ID])
+REFERENCES [dbo].[Verbände] ([VER_ID])
+GO
+ALTER TABLE [dbo].[PersVER] CHECK CONSTRAINT [FK_PersVER_VER]
+GO
+ALTER TABLE [dbo].[PersVER]  WITH CHECK ADD  CONSTRAINT [FK_PersVER_Personen] FOREIGN KEY([Pers_ID])
+REFERENCES [dbo].[Personen] ([Pers_ID])
+GO
+ALTER TABLE [dbo].[PersVER] CHECK CONSTRAINT [FK_PersVER_Personen]
+GO

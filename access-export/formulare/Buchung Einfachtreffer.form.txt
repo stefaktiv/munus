@@ -1,0 +1,3856 @@
+Version =20
+VersionRequired =20
+Checksum =-153484819
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    TabularCharSet =186
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =14853
+    DatasheetFontHeight =11
+    ItemSuffix =98
+    Right =18384
+    Bottom =9282
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0x4394b9551c7be440
+    End
+    GUID = Begin
+        0x5994bda81dac9340a2e4b5a906b672c2
+    End
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x58020300010041340000000018fc6a33b0503701707c826e18fc6a3318fc6a33 ,
+        0xbc503701917c0000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    OrderByOnLoad =0
+    OrderByOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin CheckBox
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ComboBox
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderThemeColorIndex =1
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            BorderShade =65.0
+            ShowPageHeaderAndPageFooter =1
+        End
+        Begin Section
+            CanGrow = NotDefault
+            Height =7029
+            Name ="Detailbereich"
+            GUID = Begin
+                0x59602e1f6a1af848b0875cdd51f3d3db
+            End
+            Begin
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =168
+                    Top =6349
+                    Width =2084
+                    Height =510
+                    TabIndex =31
+                    Name ="Button_Übernehmen"
+                    Caption ="Übernehmen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xe35ba90c060e9c478393351ae72e652f
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =168
+                    LayoutCachedTop =6349
+                    LayoutCachedWidth =2252
+                    LayoutCachedHeight =6859
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =2940
+                    Top =6348
+                    Width =2144
+                    Height =510
+                    TabIndex =33
+                    Name ="Button_Abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xb1db351a40006b44b75750fa90e62578
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =2940
+                    LayoutCachedTop =6348
+                    LayoutCachedWidth =5084
+                    LayoutCachedHeight =6858
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2154
+                    Top =113
+                    Width =1185
+                    Height =315
+                    TabIndex =36
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="BU_ID"
+                    Format ="#"
+                    GUID = Begin
+                        0xc6fe623f220ee44e9a7c50c7d2c0f56f
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2154
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =3339
+                    LayoutCachedHeight =428
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =226
+                            Top =113
+                            Width =1815
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="BU_ID_Bez"
+                            Caption ="Buchung ID"
+                            GUID = Begin
+                                0x2042dd319764dc45a3a40fac2ded89d1
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =226
+                            LayoutCachedTop =113
+                            LayoutCachedWidth =2041
+                            LayoutCachedHeight =428
+                        End
+                    End
+                End
+                Begin TextBox
+                    DecimalPlaces =2
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2153
+                    Top =1289
+                    Width =1725
+                    Height =315
+                    TabIndex =1
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="BU_Betrag"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    AfterUpdate ="[Event Procedure]"
+                    OnLostFocus ="[Event Procedure]"
+                    ConditionalFormat = Begin
+                        0x0100000066000000010000000000000005000000000000000200000001000000 ,
+                        0xff000000ffffff00000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x300000000000
+                    End
+                    GUID = Begin
+                        0x026b29d51eac964384482ffed4d47450
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2153
+                    LayoutCachedTop =1289
+                    LayoutCachedWidth =3878
+                    LayoutCachedHeight =1604
+                    ConditionalFormat14 = Begin
+                        0x010001000000000000000500000001000000ff000000ffffff00010000003000 ,
+                        0x000000000000000000000000000000000000000000
+                    End
+                    CurrencySymbol ="€"
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =225
+                            Top =1289
+                            Width =1815
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="BU_Betrag_Bez"
+                            Caption ="Buchungsbetrag"
+                            GUID = Begin
+                                0x1896aac72748084ba190b3e20a75a24c
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =1289
+                            LayoutCachedWidth =2040
+                            LayoutCachedHeight =1604
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1983
+                    Top =5670
+                    Width =1131
+                    Height =256
+                    FontSize =8
+                    TabIndex =41
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="BU_Anlagedatum"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xb51ac892413be74395f55bb1ebc7e781
+                    End
+
+                    LayoutCachedLeft =1983
+                    LayoutCachedTop =5670
+                    LayoutCachedWidth =3114
+                    LayoutCachedHeight =5926
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =225
+                            Top =5670
+                            Width =1680
+                            Height =255
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld25"
+                            Caption ="Buchung angelegt am:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0x9dec2ba1b352c64a87d0429674119538
+                            End
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =5670
+                            LayoutCachedWidth =1905
+                            LayoutCachedHeight =5925
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =3997
+                    Top =5671
+                    Width =4491
+                    Height =256
+                    FontSize =8
+                    TabIndex =42
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="BU_angelegt_durch"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x44171acb438b064b8a7a8987b244400f
+                    End
+
+                    LayoutCachedLeft =3997
+                    LayoutCachedTop =5671
+                    LayoutCachedWidth =8488
+                    LayoutCachedHeight =5927
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =3260
+                            Top =5671
+                            Width =615
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld26"
+                            Caption ="durch:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0x536f5c7d38d2524eb0d5c1eda6ff25d9
+                            End
+                            LayoutCachedLeft =3260
+                            LayoutCachedTop =5671
+                            LayoutCachedWidth =3875
+                            LayoutCachedHeight =5927
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1983
+                    Top =5955
+                    Width =1131
+                    Height =256
+                    FontSize =8
+                    TabIndex =43
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="BU_Letzte_Änderung"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x6e445ea6f9f5a643bbd8bbd82776ad77
+                    End
+
+                    LayoutCachedLeft =1983
+                    LayoutCachedTop =5955
+                    LayoutCachedWidth =3114
+                    LayoutCachedHeight =6211
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =225
+                            Top =5955
+                            Width =1680
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld27"
+                            Caption ="Letzte Änderung am:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0xd0bf411b4fd95b49ae45a8368e488878
+                            End
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =5955
+                            LayoutCachedWidth =1905
+                            LayoutCachedHeight =6211
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =3997
+                    Top =5956
+                    Width =4491
+                    Height =256
+                    FontSize =8
+                    TabIndex =44
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="BU_geändert_durch"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xc077cd6d6eaabf44899d355451ee219c
+                    End
+
+                    LayoutCachedLeft =3997
+                    LayoutCachedTop =5956
+                    LayoutCachedWidth =8488
+                    LayoutCachedHeight =6212
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =3260
+                            Top =5956
+                            Width =630
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld28"
+                            Caption ="durch:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0xc355fbb09c67ad4fa4dfbc229ab8827e
+                            End
+                            LayoutCachedLeft =3260
+                            LayoutCachedTop =5956
+                            LayoutCachedWidth =3890
+                            LayoutCachedHeight =6212
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2153
+                    Top =897
+                    Width =1725
+                    Height =315
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="BU_Datum"
+                    AfterUpdate ="[Event Procedure]"
+                    OnLostFocus ="[Event Procedure]"
+                    GUID = Begin
+                        0x106b61c6d7e9ad4194b900235b6bffba
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2153
+                    LayoutCachedTop =897
+                    LayoutCachedWidth =3878
+                    LayoutCachedHeight =1212
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =225
+                            Top =897
+                            Width =1815
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="BU_Datum_Bez"
+                            Caption ="Buchungsdatum"
+                            GUID = Begin
+                                0x6e412f4e4cf075469d7d0ea7d1842e56
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =897
+                            LayoutCachedWidth =2040
+                            LayoutCachedHeight =1212
+                        End
+                    End
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5160
+                    Top =120
+                    Width =282
+                    Height =315
+                    TabIndex =37
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="BUA_ID"
+                    GUID = Begin
+                        0xfb8f6b71b1443448b49628cc5e433bd1
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =5160
+                    LayoutCachedTop =120
+                    LayoutCachedWidth =5442
+                    LayoutCachedHeight =435
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2153
+                    Top =3249
+                    Width =6345
+                    Height =315
+                    TabIndex =11
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="BU_Zusatztext"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0xe63bf6440fb7e6438714498b8216309d
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2153
+                    LayoutCachedTop =3249
+                    LayoutCachedWidth =8498
+                    LayoutCachedHeight =3564
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =225
+                            Top =3249
+                            Width =1815
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld37"
+                            Caption ="Zusatz"
+                            GUID = Begin
+                                0x19d295ce18d9b342ad4017aa8b5f98d7
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =3249
+                            LayoutCachedWidth =2040
+                            LayoutCachedHeight =3564
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2153
+                    Top =2465
+                    Width =6345
+                    Height =315
+                    TabIndex =8
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="BU_Text"
+                    AfterUpdate ="[Event Procedure]"
+                    OnExit ="[Event Procedure]"
+                    GUID = Begin
+                        0x0c2daff2c5098a4096057d05cc2a637d
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2153
+                    LayoutCachedTop =2465
+                    LayoutCachedWidth =8498
+                    LayoutCachedHeight =2780
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =225
+                            Top =2465
+                            Width =1815
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld39"
+                            Caption ="Buchungstext"
+                            GUID = Begin
+                                0x084139c46693904eaf68efc94bccf450
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =2465
+                            LayoutCachedWidth =2040
+                            LayoutCachedHeight =2780
+                        End
+                    End
+                End
+                Begin Subform
+                    OverlapFlags =85
+                    BorderWidth =2
+                    Left =8680
+                    Top =113
+                    Width =6120
+                    Height =6801
+                    TabIndex =45
+                    BorderColor =10921638
+                    Name ="Unterformular_Buchungskonten"
+                    SourceObject ="Form.Buchung Einfachtreffer BK"
+                    GUID = Begin
+                        0xd68e937d1b715943805ea228ca371c8d
+                    End
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =8680
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =14800
+                    LayoutCachedHeight =6914
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2153
+                    Top =2073
+                    Width =5430
+                    Height =315
+                    TabIndex =5
+                    BackColor =13421823
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="BUA_Titel"
+                    GUID = Begin
+                        0x34e04fe050dd76468d13e8513231f980
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2153
+                    LayoutCachedTop =2073
+                    LayoutCachedWidth =7583
+                    LayoutCachedHeight =2388
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =225
+                            Top =2073
+                            Width =1815
+                            Height =315
+                            BackColor =13421823
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld41"
+                            Caption ="Buchungsart"
+                            GUID = Begin
+                                0x5fc9df52df6d3c4cafb8f50831e19968
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =2073
+                            LayoutCachedWidth =2040
+                            LayoutCachedHeight =2388
+                        End
+                    End
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5955
+                    Top =120
+                    Width =282
+                    Height =315
+                    TabIndex =38
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="BK_ID"
+                    GUID = Begin
+                        0xd5da0ff53645f14399bcee1d0daf013c
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =5955
+                    LayoutCachedTop =120
+                    LayoutCachedWidth =6237
+                    LayoutCachedHeight =435
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2150
+                    Top =1681
+                    Width =5430
+                    Height =315
+                    TabIndex =2
+                    BackColor =16772300
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Buchungskonto"
+                    GUID = Begin
+                        0xccfc508df343b643bf5ba8dc3966d957
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2150
+                    LayoutCachedTop =1681
+                    LayoutCachedWidth =7580
+                    LayoutCachedHeight =1996
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =225
+                            Top =1681
+                            Width =1815
+                            Height =315
+                            BackColor =16772300
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld44"
+                            Caption ="Buchungskonto"
+                            GUID = Begin
+                                0x19500de87c9eec429a84ef59bdc0db45
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =1681
+                            LayoutCachedWidth =2040
+                            LayoutCachedHeight =1996
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =8103
+                    Top =1681
+                    Width =389
+                    Height =315
+                    TabIndex =4
+                    ForeColor =0
+                    Name ="Button_Buchungskonto_auswählen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xca07e95b3757454f9c0cf8bacbda5cab
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4b82c2ea90 ,
+                        0x82c2eade00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea7582c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffc000000000b17d4a90b17d4affb17d4af0b17d4a36 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffedffffff30b17d4a87b17d4affb17d4af0b17d4a3600000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaffffffffffd7ecf8ff82c2eaff ,
+                        0x82c2eaffffffff30b17d4a81b17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaffdceef9ffc4e2f5ff82c2eaff ,
+                        0x82c2eaffffffff27b17d4a7eb17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffe4ffffff27b17d4a84b17d4affb17d4af0b17d4a3900000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffbd00000000b17d4a8db17d4affb17d4af0b17d4a39 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea6f82c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4e82c2ea96 ,
+                        0x82c2eae400000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =8103
+                    LayoutCachedTop =1681
+                    LayoutCachedWidth =8492
+                    LayoutCachedHeight =1996
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =8103
+                    Top =2073
+                    Width =389
+                    Height =315
+                    TabIndex =7
+                    ForeColor =0
+                    Name ="Button_Buchungsart_auswählen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xb59e48b3a7f59246ad30708cf91bfc3d
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4b82c2ea90 ,
+                        0x82c2eade00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea7582c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffc000000000b17d4a90b17d4affb17d4af0b17d4a36 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffedffffff30b17d4a87b17d4affb17d4af0b17d4a3600000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaffffffffffd7ecf8ff82c2eaff ,
+                        0x82c2eaffffffff30b17d4a81b17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaffdceef9ffc4e2f5ff82c2eaff ,
+                        0x82c2eaffffffff27b17d4a7eb17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffe4ffffff27b17d4a84b17d4affb17d4af0b17d4a3900000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffbd00000000b17d4a8db17d4affb17d4af0b17d4a39 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea6f82c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4e82c2ea96 ,
+                        0x82c2eae400000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =8103
+                    LayoutCachedTop =2073
+                    LayoutCachedWidth =8492
+                    LayoutCachedHeight =2388
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =3975
+                    Top =120
+                    Width =282
+                    Height =315
+                    TabIndex =39
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="Pers_ID"
+                    GUID = Begin
+                        0x5089a66673e99541919614bc3170be4d
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =3975
+                    LayoutCachedTop =120
+                    LayoutCachedWidth =4257
+                    LayoutCachedHeight =435
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4755
+                    Top =120
+                    Width =282
+                    Height =315
+                    TabIndex =40
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="PersFZ_ID"
+                    GUID = Begin
+                        0x0e8e99d7c2b00d44b104fc192032e3e9
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =4755
+                    LayoutCachedTop =120
+                    LayoutCachedWidth =5037
+                    LayoutCachedHeight =435
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2156
+                    Top =4425
+                    Width =5040
+                    Height =315
+                    TabIndex =19
+                    BackColor =13434879
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Person"
+                    GUID = Begin
+                        0xc8493e5262146c4d934db3cfcfa14395
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =4425
+                    LayoutCachedWidth =7196
+                    LayoutCachedHeight =4740
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =228
+                            Top =4425
+                            Width =1815
+                            Height =315
+                            BackColor =13434879
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Person_Bez"
+                            Caption ="Verkn. Person"
+                            GUID = Begin
+                                0x96221abd5333284c81512188d90eebaf
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =228
+                            LayoutCachedTop =4425
+                            LayoutCachedWidth =2043
+                            LayoutCachedHeight =4740
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =8100
+                    Top =4425
+                    Width =389
+                    Height =315
+                    TabIndex =22
+                    ForeColor =0
+                    Name ="Button_Person_auswählen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x47b6a844e9c04d47a93a836c2d7a053a
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4b82c2ea90 ,
+                        0x82c2eade00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea7582c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffc000000000b17d4a90b17d4affb17d4af0b17d4a36 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffedffffff30b17d4a87b17d4affb17d4af0b17d4a3600000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaffffffffffd7ecf8ff82c2eaff ,
+                        0x82c2eaffffffff30b17d4a81b17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaffdceef9ffc4e2f5ff82c2eaff ,
+                        0x82c2eaffffffff27b17d4a7eb17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffe4ffffff27b17d4a84b17d4affb17d4af0b17d4a3900000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffbd00000000b17d4a8db17d4affb17d4af0b17d4a39 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea6f82c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4e82c2ea96 ,
+                        0x82c2eae400000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =8100
+                    LayoutCachedTop =4425
+                    LayoutCachedWidth =8489
+                    LayoutCachedHeight =4740
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =7200
+                    Top =1020
+                    Width =282
+                    Height =315
+                    TabIndex =46
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="Herkunftsart"
+                    GUID = Begin
+                        0xaddd0b1b6eeac346a3d8edba96eaaf7a
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =7200
+                    LayoutCachedTop =1020
+                    LayoutCachedWidth =7482
+                    LayoutCachedHeight =1335
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7656
+                    Top =1681
+                    Width =389
+                    Height =315
+                    TabIndex =3
+                    ForeColor =0
+                    Name ="Button_Buchungskonto_löschen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x367da3d0b4617048b07e03e2081ebf68
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000696969126969698a69696951000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696906 ,
+                        0x696969a5696969276969696f696969ff696969fc6969694e0000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000069696906696969b7 ,
+                        0x696969b40000000069696921696969f9696969ff696969f66969693000000000 ,
+                        0x000000000000000000000000000000000000000069696906696969b4696969f9 ,
+                        0x6969692400000000000000006969697e696969ff696969ff696969e46969691b ,
+                        0x0000000000000000000000000000000069696906696969ae696969ff69696984 ,
+                        0x00000000000000000000000000000000696969a5696969ff696969ff696969d2 ,
+                        0x6969690f000000000000000069696906696969ae696969ff696969d269696906 ,
+                        0x0000000000000000000000000000000069696906696969b4696969ff696969ff ,
+                        0x696969c66969691269696906696969ab696969ff696969f96969693000000000 ,
+                        0x00000000000000000000000000000000000000006969690369696993696969ff ,
+                        0x696969ff696969d8696969c0696969ff696969ff696969630000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969695d ,
+                        0x696969f3696969ff696969ff696969ff6969699c000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969694e ,
+                        0x696969f3696969ff696969ff696969ff69696951000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000006969690c69696999696969ff ,
+                        0x696969ff696969ff696969cc696969e1696969ff6969698a6969690600000000 ,
+                        0x0000000000000000000000000000000069696948696969e1696969ff696969ff ,
+                        0x696969ff696969ab696969096969690969696984696969f6696969cc69696921 ,
+                        0x0000000000000000000000006969698d696969ff696969ff696969ff696969ff ,
+                        0x69696987000000000000000000000000000000006969691e69696993696969ea ,
+                        0x696969786969690669696903696969f6696969ff696969ff696969d569696942 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696912 ,
+                        0x6969696369696927000000006969694e696969b76969696f6969690600000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7656
+                    LayoutCachedTop =1681
+                    LayoutCachedWidth =8045
+                    LayoutCachedHeight =1996
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7656
+                    Top =2073
+                    Width =389
+                    Height =315
+                    TabIndex =6
+                    ForeColor =0
+                    Name ="Button_Buchungsart_löschen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x2f72e33614ec0440ade8295eefda7260
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000696969126969698a69696951000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696906 ,
+                        0x696969a5696969276969696f696969ff696969fc6969694e0000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000069696906696969b7 ,
+                        0x696969b40000000069696921696969f9696969ff696969f66969693000000000 ,
+                        0x000000000000000000000000000000000000000069696906696969b4696969f9 ,
+                        0x6969692400000000000000006969697e696969ff696969ff696969e46969691b ,
+                        0x0000000000000000000000000000000069696906696969ae696969ff69696984 ,
+                        0x00000000000000000000000000000000696969a5696969ff696969ff696969d2 ,
+                        0x6969690f000000000000000069696906696969ae696969ff696969d269696906 ,
+                        0x0000000000000000000000000000000069696906696969b4696969ff696969ff ,
+                        0x696969c66969691269696906696969ab696969ff696969f96969693000000000 ,
+                        0x00000000000000000000000000000000000000006969690369696993696969ff ,
+                        0x696969ff696969d8696969c0696969ff696969ff696969630000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969695d ,
+                        0x696969f3696969ff696969ff696969ff6969699c000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969694e ,
+                        0x696969f3696969ff696969ff696969ff69696951000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000006969690c69696999696969ff ,
+                        0x696969ff696969ff696969cc696969e1696969ff6969698a6969690600000000 ,
+                        0x0000000000000000000000000000000069696948696969e1696969ff696969ff ,
+                        0x696969ff696969ab696969096969690969696984696969f6696969cc69696921 ,
+                        0x0000000000000000000000006969698d696969ff696969ff696969ff696969ff ,
+                        0x69696987000000000000000000000000000000006969691e69696993696969ea ,
+                        0x696969786969690669696903696969f6696969ff696969ff696969d569696942 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696912 ,
+                        0x6969696369696927000000006969694e696969b76969696f6969690600000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7656
+                    LayoutCachedTop =2073
+                    LayoutCachedWidth =8045
+                    LayoutCachedHeight =2388
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7653
+                    Top =4425
+                    Width =389
+                    Height =315
+                    TabIndex =21
+                    ForeColor =0
+                    Name ="Button_Person_löschen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x8eb0a19c9af2664494911e37e27c7139
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000696969126969698a69696951000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696906 ,
+                        0x696969a5696969276969696f696969ff696969fc6969694e0000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000069696906696969b7 ,
+                        0x696969b40000000069696921696969f9696969ff696969f66969693000000000 ,
+                        0x000000000000000000000000000000000000000069696906696969b4696969f9 ,
+                        0x6969692400000000000000006969697e696969ff696969ff696969e46969691b ,
+                        0x0000000000000000000000000000000069696906696969ae696969ff69696984 ,
+                        0x00000000000000000000000000000000696969a5696969ff696969ff696969d2 ,
+                        0x6969690f000000000000000069696906696969ae696969ff696969d269696906 ,
+                        0x0000000000000000000000000000000069696906696969b4696969ff696969ff ,
+                        0x696969c66969691269696906696969ab696969ff696969f96969693000000000 ,
+                        0x00000000000000000000000000000000000000006969690369696993696969ff ,
+                        0x696969ff696969d8696969c0696969ff696969ff696969630000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969695d ,
+                        0x696969f3696969ff696969ff696969ff6969699c000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969694e ,
+                        0x696969f3696969ff696969ff696969ff69696951000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000006969690c69696999696969ff ,
+                        0x696969ff696969ff696969cc696969e1696969ff6969698a6969690600000000 ,
+                        0x0000000000000000000000000000000069696948696969e1696969ff696969ff ,
+                        0x696969ff696969ab696969096969690969696984696969f6696969cc69696921 ,
+                        0x0000000000000000000000006969698d696969ff696969ff696969ff696969ff ,
+                        0x69696987000000000000000000000000000000006969691e69696993696969ea ,
+                        0x696969786969690669696903696969f6696969ff696969ff696969d569696942 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696912 ,
+                        0x6969696369696927000000006969694e696969b76969696f6969690600000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7653
+                    LayoutCachedTop =4425
+                    LayoutCachedWidth =8042
+                    LayoutCachedHeight =4740
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CheckBox
+                    Visible = NotDefault
+                    OverlapFlags =85
+                    Left =7596
+                    Top =1077
+                    TabIndex =47
+                    Name ="BU_gesperrt"
+                    GUID = Begin
+                        0x68cbf0741f1f6740b22779c86296e5bf
+                    End
+
+                    LayoutCachedLeft =7596
+                    LayoutCachedTop =1077
+                    LayoutCachedWidth =7856
+                    LayoutCachedHeight =1317
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4365
+                    Top =120
+                    Width =282
+                    Height =315
+                    TabIndex =48
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="FZ_ID"
+                    GUID = Begin
+                        0x33f9d1e83f6d444a9839f0d5771f243a
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =4365
+                    LayoutCachedTop =120
+                    LayoutCachedWidth =4647
+                    LayoutCachedHeight =435
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2156
+                    Top =4034
+                    Width =5040
+                    Height =315
+                    TabIndex =15
+                    BackColor =13434828
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Freizeit"
+                    GUID = Begin
+                        0x63b4981905d3c144adc3c7d9d35ffaf5
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =4034
+                    LayoutCachedWidth =7196
+                    LayoutCachedHeight =4349
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =228
+                            Top =4034
+                            Width =1815
+                            Height =315
+                            BackColor =13434828
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld58"
+                            Caption ="Verkn. Freizeit"
+                            GUID = Begin
+                                0x7fc14f4394f37a4898eedb437fe2b6b5
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =228
+                            LayoutCachedTop =4034
+                            LayoutCachedWidth =2043
+                            LayoutCachedHeight =4349
+                        End
+                    End
+                End
+                Begin CommandButton
+                    Visible = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =8100
+                    Top =4034
+                    Width =389
+                    Height =315
+                    TabIndex =18
+                    ForeColor =0
+                    Name ="Button_Freizeit_auswählen"
+                    Caption =">"
+                    GUID = Begin
+                        0x7980b649a69e8c4da61272adbb82b951
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4b82c2ea90 ,
+                        0x82c2eade00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea7582c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffc000000000b17d4a90b17d4affb17d4af0b17d4a36 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffedffffff30b17d4a87b17d4affb17d4af0b17d4a3600000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaffffffffffd7ecf8ff82c2eaff ,
+                        0x82c2eaffffffff30b17d4a81b17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaffdceef9ffc4e2f5ff82c2eaff ,
+                        0x82c2eaffffffff27b17d4a7eb17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffe4ffffff27b17d4a84b17d4affb17d4af0b17d4a3900000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffbd00000000b17d4a8db17d4affb17d4af0b17d4a39 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea6f82c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4e82c2ea96 ,
+                        0x82c2eae400000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =8100
+                    LayoutCachedTop =4034
+                    LayoutCachedWidth =8489
+                    LayoutCachedHeight =4349
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    Visible = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7653
+                    Top =4034
+                    Width =389
+                    Height =315
+                    TabIndex =17
+                    ForeColor =0
+                    Name ="Button_Freizeit_löschen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xb29b663d70b05145a5e39f7b6a149fd8
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000696969126969698a69696951000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696906 ,
+                        0x696969a5696969276969696f696969ff696969fc6969694e0000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000069696906696969b7 ,
+                        0x696969b40000000069696921696969f9696969ff696969f66969693000000000 ,
+                        0x000000000000000000000000000000000000000069696906696969b4696969f9 ,
+                        0x6969692400000000000000006969697e696969ff696969ff696969e46969691b ,
+                        0x0000000000000000000000000000000069696906696969ae696969ff69696984 ,
+                        0x00000000000000000000000000000000696969a5696969ff696969ff696969d2 ,
+                        0x6969690f000000000000000069696906696969ae696969ff696969d269696906 ,
+                        0x0000000000000000000000000000000069696906696969b4696969ff696969ff ,
+                        0x696969c66969691269696906696969ab696969ff696969f96969693000000000 ,
+                        0x00000000000000000000000000000000000000006969690369696993696969ff ,
+                        0x696969ff696969d8696969c0696969ff696969ff696969630000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969695d ,
+                        0x696969f3696969ff696969ff696969ff6969699c000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969694e ,
+                        0x696969f3696969ff696969ff696969ff69696951000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000006969690c69696999696969ff ,
+                        0x696969ff696969ff696969cc696969e1696969ff6969698a6969690600000000 ,
+                        0x0000000000000000000000000000000069696948696969e1696969ff696969ff ,
+                        0x696969ff696969ab696969096969690969696984696969f6696969cc69696921 ,
+                        0x0000000000000000000000006969698d696969ff696969ff696969ff696969ff ,
+                        0x69696987000000000000000000000000000000006969691e69696993696969ea ,
+                        0x696969786969690669696903696969f6696969ff696969ff696969d569696942 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696912 ,
+                        0x6969696369696927000000006969694e696969b76969696f6969690600000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7653
+                    LayoutCachedTop =4034
+                    LayoutCachedWidth =8042
+                    LayoutCachedHeight =4349
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7194
+                    Top =506
+                    Width =389
+                    Height =315
+                    TabIndex =35
+                    ForeColor =0
+                    Name ="Button_Ums_Info"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xb8d6ead3faf424469923c621e666b140
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000727272ff727272ff727272ff727272ff727272ff ,
+                        0x727272ff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000727272ffffffffffffffffffffffffffffffffff ,
+                        0x727272ff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000072727266727272ffffffffffb3b3b3ffb3b3b3ffffffffff ,
+                        0x727272ff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000007272726c727272e4727272ffffffffffffffffffffffffffffffffff ,
+                        0x727272ff00000000000000000000000000000000000000000000000000000000 ,
+                        0x72727275727272e172727221727272ffffffffffffffffffffffffffffffffff ,
+                        0x727272ff00000000727272ff727272ff727272ff727272ff727272ff727272ff ,
+                        0x727272db7272721e00000000b17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4aff00000000727272ffffffffffffffffffffffffffffffffff727272ff ,
+                        0x727272180000000000000000b17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4aff00000000727272ffffffffffb3b3b3ffb3b3b3ffffffffff727272ff ,
+                        0x7272720600000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000727272ffffffffffffffffffffffffffffffffff727272ff ,
+                        0x727272c672727212000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000727272ffffffffffffffffffffffffffffffffff727272ff ,
+                        0x7272728d727272d57272721e00000000727272ff727272ff727272ff727272ff ,
+                        0x727272ff727272ffb17d4affb17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0x000000007272726f727272e17272722a727272ffffffffffffffffffffffffff ,
+                        0xffffffff727272ffb17d4affb17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0x00000000000000007272725a727272e7727272ffffffffffb3b3b3ffb3b3b3ff ,
+                        0xffffffff727272ff000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000072727242727272ffffffffffffffffffffffffff ,
+                        0xffffffff727272ff000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000727272ffffffffffffffffffffffffff ,
+                        0xffffffff727272ff000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000b17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000b17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff
+                    End
+
+                    LayoutCachedLeft =7194
+                    LayoutCachedTop =506
+                    LayoutCachedWidth =7583
+                    LayoutCachedHeight =821
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2153
+                    Top =2857
+                    Width =3510
+                    Height =315
+                    TabIndex =9
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="BU_Belegnummer"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x380531104055844e8f84e27b05a9198e
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2153
+                    LayoutCachedTop =2857
+                    LayoutCachedWidth =5663
+                    LayoutCachedHeight =3172
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =225
+                            Top =2857
+                            Width =1815
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld64"
+                            Caption ="Belegnummer"
+                            GUID = Begin
+                                0xca90e6c9963f5c46bb6af0ef49ad1bce
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =2857
+                            LayoutCachedWidth =2040
+                            LayoutCachedHeight =3172
+                        End
+                    End
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5550
+                    Top =120
+                    Width =282
+                    Height =315
+                    TabIndex =49
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="Res_ID"
+                    GUID = Begin
+                        0x4488cf998245384a81e4b06587dfa21b
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =5550
+                    LayoutCachedTop =120
+                    LayoutCachedWidth =5832
+                    LayoutCachedHeight =435
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =6972
+                    Top =2934
+                    TabIndex =10
+                    Name ="BU_Beleg_fehlt"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x505b44c94d70f24bb73a4c3e25f651f7
+                    End
+
+                    LayoutCachedLeft =6972
+                    LayoutCachedTop =2934
+                    LayoutCachedWidth =7232
+                    LayoutCachedHeight =3174
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            Left =5782
+                            Top =2857
+                            Width =1140
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="BU_Beleg_fehlt_Bez"
+                            Caption ="Beleg fehlt"
+                            GUID = Begin
+                                0x2518a95a6dd9274da972ed78cc328790
+                            End
+                            LayoutCachedLeft =5782
+                            LayoutCachedTop =2857
+                            LayoutCachedWidth =6922
+                            LayoutCachedHeight =3174
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =2328
+                    Top =6348
+                    Width =510
+                    Height =510
+                    TabIndex =32
+                    Name ="Buchung_ID_Drucken"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xa49961e302398e48a05abff6ae8429eb
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000a08870ff ,
+                        0x907860ff807060ff807060ff807060ff807060ff000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000a09080ff ,
+                        0xfffffffffffffffffff8fffffff8ffff807060ff000000000000000000000000 ,
+                        0x0000000000000000a098a090908890ff706060ff504850ff505050ffa09080ff ,
+                        0xfffffffff0d8b0fff0d8b0fff0d8b0ff807060ff505050ff504850ff706060ff ,
+                        0x706860ff707070b0909090ff909890ffa0a0a0ff403840ff403840ffa09080ff ,
+                        0xffffffffffe8d0ffe07850fff0d8b0ff807060ff403840ff403840ff909090ff ,
+                        0x909090ff706860ff909090ffa0a0a0ff909890ff403840ff403840ff908870ff ,
+                        0xe0e8e0fff0e0b0fff0d8b0fff0d8b0ff807060ff403840ff403840ffa0a0a0ff ,
+                        0xa0a0a0ff706860ff908890ff908890ff908890ff707070ff707070ff707070ff ,
+                        0x707070ff707070ff707070ff707070ff707070ff707070ff707070ff908890ff ,
+                        0x908080ff706860ff908890ffc0b8c0ffd0c8d0ff808880ffb0a8b0ffb0a8b0ff ,
+                        0xb0a8b0ffb0a8b0ffb0b0b0ffb0b0b0ffb0b0b0ffb0b0b0ff807880ffc0c8c0ff ,
+                        0xb0b0b0ff706860ff909090ffd0d0d0ffd0c8d0ff808880ffb0a8b0ffb0a8b0ff ,
+                        0xb0a8b0ffb0a8b0ffffa860ffffa860ffffa860ffb0b0b0ff807880ffc0c8c0ff ,
+                        0xc0c0c0ff706860ff909090fff0f8f0fff0f0f0ffa0a0a0ffd0d0d0ffd0d0d0ff ,
+                        0xd0d0d0ffd0d0d0ffd0d0d0ffd0d0d0ffd0d0d0ffd0d0d0ff909890fff0f0f0ff ,
+                        0xf0e8f0ff706860ffa098a0ffffffffffffffffff909090ffe0d8e0ffe0d8e0ff ,
+                        0xe0d8e0ffe0d8e0ffe0d8e0ffc0d0d0ff80a090ff406850ff205030ffa0b0a0ff ,
+                        0xe0e8e0ff706860ffb0b0b070b0b0b0ffb0b0b0ff909090ff909090ff909090ff ,
+                        0x909090ff909090ff908890ff507060ff307840ff60b080ff50b070ff307840ff ,
+                        0x507060ff80888080000000000000000000000000505050a0706870ffb09080ff ,
+                        0xfffffffffffffffffff8ffff407850ffa0d0b0fff0ffffffc0e0d0ff40b070ff ,
+                        0x004010c00000000000000000000000000000000050505080505850ffb09080ff ,
+                        0xfffffffffffffffffff8ffff508050ffffffffff50b870fffff8ffff90c890ff ,
+                        0x004020c0000000000000000000000000000000000000000000000000b09080ff ,
+                        0xffffffffffffffffffffffffa0b0a0ff308040ff40b070ff40a850ffffffffff ,
+                        0x509860b0000000000000000000000000000000000000000000000000b09080ff ,
+                        0xfffffffffffffffffffffffff0f0f0ff506040ff004010c0004010c060a060b0 ,
+                        0xa0d8a090000000000000000000000000000000000000000000000000b09080ff ,
+                        0xb09080ffb09080ffb09080ffb09080ffb09080ff000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =2328
+                    LayoutCachedTop =6348
+                    LayoutCachedWidth =2838
+                    LayoutCachedHeight =6858
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =5208
+                    Top =6348
+                    Width =2144
+                    Height =510
+                    TabIndex =34
+                    Name ="Button_löschen"
+                    Caption ="Löschen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x1922720b40c25341ae4f660f88f25948
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =5208
+                    LayoutCachedTop =6348
+                    LayoutCachedWidth =7352
+                    LayoutCachedHeight =6858
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7260
+                    Top =4034
+                    Width =330
+                    Height =330
+                    TabIndex =16
+                    ForeColor =0
+                    Name ="Button_Freizeit_Aufruf"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xf0e98a75196c874aaa676b51afcefb0f
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000b0482050 ,
+                        0xb048200000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0xb050205000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0x904820ffa0482040000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07040ff ,
+                        0xd07040ff904820ffb05020400000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07840ff ,
+                        0xe08850ffd05820ff904820ffb050205000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07850ff ,
+                        0xf0a070fff07830ffd05820ff904820ffb0502050000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08050ff ,
+                        0xf0b080ffff9860fff07830ffd05820ffa05830ffd0704060e090600000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08860ff ,
+                        0xffb890ffffa870ffff9860ffd07040ffe0906040e09060000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09060ff ,
+                        0xffc0a0ffffb890ffd07840ffe0906040e0906000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xffc0a0ffe08050f0e0906040e090600000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xe08860fff0906030e09060000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xf0906020e0906000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906020 ,
+                        0xe090600000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7260
+                    LayoutCachedTop =4034
+                    LayoutCachedWidth =7590
+                    LayoutCachedHeight =4364
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7260
+                    Top =4425
+                    Width =330
+                    Height =330
+                    TabIndex =20
+                    ForeColor =0
+                    Name ="Button_Person_Aufruf"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x0ffeb0dfca91ca4da6f1dedbd5ed5d5d
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000b0482050 ,
+                        0xb048200000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0xb050205000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0x904820ffa0482040000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07040ff ,
+                        0xd07040ff904820ffb05020400000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07840ff ,
+                        0xe08850ffd05820ff904820ffb050205000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07850ff ,
+                        0xf0a070fff07830ffd05820ff904820ffb0502050000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08050ff ,
+                        0xf0b080ffff9860fff07830ffd05820ffa05830ffd0704060e090600000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08860ff ,
+                        0xffb890ffffa870ffff9860ffd07040ffe0906040e09060000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09060ff ,
+                        0xffc0a0ffffb890ffd07840ffe0906040e0906000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xffc0a0ffe08050f0e0906040e090600000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xe08860fff0906030e09060000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xf0906020e0906000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906020 ,
+                        0xe090600000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7260
+                    LayoutCachedTop =4425
+                    LayoutCachedWidth =7590
+                    LayoutCachedHeight =4755
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =7710
+                    Top =113
+                    Width =330
+                    Height =315
+                    TabIndex =50
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="Ums_ID"
+                    GUID = Begin
+                        0xd3c0d27fa633244eb652e35d18bc9e20
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =7710
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =8040
+                    LayoutCachedHeight =428
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2153
+                    Top =506
+                    Width =4935
+                    Height =315
+                    TabIndex =51
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="Ums_Auftraggeber"
+                    GUID = Begin
+                        0xb826a689898b2746a6984f9f345db11e
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2153
+                    LayoutCachedTop =506
+                    LayoutCachedWidth =7088
+                    LayoutCachedHeight =821
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =225
+                            Top =505
+                            Width =1815
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld77"
+                            Caption ="Absender / Empf."
+                            GUID = Begin
+                                0x6717ccdf3989b94a81f700dbf6f81574
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =225
+                            LayoutCachedTop =505
+                            LayoutCachedWidth =2040
+                            LayoutCachedHeight =820
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =8100
+                    Top =506
+                    Width =389
+                    Height =315
+                    TabIndex =52
+                    ForeColor =0
+                    Name ="Button_Kontoumsatz_auswählen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x8c8ef148c10dbf40b900f2e4d6c82883
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4b82c2ea90 ,
+                        0x82c2eade00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea7582c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffc000000000b17d4a90b17d4affb17d4af0b17d4a36 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffedffffff30b17d4a87b17d4affb17d4af0b17d4a3600000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaffffffffffd7ecf8ff82c2eaff ,
+                        0x82c2eaffffffff30b17d4a81b17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaffdceef9ffc4e2f5ff82c2eaff ,
+                        0x82c2eaffffffff27b17d4a7eb17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffe4ffffff27b17d4a84b17d4affb17d4af0b17d4a3900000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffbd00000000b17d4a8db17d4affb17d4af0b17d4a39 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea6f82c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4e82c2ea96 ,
+                        0x82c2eae400000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =8100
+                    LayoutCachedTop =506
+                    LayoutCachedWidth =8489
+                    LayoutCachedHeight =821
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7653
+                    Top =506
+                    Width =389
+                    Height =315
+                    TabIndex =53
+                    ForeColor =0
+                    Name ="Button_Kontoumsatz_löschen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x259c073d9d5a874fb892b23eab3f50ff
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000696969126969698a69696951000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696906 ,
+                        0x696969a5696969276969696f696969ff696969fc6969694e0000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000069696906696969b7 ,
+                        0x696969b40000000069696921696969f9696969ff696969f66969693000000000 ,
+                        0x000000000000000000000000000000000000000069696906696969b4696969f9 ,
+                        0x6969692400000000000000006969697e696969ff696969ff696969e46969691b ,
+                        0x0000000000000000000000000000000069696906696969ae696969ff69696984 ,
+                        0x00000000000000000000000000000000696969a5696969ff696969ff696969d2 ,
+                        0x6969690f000000000000000069696906696969ae696969ff696969d269696906 ,
+                        0x0000000000000000000000000000000069696906696969b4696969ff696969ff ,
+                        0x696969c66969691269696906696969ab696969ff696969f96969693000000000 ,
+                        0x00000000000000000000000000000000000000006969690369696993696969ff ,
+                        0x696969ff696969d8696969c0696969ff696969ff696969630000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969695d ,
+                        0x696969f3696969ff696969ff696969ff6969699c000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969694e ,
+                        0x696969f3696969ff696969ff696969ff69696951000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000006969690c69696999696969ff ,
+                        0x696969ff696969ff696969cc696969e1696969ff6969698a6969690600000000 ,
+                        0x0000000000000000000000000000000069696948696969e1696969ff696969ff ,
+                        0x696969ff696969ab696969096969690969696984696969f6696969cc69696921 ,
+                        0x0000000000000000000000006969698d696969ff696969ff696969ff696969ff ,
+                        0x69696987000000000000000000000000000000006969691e69696993696969ea ,
+                        0x696969786969690669696903696969f6696969ff696969ff696969d569696942 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696912 ,
+                        0x6969696369696927000000006969694e696969b76969696f6969690600000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7653
+                    LayoutCachedTop =506
+                    LayoutCachedWidth =8042
+                    LayoutCachedHeight =821
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =3401
+                    Top =113
+                    Width =453
+                    Height =317
+                    FontSize =9
+                    TabIndex =54
+                    Name ="Button_Log_Anzeigen"
+                    OnClick ="[Event Procedure]"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xe387026689ffeb418563fb87956c3e38
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000e0e8e000e0c8b000 ,
+                        0xe0d8d000e0d0c010e0d0c010d0d0c010d0d0c000d0d0d000e0e0e00000000000 ,
+                        0x0000000000000000000000000000000000000000f0e8e0009068303080582080 ,
+                        0x905010c0804820e0804820c0804810b06040108050381030d0c8c01000000000 ,
+                        0x000000000000000000000000e0780000e0a05010a0683070c08860f0e0c8b0ff ,
+                        0xf0f0f0fffffffffffffffffff0f0f0ffe0c8c0ffa07850c040301060d0c8c010 ,
+                        0xe0d8d0000000000000000000e0882000b0703070e0a880fffff0e0ffe0b8a0ff ,
+                        0xd08050ffc05820ffc05820ffd08050ffe0b8a0fff0e8e0ffb09070f050301060 ,
+                        0xd0c8c000e0e0e00000000000b0783030d09870f0fff0e0ffe0a890ffc05010ff ,
+                        0xc05010ffe0a890ffffffffffb04810ffb04810ffd0a080fff0f0e0ffa07050d0 ,
+                        0x50381030d0d0d000f0f0f000b0784080f0d8c0fff0c8b0ffe05820ffd05810ff ,
+                        0xd05010ffe08050ffe0a880ffc05010ffb04810ffb04810ffe0b8a0ffe0c8c0ff ,
+                        0x50401080d0d0d010f0f0f000d08040e0fff8f0fff09870fff06020ffe05820ff ,
+                        0xe05820fff0a890ffffffffffd05010ffc05010ffb05010ffc07850fff0f0f0ff ,
+                        0x804020c0e0d0c000f0f0f000d08040f0ffffffffff7840ffff6830fff06820ff ,
+                        0xf06020fff08850fffffffffff0c0b0ffc05820ffb05010ffb05820ffffffffff ,
+                        0x804820e0e0d0c010f0f0f000d08850f0ffffffffff8050ffff7030ffff6830ff ,
+                        0xff6830ffff6820fff09060fffff8f0fff0d8c0ffc05020ffc05820ffffffffff ,
+                        0x804820e0e0d8d010f0f0f000d08050c0fff8f0ffffa880ffff7040ffff8850ff ,
+                        0xffb090ffff7030fff06820fff09070fffffffffff08050ffd08860fffff0f0ff ,
+                        0x805820b0e0d8d010f0f0f000c0804070f0d8c0ffffd0c0ffff7840ffff9870ff ,
+                        0xffffffffffc8b0ffff9060ffffc8b0fffff8f0fff07840fff0c8b0ffe0c8b0ff ,
+                        0x90602070e0c8b00000000000c0884030e0a070f0fff8f0ffffc0a0ffff7840ff ,
+                        0xffb8a0fffff8f0fffffffffffff0e0ffff9870fff0b8a0fffff0e0ffc08850e0 ,
+                        0xa0682030f0e8e0000000000000000000c0884060e0b8a0f0fff8f0ffffd0c0ff ,
+                        0xffa880ffff8850ffff8850ffffa880fff0d0c0fffff0e0ffd0a880f0a0683060 ,
+                        0xe0c0a00000000000000000000000000000000000c0884060e0a070f0f0d8c0ff ,
+                        0xfff8f0fffffffffffffffffffff8f0fff0d8c0ffc09060e0a0703050f0b89000 ,
+                        0x0000000000000000000000000000000000000000f0f0f000c0884030c0804070 ,
+                        0xe0a070c0d09870e0d09860f0d09870d0b0784070b0784020f0e8f00000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0xf0f0f000f0f0f000f0f0f000f0f0f000f0f0f00000000000f0f0f00000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =3401
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =3854
+                    LayoutCachedHeight =430
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2159
+                    Top =3641
+                    Width =5040
+                    Height =315
+                    TabIndex =12
+                    BackColor =15921906
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="BUS_Titel"
+                    GUID = Begin
+                        0xec179f773f376743803a1de64c37aa53
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2159
+                    LayoutCachedTop =3641
+                    LayoutCachedWidth =7199
+                    LayoutCachedHeight =3956
+                    BackThemeColorIndex =1
+                    BackShade =95.0
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =228
+                            Top =3641
+                            Width =1848
+                            Height =312
+                            BackColor =15527148
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld81"
+                            Caption ="Schlagwort"
+                            GUID = Begin
+                                0x488fefc1806ef24d9e15a3a571492ba5
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =228
+                            LayoutCachedTop =3641
+                            LayoutCachedWidth =2076
+                            LayoutCachedHeight =3953
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =8103
+                    Top =3641
+                    Width =389
+                    Height =315
+                    TabIndex =14
+                    ForeColor =0
+                    Name ="Button_Buchungsschlagwort_auswählen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xe66d807c04c64140837cc399990d887f
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4b82c2ea90 ,
+                        0x82c2eade00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea7582c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffc000000000b17d4a90b17d4affb17d4af0b17d4a36 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffedffffff30b17d4a87b17d4affb17d4af0b17d4a3600000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaffffffffffd7ecf8ff82c2eaff ,
+                        0x82c2eaffffffff30b17d4a81b17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaffdceef9ffc4e2f5ff82c2eaff ,
+                        0x82c2eaffffffff27b17d4a7eb17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffe4ffffff27b17d4a84b17d4affb17d4af0b17d4a3900000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffbd00000000b17d4a8db17d4affb17d4af0b17d4a39 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea6f82c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4e82c2ea96 ,
+                        0x82c2eae400000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =8103
+                    LayoutCachedTop =3641
+                    LayoutCachedWidth =8492
+                    LayoutCachedHeight =3956
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7656
+                    Top =3641
+                    Width =389
+                    Height =315
+                    TabIndex =13
+                    ForeColor =0
+                    Name ="Button_Buchungsschlagwort_löschen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x63e4eb4c524359409a3f483ce45911b2
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000696969126969698a69696951000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696906 ,
+                        0x696969a5696969276969696f696969ff696969fc6969694e0000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000069696906696969b7 ,
+                        0x696969b40000000069696921696969f9696969ff696969f66969693000000000 ,
+                        0x000000000000000000000000000000000000000069696906696969b4696969f9 ,
+                        0x6969692400000000000000006969697e696969ff696969ff696969e46969691b ,
+                        0x0000000000000000000000000000000069696906696969ae696969ff69696984 ,
+                        0x00000000000000000000000000000000696969a5696969ff696969ff696969d2 ,
+                        0x6969690f000000000000000069696906696969ae696969ff696969d269696906 ,
+                        0x0000000000000000000000000000000069696906696969b4696969ff696969ff ,
+                        0x696969c66969691269696906696969ab696969ff696969f96969693000000000 ,
+                        0x00000000000000000000000000000000000000006969690369696993696969ff ,
+                        0x696969ff696969d8696969c0696969ff696969ff696969630000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969695d ,
+                        0x696969f3696969ff696969ff696969ff6969699c000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969694e ,
+                        0x696969f3696969ff696969ff696969ff69696951000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000006969690c69696999696969ff ,
+                        0x696969ff696969ff696969cc696969e1696969ff6969698a6969690600000000 ,
+                        0x0000000000000000000000000000000069696948696969e1696969ff696969ff ,
+                        0x696969ff696969ab696969096969690969696984696969f6696969cc69696921 ,
+                        0x0000000000000000000000006969698d696969ff696969ff696969ff696969ff ,
+                        0x69696987000000000000000000000000000000006969691e69696993696969ea ,
+                        0x696969786969690669696903696969f6696969ff696969ff696969d569696942 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696912 ,
+                        0x6969696369696927000000006969694e696969b76969696f6969690600000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7656
+                    LayoutCachedTop =3641
+                    LayoutCachedWidth =8045
+                    LayoutCachedHeight =3956
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =6360
+                    Top =120
+                    Width =282
+                    Height =315
+                    TabIndex =55
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="BUS_ID"
+                    GUID = Begin
+                        0x15315a6dc5193e4ca4fc8298d1b2574e
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =6360
+                    LayoutCachedTop =120
+                    LayoutCachedWidth =6642
+                    LayoutCachedHeight =435
+                End
+                Begin CheckBox
+                    Visible = NotDefault
+                    OverlapFlags =85
+                    Left =8163
+                    Top =113
+                    Width =227
+                    Height =227
+                    TabIndex =56
+                    Name ="Datenänderung"
+                    DefaultValue ="0"
+                    GUID = Begin
+                        0x3f302bf996a3d0448a0f5ff7a6bffe74
+                    End
+
+                    LayoutCachedLeft =8163
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =8390
+                    LayoutCachedHeight =340
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =6746
+                    Top =113
+                    Width =282
+                    Height =315
+                    TabIndex =57
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="Gmd_ID"
+                    GUID = Begin
+                        0x04e9eafab7035e4c96d4e79adf9e7d4e
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =6746
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =7028
+                    LayoutCachedHeight =428
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =7086
+                    Top =113
+                    Width =282
+                    Height =315
+                    TabIndex =58
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="Org_ID"
+                    GUID = Begin
+                        0x09de190775fa3a49b49f59636e6cbfb7
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =7086
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =7368
+                    LayoutCachedHeight =428
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2156
+                    Top =5210
+                    Width =5040
+                    Height =315
+                    TabIndex =30
+                    BackColor =16764159
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Gemeinde"
+                    GUID = Begin
+                        0x1785211c73d44544a8b21a5d97da8882
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =5210
+                    LayoutCachedWidth =7196
+                    LayoutCachedHeight =5525
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =228
+                            Top =5210
+                            Width =1815
+                            Height =315
+                            BackColor =16764159
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Gemeinde_Bez"
+                            Caption ="Verkn. Gemeinde"
+                            GUID = Begin
+                                0x6447e6e0a38f524c807966ec89b2183f
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =228
+                            LayoutCachedTop =5210
+                            LayoutCachedWidth =2043
+                            LayoutCachedHeight =5525
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =8100
+                    Top =5210
+                    Width =389
+                    Height =315
+                    TabIndex =29
+                    ForeColor =0
+                    Name ="Button_Gemeinde_auswählen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xc83b41762da30b4bb9386f7b5fe12ff5
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4b82c2ea90 ,
+                        0x82c2eade00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea7582c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffc000000000b17d4a90b17d4affb17d4af0b17d4a36 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffedffffff30b17d4a87b17d4affb17d4af0b17d4a3600000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaffffffffffd7ecf8ff82c2eaff ,
+                        0x82c2eaffffffff30b17d4a81b17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaffdceef9ffc4e2f5ff82c2eaff ,
+                        0x82c2eaffffffff27b17d4a7eb17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffe4ffffff27b17d4a84b17d4affb17d4af0b17d4a3900000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffbd00000000b17d4a8db17d4affb17d4af0b17d4a39 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea6f82c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4e82c2ea96 ,
+                        0x82c2eae400000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =8100
+                    LayoutCachedTop =5210
+                    LayoutCachedWidth =8489
+                    LayoutCachedHeight =5525
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7653
+                    Top =5210
+                    Width =389
+                    Height =315
+                    TabIndex =28
+                    ForeColor =0
+                    Name ="Button_Gemeinde_löschen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x5678568ea9d3c143ac075453e341af0b
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000696969126969698a69696951000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696906 ,
+                        0x696969a5696969276969696f696969ff696969fc6969694e0000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000069696906696969b7 ,
+                        0x696969b40000000069696921696969f9696969ff696969f66969693000000000 ,
+                        0x000000000000000000000000000000000000000069696906696969b4696969f9 ,
+                        0x6969692400000000000000006969697e696969ff696969ff696969e46969691b ,
+                        0x0000000000000000000000000000000069696906696969ae696969ff69696984 ,
+                        0x00000000000000000000000000000000696969a5696969ff696969ff696969d2 ,
+                        0x6969690f000000000000000069696906696969ae696969ff696969d269696906 ,
+                        0x0000000000000000000000000000000069696906696969b4696969ff696969ff ,
+                        0x696969c66969691269696906696969ab696969ff696969f96969693000000000 ,
+                        0x00000000000000000000000000000000000000006969690369696993696969ff ,
+                        0x696969ff696969d8696969c0696969ff696969ff696969630000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969695d ,
+                        0x696969f3696969ff696969ff696969ff6969699c000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969694e ,
+                        0x696969f3696969ff696969ff696969ff69696951000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000006969690c69696999696969ff ,
+                        0x696969ff696969ff696969cc696969e1696969ff6969698a6969690600000000 ,
+                        0x0000000000000000000000000000000069696948696969e1696969ff696969ff ,
+                        0x696969ff696969ab696969096969690969696984696969f6696969cc69696921 ,
+                        0x0000000000000000000000006969698d696969ff696969ff696969ff696969ff ,
+                        0x69696987000000000000000000000000000000006969691e69696993696969ea ,
+                        0x696969786969690669696903696969f6696969ff696969ff696969d569696942 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696912 ,
+                        0x6969696369696927000000006969694e696969b76969696f6969690600000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7653
+                    LayoutCachedTop =5210
+                    LayoutCachedWidth =8042
+                    LayoutCachedHeight =5525
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7260
+                    Top =5210
+                    Width =330
+                    Height =330
+                    TabIndex =27
+                    ForeColor =0
+                    Name ="Button_Gemeinde_Aufruf"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xcbf88f714649634c95e4d0a794171bfe
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000b0482050 ,
+                        0xb048200000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0xb050205000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0x904820ffa0482040000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07040ff ,
+                        0xd07040ff904820ffb05020400000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07840ff ,
+                        0xe08850ffd05820ff904820ffb050205000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07850ff ,
+                        0xf0a070fff07830ffd05820ff904820ffb0502050000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08050ff ,
+                        0xf0b080ffff9860fff07830ffd05820ffa05830ffd0704060e090600000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08860ff ,
+                        0xffb890ffffa870ffff9860ffd07040ffe0906040e09060000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09060ff ,
+                        0xffc0a0ffffb890ffd07840ffe0906040e0906000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xffc0a0ffe08050f0e0906040e090600000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xe08860fff0906030e09060000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xf0906020e0906000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906020 ,
+                        0xe090600000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7260
+                    LayoutCachedTop =5210
+                    LayoutCachedWidth =7590
+                    LayoutCachedHeight =5540
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2156
+                    Top =4818
+                    Width =5040
+                    Height =315
+                    TabIndex =23
+                    BackColor =14083579
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Organisation"
+                    GUID = Begin
+                        0x4eeb0a75ce1b174d8966aca57d746e4f
+                    End
+                    TopPadding =31
+
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =4818
+                    LayoutCachedWidth =7196
+                    LayoutCachedHeight =5133
+                    BackThemeColorIndex =5
+                    BackTint =20.0
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =228
+                            Top =4818
+                            Width =1815
+                            Height =315
+                            BackColor =14083579
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Organisation_Bez"
+                            Caption ="Verkn. Organisat."
+                            GUID = Begin
+                                0x95ede0b4ee350b4a8b20104fd8fdc49b
+                            End
+                            TopPadding =31
+                            LayoutCachedLeft =228
+                            LayoutCachedTop =4818
+                            LayoutCachedWidth =2043
+                            LayoutCachedHeight =5133
+                            BackThemeColorIndex =5
+                            BackTint =20.0
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =8100
+                    Top =4818
+                    Width =389
+                    Height =315
+                    TabIndex =26
+                    ForeColor =0
+                    Name ="Button_Organisation_auswählen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xc671fbee6a41db44ba96e49ecd312ab9
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4b82c2ea90 ,
+                        0x82c2eade00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea7582c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffc000000000b17d4a90b17d4affb17d4af0b17d4a36 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffedffffff30b17d4a87b17d4affb17d4af0b17d4a3600000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaffffffffffd7ecf8ff82c2eaff ,
+                        0x82c2eaffffffff30b17d4a81b17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaffdceef9ffc4e2f5ff82c2eaff ,
+                        0x82c2eaffffffff27b17d4a7eb17d4affb17d4affb17d4affb17d4affb17d4aff ,
+                        0xb17d4affb17d4aff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffe4ffffff27b17d4a84b17d4affb17d4af0b17d4a3900000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffbd00000000b17d4a8db17d4affb17d4af0b17d4a39 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffa500000000000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaffffffffffffffffffffffffff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2eaff82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff ,
+                        0x82c2eaff82c2eaff82c2eaff82c2eaff82c2eaff000000000000000000000000 ,
+                        0x000000000000000082c2ea2182c2ea6f82c2eab782c2eaf982c2eaff82c2eaff ,
+                        0x82c2eaff00000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000082c2ea0982c2ea4e82c2ea96 ,
+                        0x82c2eae400000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =8100
+                    LayoutCachedTop =4818
+                    LayoutCachedWidth =8489
+                    LayoutCachedHeight =5133
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7653
+                    Top =4818
+                    Width =389
+                    Height =315
+                    TabIndex =25
+                    ForeColor =0
+                    Name ="Button_Organisation_löschen"
+                    Caption =">"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xa6dc74da957ef24699a837abe1a2ffc7
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000696969126969698a69696951000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696906 ,
+                        0x696969a5696969276969696f696969ff696969fc6969694e0000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000069696906696969b7 ,
+                        0x696969b40000000069696921696969f9696969ff696969f66969693000000000 ,
+                        0x000000000000000000000000000000000000000069696906696969b4696969f9 ,
+                        0x6969692400000000000000006969697e696969ff696969ff696969e46969691b ,
+                        0x0000000000000000000000000000000069696906696969ae696969ff69696984 ,
+                        0x00000000000000000000000000000000696969a5696969ff696969ff696969d2 ,
+                        0x6969690f000000000000000069696906696969ae696969ff696969d269696906 ,
+                        0x0000000000000000000000000000000069696906696969b4696969ff696969ff ,
+                        0x696969c66969691269696906696969ab696969ff696969f96969693000000000 ,
+                        0x00000000000000000000000000000000000000006969690369696993696969ff ,
+                        0x696969ff696969d8696969c0696969ff696969ff696969630000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969695d ,
+                        0x696969f3696969ff696969ff696969ff6969699c000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000000000000000000006969694e ,
+                        0x696969f3696969ff696969ff696969ff69696951000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000006969690c69696999696969ff ,
+                        0x696969ff696969ff696969cc696969e1696969ff6969698a6969690600000000 ,
+                        0x0000000000000000000000000000000069696948696969e1696969ff696969ff ,
+                        0x696969ff696969ab696969096969690969696984696969f6696969cc69696921 ,
+                        0x0000000000000000000000006969698d696969ff696969ff696969ff696969ff ,
+                        0x69696987000000000000000000000000000000006969691e69696993696969ea ,
+                        0x696969786969690669696903696969f6696969ff696969ff696969d569696942 ,
+                        0x0000000000000000000000000000000000000000000000000000000069696912 ,
+                        0x6969696369696927000000006969694e696969b76969696f6969690600000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7653
+                    LayoutCachedTop =4818
+                    LayoutCachedWidth =8042
+                    LayoutCachedHeight =5133
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =7260
+                    Top =4818
+                    Width =330
+                    Height =330
+                    TabIndex =24
+                    ForeColor =0
+                    Name ="Button_Organisation_Aufruf"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x09f890d651f8be41bd159b0efb9d8283
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000b0482050 ,
+                        0xb048200000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0xb050205000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e06830ff ,
+                        0x904820ffa0482040000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07040ff ,
+                        0xd07040ff904820ffb05020400000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07840ff ,
+                        0xe08850ffd05820ff904820ffb050205000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e07850ff ,
+                        0xf0a070fff07830ffd05820ff904820ffb0502050000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08050ff ,
+                        0xf0b080ffff9860fff07830ffd05820ffa05830ffd0704060e090600000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e08860ff ,
+                        0xffb890ffffa870ffff9860ffd07040ffe0906040e09060000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09060ff ,
+                        0xffc0a0ffffb890ffd07840ffe0906040e0906000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xffc0a0ffe08050f0e0906040e090600000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xe08860fff0906030e09060000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e09870ff ,
+                        0xf0906020e0906000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906020 ,
+                        0xe090600000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000000000000e0906000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =7260
+                    LayoutCachedTop =4818
+                    LayoutCachedWidth =7590
+                    LayoutCachedHeight =5148
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+
+
+
+
+
+Public Sub BU_Beleg_fehlt_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+Public Sub BU_Belegnummer_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub BU_Betrag_AfterUpdate()
+On Error GoTo sprFehler
+
+
+'Den Buchungsbetrag ab der zweiten Nachkommastelle abschneiden
+Me.BU_Betrag.Value = Int((Me.BU_Betrag.Value * 100) + 0.5) / 100
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "BU_Betrag_AfterUpdate")
+
+End Sub
+
+Public Sub BU_Datum_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub BU_Text_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub BU_Zusatztext_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub Button_Freizeit_löschen_Click()
+On Error GoTo sprFehler
+
+
+Me.Datenänderung.Value = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Freizeit_löschen_Click")
+
+End Sub
+
+Public Sub Button_Gemeinde_Aufruf_Click()
+On Error GoTo sprFehler
+
+
+'Prüfen, ob überhaupt eine Gemeinde eingetragen ist
+If Leer(Me.Gmd_ID.Value) = True Then
+   Call Erfolgsmeldung(2, "Es ist keine Gemeinde verknüpft - also kann auch kein Aufruf erfolgen!", 1, True, False)
+   Exit Sub
+   End If
+
+'Falls das Gemeindesmenü mit der richtigen Gemeinde schon geöffnet ist - dann einfach wechseln
+If isloaded("Gemeinde Menü") = True Then
+   If Forms("Gemeinde Menü").Gmd_ID.Value = Me.Gmd_ID.Value Then
+      Forms("Gemeinde Menü").SetFocus
+      Exit Sub
+      End If
+   End If
+
+'Jetzt die Gemeinde aufrufen
+Call Aufruf_Gemeindemenü(Me.Gmd_ID.Value, 1)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Gemeinde_Aufruf_Click")
+
+End Sub
+
+Public Sub Button_Gemeinde_auswählen_Click()
+On Error GoTo sprFehler
+
+
+If Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.SourceObject <> "Buchung Suche Gemeinde" Then
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.SourceObject = "Buchung Suche Gemeinde"
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Gemeinde_auswählen_Click")
+
+End Sub
+
+Public Sub Button_Gemeinde_löschen_Click()
+On Error GoTo sprFehler
+
+
+Me.Gmd_ID.Value = Null
+Me.Gemeinde.Value = vbNullString
+Me.Datenänderung.Value = True
+
+Call Einzelbuchung_Pers_Org_Gmd(Forms("Finanzmenü").Unterformular_Buchungen.Form)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Gemeinde_löschen_Click")
+
+End Sub
+
+Public Sub Button_Organisation_Aufruf_Click()
+On Error GoTo sprFehler
+
+
+'Prüfen, ob überhaupt eine Organisation eingetragen ist
+If Leer(Me.Org_ID.Value) = True Then
+   Call Erfolgsmeldung(2, "Es ist keine Organisation verknüpft - also kann auch kein Aufruf erfolgen!", 1, True, False)
+   Exit Sub
+   End If
+
+'Falls das Organisationsmenü mit der richtigen Organisation schon geöffnet ist - dann einfach wechseln
+If isloaded("Organisation Menü") = True Then
+   If Forms("Organisation Menü").Org_ID.Value = Me.Org_ID.Value Then
+      Forms("Organisation Menü").SetFocus
+      Exit Sub
+      End If
+   End If
+
+'Jetzt die Organisation aufrufen
+Call Aufruf_Organisationsmenü(Me.Org_ID.Value, 1)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Organisation_Aufruf_Click")
+
+End Sub
+
+Public Sub Button_Organisation_auswählen_Click()
+On Error GoTo sprFehler
+
+
+If Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.SourceObject <> "Buchung Suche Organisation" Then
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.SourceObject = "Buchung Suche Organisation"
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Organisation_auswählen_Click")
+
+End Sub
+
+Public Sub Button_Organisation_löschen_Click()
+On Error GoTo sprFehler
+
+
+Me.Org_ID.Value = Null
+Me.Organisation.Value = vbNullString
+Me.Datenänderung.Value = True
+
+Call Einzelbuchung_Pers_Org_Gmd(Forms("Finanzmenü").Unterformular_Buchungen.Form)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Organisation_löschen_Click")
+
+End Sub
+
+Public Sub Button_Person_löschen_Click()
+On Error GoTo sprFehler
+
+
+Me.Pers_ID.Value = Null
+Me.Person.Value = vbNullString
+Me.Datenänderung.Value = True
+
+Call Einzelbuchung_Pers_Org_Gmd(Forms("Finanzmenü").Unterformular_Buchungen.Form)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Person_löschen_Click")
+
+End Sub
+
+
+Public Sub Button_Buchungsschlagwort_löschen_Click()
+On Error GoTo sprFehler
+
+
+Me.BUS_ID.Value = Null
+Me.BUS_Titel.Value = vbNullString
+Me.Datenänderung.Value = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Buchungsschlagwort_löschen_Click")
+
+End Sub
+
+
+
+Public Sub Button_Person_auswählen_Click()
+On Error GoTo sprFehler
+
+
+If Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.SourceObject <> "Buchung Suche Person" Then
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.SourceObject = "Buchung Suche Person"
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Person_auswählen_Click")
+
+End Sub
+
+
+Public Sub Button_Buchungskonto_löschen_Click()
+On Error GoTo sprFehler
+
+
+Me.BK_ID.Value = Null
+Me.Buchungskonto.Value = ""
+Me.Datenänderung.Value = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Buchungskonto_löschen_Click")
+
+End Sub
+
+
+Public Sub Button_Buchungskonto_auswählen_Click()
+
+Call Buchungskonto_auswählen
+
+End Sub
+
+
+
+Public Sub Button_Buchungsart_löschen_Click()
+On Error GoTo sprFehler
+
+
+Me.BUA_ID.Value = Null
+Me.BUA_Titel.Value = vbNullString
+Me.Datenänderung.Value = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Buchungsart_löschen_Click")
+
+End Sub
+
+
+'---------------------------------------------------------------------------------------
+' Prozedur       : Button_Log_Anzeigen_Click
+' Autor          : Stefan
+' Datum          : 29.12.2016
+' Beschreibung   :
+'---------------------------------------------------------------------------------------
+'
+Public Sub Button_Log_Anzeigen_Click()
+
+If Berichterstellung(499, 0, 0, Me.BU_ID.Value, "Logfile Buchung", "Log der Buchung Nr. " & Me.BU_ID.Value, "", "") = False Then Exit Sub
+
+End Sub
+
+
+'---------------------------------------------------------------------------------------
+' Prozedur       : BU_Betrag_LostFocus
+' Autor          : Stefan
+' Datum          : 08.09.2016
+' Beschreibung   :
+'---------------------------------------------------------------------------------------
+'
+Private Sub BU_Betrag_LostFocus()
+
+On Error GoTo sprFehler
+
+
+Dim varAusgabe As Variant
+Dim varEinnahme As Variant
+
+
+
+
+Select Case Me.BU_Betrag.Value
+       
+       Case Is > 0
+            varEinnahme = 100
+            
+       Case Is < 0
+            varAusgabe = 100
+            
+       End Select
+
+
+
+Select Case Me.Herkunftsart.Value
+
+       'Buchung aus dem Personenmenü, Gemeindemenü oder Organisationsmenü
+       Case Is = 4, 8, 17
+            If Me.Datenänderung.Value = True And Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.SourceObject = "Buchung Einfachtreffer BUA" Then
+               If SPRecordsource("Prod_Aufruf_Buchungsart", "", Me.BU_ID.Value, 4, varAusgabe, varEinnahme, Null) = "" Then GoTo sprFehler
+               Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.Form.Filter = Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.Form.Filter
+               End If
+       
+       'Buchung aus dem Freizeitmenü
+       Case Is = 5
+            If Me.Datenänderung.Value = True And Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.SourceObject = "Buchung Einfachtreffer BUA" Then
+               If SPRecordsource("Prod_Aufruf_Buchungsart", "", Me.BU_ID.Value, 5, varAusgabe, varEinnahme, Null) = "" Then GoTo sprFehler
+               Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.Form.Filter = Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.Form.Filter
+               End If
+              
+       'Buchung aus dem Finanzmenü
+       Case Is = 163
+            If Me.Datenänderung.Value = True And Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.SourceObject = "Buchung Einfachtreffer BUA" Then
+               If SPRecordsource("Prod_Aufruf_Buchungsart", "", Me.BU_ID.Value, 7, varAusgabe, varEinnahme, Null) = "" Then GoTo sprFehler
+               Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.Form.Filter = Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.Form.Filter
+               End If
+              
+       End Select
+
+
+
+'Das nächste zu befüllende Feld anspringen
+Call Buchung_Einfachtreffer_Feldautomatik(2)
+
+
+
+
+On Error GoTo 0
+Exit Sub
+
+sprFehler:
+
+
+If Fehler_Entwickler() = True Then Stop: Resume
+
+
+   
+Call Fehler("Form_Buchung Einfachtreffer", "BU_Betrag_LostFocus", 0, Err.Description)
+
+
+End Sub
+
+
+
+
+'---------------------------------------------------------------------------------------
+' Prozedur       : BU_Text_Exit
+' Autor          : Stefan
+' Datum          : 28.10.2016
+' Beschreibung   :
+'---------------------------------------------------------------------------------------
+'
+Private Sub BU_Text_Exit(Cancel As Integer)
+
+Call Buchung_Einfachtreffer_Feldautomatik(5)
+
+End Sub
+
+
+
+'---------------------------------------------------------------------------------------
+' Prozedur       : Button_Buchungsart_auswählen_Click
+' Autor          : Stefan
+' Datum          : 08.09.2016
+' Beschreibung   :
+'---------------------------------------------------------------------------------------
+'
+Public Sub Button_Buchungsart_auswählen_Click()
+
+Call Buchungsart_auswählen
+
+End Sub
+
+
+
+
+
+'---------------------------------------------------------------------------------------
+' Prozedur       : Button_übernehmen_Click
+' Autor          : Stefan
+' Datum          : 22.02.2019
+' Beschreibung   :
+'---------------------------------------------------------------------------------------
+'
+Public Sub Button_übernehmen_Click()
+On Error GoTo sprFehler
+
+
+
+'Plausibilitäten prüfen
+If IsDate(Me.BU_Datum.Value) = False Or IsNull(Me.BU_Datum.Value) = True Then
+   Call Erfolgsmeldung(2, "Bitte geben Sie ein Buchungsdatum an!", 2, True, False)
+   Exit Sub
+   End If
+
+If Me.BU_Betrag.Value = 0 Or IsNull(Me.BU_Betrag.Value) = True Then
+   Call Erfolgsmeldung(2, "Bitte geben Sie einen Buchungsbetrag an!", 2, True, False)
+   Exit Sub
+   End If
+
+If (Me.BK_ID.Value = 0 Or IsNull(Me.BK_ID.Value) = True) And (Me.FZ_ID.Value = 0 Or IsNull(Me.FZ_ID.Value) = True) Then
+   Call Erfolgsmeldung(2, "Bitte wählen Sie ein Buchungskonto aus!", 2, True, False)
+   Exit Sub
+   End If
+
+If Me.BUA_ID.Value = 0 Or IsNull(Me.BUA_ID.Value) = True Then
+   Call Erfolgsmeldung(2, "Bitte wählen Sie eine Buchungsart aus!", 2, True, False)
+   Exit Sub
+   End If
+
+If Me.BU_Text.Value = vbNullString Or IsNull(Me.BU_Text.Value) = True Then
+   Call Erfolgsmeldung(2, "Bitte tragen Sie einen Buchungstext ein!", 2, True, False)
+   Exit Sub
+   End If
+
+If Me.BUA_ID.Value = 21 And Leer(Me.Pers_ID.Value) = True _
+                        And Leer(Me.Gmd_ID.Value) = True _
+                        And Leer(Me.Org_ID.Value) = True Then
+   Select Case Meldung("Es wurde eine Spende erfasst, die mit keiner Person / Gemeinde / Organisation verknüpft ist. " & vbCrLf & vbCrLf & _
+                      "Die Buchung kann daher bei der Erstellung der Spendenquittungen nicht berücksichtigt werden!" & vbCrLf & vbCrLf & _
+                      "Trotzdem schließen?", vbQuestion + vbYesNo, "Spende ohne Personenzuordnung")
+          Case vbNo
+               Exit Sub
+          End Select
+   End If
+
+
+If Buchung_aktualisieren(Me.Parent.ActiveControl.Form) = False Then Exit Sub
+
+
+
+'Das Buchungsformular schließen
+If Buchung_schließen() = False Then Exit Sub
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_übernehmen_Click")
+
+End Sub
+
+
+Public Sub Button_Abbrechen_Click()
+
+If Abbruchwarnung(Me.Datenänderung.Value, 1, "Buchung Einfachtreffer") = False Then Exit Sub
+
+If Buchung_schließen() = False Then Exit Sub
+
+End Sub
+
+
+Private Function Buchung_schließen() As Boolean
+
+On Error GoTo sprFehler
+
+Dim intHerkunftsart As Integer
+
+
+
+Buchung_schließen = False
+
+
+'Herkunftsart übernehmen
+intHerkunftsart = Me.Herkunftsart.Value
+
+'Jetzt das Formular schließen
+DoCmd.Close acForm, "Buchung Einfachtreffer", acSaveNo
+Forms("Finanzmenü").Unterformular_Buchungen.SourceObject = "Leerformular_Buchung"
+
+
+'Anhand der Herkunftsart das Formular einstellen
+Select Case intHerkunftsart
+       
+       'Die Buchung hat den Ursprung im Personenmenü
+       Case Is = 4
+            If isloaded("Person Menü") = True Then
+                Forms("Person Menü").Person_Unterformular_Buchhaltung.Form.Filter = "BU_ID>-1"
+                Forms("Person Menü").Person_Unterformular_Buchhaltung.Form.FilterOn = True
+                Forms("Person Menü").Reiter_Buchhaltung.SetFocus
+                DoCmd.Close acForm, "Finanzmenü", acSaveNo
+                End If
+            
+       'Die Buchung hat den Ursprung im Freizeitmenü
+       Case Is = 5
+            If isloaded("Freizeit Menü") = True Then
+               Forms("Freizeit Menü").Freizeit_Unterformular_Buchhaltung.Form.Filter = "BU_ID>-1"
+               Forms("Freizeit Menü").Freizeit_Unterformular_Buchhaltung.Form.FilterOn = True
+               Forms("Freizeit Menü").Reiter_Buchhaltung.SetFocus
+               DoCmd.Close acForm, "Finanzmenü", acSaveNo
+               End If
+            
+       'Die Buchung hat den Ursprung im Gemeindemenü
+       Case Is = 8
+            If isloaded("Gemeinde Menü") = True Then
+                Forms("Gemeinde Menü").Gemeinde_Unterformular_Buchhaltung.Form.Filter = "BU_ID>-1"
+                Forms("Gemeinde Menü").Gemeinde_Unterformular_Buchhaltung.Form.FilterOn = True
+                Forms("Gemeinde Menü").Gemeinde_Seite_Buchhaltung.SetFocus
+                DoCmd.Close acForm, "Finanzmenü", acSaveNo
+                End If
+            
+       'Die Buchung hat den Ursprung im Organisationsmenü
+       Case Is = 17
+            If isloaded("Organisation Menü") = True Then
+                Forms("Organisation Menü").Unterformular_Buchhaltung.Form.Filter = "BU_ID>-1"
+                Forms("Organisation Menü").Unterformular_Buchhaltung.Form.FilterOn = True
+                Forms("Organisation Menü").Reiter_Buchhaltung.SetFocus
+                DoCmd.Close acForm, "Finanzmenü", acSaveNo
+                End If
+                        
+       'Die Buchung stammt aus dem Finanzmenü und dort aus der Umsatzliste
+       Case Is = 160, 1601
+            Forms("Finanzmenü").Unterformular_Kontoumsätze.Form.Filter = Forms("Finanzmenü").Unterformular_Kontoumsätze.Form.Filter
+            Forms("Finanzmenü").Reiter_Kontoumsätze.SetFocus
+            Forms("Finanzmenü").Reiter_Buchungen.visible = False
+
+
+       'Die Buchung stammt aus dem Finanzmenü und dort aus dem Reiter Umsatzabarbeitung
+       Case Is = 161, 1611
+            Forms("Finanzmenü").Unterformular_Treffer.Form.Filter = Forms("Finanzmenü").Unterformular_Treffer.Form.Filter
+            Forms("Finanzmenü").Reiter_Umsatzabarbeitung.SetFocus
+            Forms("Finanzmenü").Reiter_Buchungen.visible = False
+
+
+       'Die Buchung stammt aus dem Finanzmenü und dort aus der Buchungsliste
+       Case Is = 162
+            Forms("Finanzmenü").Unterformular_Buchungen.SourceObject = "Buchungen Mehrfachtreffer"
+            Forms("Finanzmenü").Unterformular_Buchungen.Form.Filter = "BU_ID>0"
+            Forms("Finanzmenü").Unterformular_Buchungen.Form.FilterOn = True
+            
+       'Die Buchung stammt aus dem Finanzmenü und dort aus dem Reiter Buchungskonten
+       Case Is = 163
+            Forms("Finanzmenü").Reiter_Buchungskonten.SetFocus
+            Forms("Finanzmenü").Reiter_Buchungen.visible = False
+            
+       'Die Buchung stammt aus dem Finanzmenü und dort aus dem Reiter Buchungskategorie
+       Case Is = 164
+            Forms("Finanzmenü").Reiter_Buchungskategorien.SetFocus
+            Forms("Finanzmenü").Reiter_Buchungen.visible = False
+            
+       'Die Buchung stammt aus dem Finanzmenü und dort aus dem Reiter Listen
+       Case Is = 165
+            Forms("Finanzmenü").Reiter_Listen.SetFocus
+            Forms("Finanzmenü").Reiter_Buchungen.visible = False
+            
+       'Die Buchung stammt aus dem QS-Finanzmenü und dort aus dem Reiter QS Buchungen
+       Case Is = 170
+            Forms("Finanzmenü").Reiter_Kontoumsätze.SetFocus
+            Forms("Finanzen QS").SetFocus
+            Forms("Finanzen QS").Reiter_QS_Buchungen.SetFocus
+            Forms("Finanzmenü").Reiter_Buchungen.visible = False
+            
+       'Die Buchung stammt aus der Liste der nicht zugeordeten Freizeiten
+       Case Is = 171
+            Forms("Finanzmenü").Reiter_Kontoumsätze.SetFocus
+            Forms("Finanzen QS").SetFocus
+            Forms("Finanzen QS").Reiter_QS_Freizeiten.SetFocus
+            Forms("Finanzmenü").Reiter_Buchungen.visible = False
+                   
+       'Die Buchung stammt aus der Liste der Buchungen mit fehlendem Beleg
+       Case Is = 172
+            Forms("Finanzmenü").Reiter_Kontoumsätze.SetFocus
+            Forms("Finanzen QS").SetFocus
+            Forms("Finanzen QS").Reiter_QS_Beleg_fehlt.SetFocus
+            Forms("Finanzmenü").Reiter_Buchungen.visible = False
+       
+       'Die Buchung stammt aus der Liste der Spenden ohne Personenverknüpfung
+       Case Is = 173
+            Forms("Finanzmenü").Reiter_Kontoumsätze.SetFocus
+            Forms("Finanzen QS").SetFocus
+            Forms("Finanzen QS").Reiter_QS_Spender_fehlt.SetFocus
+            Forms("Finanzmenü").Reiter_Buchungen.visible = False
+       
+       
+       'Die Buchung stammt aus dem Barkassen-Menü
+       Case Is = 180, 1801
+            Forms("Barkasse Menü").Unterformular_Umsätze.Form.Filter = Forms("Barkasse Menü").Unterformular_Umsätze.Form.Filter
+            Forms("Finanzmenü").Reiter_Kontoumsätze.SetFocus
+            Forms("Barkasse Menü").SetFocus
+            Forms("Barkasse Menü").Reiter_Umsätze.SetFocus
+            Forms("Finanzmenü").Reiter_Buchungen.visible = False
+       
+       
+       Case Else
+            GoTo sprFehler
+            
+       End Select
+
+
+'Jetzt noch alle Formulare neu filtern
+Call Finanzmenü_aktualisieren
+
+
+
+Buchung_schließen = True
+
+
+
+
+
+
+On Error GoTo 0
+Exit Function
+
+sprFehler:
+
+
+If Fehler_Entwickler() = True Then Stop: Resume
+
+
+   
+Call Fehler("Form_Buchung Einfachtreffer", "Buchung_schließen", 0, Err.Description)
+
+
+End Function
+
+
+Public Sub Button_löschen_Click()
+On Error GoTo sprFehler
+
+
+Dim intBU_ID As Long
+
+
+'Erst die ID übernehmen
+intBU_ID = Me.BU_ID.Value
+
+'Dann das Formular schließen
+If Buchung_schließen() = False Then Exit Sub
+
+'Jetzt die Löschung anstoßen
+If Buchung_löschen(intBU_ID, True, False) = 0 Then Exit Sub
+
+'Jetzt noch alle Formulare neu filtern
+Call Finanzmenü_aktualisieren
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_löschen_Click")
+
+End Sub
+
+
+Private Sub BU_Datum_LostFocus()
+On Error GoTo sprFehler
+
+
+
+If isloaded("Buchung Einfachtreffer") = False Then Exit Sub
+
+'Nur reagieren, wenn sich irgendetwas an den Daten geändert hat
+If Leer(Me.BU_Datum.Value) = True Then GoTo sprDatumFehler
+If IsDate(Me.BU_Datum.Value) = False Then GoTo sprDatumFehler
+If CDate(Me.BU_Datum.Value) < CDate("01.01.2008") Then GoTo sprDatumFehler
+If CDate(Me.BU_Datum.Value) > Format(Date, "dd.mm.yyyy") Then GoTo sprDatumFehler
+
+
+Exit Sub
+
+sprDatumFehler:
+Call Erfolgsmeldung(2, "Das eingetragene Datum ist fehlerhaft. Zulässig sind Werte von 01.01.2008 bis " & Format(Date, "dd.mm.yyyy"), 2, True, False)
+
+Me.BU_Datum.SetFocus
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "BU_Datum_LostFocus")
+
+End Sub
+
+
+Public Sub Buchung_ID_Drucken_Click()
+
+If Buchung_aktualisieren(Me.Parent.ActiveControl.Form) = False Then Exit Sub
+
+If Berichterstellung(403, 1, 0, Me.BU_ID.Value, "Aufkleber BU_ID", "Aufkleber BU_ID", "") = False Then Exit Sub
+
+Call Button_übernehmen_Click
+
+Call Erfolgsmeldung(2, "Das Etikett mit der Buchungs-ID wurde gedruckt und die Buchung anschließend automatisch geschlossen", 0, True, False)
+
+End Sub
+
+Public Sub Button_Ums_Info_Click()
+On Error GoTo sprFehler
+
+
+If Me.Ums_ID.Value > 0 Then
+   Call Umsatzinfo_aufrufen(Me.Ums_ID.Value)
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Ums_Info_Click")
+
+End Sub
+
+
+Public Sub Button_Freizeit_Aufruf_Click()
+On Error GoTo sprFehler
+
+
+'Prüfen, ob überhaupt eine Freizeit eingetragen ist
+If Leer(Me.FZ_ID.Value) = True Then
+   Call Erfolgsmeldung(2, "Es ist keine Freizeit verknüpft - also kann auch kein Aufruf erfolgen!", 1, True, False)
+   Exit Sub
+   End If
+
+'Falls das Freizeitmenü mit der richtigen Freizeit schon geöffnet ist - dann einfach wechseln
+If isloaded("Freizeit Menü") = True Then
+   If Forms("Freizeit Menü").FZ_ID.Value = Me.FZ_ID.Value Then
+      Forms("Freizeit Menü").SetFocus
+      Exit Sub
+      End If
+   End If
+
+'Jetzt die Freizeit aufrufen
+Call Aufruf_Freizeitmenü(Me.FZ_ID.Value, 1)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Freizeit_Aufruf_Click")
+
+End Sub
+
+
+Public Sub Button_Buchungsschlagwort_auswählen_Click()
+On Error GoTo sprFehler
+
+
+'Die Datengrundlage erstellen
+If SPRecordsource("Prod_Aufruf_Buchungsschlagworte", "_BUET", 1) = "" Then Exit Sub
+
+'Das Formular einstellen, falls nicht schon zuvor ausgewählt
+If Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.SourceObject <> "Buchung Einfachtreffer BUS" Then
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Unterformular_Buchungskonten.SourceObject = "Buchung Einfachtreffer BUS"
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Buchungsschlagwort_auswählen_Click")
+
+End Sub
+
+
+
+
+
+Public Sub Button_Person_Aufruf_Click()
+On Error GoTo sprFehler
+
+
+'Prüfen, ob überhaupt eine Person eingetragen ist
+If Leer(Me.Pers_ID.Value) = True Then
+   Call Erfolgsmeldung(2, "Es ist keine Person verknüpft - also kann auch kein Aufruf erfolgen!", 1, True, False)
+   Exit Sub
+   End If
+
+'Falls das Personenmenü mit der richtigen Person schon geöffnet ist - dann einfach wechseln
+If isloaded("Person Menü") = True Then
+   If Forms("Person Menü").Pers_ID.Value = Me.Pers_ID.Value Then
+      Forms("Person Menü").SetFocus
+      Exit Sub
+      End If
+   End If
+
+'Jetzt die Person aufrufen
+Call Aufruf_Personenmenü(Me.Pers_ID.Value, 1)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Person_Aufruf_Click")
+
+End Sub
+
+
+'---------------------------------------------------------------------------------------
+' Prozedur       : Button_Kontoumsatz_auswählen_Click
+' Autor          : Stefan
+' Datum          : 05.11.2016
+' Beschreibung   :
+'---------------------------------------------------------------------------------------
+'
+Public Sub Button_Kontoumsatz_auswählen_Click()
+On Error GoTo sprFehler
+
+
+Dim strUms_ID As String
+
+
+
+If Leer(Me.Ums_ID.Value) = True Then
+   
+   'Wenn keine Umsatz-ID verknüpft ist, dann nachfragen, ob jetzt eine hinterlegt werden soll
+   Select Case Meldung("Es ist keine ID eines Kontoumsatzes hinterlegt - soll die Buchung nachträglich noch mit einem Umsatz verknüpft werden?", vbYesNo + vbQuestion, "Keine Umsatz-ID vorhanden")
+          
+          Case vbNo
+               Exit Sub
+               
+          End Select
+   
+   'Jetzt die ID abfragen
+   strUms_ID = Eingabe("Bitte geben Sie jetzt die Umsatz-ID ein. Diese kann im Finanzmenü in der Umsatzliste ausgelesen werden", "Buchung mit Kontoumsatz verknüpfen")
+   
+   'Auf Plausibilitäten prüfen
+   If IsNumeric(strUms_ID) = False Then
+      Call Erfolgsmeldung(2, "Die eingegebene Umsatz-ID muss eine Zahl sein!", 3, True, False)
+      Exit Sub
+      End If
+   
+   If SPCount("Ums_ID", "Umsätze", "Ums_ID=" & strUms_ID) = 0 Then
+      Call Erfolgsmeldung(2, "Die eingegebene Umsatz-ID ist nicht vorhanden!", 2, True, False)
+      Exit Sub
+      End If
+   
+   'Plausible ID übernehmen
+   Me.Ums_ID.Value = CLng(strUms_ID)
+      
+   'Den Absender eintragen
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Ums_Auftraggeber.Value = Forms("Finanzmenü").Unterformular_Buchungen.Form.Ums_ID.Value & " " & _
+                                                                             SPLookup("Ums_Auftraggeber", "Umsätze", "Ums_ID=" & _
+                                                                                      Forms("Finanzmenü").Unterformular_Buchungen.Form.Ums_ID.Value)
+   
+   
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Button_Ums_Info.visible = True
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Button_Ums_Info.SetFocus
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Button_Kontoumsatz_auswählen.visible = False
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Button_Kontoumsatz_löschen.visible = True
+   
+   Me.Datenänderung.Value = True
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Kontoumsatz_auswählen_Click")
+
+End Sub
+
+
+
+'---------------------------------------------------------------------------------------
+' Prozedur       : Button_Kontoumsatz_löschen_Click
+' Autor          : Stefan
+' Datum          : 05.11.2016
+' Beschreibung   :
+'---------------------------------------------------------------------------------------
+'
+Public Sub Button_Kontoumsatz_löschen_Click()
+On Error GoTo sprFehler
+
+
+
+If Me.Ums_ID.Value > 0 Then
+   
+   'Wenn eine Umsatz-ID verknüpft ist, dann nachfragen, ob diese wirklich gelöscht werden soll
+   Select Case Meldung("Soll die hinterlegte Verknüpfung zu einem Kontoumsatz wirklich gelöscht werden?", vbYesNo + vbQuestion, "Löschen der Verknüpfung zu einem Kontoumsatz")
+          
+          Case vbNo
+               Exit Sub
+               
+          End Select
+          
+          
+   'Vorherigen Wert mit 0 überschreiben
+   Me.Ums_ID.Value = Null
+   Me.Ums_Auftraggeber.Value = ""
+          
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Button_Kontoumsatz_auswählen.visible = True
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Button_Kontoumsatz_auswählen.SetFocus
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Button_Ums_Info.visible = False
+   Forms("Finanzmenü").Unterformular_Buchungen.Form.Button_Kontoumsatz_löschen.visible = False
+   
+   Me.Datenänderung.Value = True
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchung Einfachtreffer", "Button_Kontoumsatz_löschen_Click")
+
+End Sub

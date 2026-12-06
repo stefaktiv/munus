@@ -1,0 +1,226 @@
+.error_p {
+    color: red;
+}
+
+body {
+    background-color: #FFFFFF;
+    margin-left: 10px;
+}
+
+
+* {
+    color: #787373;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    /*font-weight: normal !important;*/
+}
+
+p,
+li,
+td {
+    font-size: 15px;
+    line-height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+li {
+    padding: 0;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+.anmeldeformular>tbody>tr>td:nth-of-type(1) {
+    display: inline-block;
+    font-size: 15px;
+}
+
+.anmeldeformular>tbody>tr>td:nth-of-type(2) {
+    display: inline-block;
+    font-size: 15px;
+}
+
+.anmeldeformular>tbody>tr>td:nth-of-type(3) {
+    display: block;
+    max-width: 100%;
+    font-size: 15px;
+}
+
+.anmeldeformular,
+.anmeldeformular>tbody,
+.anmeldeformular>tbody>tr {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+}
+
+input,
+select,
+textarea {
+    position: relative;
+    outline: none;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 6px;
+    margin-bottom: 20px;
+    background: #ffffff;
+    padding: 0 10px;
+    line-height: 2.13333em;
+    border-radius: 5px;
+    border: 1px solid #b0b0b0;
+    color: #000;
+    cursor: pointer;
+    height: 31px;
+    -webkit-box-sizing: border-box;
+    /* Safari/Chrome, other WebKit */
+    -moz-box-sizing: border-box;
+    /* Firefox, other Gecko */
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+input[type=checkbox] {
+    position: relative;
+    height: 17px;
+    left: 3px;
+    width: 17px;
+}
+
+input[name=submit] {
+    font-family: 'CorporateS', sans-serif;
+    font-weight: bold;
+    width: 93%;
+    max-width: 335px;
+    font-weight: 600;
+    border-radius: 5px;
+    background-color: #7fba00;
+    color: #ffffff;
+    border: 0;
+}
+
+input[name=submit]:hover {
+    background: #bad80a
+}
+
+.select {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.select select {
+    width: 100%;
+    max-width: 100%;
+}
+
+.select:after {
+    content: '\f107';
+    font-family: FontAwesome;
+    font-weight: normal;
+    font-style: normal;
+    display: block;
+    text-decoration: inherit;
+    line-height: 1;
+    padding-left: 0;
+    position: absolute;
+    width: 32px;
+    height: 19px;
+    font-size: 1.5em;
+    left: auto;
+    top: 6px;
+    bottom: 0px;
+    right: 0px;
+    color: #ffffff;
+    background-color: #7fba00;
+    border-radius: 0px 5px 5px 0px;
+    text-align: center;
+    padding-top: 10px;
+    pointer-events: none;
+    cursor: pointer;
+    z-index: 2;
+    border: 1px solid #b0b0b0;
+    border-left: 0;
+}
+
+.select.birthday_day,
+.select.birthday_month {
+    width: 30%;
+    min-width: 70px;
+}
+
+.birthday_year input {
+    width: 25%;
+    display: inline-block;
+}
+
+@media screen and (min-width: 362px) {
+    .birthday_year input {
+        width: 32%;
+    }
+}
+
+.anmeldeformular.breit,
+.anmeldeformular.breit>tbody,
+.anmeldeformular.breit>tbody>tr {
+    max-width: 500px;
+}
+
+.anmeldeformular.breit>tbody>tr>td:nth-of-type(2) {
+    width: 150px;
+    padding: 0 0 13px 0;
+}
+
+.anmeldeformular.breit>tbody>tr>td:nth-of-type(3) {
+    display: inline-block;
+    width: 348px;
+    padding: 0;
+}
+
+/* Rückmeldeformular der Gemeindemitarbeiter: eigene, kompakte Anordnung */
+.gm_formular { max-width: 760px; }
+.gm_formular table { width: 100%; margin-bottom: 8px; }
+.gm_formular td { vertical-align: middle; padding: 3px 0; }
+.gm_formular td.gm_beschriftung { width: 190px; padding-right: 10px; }
+.gm_formular input, .gm_formular select { margin: 0; height: 31px; }
+.gm_formular input[type=text], .gm_formular select { width: 100%; max-width: 420px; }
+.gm_formular input[readonly] { background: #f2f2f2; color: #555; cursor: default; }
+.gm_formular .gm_zeile { display: flex; align-items: center; gap: 6px; max-width: 420px; }
+.gm_formular .gm_zeile > * { flex: 0 0 auto; }
+.gm_formular .gm_zeile > .gm_rest { flex: 1 1 auto; min-width: 0; }
+.gm_formular .gm_zeile input.gm_2  { width: 3.6em; text-align: center; }
+.gm_formular .gm_zeile input.gm_4  { width: 5em; text-align: center; }
+.gm_formular .gm_zeile input.gm_nr { width: 5.5em; }
+.gm_formular .gm_zeile input.gm_bs { width: 4.5em; }
+.gm_formular .gm_zeile input.gm_plz { width: 6.5em; }
+.gm_formular .gm_zeile select.gm_lv { width: 6.2em; padding: 0 4px; }
+.gm_formular .gm_zeile input.gm_vw { width: 6em; }
+.gm_formular .gm_hinweis { font-size: 13px; color: #8a8585; }
+.gm_formular .gm_pflicht { color: #b00000; }
+.gm_formular input[type=checkbox] { width: 17px; height: 17px; margin: 0 8px 0 0; left: 0; }
+.gm_formular .gm_aufgabe td { padding: 6px 0; }
+.gm_formular .gm_aufgabe td.gm_nummer { width: 28px; vertical-align: top; padding-top: 12px; }
+.gm_formular .gm_aufgabe .gm_zeile { max-width: 560px; }
+.gm_formular .gm_aufgabe .gm_zeile select { flex: 1 1 0; min-width: 0; }
+.gm_formular .gm_ergaenzung { margin-top: 6px; max-width: 560px; }
+@media screen and (max-width: 600px) {
+  .gm_formular td.gm_beschriftung { display: block; width: auto; padding: 6px 0 2px 0; }
+  .gm_formular td.gm_feld { display: block; }
+  .gm_formular .gm_zeile select.gm_lv { width: 4.6em; padding: 0 2px; }
+  .gm_formular .gm_zeile input.gm_vw { width: 4.4em; padding: 0 6px; }
+  .gm_formular .gm_zeile { gap: 4px; }
+}
+
+/* Rückmeldeformular: neue Aufgaben einzeln hinzufügen und entfernen */
+.gm_formular button.gm_neu {
+    width: auto; height: 31px; padding: 0 14px; margin: 4px 0 8px 0;
+    border: 1px solid #7fba00; border-radius: 5px; background: #ffffff; color: #4f7a00;
+    font-size: 15px; font-weight: 600; cursor: pointer;
+}
+.gm_formular button.gm_neu:hover { background: #f1f8e3; }
+.gm_formular button.gm_neu:disabled { border-color: #b0b0b0; color: #8a8585; cursor: default; background: #ffffff; }
+.gm_formular button.gm_entfernen {
+    flex: 0 0 auto; height: 31px; padding: 0 10px; border: 1px solid #b0b0b0; border-radius: 5px;
+    background: #ffffff; color: #b00000; font-size: 14px; cursor: pointer;
+}
+.gm_formular button.gm_entfernen:hover { background: #fbeaea; }
+.gm_formular tr.gm_neue_aufgabe td { padding: 6px 0 10px 0; border-bottom: 1px solid #e6e6e6; }

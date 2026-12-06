@@ -1,0 +1,554 @@
+Version =20
+VersionRequired =20
+Checksum =-880144445
+Begin Report
+    LayoutForPrint = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    DateGrouping =1
+    GrpKeepTogether =1
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =11283
+    DatasheetFontHeight =11
+    ItemSuffix =100
+    Right =17145
+    Bottom =10350
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xe57b0bd95684e440
+    End
+    GUID = Begin
+        0xe587313bbb67514cb4fe0adb2bcfd012
+    End
+    RecordSource ="ptProd_Bericht_Anmeldung_Listen_FB"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x1c0100001c0100001c0100001c01000000000000132c00009c2f000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303bf0002010009009a0b3408640001000700fdff02000100 ,
+        0xfdff0300000041340010582704497c010010000000b003000000000000000000 ,
+        0x0000000084470000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    OnLoad ="[Event Procedure]"
+    FilterOnLoad =0
+    FitToPage =1
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303bf0002010009009a0b3408640001000700fdff02000100 ,
+        0xfdff030000004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontFamily =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin Image
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            OldBorderStyle =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            ShowDatePicker =0
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin UnboundObjectFrame
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin PageHeader
+            Height =2323
+            Name ="Seitenkopfbereich"
+            GUID = Begin
+                0x7ed369082689534ebcb7573391c22bcc
+            End
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            Begin
+                Begin Subform
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    Width =11283
+                    Height =2323
+                    Name ="Berichtskopf Vorlage"
+                    SourceObject ="Report.Berichtskopf Vorlage"
+                    EventProcPrefix ="Berichtskopf_Vorlage"
+                    GUID = Begin
+                        0x94b6df84db40e548b8f9be816bd12757
+                    End
+
+                    LayoutCachedWidth =11283
+                    LayoutCachedHeight =2323
+                End
+            End
+        End
+        Begin Section
+            KeepTogether = NotDefault
+            CanGrow = NotDefault
+            Height =12188
+            Name ="Detailbereich"
+            GUID = Begin
+                0x682510775672c44fab6526bc97e76fea
+            End
+            Begin
+                Begin Line
+                    LineSlant = NotDefault
+                    Top =3000
+                    Width =505
+                    Name ="Linie48"
+                    GUID = Begin
+                        0xc7e4c5fc49157249a3352f0cbae8aca6
+                    End
+                    LayoutCachedTop =3000
+                    LayoutCachedWidth =505
+                    LayoutCachedHeight =3000
+                End
+                Begin Line
+                    LineSlant = NotDefault
+                    Top =8613
+                    Width =505
+                    Name ="Linie57"
+                    GUID = Begin
+                        0x56e502ee489c8549ac6ca06717aa2c35
+                    End
+                    LayoutCachedTop =8613
+                    LayoutCachedWidth =505
+                    LayoutCachedHeight =8613
+                End
+                Begin TextBox
+                    FontUnderline = NotDefault
+                    TextAlign =1
+                    TextFontFamily =2
+                    IMESentenceMode =3
+                    Left =1020
+                    Top =619
+                    Width =6345
+                    Height =315
+                    FontSize =8
+                    Name ="Text71"
+                    ControlSource ="=[TempVars]![DE_VER_Bezeichnung_mittel] & \", \" & [TempVars]![DE_VER_Straße] & "
+                        "\", \" & [TempVars]![DE_VER_Ort]"
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0xff204f8d88b8734ca42213db5ce3d7eb
+                    End
+
+                    LayoutCachedLeft =1020
+                    LayoutCachedTop =619
+                    LayoutCachedWidth =7365
+                    LayoutCachedHeight =934
+                End
+                Begin TextBox
+                    TextAlign =1
+                    TextFontFamily =50
+                    IMESentenceMode =3
+                    Left =1020
+                    Top =4425
+                    Width =9816
+                    Height =315
+                    FontSize =12
+                    FontWeight =700
+                    TabIndex =1
+                    Name ="Betreff"
+                    ControlSource ="Betreff"
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0x31738e45dd3d884992e299b891e8d37c
+                    End
+
+                    LayoutCachedLeft =1020
+                    LayoutCachedTop =4425
+                    LayoutCachedWidth =10836
+                    LayoutCachedHeight =4740
+                End
+                Begin TextBox
+                    TextAlign =3
+                    TextFontFamily =50
+                    IMESentenceMode =3
+                    Left =6360
+                    Top =3525
+                    Width =4404
+                    Height =315
+                    TabIndex =2
+                    Name ="Text85"
+                    ControlSource ="=[TempVars]![Benutzer_Ort] & \", \" & Format$(Now(),\"dd/mm/yyyy\")"
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0xb9030da3824eb546aadd195b9aabdaf0
+                    End
+
+                    LayoutCachedLeft =6360
+                    LayoutCachedTop =3525
+                    LayoutCachedWidth =10764
+                    LayoutCachedHeight =3840
+                End
+                Begin TextBox
+                    TextAlign =1
+                    TextFontFamily =2
+                    IMESentenceMode =3
+                    Left =1020
+                    Top =5282
+                    Width =4590
+                    Height =315
+                    TabIndex =3
+                    Name ="Text86"
+                    ControlSource ="=[Anrede] & \" \" & [Pers_Vorname] & \",\""
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0x9fae180f7d7501428f54db71e214242e
+                    End
+
+                    LayoutCachedLeft =1020
+                    LayoutCachedTop =5282
+                    LayoutCachedWidth =5610
+                    LayoutCachedHeight =5597
+                End
+                Begin TextBox
+                    TextAlign =1
+                    TextFontFamily =50
+                    IMESentenceMode =3
+                    Left =1020
+                    Top =5849
+                    Width =9810
+                    Height =6237
+                    TabIndex =4
+                    Name ="Ausgabetext"
+                    ControlSource ="Ausgabetext"
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0x38d96e9547977249ab83d5763f44a5d8
+                    End
+
+                    LayoutCachedLeft =1020
+                    LayoutCachedTop =5849
+                    LayoutCachedWidth =10830
+                    LayoutCachedHeight =12086
+                End
+                Begin TextBox
+                    TextAlign =1
+                    TextFontFamily =50
+                    IMESentenceMode =3
+                    Left =1020
+                    Top =1073
+                    Width =6075
+                    Height =315
+                    FontSize =12
+                    FontWeight =700
+                    TabIndex =5
+                    Name ="Text91"
+                    ControlSource ="=[Pers_Vorname] & \" \" & [Pers_Nachname]"
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0xf90387ba90ff6e4e953224b916f87d76
+                    End
+
+                    LayoutCachedLeft =1020
+                    LayoutCachedTop =1073
+                    LayoutCachedWidth =7095
+                    LayoutCachedHeight =1388
+                End
+                Begin TextBox
+                    TextAlign =1
+                    TextFontFamily =50
+                    IMESentenceMode =3
+                    Left =1020
+                    Top =1441
+                    Width =6075
+                    Height =315
+                    FontSize =12
+                    FontWeight =700
+                    TabIndex =6
+                    Name ="Text92"
+                    ControlSource ="=[Adr_Straße] & \" \" & [Adr_Nr_von] & [Adr_Buchstabe] & IIf([Adr_Zusatz]<>\"\","
+                        "\" (\" & [Adr_Zusatz] & \")\",\"\")"
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0x94cad4ecd1e94f4aa7f9b3e684082085
+                    End
+
+                    LayoutCachedLeft =1020
+                    LayoutCachedTop =1441
+                    LayoutCachedWidth =7095
+                    LayoutCachedHeight =1756
+                End
+                Begin TextBox
+                    TextAlign =1
+                    TextFontFamily =50
+                    IMESentenceMode =3
+                    Left =1020
+                    Top =1809
+                    Width =6075
+                    Height =315
+                    FontSize =12
+                    FontWeight =700
+                    TabIndex =7
+                    Name ="Text94"
+                    ControlSource ="=[Adr_PLZ] & \" \" & [Adr_Ort]"
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0xc67c115e1883f841927b9e8d9b309b46
+                    End
+
+                    LayoutCachedLeft =1020
+                    LayoutCachedTop =1809
+                    LayoutCachedWidth =7095
+                    LayoutCachedHeight =2124
+                End
+                Begin TextBox
+                    TextAlign =1
+                    TextFontFamily =50
+                    IMESentenceMode =3
+                    Left =1020
+                    Top =2177
+                    Width =6075
+                    Height =315
+                    FontSize =12
+                    FontWeight =700
+                    TabIndex =8
+                    Name ="Text95"
+                    ControlSource ="=IIf([Adr_Land]=\"Deutschland\",\"\",[Adr_Land])"
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0x76d7d0e8a8b55349a5e0404ee68b83e6
+                    End
+
+                    LayoutCachedLeft =1020
+                    LayoutCachedTop =2177
+                    LayoutCachedWidth =7095
+                    LayoutCachedHeight =2492
+                End
+                Begin Image
+                    BackStyle =0
+                    Left =9126
+                    Top =10146
+                    Width =1985
+                    Height =1985
+                    Name ="QR_Code"
+                    GUID = Begin
+                        0x8afc29e84eebe44ba4e5e76053621146
+                    End
+
+                    LayoutCachedLeft =9126
+                    LayoutCachedTop =10146
+                    LayoutCachedWidth =11111
+                    LayoutCachedHeight =12131
+                    TabIndex =10
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    OverlapFlags =4
+                    TextAlign =2
+                    TextFontFamily =50
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =9120
+                    Top =9923
+                    Width =1985
+                    Height =202
+                    FontSize =8
+                    TabIndex =9
+                    Name ="QR_Code_Beschriftung"
+                    ControlSource ="=\"QR-Überweisung\""
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0x0fe985ae83174747b9a58200c927320d
+                    End
+
+                    LayoutCachedLeft =9120
+                    LayoutCachedTop =9923
+                    LayoutCachedWidth =11105
+                    LayoutCachedHeight =10125
+                End
+            End
+        End
+        Begin PageFooter
+            Height =1134
+            Name ="Seitenfußbereich"
+            GUID = Begin
+                0xbc68a944eb9db44181735a7cf88fa8de
+            End
+            AlternateBackThemeColorIndex =1
+            AlternateBackShade =95.0
+            Begin
+                Begin Subform
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    Width =11283
+                    Height =1134
+                    Name ="Berichtsfuß Vorlage"
+                    SourceObject ="Report.Berichtsfuß Vorlage"
+                    EventProcPrefix ="Berichtsfuß_Vorlage"
+                    GUID = Begin
+                        0xe4db52e16fd65b4584d3722f496098b9
+                    End
+
+                    LayoutCachedWidth =11283
+                    LayoutCachedHeight =1134
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+
+
+
+Private Sub Report_Load()
+On Error GoTo sprFehler
+
+
+
+'Prüfen, ob ein gültiges Argument für eine Grafik übergeben wurde
+If Leer(Me.OpenArgs) = True Then GoTo sprKein_Bild
+If Len(Me.OpenArgs) < 5 Then GoTo sprKein_Bild
+If Right(Me.OpenArgs, 4) <> ".png" Then GoTo sprKein_Bild
+If Dir$(Me.OpenArgs) = vbNullString Then GoTo sprKein_Bild
+
+
+'Es wurde der gültige Speicherpfad einer Grafik im PNG-Format übergeben - dann diese einblenden
+Me.QR_Code.Picture = Me.OpenArgs
+Me.QR_Code.visible = True
+Me.QR_Code_Beschriftung.visible = True
+
+
+Exit Sub
+
+
+sprKein_Bild:
+
+Me.QR_Code.visible = False
+Me.QR_Code_Beschriftung.visible = False
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Report_Bericht Formbrief Verband", "Report_Load")
+
+End Sub

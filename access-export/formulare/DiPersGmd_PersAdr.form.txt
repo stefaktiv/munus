@@ -1,0 +1,595 @@
+Version =20
+VersionRequired =20
+Checksum =1696781177
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    AllowDeletions = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowEdits = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    TabularCharSet =162
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =7653
+    DatasheetFontHeight =11
+    ItemSuffix =6
+    Right =16140
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0x09ee06e47487e440
+    End
+    GUID = Begin
+        0x6c42d5bb88284045929e8916bc0f575e
+    End
+    RecordSource ="ptProd_Aufruf_Adressen_GX"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010400039c00a00203030000010009009a0b3408640001000501580201000100 ,
+        0x580200000000413420323130207820323937206d6d007d002441170000000000 ,
+        0x0000000090c30000000000000000000000000000000000000000000001000000 ,
+        0x00000000000000000000000000000000000000000000000000000000a0020000 ,
+        0x000002000000160058025802000000002c01010034089a0b010034089a0b0000 ,
+        0x6400640009000100040001000000000000000000000006002200000000000000 ,
+        0x0000000001000200580258020100020003000300000000000000000000000000 ,
+        0x0000040000000000000000000000000000000300000000000000000000000000 ,
+        0x0000030001002b00010000000000000000000f00000000000000000001000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000444c4c4e616d6533323d455054554943372e444c4c000000 ,
+        0x0000000000000000020000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000030001000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    OrderByOnLoad =0
+    OrderByOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040003dc00a00203030000010009009a0b3408640001000501580201000100 ,
+        0x5802000000004100340020003200310030002000780020003200390037002000 ,
+        0x6d006d0000000000080000001015010f949618002edc15770800000000000000 ,
+        0x00ff00008c970000000000000000000000000000000000000000000001000000 ,
+        0x00000000000000000000000000000000000000000000000000000000a0020000 ,
+        0x000002000000160058025802000000002c01010034089a0b010034089a0b0000 ,
+        0x6400640009000100040001000000000000000000000006002200000000000000 ,
+        0x0000000001000200580258020100020003000300000000000000000000000000 ,
+        0x0000040000000000000000000000000000000300000000000000000000000000 ,
+        0x0000030001002b00010000000000000000000f00000000000000000001000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000444c4c4e616d6533323d455054554943372e444c4c000000 ,
+        0x0000000000000000020000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000030001000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            SpecialEffect =3
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin Image
+            BackStyle =0
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin CheckBox
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            SpecialEffect =3
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ComboBox
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Tab
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Page
+            Width =1701
+            Height =1701
+        End
+        Begin Section
+            Height =2551
+            Name ="Detailbereich"
+            GUID = Begin
+                0xdd22f495ce01334e96b3aa0b4f23295c
+            End
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =1980
+                    Top =453
+                    Width =5550
+                    Height =317
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Adr_Straße"
+                    ControlSource ="Adr_Straße"
+                    GUID = Begin
+                        0xb8a84d1fa485a743b396824302f0247a
+                    End
+
+                    LayoutCachedLeft =1980
+                    LayoutCachedTop =453
+                    LayoutCachedWidth =7530
+                    LayoutCachedHeight =770
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =453
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Straße_Bezeichnungsfeld"
+                            Caption ="Straße"
+                            GUID = Begin
+                                0x76fe83706324cd48a2461eabf87ed0b4
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =453
+                            LayoutCachedWidth =1922
+                            LayoutCachedHeight =770
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =1980
+                    Top =1293
+                    Width =999
+                    Height =317
+                    TabIndex =2
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Adr_Nr_von"
+                    ControlSource ="Adr_Nr_von"
+                    GUID = Begin
+                        0x2a71d70c858acf4b92d731ac3eaaa3d6
+                    End
+
+                    LayoutCachedLeft =1980
+                    LayoutCachedTop =1293
+                    LayoutCachedWidth =2979
+                    LayoutCachedHeight =1610
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =1293
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Hausnummer von_Bezeichnungsfeld"
+                            Caption ="Hausnummer"
+                            EventProcPrefix ="Hausnummer_von_Bezeichnungsfeld"
+                            GUID = Begin
+                                0x0fd3ee6e7b472f4fb83b4ed5b57096a5
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1293
+                            LayoutCachedWidth =1922
+                            LayoutCachedHeight =1610
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =1980
+                    Top =1667
+                    Width =999
+                    Height =317
+                    TabIndex =5
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Adr_PLZ"
+                    ControlSource ="Adr_PLZ"
+                    GUID = Begin
+                        0x79982e13ee5fa94f9737b0beaeab8e32
+                    End
+
+                    LayoutCachedLeft =1980
+                    LayoutCachedTop =1667
+                    LayoutCachedWidth =2979
+                    LayoutCachedHeight =1984
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =1667
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="PLZ_Bezeichnungsfeld"
+                            Caption ="PLZ"
+                            GUID = Begin
+                                0x7dc5dbe7190b994bb97fbda6e83a428a
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1667
+                            LayoutCachedWidth =1922
+                            LayoutCachedHeight =1984
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =3811
+                    Top =1667
+                    Width =3525
+                    Height =317
+                    TabIndex =6
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Adr_Ort"
+                    ControlSource ="Adr_Ort"
+                    GUID = Begin
+                        0xb83752b2b304fb48b63b4953dcf81692
+                    End
+
+                    LayoutCachedLeft =3811
+                    LayoutCachedTop =1667
+                    LayoutCachedWidth =7336
+                    LayoutCachedHeight =1984
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =3376
+                            Top =1667
+                            Width =390
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Ort_Bezeichnungsfeld"
+                            Caption ="Ort"
+                            GUID = Begin
+                                0xa1195e775585aa47b62860efb0fed6b8
+                            End
+                            LayoutCachedLeft =3376
+                            LayoutCachedTop =1667
+                            LayoutCachedWidth =3766
+                            LayoutCachedHeight =1984
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =3829
+                    Top =1293
+                    Width =999
+                    Height =317
+                    TabIndex =3
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Adr_Nr_bis"
+                    ControlSource ="Adr_Nr_bis"
+                    GUID = Begin
+                        0x0d72669a1c397d42aef76ad4b7bf9ed5
+                    End
+
+                    LayoutCachedLeft =3829
+                    LayoutCachedTop =1293
+                    LayoutCachedWidth =4828
+                    LayoutCachedHeight =1610
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =3376
+                            Top =1293
+                            Width =390
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld17"
+                            Caption ="bis"
+                            GUID = Begin
+                                0x6141c274a15c04409f65d8abbec4198d
+                            End
+                            LayoutCachedLeft =3376
+                            LayoutCachedTop =1293
+                            LayoutCachedWidth =3766
+                            LayoutCachedHeight =1610
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =6778
+                    Top =1293
+                    Width =555
+                    Height =317
+                    TabIndex =4
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Adr_Buchstabe"
+                    ControlSource ="Adr_Buchstabe"
+                    GUID = Begin
+                        0x0068a5cb1b5b074a824a168e30ac6421
+                    End
+
+                    LayoutCachedLeft =6778
+                    LayoutCachedTop =1293
+                    LayoutCachedWidth =7333
+                    LayoutCachedHeight =1610
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =5644
+                            Top =1293
+                            Width =1035
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld16"
+                            Caption ="Buchstabe"
+                            GUID = Begin
+                                0xc253050ccc5035409f5dc2b08c119604
+                            End
+                            LayoutCachedLeft =5644
+                            LayoutCachedTop =1293
+                            LayoutCachedWidth =6679
+                            LayoutCachedHeight =1610
+                        End
+                    End
+                End
+                Begin ComboBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    RowSourceTypeInt =1
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    IMESentenceMode =3
+                    Left =1980
+                    Top =2124
+                    Width =3291
+                    Height =313
+                    TabIndex =7
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    GUID = Begin
+                        0x75ddce8d65dca74086fb9af2ffbb5158
+                    End
+                    Name ="Adr_Land"
+                    ControlSource ="Adr_Land"
+                    RowSourceType ="Value List"
+                    RowSource ="\"Deutschland\";\"Österreich\";\"Schweiz\""
+                    DefaultValue ="\"Deutschland\""
+
+                    LayoutCachedLeft =1980
+                    LayoutCachedTop =2124
+                    LayoutCachedWidth =5271
+                    LayoutCachedHeight =2437
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =2124
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld23"
+                            Caption ="Land"
+                            GUID = Begin
+                                0xe518c5bbe9cf63499a818aad2b265ddb
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =2124
+                            LayoutCachedWidth =1922
+                            LayoutCachedHeight =2441
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    IMESentenceMode =3
+                    Left =1980
+                    Top =888
+                    Width =5556
+                    Height =317
+                    TabIndex =1
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Adr_Zusatz"
+                    ControlSource ="Adr_Zusatz"
+                    GUID = Begin
+                        0xf01c09f981f2f24caa1b37599a03d4d4
+                    End
+
+                    LayoutCachedLeft =1980
+                    LayoutCachedTop =888
+                    LayoutCachedWidth =7536
+                    LayoutCachedHeight =1205
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =888
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld24"
+                            Caption ="Adresszusatz"
+                            GUID = Begin
+                                0x94d20cb45659574683023ac70dc5dd4f
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =888
+                            LayoutCachedWidth =1922
+                            LayoutCachedHeight =1205
+                        End
+                    End
+                End
+                Begin Label
+                    FontUnderline = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =285
+                    Top =60
+                    Width =2385
+                    Height =315
+                    FontWeight =700
+                    BorderColor =-2147483633
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld5"
+                    Caption ="Vorher aktuelle Adresse:"
+                    GUID = Begin
+                        0x06c8a8e7c344314a9a227ad7377f1bb6
+                    End
+                    LayoutCachedLeft =285
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =2670
+                    LayoutCachedHeight =375
+                End
+            End
+        End
+    End
+End

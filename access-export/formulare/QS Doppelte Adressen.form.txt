@@ -1,0 +1,1302 @@
+Version =20
+VersionRequired =20
+Checksum =-1933239779
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    OrderByOn = NotDefault
+    AllowDesignChanges = NotDefault
+    ScrollBars =2
+    ViewsAllowed =1
+    TabularCharSet =162
+    PictureSizeMode =1
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =12928
+    DatasheetFontHeight =11
+    ItemSuffix =76
+    Right =16500
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    OrderBy ="Adr_PLZ, Adr_Straße, Adr_ID"
+    RecSrcDt = Begin
+        0xc75bc159ff84e440
+    End
+    GUID = Begin
+        0x680a24ca2c43ce4282fc7b166cebda77
+    End
+    RecordSource ="ptProd_Aufruf_Qualitätssicherung_DA"
+    Caption ="QS-Liste doppelte Adressen"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb0040300010041340044ae012b00dffd00007701640000001900000004027701 ,
+        0x20000000ffff0000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe230000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    OnLoad ="[Event Procedure]"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    PictureSizeMode =4
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb004030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe230000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =0
+            FontSize =11
+            BorderColor =-2147483609
+            ForeColor =-2147483615
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+            BorderColor =-2147483609
+        End
+        Begin Image
+            BackStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin CommandButton
+            TextFontCharSet =0
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =-2147483609
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            BackStyle =1
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin BoundObjectFrame
+            SizeMode =3
+            BorderLineStyle =0
+            BackStyle =0
+            Width =4536
+            Height =2835
+            LabelX =-1701
+            BorderColor =-2147483609
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ListBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            Height =1417
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin ComboBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin UnboundObjectFrame
+            BackStyle =0
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin ToggleButton
+            TextFontCharSet =0
+            Width =283
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Tab
+            TextFontCharSet =0
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Attachment
+            BackStyle =0
+            BorderLineStyle =0
+            PictureSizeMode =3
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+            LabelX =-1701
+        End
+        Begin FormHeader
+            Height =1020
+            Name ="Formularkopf"
+            GUID = Begin
+                0x4fd2fd1491b097459f5d77e62a804430
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =113
+                    Top =113
+                    Width =4680
+                    Height =315
+                    Name ="Bezeichnungsfeld59"
+                    Caption ="Folgende Adressen wurden ggf. mehrfach erfasst:"
+                    GUID = Begin
+                        0xddc6afec1b0ec44988b0aff57f369836
+                    End
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =4793
+                    LayoutCachedHeight =428
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =885
+                    Top =630
+                    Width =3540
+                    Height =330
+                    Name ="Adr_Straße_Bez"
+                    Caption ="Straße"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x51eb089ede41d843a27410cdbc9e7faa
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    LayoutCachedLeft =885
+                    LayoutCachedTop =630
+                    LayoutCachedWidth =4425
+                    LayoutCachedHeight =960
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =4500
+                    Top =630
+                    Width =600
+                    Height =330
+                    Name ="Adr_Nr_von_Bez"
+                    Caption ="Nr."
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x61780c67b9c94d43aa091ebc8eafad17
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    LayoutCachedLeft =4500
+                    LayoutCachedTop =630
+                    LayoutCachedWidth =5100
+                    LayoutCachedHeight =960
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =5685
+                    Top =630
+                    Width =750
+                    Height =330
+                    Name ="Adr_PLZ_Bez"
+                    Caption ="PLZ"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xcc4d674ee033fd4ca686a1d1579aaa19
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    LayoutCachedLeft =5685
+                    LayoutCachedTop =630
+                    LayoutCachedWidth =6435
+                    LayoutCachedHeight =960
+                    ColumnStart =4
+                    ColumnEnd =4
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =6510
+                    Top =630
+                    Width =3075
+                    Height =330
+                    Name ="Adr_Ort_Bez"
+                    Caption ="Ort"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x82b2c52819049d4b97d15d908357a88c
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    LayoutCachedLeft =6510
+                    LayoutCachedTop =630
+                    LayoutCachedWidth =9585
+                    LayoutCachedHeight =960
+                    ColumnStart =5
+                    ColumnEnd =5
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =5175
+                    Top =630
+                    Width =435
+                    Height =330
+                    Name ="Adr_Buchstabe_Bez"
+                    Caption =" BS"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x5c11214df3ad6142a59ad6e88fe79415
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    LayoutCachedLeft =5175
+                    LayoutCachedTop =630
+                    LayoutCachedWidth =5610
+                    LayoutCachedHeight =960
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =120
+                    Top =630
+                    Width =690
+                    Height =330
+                    ForeColor =-2147483614
+                    Name ="Adr_ID_Bez"
+                    Caption ="ID"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xc37e3ae4d200164a9c096d60512aaa13
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =630
+                    LayoutCachedWidth =810
+                    LayoutCachedHeight =960
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =10500
+                    Top =630
+                    Width =390
+                    Height =330
+                    Name ="Bezeichnungsfeld72"
+                    Caption =" "
+                    GUID = Begin
+                        0xdffe550b7cbe3942a421a49942ad2421
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    LayoutCachedLeft =10500
+                    LayoutCachedTop =630
+                    LayoutCachedWidth =10890
+                    LayoutCachedHeight =960
+                    ColumnStart =7
+                    ColumnEnd =7
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =9660
+                    Top =630
+                    Width =765
+                    Height =330
+                    Name ="Anzahl_Bez"
+                    Caption ="Anzahl"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xbce913c2c4fbc149bd67f9bb2a523f9f
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    LayoutCachedLeft =9660
+                    LayoutCachedTop =630
+                    LayoutCachedWidth =10425
+                    LayoutCachedHeight =960
+                    ColumnStart =6
+                    ColumnEnd =6
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+            End
+        End
+        Begin Section
+            Height =453
+            Name ="Detailbereich"
+            GUID = Begin
+                0x009c09daad823f4bb075bb3de04dae99
+            End
+            AlternateBackColor =16777215
+            Begin
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =11622
+                    Top =56
+                    Width =1134
+                    Height =340
+                    ForeColor =0
+                    Name ="Button_Adresse_öffnen"
+                    Caption ="öffnen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x1e96be565354844bb2f47c5dc3dfbe27
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =11622
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =12756
+                    LayoutCachedHeight =396
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =885
+                    Top =30
+                    Width =3540
+                    Height =330
+                    TabIndex =1
+                    ForeColor =-2147483615
+                    Name ="Adr_Straße"
+                    ControlSource ="Adr_Straße"
+                    GUID = Begin
+                        0x4bc0d27321a7654a9c7c48d2a4c7af70
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =885
+                    LayoutCachedTop =30
+                    LayoutCachedWidth =4425
+                    LayoutCachedHeight =360
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4500
+                    Top =30
+                    Width =600
+                    Height =330
+                    TabIndex =2
+                    ForeColor =-2147483615
+                    Name ="Adr_Nr_von"
+                    ControlSource ="Adr_Nr_von"
+                    GUID = Begin
+                        0xaa3e76dc5aeb8d4d9f4cc6ef20f2eec4
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =4500
+                    LayoutCachedTop =30
+                    LayoutCachedWidth =5100
+                    LayoutCachedHeight =360
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5685
+                    Top =30
+                    Width =750
+                    Height =330
+                    TabIndex =3
+                    ForeColor =-2147483615
+                    Name ="Adr_PLZ"
+                    ControlSource ="Adr_PLZ"
+                    GUID = Begin
+                        0xf7543ee880d92a4a918caec6c498eb46
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =5685
+                    LayoutCachedTop =30
+                    LayoutCachedWidth =6435
+                    LayoutCachedHeight =360
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =4
+                    ColumnEnd =4
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =6510
+                    Top =30
+                    Width =3075
+                    Height =330
+                    TabIndex =4
+                    ForeColor =-2147483615
+                    Name ="Adr_Ort"
+                    ControlSource ="Adr_Ort"
+                    GUID = Begin
+                        0x8bda25404b802048b59de308d9126399
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =6510
+                    LayoutCachedTop =30
+                    LayoutCachedWidth =9585
+                    LayoutCachedHeight =360
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =5
+                    ColumnEnd =5
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5175
+                    Top =30
+                    Width =435
+                    Height =330
+                    TabIndex =6
+                    ForeColor =-2147483615
+                    Name ="Adr_Buchstabe"
+                    ControlSource ="Adr_Buchstabe"
+                    GUID = Begin
+                        0xcdb3b7d78ef662448cfeb5a87e0216e7
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =5175
+                    LayoutCachedTop =30
+                    LayoutCachedWidth =5610
+                    LayoutCachedHeight =360
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =10500
+                    Top =30
+                    Width =390
+                    Height =330
+                    TabIndex =7
+                    ForeColor =-2147483615
+                    Name ="Button_Geoaufruf"
+                    Caption ="Befehl66"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xf3564a33ff974e4ab388205cfcc12ab0
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    BottomPadding =38
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000009070603090706080 ,
+                        0x906850c0806850f0806050f0805840c070584080705040300000000000000000 ,
+                        0x0000000000000000000000000000000000000000a0786060907060e0907050ff ,
+                        0x706840ff906840ffb06840ff906040ff805040ff705040e07050406000000000 ,
+                        0x00000000000000000000000000000000a0806060a07860f0c08060ff807830ff ,
+                        0x607820ff506040ff906040ffc06840ffb06040ff905840ff705040f070504060 ,
+                        0x000000000000000000000000b0807030a07860e0d08860fff08860ffd08040ff ,
+                        0x608820ff308820ff606830ff706840ffb06840ffb06040ff905840ff705040e0 ,
+                        0x705040300000000000000000b0807080c08870fff09860fff09060ffc08860ff ,
+                        0x508040ff409820ff408830ff707040ffb06840ff806040ff606040ff605840ff ,
+                        0x705840800000000000000000b08070c0e09870ffffa070ffe09070ff707850ff ,
+                        0x50a840ff50a830ff809830ffd07850ff707040ff506840ff307810ff606830ff ,
+                        0x805840c00000000000000000b08870f0f0b890fff0a880ff607860ff609850ff ,
+                        0x60b040ff90a040ffe08860ffd08050ff507050ff408830ff309010ff408020ff ,
+                        0x806050f00000000000000000b08870f0ffb8a0ffa09880ff40a850ff60b850ff ,
+                        0x909860ffe09870ffe09060ffe08860ff60a030ff40a020ff409820ff408820ff ,
+                        0x806850f00000000000000000b08870c0e0b8a0ff90b880ff50c870ff50c870ff ,
+                        0x80a070ffc0a070ffd09870ffe09060ffa09840ff50a830ff40a020ff508830ff ,
+                        0x906850c00000000000000000b0907080b0a080ff90d0a0ff70e090ff90e0a0ff ,
+                        0x80e8a0ffa0d090ffb0a870fff09870ffe09060ff50a830ff50a830ff708840ff ,
+                        0x907060800000000000000000b0907030b09080e090c8a0ffa0e8b0ffd0f0c0ff ,
+                        0xd0f8d0fff0f8d0ffb0e8b0ff809860ffd09840ffb09040ff609840ff907050e0 ,
+                        0x90706030000000000000000000000000b0908070b0a080f0b0d8b0ffd0f0d0ff ,
+                        0xe0f8d0ff80b070ff80d890ff50b070ff908840ffd08860ffa07860f0a0786060 ,
+                        0x0000000000000000000000000000000000000000b0908070b09080e0c0c0a0ff ,
+                        0xd0e0c0ffb0e8b0ff80e0a0ff60b870ffa08850ffa07860e0a080606000000000 ,
+                        0x000000000000000000000000000000000000000000000000b0908030b0908080 ,
+                        0xb09080c0b09080f0c09880f0b09080c0b0807080b08070300000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =10500
+                    LayoutCachedTop =30
+                    LayoutCachedWidth =10890
+                    LayoutCachedHeight =360
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =7
+                    ColumnEnd =7
+                    LayoutGroup =1
+                    GroupTable =5
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =2
+                    WebImagePaddingBottom =2
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =120
+                    Top =30
+                    Width =690
+                    Height =330
+                    TabIndex =8
+                    ForeColor =-2147483614
+                    Name ="Adr_ID"
+                    ControlSource ="Adr_ID"
+                    GUID = Begin
+                        0xdc92efe9fc914b4b9bb87a93b6328c38
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =30
+                    LayoutCachedWidth =810
+                    LayoutCachedHeight =360
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =9660
+                    Top =30
+                    Width =765
+                    Height =330
+                    TabIndex =5
+                    ForeColor =-2147483615
+                    Name ="Anzahl"
+                    ControlSource ="Anzahl"
+                    GUID = Begin
+                        0x79f0c79eb876594297b867d4d72ff1e2
+                    End
+                    GroupTable =5
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =9660
+                    LayoutCachedTop =30
+                    LayoutCachedWidth =10425
+                    LayoutCachedHeight =360
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =6
+                    ColumnEnd =6
+                    LayoutGroup =1
+                    GroupTable =5
+                End
+            End
+        End
+        Begin FormFooter
+            Height =1020
+            Name ="Formularfuß"
+            GUID = Begin
+                0xeb56a1fba388234a9daceaea2f8c4ea5
+            End
+            Begin
+                Begin Line
+                    OverlapFlags =85
+                    Left =113
+                    Top =113
+                    Width =12758
+                    Name ="Linie44"
+                    GUID = Begin
+                        0x2683f8416485e240a83368fbd6cef169
+                    End
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =12871
+                    LayoutCachedHeight =113
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4386
+                    Top =226
+                    Width =1060
+                    Height =330
+                    ForeColor =-2147483615
+                    Name ="Adr_ID_bleibt"
+                    GUID = Begin
+                        0x9838f830fbb2ae40bbe8c6105d775824
+                    End
+
+                    LayoutCachedLeft =4386
+                    LayoutCachedTop =226
+                    LayoutCachedWidth =5446
+                    LayoutCachedHeight =556
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =120
+                    Top =225
+                    Width =3645
+                    Height =330
+                    Name ="Bezeichnungsfeld67"
+                    Caption ="Richtige ID der Adresse hier eintragen:"
+                    GUID = Begin
+                        0x372db273ac39a346a9e11f3044d17e70
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =225
+                    LayoutCachedWidth =3765
+                    LayoutCachedHeight =555
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4371
+                    Top =623
+                    Width =1075
+                    Height =330
+                    TabIndex =1
+                    ForeColor =-2147483615
+                    Name ="Adr_ID_löschen"
+                    GUID = Begin
+                        0xfd4e52d1757bbb43acc9bc2ce1f042c6
+                    End
+
+                    LayoutCachedLeft =4371
+                    LayoutCachedTop =623
+                    LayoutCachedWidth =5446
+                    LayoutCachedHeight =953
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =120
+                    Top =630
+                    Width =4125
+                    Height =330
+                    Name ="Bezeichnungsfeld69"
+                    Caption ="Zu löschende ID der Adresse hier eintragen:"
+                    GUID = Begin
+                        0xd70d8fa20a95a34d90a4481825ba17cf
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =630
+                    LayoutCachedWidth =4245
+                    LayoutCachedHeight =960
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =5839
+                    Top =226
+                    Width =2274
+                    Height =730
+                    TabIndex =2
+                    ForeColor =0
+                    Name ="Button_Adressen_zusammenführen"
+                    Caption ="Doppelte Adressen zusammenführen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x628ccfab533f58458980f6b554e8b87e
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =5839
+                    LayoutCachedTop =226
+                    LayoutCachedWidth =8113
+                    LayoutCachedHeight =956
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+
+
+
+Private Sub Form_Load()
+On Error GoTo sprFehler
+
+
+Me.OrderBy = "Adr_PLZ, Adr_Straße, Adr_ID"
+Me.OrderByOn = True
+
+
+'Formular aktualisieren
+Me.Requery
+Me.Repaint
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_QS Doppelte Adressen", "Form_Load")
+
+End Sub
+
+
+Public Sub Button_Geoaufruf_Click()
+On Error GoTo sprFehler
+
+
+If Funktion_Geoaufruf(Me.Adr_Straße.Value, Me.Adr_Nr_von.Value, Me.Adr_PLZ.Value, Me.Adr_Ort.Value) = False Then
+   Meldung "Fehler beim Aufruf der Adresse im Internet!", vbExclamation
+   Exit Sub
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_QS Doppelte Adressen", "Button_Geoaufruf_Click")
+
+End Sub
+
+
+
+
+Public Sub Button_Adresse_öffnen_Click()
+
+Call Aufruf_Adressmenü(Me.Adr_ID.Value)
+
+End Sub
+
+
+
+Public Sub Button_Adressen_zusammenführen_Click()
+
+
+
+'Zuerst prüfen, ob die ID-Nummern überhaupt plausibel sind
+On Error GoTo sprFehler
+
+
+If SPCount("Adr_ID", "Adressen", "Adr_ID=" & Me.Adr_ID_bleibt.Value) = 0 Then
+   Call Erfolgsmeldung(2, "Achtung! Es existiert keine Adresse mit der ID Nr. " & Me.Adr_ID_bleibt.Value, 1, True, False)
+   Exit Sub
+   End If
+
+If SPCount("Adr_ID", "Adressen", "Adr_ID=" & Me.Adr_ID_löschen.Value) = 0 Then
+   Call Erfolgsmeldung(2, "Achtung! Es existiert keine Adresse mit der ID Nr. " & Me.Adr_ID_löschen.Value, 1, True, False)
+   Exit Sub
+   End If
+
+
+
+'Warnmeldung anzeigen und rückfragen, ob gelöscht werden soll
+Select Case Meldung("Sollen folgende Adressen zusammengeführt werden?" & vbCrLf & vbCrLf & _
+                   "Straße, Nr.: " & vbTab & SPLookup("Adr_Straße", "Adressen", "Adr_ID=" & Me.Adr_ID_bleibt.Value) & " " & _
+                   SPLookup("Adr_Nr_von", "Adressen", "Adr_ID=" & Me.Adr_ID_bleibt.Value) & _
+                   SPLookup("Adr_Buchstabe", "Adressen", "Adr_ID=" & Me.Adr_ID_bleibt.Value) & vbCrLf & _
+                   "PLZ, Ort: " & vbTab & vbTab & SPLookup("Adr_PLZ", "Adressen", "Adr_ID=" & Me.Adr_ID_bleibt.Value) & " " & _
+                   SPLookup("Adr_Ort", "Adressen", "Adr_ID=" & Me.Adr_ID_bleibt.Value) & vbCrLf & _
+                   "Land: " & vbTab & vbTab & SPLookup("Adr_Land", "Adressen", "Adr_ID=" & Me.Adr_ID_bleibt.Value) & vbCrLf & "(bleibt bestehen)" & vbCrLf & vbCrLf & _
+                    "Straße, Nr.: " & vbTab & SPLookup("Adr_Straße", "Adressen", "Adr_ID=" & Me.Adr_ID_löschen.Value) & " " & _
+                   SPLookup("Adr_Nr_von", "Adressen", "Adr_ID=" & Me.Adr_ID_löschen.Value) & _
+                   SPLookup("Adr_Buchstabe", "Adressen", "Adr_ID=" & Me.Adr_ID_löschen.Value) & vbCrLf & _
+                   "PLZ, Ort: " & vbTab & vbTab & SPLookup("Adr_PLZ", "Adressen", "Adr_ID=" & Me.Adr_ID_löschen.Value) & " " & _
+                   SPLookup("Adr_Ort", "Adressen", "Adr_ID=" & Me.Adr_ID_löschen.Value) & vbCrLf & _
+                   "Land: " & vbTab & vbTab & SPLookup("Adr_Land", "Adressen", "Adr_ID=" & Me.Adr_ID_löschen.Value) & vbCrLf & _
+                   "(wird gelöscht)", vbQuestion + vbYesNo)
+
+        Case vbNo
+             Call Erfolgsmeldung(2, "Abbruch durch den Benutzer!", 1, True, False)
+             Exit Sub
+
+        End Select
+
+
+
+'Jetzt die Adressen zusammenführen
+If SPAktionsabfrage("Prod_Update_Adressen_zusammenführen", 1, Me.Adr_ID_bleibt.Value, Me.Adr_ID_löschen.Value, TempVars("Benutzer_ID").Value) = 0 Then GoTo sprFehler
+
+
+'Erfolgsmeldung ausgeben und ggf. zum zusammengeführten Datensatz springen
+Select Case Meldung("Die beiden Datensätze der Adressen wurden erfolgreich zu einem einzigen Datensatz vereint!" & vbCrLf & vbCrLf & _
+                   "Wollen Sie zum zusammengeführten Datensatz springen um diesen zu kontrollieren?", vbQuestion + vbYesNo)
+
+       Case vbYes
+            Call Aufruf_Adressmenü(Me.Adr_ID_bleibt.Value)
+            
+       End Select
+
+
+'Datenfelder leeren
+Me.Adr_ID_bleibt.Value = ""
+Me.Adr_ID_löschen.Value = ""
+
+'Datenfenster erneuern
+Me.Requery
+Me.Repaint
+
+
+
+On Error GoTo 0
+Exit Sub
+
+
+sprFehler:
+
+Call Fehler("Form_QS Doppelte Adressen", "Button_Adressen_zusammenführen_Click", 0, Err.Description)
+
+End Sub
+
+
+Public Sub Adr_ID_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Adr_ID" Then
+   
+   Me.OrderBy = "Adr_ID DESC"
+   Me.OrderByOn = True
+   
+   Else
+   
+   Me.OrderBy = "Adr_ID"
+   Me.OrderByOn = True
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_QS Doppelte Adressen", "Adr_ID_Bez_Click")
+
+End Sub
+
+
+
+Public Sub Adr_Straße_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Adr_Straße, Adr_Nr_von, Adr_Buchstabe, Adr_PLZ, Adr_Ort" Then
+
+   Me.OrderBy = "Adr_Straße DESC, Adr_Nr_von, Adr_Buchstabe, Adr_PLZ, Adr_Ort"
+   Me.OrderByOn = True
+
+   Else
+   
+   Me.OrderBy = "Adr_Straße, Adr_Nr_von, Adr_Buchstabe, Adr_PLZ, Adr_Ort"
+   Me.OrderByOn = True
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_QS Doppelte Adressen", "Adr_Straße_Bez_Click")
+
+End Sub
+
+
+
+Public Sub Adr_Nr_von_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Adr_Nr_von, Adr_Buchstabe, Adr_PLZ, Adr_Ort" Then
+
+   Me.OrderBy = "Adr_Nr_von DESC, Adr_Buchstabe, Adr_PLZ, Adr_Ort"
+   Me.OrderByOn = True
+
+   Else
+   
+   Me.OrderBy = "Adr_Nr_von, Adr_Buchstabe, Adr_PLZ, Adr_Ort"
+   Me.OrderByOn = True
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_QS Doppelte Adressen", "Adr_Nr_von_Bez_Click")
+
+End Sub
+
+
+
+Public Sub Adr_Buchstabe_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Adr_Buchstabe, Adr_PLZ, Adr_Ort, Adr_Straße, Adr_Nr_von" Then
+
+   Me.OrderBy = "Adr_Buchstabe DESC, Adr_PLZ, Adr_Ort, Adr_Straße, Adr_Nr_von"
+   Me.OrderByOn = True
+
+   Else
+
+   Me.OrderBy = "Adr_Buchstabe, Adr_PLZ, Adr_Ort, Adr_Straße, Adr_Nr_von"
+   Me.OrderByOn = True
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_QS Doppelte Adressen", "Adr_Buchstabe_Bez_Click")
+
+End Sub
+
+
+Public Sub Adr_PLZ_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Adr_PLZ, Adr_Ort, Adr_Straße, Adr_Nr_von" Then
+
+   Me.OrderBy = "Adr_PLZ DESC, Adr_Ort, Adr_Straße, Adr_Nr_von"
+   Me.OrderByOn = True
+   
+   Else
+   
+   Me.OrderBy = "Adr_PLZ, Adr_Ort, Adr_Straße, Adr_Nr_von"
+   Me.OrderByOn = True
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_QS Doppelte Adressen", "Adr_PLZ_Bez_Click")
+
+End Sub
+
+
+
+Public Sub Adr_Ort_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Adr_Ort, Adr_PLZ, Adr_Straße, Adr_Nr_von" Then
+
+   Me.OrderBy = "Adr_Ort DESC, Adr_PLZ, Adr_Straße, Adr_Nr_von"
+   Me.OrderByOn = True
+   
+   Else
+   
+   Me.OrderBy = "Adr_Ort, Adr_PLZ, Adr_Straße, Adr_Nr_von"
+   Me.OrderByOn = True
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_QS Doppelte Adressen", "Adr_Ort_Bez_Click")
+
+End Sub
+
+
+
+Public Sub Anzahl_Bez_Click()
+On Error GoTo sprFehler
+
+
+If Me.OrderBy = "Anzahl, Adr_Straße, Adr_Nr_von, Adr_Buchstabe, Adr_PLZ, Adr_Ort" Then
+
+   Me.OrderBy = "Anzahl DESC, Adr_Straße, Adr_Nr_von, Adr_Buchstabe, Adr_PLZ, Adr_Ort"
+   Me.OrderByOn = True
+   
+   Else
+   
+   Me.OrderBy = "Anzahl, Adr_Straße, Adr_Nr_von, Adr_Buchstabe, Adr_PLZ, Adr_Ort"
+   Me.OrderByOn = True
+   
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_QS Doppelte Adressen", "Anzahl_Bez_Click")
+
+End Sub

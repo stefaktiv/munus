@@ -1,0 +1,944 @@
+Version =20
+VersionRequired =20
+Checksum =-2021434296
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    FilterOn = NotDefault
+    AllowDesignChanges = NotDefault
+    ViewsAllowed =1
+    TabularCharSet =162
+    PictureSizeMode =1
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =14802
+    DatasheetFontHeight =11
+    ItemSuffix =225
+    Right =18384
+    Bottom =9282
+    DatasheetGridlinesColor =15062992
+    Filter ="BU_ID>0"
+    RecSrcDt = Begin
+        0x45061bbb58d6e440
+    End
+    GUID = Begin
+        0xb435b05fcd892c4e8a497b1b272514cd
+    End
+    RecordSource ="ptProd_Aufruf_Buchungen_UM"
+    Caption ="Buchungen Mehrfachtreffer"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x580203000100413400004401000000003004423394493701707c826e30044233 ,
+        0x30044233a0490000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    OnLoad ="[Event Procedure]"
+    AllowDatasheetView =0
+    OrderByOnLoad =0
+    FilterOnLoad =255
+    OrderByOnLoad =0
+    ShowPageMargins =0
+    DatasheetAlternateBackColor =16053492
+    PictureSizeMode =4
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =0
+            FontSize =11
+            BorderColor =-2147483609
+            ForeColor =-2147483615
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+            BorderColor =-2147483609
+        End
+        Begin Image
+            BackStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin CommandButton
+            TextFontCharSet =0
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =-2147483609
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            BackStyle =1
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin BoundObjectFrame
+            SizeMode =3
+            BorderLineStyle =0
+            BackStyle =0
+            Width =4536
+            Height =2835
+            LabelX =-1701
+            BorderColor =-2147483609
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ListBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            Height =1417
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin ComboBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin UnboundObjectFrame
+            BackStyle =0
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin ToggleButton
+            TextFontCharSet =0
+            Width =283
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Tab
+            TextFontCharSet =0
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Attachment
+            BackStyle =0
+            BorderLineStyle =0
+            PictureSizeMode =3
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+            LabelX =-1701
+        End
+        Begin EmptyCell
+            Height =240
+            GridlineColor =12632256
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin FormHeader
+            Height =453
+            Name ="Formularkopf"
+            GUID = Begin
+                0x415ffd92a8c67f43b771a87c3a76bf4f
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =2
+                    Left =4290
+                    Top =60
+                    Width =795
+                    Height =330
+                    ForeColor =10921638
+                    Name ="Abr_Datum_Bezeichnungsfeld"
+                    Caption ="BU-ID"
+                    GUID = Begin
+                        0xfe8e84eef6012b49bfa21933833c66d2
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    LayoutCachedLeft =4290
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =5085
+                    LayoutCachedHeight =390
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    ForeThemeColorIndex =1
+                    ForeShade =65.0
+                    GroupTable =3
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =60
+                    Top =60
+                    Width =4155
+                    Height =330
+                    ForeColor =10921638
+                    Name ="Bezeichnungsfeld117"
+                    Caption ="Buchungskonto"
+                    GUID = Begin
+                        0xa264658995647d45ae2a84982555871b
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =4215
+                    LayoutCachedHeight =390
+                    LayoutGroup =1
+                    ForeThemeColorIndex =1
+                    ForeShade =65.0
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =6420
+                    Top =60
+                    Width =4515
+                    Height =330
+                    Name ="Bezeichnungsfeld176"
+                    Caption ="Buchungstext"
+                    GUID = Begin
+                        0x11389f9cc72d5141ba35563909c27f62
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =6420
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =10935
+                    LayoutCachedHeight =390
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =11010
+                    Top =60
+                    Width =1410
+                    Height =330
+                    Name ="Bezeichnungsfeld186"
+                    Caption ="Betrag"
+                    GUID = Begin
+                        0x97e7fbdbdd4fbf4d9c3211c8f79b792e
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =11010
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =12420
+                    LayoutCachedHeight =390
+                    ColumnStart =4
+                    ColumnEnd =4
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =5160
+                    Top =60
+                    Width =1185
+                    Height =330
+                    Name ="Bezeichnungsfeld196"
+                    Caption ="Datum"
+                    GUID = Begin
+                        0x5cf62bce1291b24a9583bacc814f3f75
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =5160
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =6345
+                    LayoutCachedHeight =390
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+            End
+        End
+        Begin Section
+            Height =453
+            Name ="Detailbereich"
+            GUID = Begin
+                0xf0d2a77e8948de4eaecf34b7b92fb20a
+            End
+            AlternateBackColor =16247774
+            AlternateBackThemeColorIndex =4
+            AlternateBackTint =20.0
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =4290
+                    Top =60
+                    Width =795
+                    Height =345
+                    ColumnWidth =1515
+                    TabIndex =3
+                    ForeColor =10921638
+                    Name ="BU_ID"
+                    ControlSource ="BU_ID"
+                    Format ="00"
+                    ConditionalFormat = Begin
+                        0x0100000098000000010000000100000000000000000000001b00000001000000 ,
+                        0x3f3f3f00fce6d400000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x5b004100620072005f004b006f007300740065006e0076006f00720061006e00 ,
+                        0x7300630068006c00610067005d003d002d00310000000000
+                    End
+                    GUID = Begin
+                        0xb97027c0a43c8a4bb38b83279dab2b4e
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =4290
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =5085
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    ForeThemeColorIndex =1
+                    ForeShade =65.0
+                    ConditionalFormat14 = Begin
+                        0x0100010000000100000000000000010000003f3f3f00fce6d4001a0000005b00 ,
+                        0x4100620072005f004b006f007300740065006e0076006f00720061006e007300 ,
+                        0x630068006c00610067005d003d002d0031000000000000000000000000000000 ,
+                        0x00000000000000
+                    End
+                    GroupTable =3
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =12529
+                    Top =56
+                    Width =1019
+                    Height =340
+                    ForeColor =0
+                    Name ="Button_ändern"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x1f3e925612ec1049ab5ccbffe819fae6
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =12529
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =13548
+                    LayoutCachedHeight =396
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =13662
+                    Top =56
+                    Width =1019
+                    Height =340
+                    TabIndex =1
+                    ForeColor =0
+                    Name ="Button_löschen"
+                    Caption ="löschen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x9f899597c10053459c6dd8aa883287e3
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =13662
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =14681
+                    LayoutCachedHeight =396
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =60
+                    Top =60
+                    Width =4155
+                    Height =345
+                    TabIndex =2
+                    ForeColor =10921638
+                    Name ="Buchungskonto"
+                    ControlSource ="Buchungskonto"
+                    ConditionalFormat = Begin
+                        0x0100000098000000010000000100000000000000000000001b00000001000000 ,
+                        0x3f3f3f00fce6d400000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x5b004100620072005f004b006f007300740065006e0076006f00720061006e00 ,
+                        0x7300630068006c00610067005d003d002d00310000000000
+                    End
+                    GUID = Begin
+                        0x78a03400f429eb4fbc59f1c21ab07139
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =4215
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =1
+                    ForeThemeColorIndex =1
+                    ForeShade =65.0
+                    ConditionalFormat14 = Begin
+                        0x0100010000000100000000000000010000003f3f3f00fce6d4001a0000005b00 ,
+                        0x4100620072005f004b006f007300740065006e0076006f00720061006e007300 ,
+                        0x630068006c00610067005d003d002d0031000000000000000000000000000000 ,
+                        0x00000000000000
+                    End
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =6420
+                    Top =60
+                    Width =4515
+                    Height =345
+                    TabIndex =5
+                    ForeColor =-2147483615
+                    Name ="BU_Text"
+                    ControlSource ="BU_Text"
+                    ConditionalFormat = Begin
+                        0x0100000098000000010000000100000000000000000000001b00000001000000 ,
+                        0x3f3f3f00fce6d400000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x5b004100620072005f004b006f007300740065006e0076006f00720061006e00 ,
+                        0x7300630068006c00610067005d003d002d00310000000000
+                    End
+                    GUID = Begin
+                        0x024c4287cc44c6499e524d9743990709
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =6420
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =10935
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    ConditionalFormat14 = Begin
+                        0x0100010000000100000000000000010000003f3f3f00fce6d4001a0000005b00 ,
+                        0x4100620072005f004b006f007300740065006e0076006f00720061006e007300 ,
+                        0x630068006c00610067005d003d002d0031000000000000000000000000000000 ,
+                        0x00000000000000
+                    End
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =11010
+                    Top =60
+                    Width =1410
+                    Height =345
+                    TabIndex =6
+                    ForeColor =-2147483615
+                    Name ="BU_Betrag"
+                    ControlSource ="BU_Betrag"
+                    ConditionalFormat = Begin
+                        0x0100000066000000010000000000000005000000000000000200000001000000 ,
+                        0xed1c2400ffffff00000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x300000000000
+                    End
+                    GUID = Begin
+                        0x0bbdf5d9a1f49b43b3dcd7cf4b7c3495
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =11010
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =12420
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =4
+                    ColumnEnd =4
+                    LayoutGroup =1
+                    ConditionalFormat14 = Begin
+                        0x010001000000000000000500000001000000ed1c2400ffffff00010000003000 ,
+                        0x000000000000000000000000000000000000000000
+                    End
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =5160
+                    Top =60
+                    Width =1185
+                    Height =345
+                    TabIndex =4
+                    ForeColor =-2147483615
+                    Name ="BU_Datum"
+                    ControlSource ="BU_Datum"
+                    ConditionalFormat = Begin
+                        0x0100000098000000010000000100000000000000000000001b00000001000000 ,
+                        0x3f3f3f00fce6d400000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x5b004100620072005f004b006f007300740065006e0076006f00720061006e00 ,
+                        0x7300630068006c00610067005d003d002d00310000000000
+                    End
+                    GUID = Begin
+                        0x118f5040b07e7b4fa1f1883ebb784704
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =5160
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =6345
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    ConditionalFormat14 = Begin
+                        0x0100010000000100000000000000010000003f3f3f00fce6d4001a0000005b00 ,
+                        0x4100620072005f004b006f007300740065006e0076006f00720061006e007300 ,
+                        0x630068006c00610067005d003d002d0031000000000000000000000000000000 ,
+                        0x00000000000000
+                    End
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+            End
+        End
+        Begin FormFooter
+            Height =793
+            Name ="Formularfuß"
+            GUID = Begin
+                0x667f0a93d37e5143b8922333a26b7c90
+            End
+            Begin
+                Begin Line
+                    OverlapFlags =85
+                    Left =60
+                    Top =120
+                    Width =14742
+                    Name ="Linie44"
+                    GUID = Begin
+                        0x62756f63556b1a469c93ede0e3016b5c
+                    End
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =120
+                    LayoutCachedWidth =14802
+                    LayoutCachedHeight =120
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =11055
+                    Top =290
+                    Width =1368
+                    Height =317
+                    FontWeight =700
+                    BackColor =13434879
+                    BorderColor =10658208
+                    Name ="Gesamt"
+                    ControlSource ="=Sum([BU_Betrag])"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0xb9e275bcac543b4e97f245c9ecd34a0c
+                    End
+
+                    LayoutCachedLeft =11055
+                    LayoutCachedTop =290
+                    LayoutCachedWidth =12423
+                    LayoutCachedHeight =607
+                    ForeThemeColorIndex =0
+                    CurrencySymbol ="€"
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =9285
+                            Top =285
+                            Width =1710
+                            Height =315
+                            FontWeight =700
+                            BackColor =13434879
+                            BorderColor =-2147483633
+                            ForeColor =0
+                            Name ="Bezeichnungsfeld209"
+                            Caption ="Gesamt verbucht:"
+                            GUID = Begin
+                                0x7f02c109596d364ebe05f60130217229
+                            End
+                            LayoutCachedLeft =9285
+                            LayoutCachedTop =285
+                            LayoutCachedWidth =10995
+                            LayoutCachedHeight =600
+                            ForeThemeColorIndex =0
+                        End
+                    End
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =13218
+                    Top =288
+                    Width =720
+                    Height =348
+                    TabIndex =1
+                    ForeColor =10921638
+                    Name ="BK_ID"
+                    Format ="00"
+                    ConditionalFormat = Begin
+                        0x0100000098000000010000000100000000000000000000001b00000001000000 ,
+                        0x3f3f3f00fce6d400000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x5b004100620072005f004b006f007300740065006e0076006f00720061006e00 ,
+                        0x7300630068006c00610067005d003d002d00310000000000
+                    End
+                    GUID = Begin
+                        0x3b68f8fe0069a54ea65f557b712bd7ea
+                    End
+                    GroupTable =4
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =13218
+                    LayoutCachedTop =288
+                    LayoutCachedWidth =13938
+                    LayoutCachedHeight =636
+                    LayoutGroup =2
+                    ForeThemeColorIndex =1
+                    ForeShade =65.0
+                    ConditionalFormat14 = Begin
+                        0x0100010000000100000000000000010000003f3f3f00fce6d4001a0000005b00 ,
+                        0x4100620072005f004b006f007300740065006e0076006f00720061006e007300 ,
+                        0x630068006c00610067005d003d002d0031000000000000000000000000000000 ,
+                        0x00000000000000
+                    End
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =4
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+
+
+
+
+
+
+
+Private Sub Form_Load()
+On Error GoTo sprFehler
+
+
+Me.Filter = "BU_ID>0"
+Me.FilterOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchungen Mehrfachtreffer Umsatz", "Form_Load")
+
+End Sub
+
+
+
+
+Public Sub Button_ändern_Click()
+On Error GoTo sprFehler
+
+
+
+'Es handelt sich um eine Buchung zu einer Freizeitanmeldung
+If Me!PersFZ_ID.Value > 0 Then
+   Call Aufruf_Anmeldemenü(Me!PersFZ_ID.Value, 1)
+   Forms("Anmeldung Menü").Reiter_Buchhaltung.SetFocus
+   Call Einzelbuchung_aufrufen_PersFZ(Me!BU_ID.Value, 161, 9)
+   Exit Sub
+   End If
+
+
+'Es handelt sich um eine Buchung zu einer Freizeit
+If Me!FZ_ID.Value > 0 Then
+   Call Einzelbuchung_aufrufen(Me!BU_ID.Value, 161, Me!BU_Betrag.Value)
+   Exit Sub
+   End If
+
+'Es handelt sich um eine normale Buchung
+Call Einzelbuchung_aufrufen(Me!BU_ID.Value, 161, Me!BU_Betrag.Value)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchungen Mehrfachtreffer Umsatz", "Button_ändern_Click")
+
+End Sub
+
+
+Public Sub Button_löschen_Click()
+On Error GoTo sprFehler
+
+
+'Löschung anstoßen
+If Buchung_löschen(Me!BU_ID.Value, True, 2) = 0 Then Exit Sub
+
+'Jetzt noch alle Formulare neu filtern
+Call Finanzmenü_aktualisieren
+
+'Und das eigene Formlar erneuern
+Forms("Finanzmenü").Unterformular_Treffer.Form.Filter = Forms("Finanzmenü").Unterformular_Treffer.Form.Filter
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Buchungen Mehrfachtreffer Umsatz", "Button_löschen_Click")
+
+End Sub

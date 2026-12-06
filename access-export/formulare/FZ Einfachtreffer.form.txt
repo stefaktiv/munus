@@ -1,0 +1,1414 @@
+Version =20
+VersionRequired =20
+Checksum =-1232519644
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    AllowUpdating =2
+    ScrollBars =0
+    TabularCharSet =162
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =12928
+    DatasheetFontHeight =11
+    ItemSuffix =24
+    Right =13662
+    Bottom =9282
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0x548f6f31aab7e540
+    End
+    GUID = Begin
+        0xed49c4b1aebfe24eb217b4923b8f5649
+    End
+    RecordSource ="ptProd_Aufruf_Anmeldung_FZ_AMM"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x58020300010041340010000000d003000000000000000000000000008c4cae00 ,
+        0xfeffffff7a290000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    OrderByOnLoad =0
+    OrderByOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            SpecialEffect =3
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin Image
+            BackStyle =0
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin CheckBox
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            SpecialEffect =3
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ComboBox
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Tab
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Page
+            Width =1701
+            Height =1701
+        End
+        Begin Section
+            Height =6349
+            Name ="Detailbereich"
+            GUID = Begin
+                0x74b204cd7f6f7641a95724a465f9f0d7
+            End
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2124
+                    Top =283
+                    Width =1191
+                    Height =318
+                    TabIndex =1
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_ID"
+                    ControlSource ="FZ_ID"
+                    Format ="\"FZ-\"#"
+                    GUID = Begin
+                        0x10923e7473ca8348b5764437676ecebe
+                    End
+
+                    LayoutCachedLeft =2124
+                    LayoutCachedTop =283
+                    LayoutCachedWidth =3315
+                    LayoutCachedHeight =601
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =283
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_ID_Bezeichnungsfeld"
+                            Caption ="FZ_ID"
+                            GUID = Begin
+                                0x931ad6dd2002f548a21f15c2f45ea383
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =283
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =600
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2124
+                    Top =1479
+                    Width =4146
+                    Height =318
+                    TabIndex =2
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Ort"
+                    ControlSource ="FZ_Ort"
+                    GUID = Begin
+                        0x329abae0a3af6046be59c96c680b7728
+                    End
+
+                    LayoutCachedLeft =2124
+                    LayoutCachedTop =1479
+                    LayoutCachedWidth =6270
+                    LayoutCachedHeight =1797
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =1479
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_Ort_Bezeichnungsfeld"
+                            Caption ="Ort"
+                            GUID = Begin
+                                0x43942eebf3ea114bbb9458c33064a977
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1479
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =1796
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2124
+                    Top =1881
+                    Width =4146
+                    Height =318
+                    TabIndex =3
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Land"
+                    ControlSource ="FZ_Land"
+                    GUID = Begin
+                        0x7fc84004c85d01489d1691828e5b32b8
+                    End
+
+                    LayoutCachedLeft =2124
+                    LayoutCachedTop =1881
+                    LayoutCachedWidth =6270
+                    LayoutCachedHeight =2199
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =1881
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_Land_Bezeichnungsfeld"
+                            Caption ="Land"
+                            GUID = Begin
+                                0x73326c703cc84846ad6c6cb52dbe2346
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1881
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =2198
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    DecimalPlaces =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2124
+                    Top =2267
+                    Width =1191
+                    Height =318
+                    TabIndex =4
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Alter_min"
+                    ControlSource ="FZ_Alter_min"
+                    Format ="General Number"
+                    GUID = Begin
+                        0x0febb64da2b39d45b3299f1b669bf79d
+                    End
+
+                    LayoutCachedLeft =2124
+                    LayoutCachedTop =2267
+                    LayoutCachedWidth =3315
+                    LayoutCachedHeight =2585
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =2267
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_Alter_min_Bezeichnungsfeld"
+                            Caption ="Mindestalter"
+                            GUID = Begin
+                                0x4ab7d708c0f9b64f9ff34b205d134fb1
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =2267
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =2584
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    DecimalPlaces =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5385
+                    Top =2267
+                    Width =1192
+                    Height =317
+                    TabIndex =5
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Alter_max"
+                    ControlSource ="FZ_Alter_max"
+                    Format ="General Number"
+                    GUID = Begin
+                        0x040498e844c52f4ead36263d3a482ded
+                    End
+
+                    LayoutCachedLeft =5385
+                    LayoutCachedTop =2267
+                    LayoutCachedWidth =6577
+                    LayoutCachedHeight =2584
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =3688
+                            Top =2267
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_Alter_max_Bezeichnungsfeld"
+                            Caption ="Höchstalter"
+                            GUID = Begin
+                                0xcca8c1d2768214459044d1d6b22086e9
+                            End
+                            LayoutCachedLeft =3688
+                            LayoutCachedTop =2267
+                            LayoutCachedWidth =5327
+                            LayoutCachedHeight =2584
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2124
+                    Top =2669
+                    Width =1191
+                    Height =318
+                    TabIndex =6
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Beginn"
+                    ControlSource ="FZ_Beginn"
+                    Format ="General Date"
+                    GUID = Begin
+                        0x18adcdcd9fde2e4291ee80bde7ecb3e9
+                    End
+
+                    LayoutCachedLeft =2124
+                    LayoutCachedTop =2669
+                    LayoutCachedWidth =3315
+                    LayoutCachedHeight =2987
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =2669
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_Beginn_Bezeichnungsfeld"
+                            Caption ="Beginn"
+                            GUID = Begin
+                                0x04f1b9e2bac04e418de7447f017ba886
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =2669
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =2986
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5385
+                    Top =2669
+                    Width =1192
+                    Height =317
+                    TabIndex =7
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Ende"
+                    ControlSource ="FZ_Ende"
+                    Format ="General Date"
+                    GUID = Begin
+                        0xd8ad08691363b44093e9b88a9411d8b7
+                    End
+
+                    LayoutCachedLeft =5385
+                    LayoutCachedTop =2669
+                    LayoutCachedWidth =6577
+                    LayoutCachedHeight =2986
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =3688
+                            Top =2669
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_Ende_Bezeichnungsfeld"
+                            Caption ="Ende"
+                            GUID = Begin
+                                0x962e7aa422db6a4c86c5093808cf6121
+                            End
+                            LayoutCachedLeft =3688
+                            LayoutCachedTop =2669
+                            LayoutCachedWidth =5327
+                            LayoutCachedHeight =2986
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2124
+                    Top =3071
+                    Width =1191
+                    Height =318
+                    TabIndex =8
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Preis"
+                    ControlSource ="FZ_Preis"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0x19fba51cb0ef4a4a9bfe92a6e450e678
+                    End
+
+                    LayoutCachedLeft =2124
+                    LayoutCachedTop =3071
+                    LayoutCachedWidth =3315
+                    LayoutCachedHeight =3389
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =3071
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_Preis_Bezeichnungsfeld"
+                            Caption ="Preis in Euro"
+                            GUID = Begin
+                                0xc3f5b29054ae6247813a5feda8f192c1
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =3071
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =3388
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5385
+                    Top =3071
+                    Width =1192
+                    Height =317
+                    TabIndex =9
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Anzahlung"
+                    ControlSource ="FZ_Anzahlung"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0x3c536a164126aa4aa90dcb03533a192e
+                    End
+
+                    LayoutCachedLeft =5385
+                    LayoutCachedTop =3071
+                    LayoutCachedWidth =6577
+                    LayoutCachedHeight =3388
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =3688
+                            Top =3071
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_Anzahlung_Bezeichnungsfeld"
+                            Caption ="Anzahlung"
+                            GUID = Begin
+                                0xdce07175ed5c3b45973fb0f264dfb858
+                            End
+                            LayoutCachedLeft =3688
+                            LayoutCachedTop =3071
+                            LayoutCachedWidth =5327
+                            LayoutCachedHeight =3388
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    DecimalPlaces =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2124
+                    Top =4287
+                    Width =1191
+                    Height =318
+                    TabIndex =10
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_TN_min"
+                    ControlSource ="FZ_TN_min"
+                    Format ="General Number"
+                    GUID = Begin
+                        0x6febde8230e8af49a722897b5785f4a4
+                    End
+                    ShowDatePicker =0
+
+                    LayoutCachedLeft =2124
+                    LayoutCachedTop =4287
+                    LayoutCachedWidth =3315
+                    LayoutCachedHeight =4605
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =4287
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_TN_min_Bezeichnungsfeld"
+                            Caption ="TN Minimum"
+                            GUID = Begin
+                                0xcc24acb6bd707a409973b9badbd4f2fa
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =4287
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =4604
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    DecimalPlaces =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5385
+                    Top =4287
+                    Width =1192
+                    Height =317
+                    TabIndex =11
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_TN_max"
+                    ControlSource ="FZ_TN_max"
+                    Format ="General Number"
+                    GUID = Begin
+                        0xe88777fd74e1354b87e735ac68c7d4ad
+                    End
+                    ShowDatePicker =0
+
+                    LayoutCachedLeft =5385
+                    LayoutCachedTop =4287
+                    LayoutCachedWidth =6577
+                    LayoutCachedHeight =4604
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =3688
+                            Top =4287
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_TN_max_Bezeichnungsfeld"
+                            Caption ="TN Maximum"
+                            GUID = Begin
+                                0x541119db9e152f4d92dfb79774bfe167
+                            End
+                            LayoutCachedLeft =3688
+                            LayoutCachedTop =4287
+                            LayoutCachedWidth =5327
+                            LayoutCachedHeight =4604
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2124
+                    Top =680
+                    Width =7461
+                    Height =318
+                    TabIndex =12
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Titel"
+                    ControlSource ="FZ_Titel"
+                    Format ="\"FZ-\"#"
+                    GUID = Begin
+                        0x5de3124e58c7194cb80cecbad6779063
+                    End
+
+                    LayoutCachedLeft =2124
+                    LayoutCachedTop =680
+                    LayoutCachedWidth =9585
+                    LayoutCachedHeight =998
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =680
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld301"
+                            Caption ="Titel"
+                            GUID = Begin
+                                0xcd71e845353ee543aafb93ea640cd942
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =680
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =997
+                        End
+                    End
+                End
+                Begin ComboBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2123
+                    Top =1077
+                    Width =4167
+                    Height =313
+                    TabIndex =13
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    GUID = Begin
+                        0x82b39a5036316a43af0cac1cc82ba5c9
+                    End
+                    Name ="FZ_Art"
+                    ControlSource ="FZ_Art_Klartext"
+                    RowSourceType ="Table/Query"
+
+                    LayoutCachedLeft =2123
+                    LayoutCachedTop =1077
+                    LayoutCachedWidth =6290
+                    LayoutCachedHeight =1390
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =1077
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="FZ_Art_Bezeichnungsfeld"
+                            Caption ="Art"
+                            GUID = Begin
+                                0x28a3369c11e65a4bb68537f7947c6208
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1077
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =1394
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    DecimalPlaces =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =7260
+                    Top =4287
+                    Width =847
+                    Height =317
+                    TabIndex =14
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_TN_max_weiblich"
+                    ControlSource ="FZ_TN_max_weiblich"
+                    Format ="General Number"
+                    GUID = Begin
+                        0x4171701f5b92b74b9971b86887a3f456
+                    End
+                    ShowDatePicker =0
+
+                    LayoutCachedLeft =7260
+                    LayoutCachedTop =4287
+                    LayoutCachedWidth =8107
+                    LayoutCachedHeight =4604
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =6863
+                            Top =4287
+                            Width =289
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld111"
+                            Caption ="♀"
+                            GUID = Begin
+                                0x1071d1866bc67f40a6a3cf77f6a33fa4
+                            End
+                            LayoutCachedLeft =6863
+                            LayoutCachedTop =4287
+                            LayoutCachedWidth =7152
+                            LayoutCachedHeight =4604
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    DecimalPlaces =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =8677
+                    Top =4287
+                    Width =847
+                    Height =317
+                    TabIndex =15
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_TN_max_männlich"
+                    ControlSource ="FZ_TN_max_männlich"
+                    Format ="General Number"
+                    GUID = Begin
+                        0xdceade1756e3d943b6d47d62ea15fcae
+                    End
+                    ShowDatePicker =0
+
+                    LayoutCachedLeft =8677
+                    LayoutCachedTop =4287
+                    LayoutCachedWidth =9524
+                    LayoutCachedHeight =4604
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =8280
+                            Top =4287
+                            Width =289
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld109"
+                            Caption ="♂"
+                            GUID = Begin
+                                0xd3bb7c5354d6224c83085b281d68c94f
+                            End
+                            LayoutCachedLeft =8280
+                            LayoutCachedTop =4287
+                            LayoutCachedWidth =8569
+                            LayoutCachedHeight =4604
+                        End
+                    End
+                End
+                Begin CheckBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    Left =2124
+                    Top =3530
+                    Width =227
+                    Height =226
+                    TabIndex =16
+                    Name ="FZ_Frühbucherrabatt"
+                    ControlSource ="FZ_Frühbucherrabatt"
+                    GUID = Begin
+                        0xcc20245ad547d0479c89412e196dcbe5
+                    End
+
+                    LayoutCachedLeft =2124
+                    LayoutCachedTop =3530
+                    LayoutCachedWidth =2351
+                    LayoutCachedHeight =3756
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =283
+                            Top =3473
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld334"
+                            Caption ="Frühbucherrabatt"
+                            GUID = Begin
+                                0x9ea1d835df13eb46beda5837e1a5090a
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =3473
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =3790
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5385
+                    Top =3480
+                    Width =1191
+                    Height =317
+                    TabIndex =17
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Frühbucherrabatt_Datum"
+                    ControlSource ="FZ_Frühbucherrabatt_Datum"
+                    Format ="General Date"
+                    GUID = Begin
+                        0x702ce633f29b114bacbd1790fecfdfd3
+                    End
+
+                    LayoutCachedLeft =5385
+                    LayoutCachedTop =3480
+                    LayoutCachedWidth =6576
+                    LayoutCachedHeight =3797
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =3688
+                            Top =3473
+                            Width =1639
+                            Height =330
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld119"
+                            Caption ="Anmeldung bis"
+                            GUID = Begin
+                                0xd022acbc08502b4c9e0089f18c5febb7
+                            End
+                            LayoutCachedLeft =3688
+                            LayoutCachedTop =3473
+                            LayoutCachedWidth =5327
+                            LayoutCachedHeight =3803
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =8447
+                    Top =3473
+                    Width =1267
+                    Height =317
+                    TabIndex =18
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Frühbucherrabatt_Preis"
+                    ControlSource ="FZ_Frühbucherrabatt_Preis"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0xb90380b4e07cba4591a5f73ee35f5893
+                    End
+
+                    LayoutCachedLeft =8447
+                    LayoutCachedTop =3473
+                    LayoutCachedWidth =9714
+                    LayoutCachedHeight =3790
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =6863
+                            Top =3473
+                            Width =1545
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld121"
+                            Caption ="Preis in Euro"
+                            GUID = Begin
+                                0xc130a30d19f06b4fad4d98f82c20b480
+                            End
+                            LayoutCachedLeft =6863
+                            LayoutCachedTop =3473
+                            LayoutCachedWidth =8408
+                            LayoutCachedHeight =3790
+                        End
+                    End
+                End
+                Begin CheckBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    Left =2124
+                    Top =3947
+                    Width =227
+                    Height =226
+                    TabIndex =19
+                    Name ="FZ_Gruppenrabatt"
+                    ControlSource ="FZ_Gruppenrabatt"
+                    GUID = Begin
+                        0xebf477c5f06aa741a35ae2c05627b6fe
+                    End
+
+                    LayoutCachedLeft =2124
+                    LayoutCachedTop =3947
+                    LayoutCachedWidth =2351
+                    LayoutCachedHeight =4173
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =283
+                            Top =3890
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld11"
+                            Caption ="Gruppenrabatt"
+                            GUID = Begin
+                                0x40461756c6368848abdf4058fd8ea961
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =3890
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =4207
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5385
+                    Top =3890
+                    Width =1191
+                    Height =317
+                    TabIndex =20
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Gruppenrabatt_Preis"
+                    ControlSource ="FZ_Gruppenrabatt_Preis"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0xe58a36956d73da44a0b2a5252ae51574
+                    End
+
+                    LayoutCachedLeft =5385
+                    LayoutCachedTop =3890
+                    LayoutCachedWidth =6576
+                    LayoutCachedHeight =4207
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =3688
+                            Top =3890
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld15"
+                            Caption ="Preis in Euro"
+                            GUID = Begin
+                                0x3d6e8a833783c24d8cadd029912768f5
+                            End
+                            LayoutCachedLeft =3688
+                            LayoutCachedTop =3890
+                            LayoutCachedWidth =5327
+                            LayoutCachedHeight =4207
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =93
+                    TextFontCharSet =0
+                    Left =11294
+                    Top =1810
+                    Width =663
+                    Height =340
+                    FontSize =8
+                    Name ="Teilnehmerliste_Mail_PDF"
+                    Caption ="PDF"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x3184e329b5a2144dae108788d9f26107
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000c0a8a0ff604830ff604830ff604830ff604830ff ,
+                        0x604830ff604830ff604830ff604830ff604830ff604830ff604830ff604830ff ,
+                        0x604830ff0000000000000000c0a8a0fffffffffff0d8d0fff0d8d0ffe0d8d0ff ,
+                        0xe0d0c0ffe0c8c0ffe0c0b0ffe0b8b0ffe0b8b0ffd0b0a0ffd0a890ffd0a890ff ,
+                        0x604830ff0000000000000000c0b0a0fffffffffffffffffffff8fffffff8f0ff ,
+                        0xfff0f0fff0e8e0fff0e0e0fff0d8d0fff0d8d0fff0d0c0ffe0d0c0ffd0a890ff ,
+                        0x604830ff0000000000000000c0b0a0ffffffffffc0b0a0ffc0a8a0ffc0a890ff ,
+                        0xb0a090ffb09890fff0e8e0fff0e0e0fff0e0e0fff0d8d0fff0d0c0ffd0b0a0ff ,
+                        0x604830ff0000000000000000c0b0a0fffffffffffffffffffff8fffffff8f0ff ,
+                        0xfff8f0fffff0f0fff0f0f0fff0e8e0fff0e8e0fff0e0e0fff0d8d0ffe0b8b0ff ,
+                        0x604830ff0000000000000000c0b0a0ffffffffffc0b0a0ffc0b0a0ffc0a8a0ff ,
+                        0xc0a890ffb0a090ffb0a090fff0e8e0fff0e8e0fff0e0e0fff0d8d0ffe0b8b0ff ,
+                        0x604830ff0000000000000000c0b0a0ffffffffffffffffffffffffffffffffff ,
+                        0xfffffffffff8fffffff8f0fffff0f0fffff0f0ff2048d0ff2040a0ffe0c0b0ff ,
+                        0x604830ff0000000000000000c0b0a0ffffffffffffffffffffffffffffffffff ,
+                        0xfffffffffffffffffff8fffffff8f0fffff8f0ff4060f0ff2048d0ffe0c8c0ff ,
+                        0x604830ff0000000000000000c0b0a0ffffffffffffffffffffffffffffffffff ,
+                        0xfffffffffffffffffffffffffff8fffffff8fffffff8f0fffff0f0fff0e8e0ff ,
+                        0x604830ff0000000000000000c0b0a0fff0d8d0fff0d8d0fff0d8d0fff0d8d0ff ,
+                        0xe0d8d0ffe0d0c0ffe0c8c0ffe0c0b0ffe0c0b0ffe0b8a0ffd0b0a0ffd0a890ff ,
+                        0xb09890ff00000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =11294
+                    LayoutCachedTop =1810
+                    LayoutCachedWidth =11957
+                    LayoutCachedHeight =2150
+                    PictureCaptionArrangement =5
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                    Overlaps =1
+                End
+                Begin Label
+                    OverlapFlags =93
+                    TextAlign =1
+                    Left =8346
+                    Top =1810
+                    Width =2880
+                    Height =315
+                    BorderColor =-2147483633
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld16"
+                    Caption ="Aktuelle TN-Liste an FZ-Leiter:"
+                    GUID = Begin
+                        0xa83e09c801c0b640ac6f795a97059ada
+                    End
+                    LayoutCachedLeft =8346
+                    LayoutCachedTop =1810
+                    LayoutCachedWidth =11226
+                    LayoutCachedHeight =2125
+                End
+                Begin Rectangle
+                    SpecialEffect =0
+                    BorderWidth =2
+                    OverlapFlags =215
+                    Left =7938
+                    Top =1476
+                    Width =4547
+                    Height =1116
+                    Name ="Rechteck17"
+                    GUID = Begin
+                        0xce2fea7f8783024bb91241f49d884f68
+                    End
+                    LayoutCachedLeft =7938
+                    LayoutCachedTop =1476
+                    LayoutCachedWidth =12485
+                    LayoutCachedHeight =2592
+                    BorderThemeColorIndex =0
+                End
+                Begin CheckBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    Left =11592
+                    Top =5953
+                    Width =227
+                    Height =226
+                    TabIndex =21
+                    Name ="FZ_Führungszeugnis_erforderlich"
+                    ControlSource ="FZ_Führungszeugnis_erforderlich"
+                    GUID = Begin
+                        0xeb817b5767e4e846a0ec4a1a024daee2
+                    End
+
+                    LayoutCachedLeft =11592
+                    LayoutCachedTop =5953
+                    LayoutCachedWidth =11819
+                    LayoutCachedHeight =6179
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =9751
+                            Top =5896
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld19"
+                            Caption ="FÜZ erforderlich"
+                            GUID = Begin
+                                0x2de209570f310a429c1873028f314027
+                            End
+                            LayoutCachedLeft =9751
+                            LayoutCachedTop =5896
+                            LayoutCachedWidth =11510
+                            LayoutCachedHeight =6213
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =8447
+                    Top =3071
+                    Width =1267
+                    Height =317
+                    TabIndex =22
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Mitarbeiterpreis"
+                    ControlSource ="FZ_Mitarbeiterpreis"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0xea968ead1911554cabf19351a3e3d44d
+                    End
+
+                    LayoutCachedLeft =8447
+                    LayoutCachedTop =3071
+                    LayoutCachedWidth =9714
+                    LayoutCachedHeight =3388
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =6859
+                            Top =3071
+                            Width =1545
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld21"
+                            Caption ="Mitarbeiterpreis"
+                            GUID = Begin
+                                0xef125868435d1b4288d0588356fa110f
+                            End
+                            LayoutCachedLeft =6859
+                            LayoutCachedTop =3071
+                            LayoutCachedWidth =8404
+                            LayoutCachedHeight =3386
+                        End
+                    End
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2124
+                    Top =4684
+                    Width =1191
+                    Height =318
+                    TabIndex =23
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="FZ_Bestätigungsart"
+                    ControlSource ="FZ_Bestätigungsart"
+                    GUID = Begin
+                        0xe93847068e126d45ae5a2026cd26ba51
+                    End
+
+                    LayoutCachedLeft =2124
+                    LayoutCachedTop =4684
+                    LayoutCachedWidth =3315
+                    LayoutCachedHeight =5002
+                    Begin
+                        Begin Label
+                            Visible = NotDefault
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =283
+                            Top =4684
+                            Width =1759
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld23"
+                            Caption ="Bestätigungsart"
+                            GUID = Begin
+                                0x59ff3efc5cacd14980f98d81f81398ea
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =4684
+                            LayoutCachedWidth =2042
+                            LayoutCachedHeight =5001
+                        End
+                    End
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+
+
+
+
+Public Sub Teilnehmerliste_Mail_PDF_Click()
+
+
+On Error GoTo sprFehler
+
+'Die aktuelle Teilnehmerliste per E-Mail verschicken
+If Berichterstellung(2, 5, 5, Me.FZ_ID.Value, "Teilnehmerliste Email", "Teilnehmerliste mit Emailadressen", "Pers_Nachname, Pers_Vorname", "") = False Then Exit Sub
+
+
+On Error GoTo 0
+Exit Sub
+
+
+sprFehler:
+
+Call Fehler("Form_FZ Einfachtreffer", "Teilnehmerliste_Mail_PDF_Click", 0, "")
+
+End Sub

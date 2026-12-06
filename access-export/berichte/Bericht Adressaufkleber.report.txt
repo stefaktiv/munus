@@ -1,0 +1,187 @@
+Version =20
+VersionRequired =20
+Checksum =1534156308
+Begin Report
+    LayoutForPrint = NotDefault
+    AutoResize = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    BorderStyle =0
+    DateGrouping =1
+    GrpKeepTogether =1
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =3290
+    DatasheetFontHeight =11
+    ItemSuffix =99
+    Right =13662
+    Bottom =7122
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0x3e2850a3ddc6e440
+    End
+    GUID = Begin
+        0xcf52c4ca44f9534e94cba1691a03b644
+    End
+    RecordSource ="ptProd_Bericht_Person_Listen_Adr"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x56000000a800000057000000a800000000000000da0c0000bb0d000000000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010400059c001401036501000100030110276c026400010000002c0101000100 ,
+        0x2c010300000036326d6d0000000000006115000040000000acead000ef439900 ,
+        0x000000001a000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000000000000000000000000000001e000000 ,
+        0x6f00030100002300010000000000232e00000100000042525054000050524956 ,
+        0xa030000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x0000102700000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000001300130000000000030000000000232e0000 ,
+        0x1027000010270000102700007f00000000000000000000000000010001002300 ,
+        0x00000000010001010100000000000100
+    End
+    FilterOnLoad =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040005dc001401036501000100030110276c026400010000002c0101000100 ,
+        0x2c0103000000360032006d006d00000090054f240000a5010b03100000000000 ,
+        0xd8435b0f10000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000000000000000000000000000001e000000 ,
+        0x6f00030100002300010000000000232e00000100000042525054000050524956 ,
+        0xa030000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x0000102700000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000001300130000000000030000000000232e0000 ,
+        0x1027000010270000102700007f00000000000000000000000000010001002300 ,
+        0x00000000010001010100000000000100
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontFamily =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin Image
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            OldBorderStyle =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            ShowDatePicker =0
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin UnboundObjectFrame
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            KeepTogether = NotDefault
+            Height =4308
+            Name ="Detailbereich"
+            GUID = Begin
+                0x682510775672c44fab6526bc97e76fea
+            End
+            Begin
+                Begin TextBox
+                    FontUnderline = NotDefault
+                    TextAlign =1
+                    TextFontFamily =50
+                    IMESentenceMode =3
+                    Width =3290
+                    Height =390
+                    FontSize =6
+                    Name ="Text71"
+                    ControlSource ="=[TempVars]![VER_Name] & \", \" & [TempVars]![DE_VER_Straße] &"
+                        " \", \" & [TempVars]![DE_VER_Ort]"
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0xff204f8d88b8734ca42213db5ce3d7eb
+                    End
+
+                    LayoutCachedWidth =3290
+                    LayoutCachedHeight =390
+                End
+                Begin TextBox
+                    TextAlign =1
+                    TextFontFamily =50
+                    IMESentenceMode =3
+                    Top =390
+                    Width =3290
+                    Height =1986
+                    FontSize =10
+                    TabIndex =1
+                    Name ="Text91"
+                    ControlSource ="=[Pers_Vorname] & \" \" & [Pers_Nachname] & ChrW(13) & ChrW(10) & IIf([Adr_Zusat"
+                        "z]<>\"\",[Adr_Zusatz] & ChrW(13) & ChrW(10),\"\") & [Adr_Straße] & \" \" & [Adr_"
+                        "Nr_von] & [Adr_Buchstabe] & ChrW(13) & ChrW(10) & [Adr_PLZ] & \" \" & [Adr_Ort] "
+                        "& ChrW(13) & ChrW(10) & ChrW(13) & ChrW(10) & \".\""
+                    FontName ="Calibri"
+                    GUID = Begin
+                        0xf90387ba90ff6e4e953224b916f87d76
+                    End
+
+                    LayoutCachedTop =390
+                    LayoutCachedWidth =3290
+                    LayoutCachedHeight =2376
+                End
+            End
+        End
+    End
+End

@@ -1,0 +1,123 @@
+Version =20
+VersionRequired =20
+Checksum =-862999513
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    TabularCharSet =186
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =9807
+    DatasheetFontHeight =11
+    ItemSuffix =1
+    Right =16140
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xa98822e6f478e340
+    End
+    GUID = Begin
+        0x18736537ba36924fb764f3db4673f7b8
+    End
+    DatasheetFontName ="Calibri"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Section
+            Height =5612
+            Name ="Detailbereich"
+            GUID = Begin
+                0x869700dba66b354c8a32f48c4ef0a460
+            End
+            Begin
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =8560
+                    Top =5102
+                    Width =1065
+                    Height =390
+                    Name ="Button_schließen"
+                    Caption ="Schließen"
+                    GUID = Begin
+                        0xd6f766f931a10342b6202a03b60f6cc4
+                    End
+                    OnClickEmMacro = Begin
+                        Version =196611
+                        ColumnsShown =8
+                        Begin
+                            Action ="Close"
+                            Argument ="-1"
+                            Argument =""
+                            Argument ="0"
+                        End
+                    End
+
+                    LayoutCachedLeft =8560
+                    LayoutCachedTop =5102
+                    LayoutCachedWidth =9625
+                    LayoutCachedHeight =5492
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin Label
+                    OldBorderStyle =1
+                    OverlapFlags =85
+                    Left =113
+                    Top =226
+                    Width =9525
+                    Height =4755
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld45"
+                    Caption ="Standardmäßig sind folgende Rabattgründe für FREIZEITEN IN DEUTSCHLAND auswählba"
+                        "r:\015\012\015\0121. Geschwisterrabatt (10%): falls zwei Kinder einer Familie au"
+                        "f eine Freizeit fahren.\015\012\015\0122. Rabatt für Mitarbeiter des Verbands (50%): "
+                        "falls Mitglieder einer Abteilung mit zu einer Freizeit fahren.\015\012\015\0123."
+                        " Rabatt für ein Kind eines Freizeitmitarbeiters (50%): falls dieser auf der Frei"
+                        "zeit mitarbeitet.\015\012\015\0124. Rabatt für ein Kind eines Verbands-Mitarbeiters ("
+                        "50%): für die Kinder gewählter Verbands-Mitarbeiter.\015\012\015\012Im Hinweistext de"
+                        "r Freizeitanmeldung soll festgehalten werden, wer das entsprechend andere Mitarb"
+                        "eiterkind, der Freizeitmitarbeiter oder Verbands-Mitarbeiter ist, aufgrund dessen der"
+                        " Rabatt gewährt wurde. Eine eigene Genehmigung ist für die Vergabe dieses Rabatt"
+                        "es nicht nötig. \015\012\015\012Wird ein Rabatt aus anderen Gründen (z.B. sozial"
+                        "e Not eines Teilnehmers) vergeben, so muss immer die Genehmigung eines Mitglieds"
+                        " des Leiterkreises eingeholt werden. Dies ist in der Datenbank entsprechend zu d"
+                        "okumentieren (Feld \"genehmigt durch\")."
+                    GUID = Begin
+                        0x69fe9708166f3143bdce1a2cc2984957
+                    End
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =226
+                    LayoutCachedWidth =9638
+                    LayoutCachedHeight =4981
+                End
+            End
+        End
+    End
+End

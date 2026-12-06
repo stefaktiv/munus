@@ -1,0 +1,43 @@
+# Textdateien im Repository einheitlich mit LF speichern
+* text=auto eol=lf
+
+# VBA-Module müssen für den Import in Access CRLF-Zeilenenden haben
+*.bas text eol=crlf
+*.cls text eol=crlf
+*.frm text eol=crlf
+
+# Access-Export (SaveAsText): Git speichert intern UTF-8, im Arbeitsverzeichnis entsteht
+# wieder die Kodierung, die Access für LoadFromText erwartet
+access-export/**/*.form.txt   text working-tree-encoding=UTF-16LE-BOM eol=crlf
+access-export/**/*.report.txt text working-tree-encoding=UTF-16LE-BOM eol=crlf
+access-export/**/*.macro.txt  text working-tree-encoding=UTF-16LE-BOM eol=crlf
+access-export/module/*.bas    text working-tree-encoding=CP1252 eol=crlf
+access-export/**/*.sql        text eol=crlf
+access-export/*.txt           text eol=crlf
+
+# SQL-Server-Skripte (UTF-8 mit BOM, wie von SSMS erwartet)
+sql-server/**/*.sql text eol=crlf
+
+# Binärdateien nie verändern
+*.accdb binary
+*.mdb binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.docx binary
+*.dotx binary
+*.zip binary
+
+# Testlauf: Access liest Raster und Einstellungen als Windows-1252 mit CRLF
+tools/testlauf/*.csv      text working-tree-encoding=CP1252 eol=crlf
+tools/testlauf/*.beispiel text working-tree-encoding=CP1252 eol=crlf
+tools/testlauf/*.ps1      text eol=crlf
+
+# Installationsprogramm (NSIS liest das Skript als UTF-8 mit BOM)
+installer/*.nsi text eol=crlf
+*.ico binary
+*.ttf binary
+
+# Gradle-Wrapper für Windows
+android-app/gradlew.bat text eol=crlf
+

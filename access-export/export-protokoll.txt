@@ -1,0 +1,10 @@
+﻿Export von Munus.accdb am 14.11.2026 22:39
+
+
+Module: 45
+Formulare: 298
+Berichte: 119
+Makros: 2
+Abfragen: 27
+Tabellen: 6
+Fehler: 0

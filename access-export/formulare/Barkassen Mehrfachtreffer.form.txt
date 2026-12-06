@@ -1,0 +1,845 @@
+Version =20
+VersionRequired =20
+Checksum =371829762
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    FilterOn = NotDefault
+    AllowDesignChanges = NotDefault
+    ViewsAllowed =1
+    TabularCharSet =162
+    PictureSizeMode =1
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =12928
+    DatasheetFontHeight =11
+    ItemSuffix =77
+    Left =570
+    Top =840
+    Right =15855
+    Bottom =7920
+    DatasheetGridlinesColor =15062992
+    Filter ="Kto_aktuell=-1"
+    RecSrcDt = Begin
+        0x036d711049dfe440
+    End
+    GUID = Begin
+        0xb14d92199776ac4a992f6be70a1c1fb3
+    End
+    RecordSource ="ptProd_Aufruf_Konten_BKL"
+    Caption ="VERKto Mehrfachtreffer"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010400059c0014010303000001000301e8036c026400010005012c0101000100 ,
+        0x2c010300000036326d6d000087b0280009000000000000006115000040000000 ,
+        0xfc98150002dc0000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000000000000000000000000000001e000000 ,
+        0x6f000301000023000100000000009d0400000100000042525054000050524956 ,
+        0xa030000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x0000102700000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000013001300000000000300000000009d040000 ,
+        0xe8030000e8030000102700007f00000000000000000000000000010001002300 ,
+        0x00000000010101010100000000000100
+    End
+    OnLoad ="[Event Procedure]"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    PictureSizeMode =4
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040005dc0014010303000001000301e8036c026400010005012c0101000100 ,
+        0x2c0103000000360032006d006d000000e0f00c00785f9615b060c71dd8653701 ,
+        0x01000000000000000b03100078016415b060c71d785f9615400000000c00000c ,
+        0x1063c71db8600000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000000000000000000000000000001e000000 ,
+        0x6f000301000023000100000000009d0400000100000042525054000050524956 ,
+        0xa030000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x0000102700000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000013001300000000000300000000009d040000 ,
+        0xe8030000e8030000102700007f00000000000000000000000000010001002300 ,
+        0x00000000010101010100000000000100
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =0
+            FontSize =11
+            BorderColor =-2147483609
+            ForeColor =-2147483615
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+            BorderColor =-2147483609
+        End
+        Begin Image
+            BackStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin CommandButton
+            TextFontCharSet =0
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =-2147483609
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            BackStyle =1
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin BoundObjectFrame
+            SizeMode =3
+            BorderLineStyle =0
+            BackStyle =0
+            Width =4536
+            Height =2835
+            LabelX =-1701
+            BorderColor =-2147483609
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ListBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            Height =1417
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin ComboBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin UnboundObjectFrame
+            BackStyle =0
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin ToggleButton
+            TextFontCharSet =0
+            Width =283
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Tab
+            TextFontCharSet =0
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Attachment
+            BackStyle =0
+            BorderLineStyle =0
+            PictureSizeMode =3
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+            LabelX =-1701
+        End
+        Begin EmptyCell
+            Height =240
+            GridlineColor =12632256
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin FormHeader
+            Height =401
+            Name ="Formularkopf"
+            GUID = Begin
+                0x0f64702c4ebb8c44b15531fd0f0c7fe3
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =825
+                    Top =60
+                    Width =5130
+                    Height =315
+                    Name ="Adr_Straße_Bezeichnungsfeld"
+                    Caption ="Bezeichnung"
+                    GUID = Begin
+                        0x6535c326c34cf64b8f83c2b995221a90
+                    End
+                    GroupTable =1
+                    RightPadding =36
+                    LayoutCachedLeft =825
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =5955
+                    LayoutCachedHeight =375
+                    LayoutGroup =1
+                    GroupTable =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =9524
+                    Top =56
+                    Width =750
+                    Height =315
+                    Name ="Bezeichnungsfeld57"
+                    Caption ="Aktuell"
+                    GUID = Begin
+                        0xfb2384b293454543b765cf6090d8209f
+                    End
+                    LayoutCachedLeft =9524
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =10274
+                    LayoutCachedHeight =371
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =10488
+                    Top =56
+                    Width =1950
+                    Height =315
+                    Name ="Bezeichnungsfeld59"
+                    Caption =" Inaktuelle anzeigen"
+                    GUID = Begin
+                        0xb7789ba6b2f60d498a84087397a659c6
+                    End
+                    LayoutCachedLeft =10488
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =12438
+                    LayoutCachedHeight =371
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =12529
+                    Top =113
+                    Width =224
+                    Height =225
+                    ColumnOrder =0
+                    Name ="Filter_inaktuelle"
+                    DefaultValue ="0"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xe543e4497708404e9da8a3eec91b5519
+                    End
+
+                    LayoutCachedLeft =12529
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =12753
+                    LayoutCachedHeight =338
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =60
+                    Top =60
+                    Width =690
+                    Height =315
+                    ForeColor =-2147483614
+                    Name ="PersFZ_ID_Bezeichnungsfeld"
+                    Caption ="ID"
+                    GUID = Begin
+                        0x47587c672127ff40b9152c8e641f475d
+                    End
+                    GroupTable =2
+                    RightPadding =38
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =750
+                    LayoutCachedHeight =375
+                    LayoutGroup =2
+                    GroupTable =2
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =6030
+                    Top =60
+                    Width =1470
+                    Height =315
+                    Name ="Bezeichnungsfeld61"
+                    Caption ="Kontostand"
+                    GUID = Begin
+                        0xec50089b70b5a044a0e267c12eed932d
+                    End
+                    GroupTable =1
+                    RightPadding =36
+                    GridlineColor =10921638
+                    LayoutCachedLeft =6030
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =7500
+                    LayoutCachedHeight =375
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    Left =7575
+                    Top =60
+                    Width =1530
+                    Height =315
+                    Name ="Bezeichnungsfeld67"
+                    Caption ="Datum"
+                    GUID = Begin
+                        0x95257cacfb28dd43a1aa606d7c93c5f7
+                    End
+                    GroupTable =1
+                    RightPadding =36
+                    GridlineColor =10921638
+                    LayoutCachedLeft =7575
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =9105
+                    LayoutCachedHeight =375
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =1
+                End
+            End
+        End
+        Begin Section
+            Height =510
+            Name ="Detailbereich"
+            GUID = Begin
+                0x697fe2a149181a41a6a4c4d710f0e358
+            End
+            AlternateBackColor =16777215
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =825
+                    Top =60
+                    Width =5130
+                    Height =345
+                    ColumnWidth =1515
+                    TabIndex =4
+                    ForeColor =-2147483615
+                    Name ="Kto_Nr"
+                    ControlSource ="Kto_Nr"
+                    GUID = Begin
+                        0x4cd9691ad39f8e4597750a61eaa34631
+                    End
+                    GroupTable =1
+                    RightPadding =36
+                    BottomPadding =36
+
+                    LayoutCachedLeft =825
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =5955
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =1
+                    GroupTable =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =10488
+                    Top =56
+                    Width =1019
+                    Height =340
+                    TabIndex =1
+                    ForeColor =0
+                    Name ="Button_Ändern"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x218a549186004b41bf62eabddf3a2235
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =10488
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =11507
+                    LayoutCachedHeight =396
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =11734
+                    Top =56
+                    Width =1019
+                    Height =340
+                    TabIndex =2
+                    ForeColor =0
+                    Name ="Button_Löschen"
+                    Caption ="löschen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x14b6b5dd34f2c24fb8176a9a2624cf03
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =11734
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =12753
+                    LayoutCachedHeight =396
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin CheckBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =93
+                    Left =9750
+                    Top =113
+                    Width =239
+                    Height =225
+                    TabIndex =7
+                    Name ="PersKto_inaktuell"
+                    ControlSource ="Kto_aktuell"
+                    DefaultValue ="0"
+                    OnMouseDown ="[Event Procedure]"
+                    GUID = Begin
+                        0xa713a7686c81d44996868ad121e261ac
+                    End
+
+                    LayoutCachedLeft =9750
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =9989
+                    LayoutCachedHeight =338
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =60
+                    Top =60
+                    Width =690
+                    Height =345
+                    TabIndex =3
+                    ForeColor =-2147483614
+                    Name ="Kto_ID"
+                    ControlSource ="Kto_ID"
+                    GUID = Begin
+                        0xeb4135b19c35af4781e186f2ba1cc76c
+                    End
+                    GroupTable =2
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =750
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =2
+                    GroupTable =2
+                End
+                Begin CommandButton
+                    Transparent = NotDefault
+                    OverlapFlags =247
+                    Left =9637
+                    Top =56
+                    Width =454
+                    Height =340
+                    Name ="Button_umschalten"
+                    Caption ="Befehl55"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xa244e6c2a4bae64b92add18c345905fd
+                    End
+
+                    LayoutCachedLeft =9637
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =10091
+                    LayoutCachedHeight =396
+                    UseTheme =1
+                    OldBorderStyle =0
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =2
+                    WebImagePaddingBottom =2
+                    Overlaps =1
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =6030
+                    Top =60
+                    Width =1470
+                    Height =345
+                    TabIndex =5
+                    ForeColor =-2147483615
+                    Name ="Ums_Kontostand_laufend"
+                    ControlSource ="Ums_Kontostand_laufend"
+                    GUID = Begin
+                        0x91cf6f36de5c654c9fcdf7949fefb7bd
+                    End
+                    GroupTable =1
+                    RightPadding =36
+                    BottomPadding =36
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =6030
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =7500
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =1
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =7575
+                    Top =60
+                    Width =1530
+                    Height =345
+                    TabIndex =6
+                    ForeColor =-2147483615
+                    Name ="Ums_Kontostand_Datum"
+                    ControlSource ="Ums_Kontostand_Datum"
+                    GUID = Begin
+                        0x612e94f89db5ce4b8e0e3ff37754a30d
+                    End
+                    GroupTable =1
+                    RightPadding =36
+                    BottomPadding =36
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =7575
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =9105
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =1
+                End
+            End
+        End
+        Begin FormFooter
+            Height =793
+            Name ="Formularfuß"
+            GUID = Begin
+                0x0c2dbe99dc66e84c868878b3c0284864
+            End
+            Begin
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =62
+                    Top =226
+                    Width =2023
+                    Height =510
+                    ForeColor =0
+                    Name ="Button_Neu"
+                    Caption ="Neue Barkasse"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x46e20157003d4f48bcd6215df41e9b6a
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =62
+                    LayoutCachedTop =226
+                    LayoutCachedWidth =2085
+                    LayoutCachedHeight =736
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin Line
+                    OverlapFlags =85
+                    Left =62
+                    Top =113
+                    Width =12758
+                    Name ="Linie44"
+                    GUID = Begin
+                        0x368aabae4190014db0d6e897ff59094e
+                    End
+                    LayoutCachedLeft =62
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =12820
+                    LayoutCachedHeight =113
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+
+Private Sub Form_Load()
+On Error GoTo sprFehler
+
+
+Me.Filter = "Kto_aktuell=-1"
+Me.FilterOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Barkassen Mehrfachtreffer", "Form_Load")
+
+End Sub
+
+
+
+Public Sub Button_umschalten_Click()
+On Error GoTo sprFehler
+
+
+
+If SPAktionsabfrage("Prod_Update_Konto", 1, Me.Kto_ID.Value, Null, Null, Null, Null, Null, Null, Null, Null, Null, Null, Null, Not (Me!Kto_aktuell.Value), Null, TempVars("Benutzer_ID").Value, 1) = 0 Then
+   Call Erfolgsmeldung(2, "Fehler beim Umschalten des Barkontos zwischen aktiv / inaktiv", 2, True, False)
+   Exit Sub
+   Else
+   Call Erfolgsmeldung(2, "Konto erfolgreich umgeschalten", 1, True, False)
+   End If
+
+
+'Ansicht erneuern
+Forms("Finanzmenü").Unterformular_Barkassen.Form.Filter = Forms("Finanzmenü").Unterformular_Barkassen.Form.Filter
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Barkassen Mehrfachtreffer", "Button_umschalten_Click")
+
+End Sub
+
+
+Public Sub Button_ändern_Click()
+
+Call Aufruf_Barkasse_Menü(Me.Kto_ID.Value)
+
+End Sub
+
+
+
+Public Sub Button_Neu_Click()
+On Error GoTo sprFehler
+
+
+'Formular schließen ohne zu speichern
+DoCmd.Close acForm, "Barkasse Mehrfachtreffer", acSaveNo
+
+'Das Unterformular einstellen
+Forms("Finanzmenü").Unterformular_Barkassen.SourceObject = "Barkasse neu"
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Barkassen Mehrfachtreffer", "Button_Neu_Click")
+
+End Sub
+
+
+Public Sub Button_löschen_Click()
+On Error GoTo sprFehler
+
+
+Dim strBarkasse As String
+
+
+
+'Zuerst einmal prüfen, ob es bereits Umsätze für das Konto gibt
+If SPCount("Ums_ID", "Umsätze", "Kto_ID=" & Me.Kto_ID) > 0 Then
+   Call Erfolgsmeldung(2, "Für diese Barkasse sind schon Umsätze angelegt. Daher kann Sie nicht mehr gelöscht werden. Inaktuelle Barkassen bitte mit Klick auf 'inaktuell' inaktiv schalten!", 2, True)
+   Exit Sub
+   End If
+
+
+'Zur Sicherheit noch einmal nachfragen
+Select Case Meldung("Soll die Barkasse " & Me.Kto_Nr.Value & " wirklich gelöscht werden?", vbQuestion + vbYesNo, "Sicherheitsabfrage vor Datenlöschung")
+       
+       Case vbNo
+            Exit Sub
+            
+       End Select
+
+
+'Barkasse übernehmen
+strBarkasse = Me.Kto_Nr.Value
+
+
+'Löschung der Barkasse durchführen
+If SPAktionsabfrage("Prod_Delete_Konto", 1, Me.Kto_ID.Value) = 0 Then
+   Call Erfolgsmeldung(2, "Fehler bei der Löschung der Barkasse!", 2, True, False)
+   Exit Sub
+   Else
+   Call Erfolgsmeldung(2, "Die Barkasse '" & strBarkasse & "' wurde erfolgreich gelöscht!", 1, True, False)
+   End If
+
+
+'Ansicht erneuern
+Forms("Finanzmenü").Unterformular_Barkassen.Form.Filter = Forms("Finanzmenü").Unterformular_Barkassen.Form.Filter
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Barkassen Mehrfachtreffer", "Button_löschen_Click")
+
+End Sub
+
+
+
+
+Public Sub Filter_inaktuelle_Click()
+On Error GoTo sprFehler
+
+
+'Filter aus oder einschalten
+If Me.Filter_inaktuelle.Value = True Then
+   Forms("Finanzmenü").Unterformular_Barkassen.Form.Filter = "Kto_aktuell<>2"
+   Else
+   Forms("Finanzmenü").Unterformular_Barkassen.Form.Filter = "Kto_aktuell=-1"
+   End If
+
+If Forms("Finanzmenü").Unterformular_Barkassen.Form.FilterOn = False Then Forms("Finanzmenü").Unterformular_Barkassen.Form.FilterOn = True
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Barkassen Mehrfachtreffer", "Filter_inaktuelle_Click")
+
+End Sub

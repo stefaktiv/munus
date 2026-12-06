@@ -1,0 +1,55 @@
+﻿USE [Munus]
+GO
+/****** Objekt:  View [dbo].[IS_Ressourcen_Anzahl_Pers_M]    Skriptdatum: 14.11.2026 23:19:07 ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
+
+
+
+
+
+
+
+CREATE VIEW [dbo].[IS_Ressourcen_Anzahl_Pers_M]
+WITH SCHEMABINDING 
+AS
+
+SELECT		R.Res_ID, FZO_ID, COUNT_BIG(*) AS Res_Anzahl_Pers_M
+
+FROM		dbo.Ressourcen R
+	
+			INNER JOIN
+			dbo.PersFZRes PFR	ON PFR.Res_ID = R.Res_ID
+
+			INNER JOIN
+			dbo.PersFZ PFZ ON PFZ.PersFZ_ID = PFR.PersFZ_ID 
+
+			INNER JOIN
+			dbo.Personen P	ON P.Pers_ID = PFZ.Pers_ID
+
+WHERE		PFZ.PersFZ_Warteliste = 0
+		AND PFZ.PersFZ_Absage = 0
+		AND PFZ.PersFZ_Stornierung = 0
+		AND	P.Pers_Geschlecht = 10
+
+GROUP BY	R.Res_ID, FZO_ID
+
+GO
+SET ARITHABORT ON
+SET CONCAT_NULL_YIELDS_NULL ON
+SET QUOTED_IDENTIFIER ON
+SET ANSI_NULLS ON
+SET ANSI_PADDING ON
+SET ANSI_WARNINGS ON
+SET NUMERIC_ROUNDABORT OFF
+GO
+/****** Objekt:  Index [IX_Res_ID_FZO_ID]    Skriptdatum: 14.11.2026 23:19:07 ******/
+CREATE UNIQUE CLUSTERED INDEX [IX_Res_ID_FZO_ID] ON [dbo].[IS_Ressourcen_Anzahl_Pers_M]
+(
+	[Res_ID] ASC,
+	[FZO_ID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, DROP_EXISTING = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO

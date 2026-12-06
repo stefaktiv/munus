@@ -1,0 +1,855 @@
+Version =20
+VersionRequired =20
+Checksum =-1281555339
+Begin Form
+    PopUp = NotDefault
+    RecordSelectors = NotDefault
+    MaxButton = NotDefault
+    MinButton = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    ViewsAllowed =1
+    TabularCharSet =162
+    PictureSizeMode =1
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =15088
+    DatasheetFontHeight =11
+    ItemSuffix =92
+    Left =5498
+    Top =2505
+    Right =22643
+    Bottom =15015
+    DatasheetGridlinesColor =15062992
+    OrderBy ="FÜZ_Ausstellungsdatum, FÜZ_eingesehen_am"
+    RecSrcDt = Begin
+        0x7432ad0c6e2be540
+    End
+    GUID = Begin
+        0xc99813d625d0eb4e8a59bccc1dec2474
+    End
+    RecordSource ="ptProd_Suche_Führungszeugnis_zentral"
+    Caption ="Führungszeugnis Treffer Zentraldatei"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x580203000100413400000000e8474e0020deb615f8484e00e5f100219b2dde6d ,
+        0xfeffffff592e0000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    OrderByOnLoad =0
+    OrderByOnLoad =0
+    ShowPageMargins =0
+    DatasheetAlternateBackColor =16053492
+    PictureSizeMode =4
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =0
+            FontSize =11
+            BorderColor =-2147483609
+            ForeColor =-2147483615
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+            BorderColor =-2147483609
+        End
+        Begin Image
+            BackStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin CommandButton
+            TextFontCharSet =0
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =-2147483609
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            BackStyle =1
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin BoundObjectFrame
+            SizeMode =3
+            BorderLineStyle =0
+            BackStyle =0
+            Width =4536
+            Height =2835
+            LabelX =-1701
+            BorderColor =-2147483609
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ListBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            Height =1417
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin ComboBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin UnboundObjectFrame
+            BackStyle =0
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin ToggleButton
+            TextFontCharSet =0
+            Width =283
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Tab
+            TextFontCharSet =0
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Attachment
+            BackStyle =0
+            BorderLineStyle =0
+            PictureSizeMode =3
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+            LabelX =-1701
+        End
+        Begin EmptyCell
+            Height =240
+            GridlineColor =12632256
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin FormHeader
+            Height =1077
+            Name ="Formularkopf"
+            GUID = Begin
+                0x415ffd92a8c67f43b771a87c3a76bf4f
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =2798
+                    Top =698
+                    Width =1500
+                    Height =315
+                    Name ="FÜZ_Ausstellungsdatum_Bez"
+                    Caption ="Ausgestellt am"
+                    GUID = Begin
+                        0xfe8e84eef6012b49bfa21933833c66d2
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    LayoutCachedLeft =2798
+                    LayoutCachedTop =698
+                    LayoutCachedWidth =4298
+                    LayoutCachedHeight =1013
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =3
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =5948
+                    Top =698
+                    Width =3735
+                    Height =315
+                    Name ="FÜZ_eingesehen_durch_Bez"
+                    Caption ="Eingesehen durch"
+                    GUID = Begin
+                        0xf7fe63d5fb7954409f91f4f98e528855
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    LayoutCachedLeft =5948
+                    LayoutCachedTop =698
+                    LayoutCachedWidth =9683
+                    LayoutCachedHeight =1013
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    GroupTable =3
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =10091
+                    Top =680
+                    Width =1305
+                    Height =315
+                    Name ="Bezeichnungsfeld57"
+                    Caption ="§ 72 a I SGB 8"
+                    GUID = Begin
+                        0x39cb6c7437549146b0e88d8f63d3d7d9
+                    End
+                    LayoutCachedLeft =10091
+                    LayoutCachedTop =680
+                    LayoutCachedWidth =11396
+                    LayoutCachedHeight =995
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =4373
+                    Top =698
+                    Width =1500
+                    Height =315
+                    Name ="FÜZ_eingesehen_am_Bez"
+                    Caption ="Eingesehen am"
+                    GUID = Begin
+                        0x13c26302dc1ba14da8be5aa281b75dff
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    LayoutCachedLeft =4373
+                    LayoutCachedTop =698
+                    LayoutCachedWidth =5873
+                    LayoutCachedHeight =1013
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GroupTable =3
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =11508
+                    Top =684
+                    Width =1164
+                    Height =312
+                    Name ="Bezeichnungsfeld76"
+                    Caption ="ohne Eintrag"
+                    GUID = Begin
+                        0x912326f521155b409734b173094c87a9
+                    End
+                    LayoutCachedLeft =11508
+                    LayoutCachedTop =684
+                    LayoutCachedWidth =12672
+                    LayoutCachedHeight =996
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =60
+                    Top =56
+                    Width =14112
+                    Height =360
+                    ColumnOrder =1
+                    FontWeight =700
+                    ForeColor =-2147483615
+                    Name ="Überschrift"
+                    GUID = Begin
+                        0x376685a750bf044080609997a3837938
+                    End
+                    TopPadding =113
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =14172
+                    LayoutCachedHeight =416
+                    BackThemeColorIndex =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =60
+                    Top =698
+                    Width =2664
+                    Height =315
+                    Name ="Bezeichnungsfeld81"
+                    Caption ="Verband"
+                    GUID = Begin
+                        0xa968e36a8c1482428a2d45606c72c6a5
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =698
+                    LayoutCachedWidth =2724
+                    LayoutCachedHeight =1013
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =14229
+                    Top =56
+                    Width =612
+                    Height =360
+                    ColumnOrder =0
+                    TabIndex =1
+                    ForeColor =-2147483615
+                    Name ="Pers_ID"
+                    GUID = Begin
+                        0x8d1c4155d4035046b0a892973f59ccc6
+                    End
+                    TopPadding =113
+
+                    LayoutCachedLeft =14229
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =14841
+                    LayoutCachedHeight =416
+                    BackThemeColorIndex =1
+                End
+            End
+        End
+        Begin Section
+            CanGrow = NotDefault
+            CanShrink = NotDefault
+            Height =453
+            Name ="Detailbereich"
+            GUID = Begin
+                0xf0d2a77e8948de4eaecf34b7b92fb20a
+            End
+            AutoHeight =255
+            AlternateBackColor =15527148
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2798
+                    Top =60
+                    Width =1500
+                    Height =345
+                    ColumnWidth =1515
+                    TabIndex =4
+                    ForeColor =-2147483615
+                    Name ="FÜZ_Ausstellungsdatum"
+                    ControlSource ="FÜZ_Ausstellungsdatum"
+                    Format ="Short Date"
+                    OnEnter ="[Event Procedure]"
+                    GUID = Begin
+                        0xb97027c0a43c8a4bb38b83279dab2b4e
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =2798
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =4298
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =3
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5948
+                    Top =60
+                    Width =3735
+                    Height =345
+                    ColumnWidth =3000
+                    TabIndex =6
+                    ForeColor =-2147483615
+                    Name ="FÜZ_eingesehen_durch"
+                    ControlSource ="FÜZ_eingesehen_durch"
+                    OnEnter ="[Event Procedure]"
+                    GUID = Begin
+                        0x4cc9c72af7f8e645a237c22e507a09e1
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =5948
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =9683
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    GroupTable =3
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =13035
+                    Top =60
+                    Width =1808
+                    Height =340
+                    ForeColor =0
+                    Name ="Button_übernehmen"
+                    Caption ="übernehmen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x1f3e925612ec1049ab5ccbffe819fae6
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =13035
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =14843
+                    LayoutCachedHeight =400
+                    WebImagePaddingLeft =4
+                    WebImagePaddingTop =4
+                    WebImagePaddingRight =3
+                    WebImagePaddingBottom =3
+                End
+                Begin CheckBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    Left =10613
+                    Top =113
+                    Width =239
+                    Height =225
+                    TabIndex =1
+                    Name ="FÜZ_72a_Abs1_SGB_8"
+                    ControlSource ="FÜZ_72a_Abs1_SGB_8"
+                    DefaultValue ="0"
+                    GUID = Begin
+                        0x7d968afe0ae29146bea9e257b64f1b1a
+                    End
+
+                    LayoutCachedLeft =10613
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =10852
+                    LayoutCachedHeight =338
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4373
+                    Top =60
+                    Width =1500
+                    Height =345
+                    TabIndex =5
+                    ForeColor =-2147483615
+                    Name ="FÜZ_eingesehen_am"
+                    ControlSource ="FÜZ_eingesehen_am"
+                    Format ="Short Date"
+                    GUID = Begin
+                        0x9941bbcc7e2ee3449d9cebf81a2536bd
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =4373
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =5873
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GroupTable =3
+                End
+                Begin CheckBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    Left =11962
+                    Top =113
+                    Width =239
+                    Height =225
+                    TabIndex =2
+                    Name ="FÜZ_ohne_Einträge"
+                    ControlSource ="FÜZ_ohne_Einträge"
+                    DefaultValue ="0"
+                    GUID = Begin
+                        0x3220c4f61db02d40a247a66f84484515
+                    End
+
+                    LayoutCachedLeft =11962
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =12201
+                    LayoutCachedHeight =338
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =60
+                    Top =60
+                    Width =2664
+                    Height =345
+                    TabIndex =3
+                    ForeColor =-2147483615
+                    Name ="VER_Name"
+                    ControlSource ="VER_Name"
+                    Format ="Short Date"
+                    GUID = Begin
+                        0x56377adfea8e4243a4c589c4d9042046
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =2724
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+            End
+        End
+        Begin FormFooter
+            Height =850
+            Name ="Formularfuß"
+            GUID = Begin
+                0x667f0a93d37e5143b8922333a26b7c90
+            End
+            Begin
+                Begin Line
+                    OverlapFlags =85
+                    Left =62
+                    Top =113
+                    Width =15026
+                    Name ="Linie44"
+                    GUID = Begin
+                        0x62756f63556b1a469c93ede0e3016b5c
+                    End
+                    LayoutCachedLeft =62
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =15088
+                    LayoutCachedHeight =113
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =60
+                    Top =228
+                    Width =2143
+                    Height =510
+                    ForeColor =0
+                    Name ="Button_Abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xe5a58a798d17b647afeb977513272bec
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =228
+                    LayoutCachedWidth =2203
+                    LayoutCachedHeight =738
+                    WebImagePaddingLeft =4
+                    WebImagePaddingTop =4
+                    WebImagePaddingRight =3
+                    WebImagePaddingBottom =3
+                    Overlaps =1
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+
+Public Sub Button_Abbrechen_Click()
+On Error GoTo sprFehler
+
+
+DoCmd.Close acForm, "FÜZ Suchtreffer zentral", acSaveNo
+Forms("Person Menü").Person_Unterformular_Führungszeugnis.SourceObject = "PersFÜZ Mehrfachtreffer"
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ Suchtreffer zentral", "Button_Abbrechen_Click")
+
+End Sub
+
+Public Sub Button_übernehmen_Click()
+On Error GoTo sprFehler
+
+
+Dim intFÜZ_ID As Long
+
+
+'Es dürfen nur exakte Treffer übernommen werden
+If Me!Trefferart.Value <> 1 Then
+   Call Erfolgsmeldung(2, "Für die direkte Übernahme eines Eintrags ist erforderlich, dass Nachname, Vorname und Geburtsdatum der Person identisch sind. Bitte kontaktieren Sie den Quell-Verband und gleichen Sie dort die Personalien ab.", 1, True, False)
+   Exit Sub
+   End If
+
+
+
+'Prüfen, ob das Führungszeugnis bereits kopiert / übernommen wurde
+If SPCount("FÜZ_ID", "Führungszeugnisse", "ZFÜZ_ID=" & Me!ZFÜZ_ID.Value & " AND Pers_ID=" & Me.Pers_ID.Value) > 0 Then
+   Call Erfolgsmeldung(2, "Das ausgewählte Führungszeugnis wurde bereits aus dem Bundesbestand kopiert und für die Person übernommen. " & _
+                          "Eine doppelte Übernahme ist nicht möglich!", 2, True, False)
+   GoTo sprAusstieg
+   End If
+
+
+
+'Vor der Datenübernahme noch einmal definitiv nachfragen
+Select Case Meldung("Sollen wirklich die Daten zum Führungszeugnis des anderen Verbands übernommen werden? Alle Schritte werden lückenlos in der Datenbank protokolliert.", vbYesNo, "Sicherheitsfrage vor Datenübernahme")
+          
+       Case vbNo
+            Exit Sub
+
+       End Select
+
+
+'Jetzt den neuen Eintrag erstellen - zuletzt geändert am: 13.09.2018
+intFÜZ_ID = SPAktionsabfrage("Prod_Insert_Führungszeugnis", 1, CIntNull(Me!ZFÜZ_ID.Value), Me.Pers_ID.Value, Me!VER_ID.Value, 2, SQLDatum(Me.FÜZ_Ausstellungsdatum.Value), _
+                             SQLDatum(Me.FÜZ_eingesehen_am.Value), Me.FÜZ_eingesehen_durch.Value, CIntNull(FÜZ_72a_Abs1_SGB_8), CIntNull(Me.FÜZ_ohne_Einträge.Value), _
+                             Me!FÜZ_Hinweistext.Value, TempVars("Benutzer_ID").Value, 1)
+
+
+'Fehler abfangen
+If intFÜZ_ID = 0 Then
+   Call Erfolgsmeldung(2, "Fehler beim Kopieren des Datenbankeintrags zum Führungszeugnis aus der Zentraldatei!", 3, True, False)
+   Exit Sub
+   End If
+
+
+'Logeintrag erzeugen
+If Funktion_Logeintrag_Führungszeugnis(Me.Pers_ID.Value, intFÜZ_ID, Null, 8, "Eintrag zu einem Führungszeugnis aus der Zentraldatei kopiert (Quelle: " & Me.VER_Name.Value & ")") = False Then
+   Call Erfolgsmeldung(2, "Fehler beim Erstellen des Logeintrages!", 3, True, False)
+   End If
+
+
+'Ansicht im Personenmenü aktualisieren, falls das Menü geladen ist
+If isloaded("Person Menü") = True Then
+   If Forms("Person Menü").Person_Unterformular_Führungszeugnis.Form.Filter = vbNullString Then
+      Forms("Person Menü").Person_Unterformular_Führungszeugnis.Form.Filter = "FÜZ_ID>0"
+      Else
+      Forms("Person Menü").Person_Unterformular_Führungszeugnis.Form.Filter = Forms("Person Menü").Person_Unterformular_Führungszeugnis.Form.Filter
+      End If
+   
+   If Forms("Person Menü").Person_Unterformular_Führungszeugnis.Form.FilterOn = False Then Forms("Person Menü").Person_Unterformular_Führungszeugnis.Form.FilterOn = True
+   
+   End If
+
+
+sprAusstieg:
+
+
+'Formular schließen
+DoCmd.Close acForm, "FÜZ Suchtreffer zentral", acSaveNo
+Forms("Person Menü").Person_Unterformular_Führungszeugnis.SourceObject = "PersFÜZ Mehrfachtreffer"
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_FÜZ Suchtreffer zentral", "Button_übernehmen_Click")
+
+End Sub

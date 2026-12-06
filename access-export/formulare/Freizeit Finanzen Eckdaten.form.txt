@@ -1,0 +1,1073 @@
+Version =20
+VersionRequired =20
+Checksum =-857557672
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =14742
+    DatasheetFontHeight =11
+    ItemSuffix =7
+    Right =18384
+    Bottom =9282
+    DatasheetGridlinesColor =15062992
+    Filter ="FZ_ID>0"
+    RecSrcDt = Begin
+        0x1aca3bb22e7ae440
+    End
+    GUID = Begin
+        0xc0a241bb1699eb48afc8d5e5472b2471
+    End
+    RecordSource ="ptProd_Aufruf_Freizeit_Finanzen_Eckdaten"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00353ef8001010009009a0b3408640001000f00b00402000100 ,
+        0xb004030001004134000044010000000020049a1f94493701707c826e20049a1f ,
+        0x20049a1fa0490000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00353ef8001010009009a0b3408640001000f00b00402000100 ,
+        0xb004030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            FontName ="Calibri"
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderColor =16777215
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =1701
+            Name ="Detailbereich"
+            GUID = Begin
+                0xabc96a9d76c1ef409b8f6a24bb6d1ce1
+            End
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2092
+                    Top =108
+                    Width =4077
+                    Height =317
+                    FontWeight =700
+                    BackColor =14282978
+                    BorderColor =10658208
+                    Name ="BUK_Einnahmentext"
+                    ControlSource ="BUK_Einnahmentext"
+                    GUID = Begin
+                        0x789400ea1d3df04089ac04d6206a99c2
+                    End
+
+                    LayoutCachedLeft =2092
+                    LayoutCachedTop =108
+                    LayoutCachedWidth =6169
+                    LayoutCachedHeight =425
+                    BackThemeColorIndex =9
+                    BackTint =20.0
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            Left =108
+                            Top =109
+                            Width =1941
+                            Height =315
+                            FontWeight =700
+                            BackColor =14282978
+                            BorderColor =-2147483633
+                            Name ="Bezeichnungsfeld544"
+                            Caption ="B.-konto Einnahmen:"
+                            GUID = Begin
+                                0xe4d2444dbb45204596bcc5b0bf3ca536
+                            End
+                            LayoutCachedLeft =108
+                            LayoutCachedTop =109
+                            LayoutCachedWidth =2049
+                            LayoutCachedHeight =424
+                            ThemeFontIndex =-1
+                            BackThemeColorIndex =9
+                            BackTint =20.0
+                            BorderThemeColorIndex =-1
+                            BorderTint =100.0
+                            ForeTint =100.0
+                            GridlineThemeColorIndex =-1
+                            GridlineShade =100.0
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =6231
+                    Top =108
+                    Width =967
+                    Height =318
+                    TabIndex =1
+                    ForeColor =-2147483630
+                    Name ="BUK_ID_Einnahmen_ändern"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x3bd678152536d8429212300a4b006f83
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =6231
+                    LayoutCachedTop =108
+                    LayoutCachedWidth =7198
+                    LayoutCachedHeight =426
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    UseTheme =0
+                    Shape =0
+                    Gradient =0
+                    BackThemeColorIndex =-1
+                    BackTint =100.0
+                    BorderColor =0
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ThemeFontIndex =-1
+                    HoverThemeColorIndex =-1
+                    HoverTint =100.0
+                    PressedThemeColorIndex =-1
+                    PressedShade =100.0
+                    HoverForeThemeColorIndex =-1
+                    HoverForeTint =100.0
+                    PressedForeThemeColorIndex =-1
+                    PressedForeTint =100.0
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =6344
+                    Top =621
+                    Width =279
+                    Height =317
+                    TabIndex =2
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="BUK_ID_Einnahmen"
+                    ControlSource ="BUK_ID_Einnahmen"
+                    Format ="\"BUK_ID-\"#"
+                    GUID = Begin
+                        0xcddcb1e42f8d694da950f80a05eef38b
+                    End
+
+                    LayoutCachedLeft =6344
+                    LayoutCachedTop =621
+                    LayoutCachedWidth =6623
+                    LayoutCachedHeight =938
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =9412
+                    Top =108
+                    Width =4077
+                    Height =317
+                    FontWeight =700
+                    TabIndex =3
+                    BackColor =13816815
+                    BorderColor =10658208
+                    Name ="BUK_Ausgabentext"
+                    ControlSource ="BUK_Ausgabentext"
+                    GUID = Begin
+                        0x4bb6ccb65146ae4a839c69302d57c15b
+                    End
+
+                    LayoutCachedLeft =9412
+                    LayoutCachedTop =108
+                    LayoutCachedWidth =13489
+                    LayoutCachedHeight =425
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            Left =7428
+                            Top =109
+                            Width =1941
+                            Height =315
+                            FontWeight =700
+                            BackColor =13816815
+                            BorderColor =-2147483633
+                            Name ="Bezeichnungsfeld549"
+                            Caption ="B.-konto Ausgaben:"
+                            GUID = Begin
+                                0x2609a75e2b69b84396ab4f787646270a
+                            End
+                            LayoutCachedLeft =7428
+                            LayoutCachedTop =109
+                            LayoutCachedWidth =9369
+                            LayoutCachedHeight =424
+                            ThemeFontIndex =-1
+                            BackThemeColorIndex =-1
+                            BorderThemeColorIndex =-1
+                            BorderTint =100.0
+                            ForeTint =100.0
+                            GridlineThemeColorIndex =-1
+                            GridlineShade =100.0
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =13549
+                    Top =108
+                    Width =967
+                    Height =318
+                    TabIndex =4
+                    ForeColor =-2147483630
+                    Name ="BUK_ID_Ausgaben_ändern"
+                    Caption ="ändern"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x22f82965b9dfe541a7030f1cb7c6369c
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =13549
+                    LayoutCachedTop =108
+                    LayoutCachedWidth =14516
+                    LayoutCachedHeight =426
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    UseTheme =0
+                    Shape =0
+                    Gradient =0
+                    BackThemeColorIndex =-1
+                    BackTint =100.0
+                    BorderColor =0
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ThemeFontIndex =-1
+                    HoverThemeColorIndex =-1
+                    HoverTint =100.0
+                    PressedThemeColorIndex =-1
+                    PressedShade =100.0
+                    HoverForeThemeColorIndex =-1
+                    HoverForeTint =100.0
+                    PressedForeThemeColorIndex =-1
+                    PressedForeTint =100.0
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =6684
+                    Top =621
+                    Width =279
+                    Height =317
+                    TabIndex =5
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="BUK_ID_Ausgaben"
+                    ControlSource ="BUK_ID_Ausgaben"
+                    Format ="\"BUK_ID-\"#"
+                    GUID = Begin
+                        0x48b2b0a837dbd34b83993aa8b255eac6
+                    End
+
+                    LayoutCachedLeft =6684
+                    LayoutCachedTop =621
+                    LayoutCachedWidth =6963
+                    LayoutCachedHeight =938
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin CommandButton
+                    Transparent = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =6401
+                    Top =1131
+                    Width =239
+                    Height =190
+                    TabIndex =6
+                    Name ="Platzhalter"
+                    GUID = Begin
+                        0x80d4da5c1eabf146b434ba7aa8141cdd
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =6401
+                    LayoutCachedTop =1131
+                    LayoutCachedWidth =6640
+                    LayoutCachedHeight =1321
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    UseTheme =0
+                    Shape =0
+                    Gradient =0
+                    BackThemeColorIndex =-1
+                    BackTint =100.0
+                    BorderColor =0
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ThemeFontIndex =-1
+                    HoverThemeColorIndex =-1
+                    HoverTint =100.0
+                    PressedThemeColorIndex =-1
+                    PressedShade =100.0
+                    HoverForeThemeColorIndex =-1
+                    HoverForeTint =100.0
+                    PressedForeThemeColorIndex =-1
+                    PressedForeTint =100.0
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =108
+                    Top =564
+                    Width =4500
+                    Height =315
+                    FontWeight =700
+                    Name ="Bezeichnungsfeld196"
+                    Caption ="Teilnehmerbeiträge und Stornogebühren (Soll):"
+                    Tag ="DetachedLabel"
+                    GUID = Begin
+                        0xa05542515bdf1e489c76a8861b0d500d
+                    End
+                    GridlineStyleTop =1
+                    GridlineStyleBottom =1
+                    GridlineWidthLeft =2
+                    GridlineWidthTop =2
+                    GridlineWidthRight =2
+                    GridlineWidthBottom =2
+                    LayoutCachedLeft =108
+                    LayoutCachedTop =564
+                    LayoutCachedWidth =4608
+                    LayoutCachedHeight =879
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =3
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =4705
+                    Top =571
+                    Width =1461
+                    Height =315
+                    TabIndex =7
+                    Name ="Text197"
+                    ControlSource ="=[TN_Gebühren_Gesamt]+[Stornogebühren]"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0xd80540714c28734f9004d57c80367879
+                    End
+                    ShowDatePicker =0
+
+                    LayoutCachedLeft =4705
+                    LayoutCachedTop =571
+                    LayoutCachedWidth =6166
+                    LayoutCachedHeight =886
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    CurrencySymbol ="€"
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =7428
+                    Top =564
+                    Width =4500
+                    Height =315
+                    FontWeight =700
+                    Name ="Bezeichnungsfeld198"
+                    Caption ="Teilnehmerbeiträge und Stornogebühren (Ist):"
+                    Tag ="DetachedLabel"
+                    GUID = Begin
+                        0x05b6159f7734944aaca7e8ecdcdde13a
+                    End
+                    GridlineStyleTop =1
+                    GridlineStyleBottom =1
+                    GridlineWidthLeft =2
+                    GridlineWidthTop =2
+                    GridlineWidthRight =2
+                    GridlineWidthBottom =2
+                    LayoutCachedLeft =7428
+                    LayoutCachedTop =564
+                    LayoutCachedWidth =11928
+                    LayoutCachedHeight =879
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =3
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =12025
+                    Top =571
+                    Width =1461
+                    Height =315
+                    TabIndex =8
+                    Name ="Text199"
+                    ControlSource ="=[TN_Gebühren_bezahlt]+[Stornozahlung]"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0x9dc9d9b406e56c438a3395a6373d2ed0
+                    End
+                    ShowDatePicker =0
+
+                    LayoutCachedLeft =12025
+                    LayoutCachedTop =571
+                    LayoutCachedWidth =13486
+                    LayoutCachedHeight =886
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    CurrencySymbol ="€"
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =113
+                    Top =961
+                    Width =4500
+                    Height =315
+                    FontWeight =700
+                    Name ="Bezeichnungsfeld208"
+                    Caption ="Sonstige Ausgaben und Einnahmen (Soll):"
+                    Tag ="DetachedLabel"
+                    GUID = Begin
+                        0xc077aa763bbf814db525db479ee6bd10
+                    End
+                    GridlineStyleTop =1
+                    GridlineStyleBottom =1
+                    GridlineWidthLeft =2
+                    GridlineWidthTop =2
+                    GridlineWidthRight =2
+                    GridlineWidthBottom =2
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =961
+                    LayoutCachedWidth =4613
+                    LayoutCachedHeight =1276
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =3
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =4710
+                    Top =961
+                    Width =1461
+                    Height =315
+                    TabIndex =9
+                    Name ="Gesamtsumme_Buchungsliste"
+                    ControlSource ="Gesamtsumme_Buchungsliste"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0x86ebcd89b8ec314f930f88c44c5f87ed
+                    End
+                    ShowDatePicker =0
+
+                    LayoutCachedLeft =4710
+                    LayoutCachedTop =961
+                    LayoutCachedWidth =6171
+                    LayoutCachedHeight =1276
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =108
+                    Top =1361
+                    Width =4500
+                    Height =315
+                    FontWeight =700
+                    Name ="Bezeichnungsfeld210"
+                    Caption ="Differenz Einnahmen und Ausgaben (Soll):"
+                    Tag ="DetachedLabel"
+                    GUID = Begin
+                        0x64cc33346e55614ca7666f37f4bdcaca
+                    End
+                    GridlineStyleTop =1
+                    GridlineStyleBottom =1
+                    GridlineWidthLeft =2
+                    GridlineWidthTop =2
+                    GridlineWidthRight =2
+                    GridlineWidthBottom =2
+                    LayoutCachedLeft =108
+                    LayoutCachedTop =1361
+                    LayoutCachedWidth =4608
+                    LayoutCachedHeight =1676
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =3
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =4705
+                    Top =1361
+                    Width =1461
+                    Height =315
+                    TabIndex =10
+                    Name ="Finanzübersicht"
+                    ControlSource ="Finanzübersicht"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0x1b61afc57ffbde49ac384f1fa487c228
+                    End
+                    ShowDatePicker =0
+
+                    LayoutCachedLeft =4705
+                    LayoutCachedTop =1361
+                    LayoutCachedWidth =6166
+                    LayoutCachedHeight =1676
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =7428
+                    Top =961
+                    Width =4500
+                    Height =315
+                    FontWeight =700
+                    Name ="Bezeichnungsfeld204"
+                    Caption ="Sonstige Ausgaben und Einnahmen (Ist):"
+                    Tag ="DetachedLabel"
+                    GUID = Begin
+                        0xe67aba48e64f8e4fa6ad5de5a59a473b
+                    End
+                    GridlineStyleTop =1
+                    GridlineStyleBottom =1
+                    GridlineWidthLeft =2
+                    GridlineWidthTop =2
+                    GridlineWidthRight =2
+                    GridlineWidthBottom =2
+                    LayoutCachedLeft =7428
+                    LayoutCachedTop =961
+                    LayoutCachedWidth =11928
+                    LayoutCachedHeight =1276
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =3
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =12025
+                    Top =961
+                    Width =1461
+                    Height =315
+                    TabIndex =11
+                    Name ="Bereits_bezahlte_Kosten"
+                    ControlSource ="Bereits_bezahlte_Kosten"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0x0bd14b87f1826e4d857ed9242f7eba3d
+                    End
+                    ShowDatePicker =0
+
+                    LayoutCachedLeft =12025
+                    LayoutCachedTop =961
+                    LayoutCachedWidth =13486
+                    LayoutCachedHeight =1276
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin Label
+                    OverlapFlags =85
+                    Left =7428
+                    Top =1351
+                    Width =4500
+                    Height =315
+                    FontWeight =700
+                    Name ="Bezeichnungsfeld206"
+                    Caption ="Differenz Einnahmen und Ausgaben (Ist):"
+                    Tag ="DetachedLabel"
+                    GUID = Begin
+                        0x9210e76d904f1f4b8171ecc9dae5d0e5
+                    End
+                    GridlineStyleTop =1
+                    GridlineStyleBottom =1
+                    GridlineWidthLeft =2
+                    GridlineWidthTop =2
+                    GridlineWidthRight =2
+                    GridlineWidthBottom =2
+                    LayoutCachedLeft =7428
+                    LayoutCachedTop =1351
+                    LayoutCachedWidth =11928
+                    LayoutCachedHeight =1666
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin TextBox
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextAlign =3
+                    BackStyle =0
+                    IMESentenceMode =3
+                    Left =12025
+                    Top =1351
+                    Width =1461
+                    Height =315
+                    TabIndex =12
+                    Name ="Text207"
+                    ControlSource ="=[TN_Gebühren_bezahlt]+[Stornozahlung]+[Bereits_bezahlte_Kosten]"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0x22bbec2bba133c4fb6b0935fe0f93a71
+                    End
+                    ShowDatePicker =0
+
+                    LayoutCachedLeft =12025
+                    LayoutCachedTop =1351
+                    LayoutCachedWidth =13486
+                    LayoutCachedHeight =1666
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =13549
+                    Top =568
+                    Width =967
+                    Height =318
+                    TabIndex =13
+                    ForeColor =-2147483630
+                    Name ="Button_alle_erledigen"
+                    Caption ="Alle"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xe31ace2db98f0f44a1a498140318244d
+                    End
+                    ImageData = Begin
+                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000090a46869 ,
+                        0x90a4686000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000090a4684e90a468fc ,
+                        0x90a468f690a4682d000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000090a4683690a468f690a468ff ,
+                        0x90a468ff90a468db90a4680f0000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000090a4682d90a468ea90a468ff90a468ff ,
+                        0x90a468ff90a468ff90a468b40000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000090a4681b90a468e490a468ff90a468ff90a468ae ,
+                        0x90a468ba90a468ff90a468ff90a4687e00000000000000000000000000000000 ,
+                        0x000000000000000090a4680f90a468d290a468ff90a468ff90a468bd90a46806 ,
+                        0x90a4681590a468e790a468ff90a468fc90a46848000000000000000000000000 ,
+                        0x000000000000000090a4684290a468ff90a468ff90a468c990a4680f00000000 ,
+                        0x0000000090a4683c90a468fc90a468ff90a468ed90a468210000000000000000 ,
+                        0x00000000000000000000000090a4685790a468cc90a468150000000000000000 ,
+                        0x000000000000000090a4687b90a468ff90a468ff90a468cc90a4680600000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000090a468b790a468ff90a468ff90a4689c00000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000090a4681590a468e190a468ff90a468ff90a46863 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000090a4683c90a468f990a468ff90a468f9 ,
+                        0x90a4683300000000000000000000000000000000000000000000000000000000 ,
+                        0x000000000000000000000000000000000000000090a4687590a468ff90a468ff ,
+                        0x90a4689300000000000000000000000000000000000000000000000000000000 ,
+                        0x00000000000000000000000000000000000000000000000090a468ab90a46887 ,
+                        0x90a4680300000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000
+                    End
+
+                    LayoutCachedLeft =13549
+                    LayoutCachedTop =568
+                    LayoutCachedWidth =14516
+                    LayoutCachedHeight =886
+                    PictureCaptionArrangement =4
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                    UseTheme =0
+                    Shape =0
+                    Gradient =0
+                    BackThemeColorIndex =-1
+                    BackTint =100.0
+                    BorderColor =0
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ThemeFontIndex =-1
+                    HoverThemeColorIndex =-1
+                    HoverTint =100.0
+                    PressedThemeColorIndex =-1
+                    PressedShade =100.0
+                    HoverForeThemeColorIndex =-1
+                    HoverForeTint =100.0
+                    PressedForeThemeColorIndex =-1
+                    PressedForeTint =100.0
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+
+
+Public Sub BUK_ID_Einnahmen_ändern_Click()
+
+On Error GoTo sprFehler
+
+
+If SPRecordsource("Prod_Aufruf_Buchungskategorien", "_FZ", TempVars("VER_ID").Value, 2) = "" Then GoTo sprFehler
+Forms("Freizeit Menü").Freizeit_Unterformular_Buchhaltung.SourceObject = "Freizeit Auswahl Buchungskategorie"
+Forms("Freizeit Menü").Freizeit_Unterformular_Buchhaltung.Form.Einnahme.Value = True
+
+
+On Error GoTo 0
+Exit Sub
+
+
+
+sprFehler:
+
+If Fehler_Entwickler() = True Then Stop: Resume
+   
+Call Fehler("Form_Freizeit Finanzen Eckdaten", "BUK_ID_Einnahmen_ändern_Click", 0, Err.Description)
+
+End Sub
+
+
+Public Sub BUK_ID_Ausgaben_ändern_Click()
+
+On Error GoTo sprFehler
+
+
+If SPRecordsource("Prod_Aufruf_Buchungskategorien", "_FZ", TempVars("VER_ID").Value, 2) = "" Then GoTo sprFehler
+Forms("Freizeit Menü").Freizeit_Unterformular_Buchhaltung.SourceObject = "Freizeit Auswahl Buchungskategorie"
+Forms("Freizeit Menü").Freizeit_Unterformular_Buchhaltung.Form.Einnahme.Value = False
+
+
+On Error GoTo 0
+Exit Sub
+
+
+
+sprFehler:
+
+If Fehler_Entwickler() = True Then Stop: Resume
+
+Call Fehler("Form_Freizeit Finanzen Eckdaten", "BUK_ID_Ausgaben_ändern_Click", 0, Err.Description)
+
+End Sub
+
+
+
+Public Sub Button_alle_erledigen_Click()
+On Error GoTo sprFehler
+
+
+
+'Öffnet das Formular zur weiteren Auswahl der Aktion
+DoCmd.OpenForm "FZ Teilnehmergebühren ausbuchen", acNormal, , , acFormEdit, acWindowNormal
+Forms("FZ Teilnehmergebühren ausbuchen").FZ_ID.Value = Me!FZ_ID.Value
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Freizeit Finanzen Eckdaten", "Button_alle_erledigen_Click")
+
+End Sub

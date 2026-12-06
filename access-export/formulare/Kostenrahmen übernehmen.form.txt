@@ -1,0 +1,807 @@
+Version =20
+VersionRequired =20
+Checksum =1591003327
+Begin Form
+    PopUp = NotDefault
+    RecordSelectors = NotDefault
+    MaxButton = NotDefault
+    MinButton = NotDefault
+    NavigationButtons = NotDefault
+    CloseButton = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    TabularCharSet =186
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =9807
+    DatasheetFontHeight =11
+    ItemSuffix =10
+    Left =-15818
+    Top =-18683
+    Right =7297
+    Bottom =-6173
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xa98822e6f478e340
+    End
+    GUID = Begin
+        0x27ce68aa1af23e40a310f5ff528b222e
+    End
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010400029c00780e0fff8003010009009a0b3408640001000700580202000100 ,
+        0x5802020000000000a28d6077784c98000055980088479800e446980000559800 ,
+        0xf08d607700550000000000000000000000000000000000000000000001000000 ,
+        0x02000000010000000000000000000000000000000000000000000000780e0000 ,
+        0x010101010002000001000000000000000000000038000000800d0000b80d0000 ,
+        0x40000000f80d0000800000000000000000000000110007044500500053004f00 ,
+        0x4e002000570046002d0043003500320039003000200053006500720069006500 ,
+        0x7300000000000000000000000000000000000000000000000200000000000000 ,
+        0x100e00000000000000000000010000000100030000002b005802580207000000 ,
+        0x0000090034089a0b1e001e001e001e0034089a0b3b0391040100000006001600 ,
+        0x0000000000000000000000000000000000000200000006000000000000000000 ,
+        0x0200000000020000010000000200000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000003000000040000006400640034089a0b1e001e001e001e0009000000 ,
+        0x0000000000000000ffff00000000000000000000000001000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000200040002000000000000000000010032003200d4fe0000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000010001000000000000000704000000000000000000000000000000000000 ,
+        0x0000000000000020008007080000010001000100040000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000001000000000000070000000000000000000002000200 ,
+        0x06000200000000000000100effffffff0220000000000300e002000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000200 ,
+        0x03000200000000000000000003003200640070fe000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000001000000000000000000000000000000000001000200 ,
+        0x4900000000000000070400000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000030000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000088888888000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000005a7902810000a50001000000 ,
+        0x6010000040000000060000000000000000000000000000000000000000000000 ,
+        0x0000010000000000000000000000000056000000000000008000000700000000 ,
+        0x04000000000005001e001e000000000000000000000000000100ff0100000000 ,
+        0x8112010000000000000000400000000001010101
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040002dc00780e0fff8003010009009a0b3408640001000700580202000100 ,
+        0x5802020000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000001000000 ,
+        0x02000000010000000000000000000000000000000000000000000000780e0000 ,
+        0x010101010002000001000000000000000000000038000000800d0000b80d0000 ,
+        0x40000000f80d0000800000000000000000000000110007044500500053004f00 ,
+        0x4e002000570046002d0043003500320039003000200053006500720069006500 ,
+        0x7300000000000000000000000000000000000000000000000200000000000000 ,
+        0x100e00000000000000000000010000000100030000002b005802580207000000 ,
+        0x0000090034089a0b1e001e001e001e0034089a0b3b0391040100000006001600 ,
+        0x0000000000000000000000000000000000000200000006000000000000000000 ,
+        0x0200000000020000010000000200000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000003000000040000006400640034089a0b1e001e001e001e0009000000 ,
+        0x0000000000000000ffff00000000000000000000000001000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000200040002000000000000000000010032003200d4fe0000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000010001000000000000000704000000000000000000000000000000000000 ,
+        0x0000000000000020008007080000010001000100040000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000001000000000000070000000000000000000002000200 ,
+        0x06000200000000000000100effffffff0220000000000300e002000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000200 ,
+        0x03000200000000000000000003003200640070fe000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000001000000000000000000000000000000000001000200 ,
+        0x4900000000000000070400000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000030000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000088888888000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000005a7902810000a50001000000 ,
+        0x6010000040000000060000000000000000000000000000000000000000000000 ,
+        0x0000010000000000000000000000000056000000000000008000000700000000 ,
+        0x04000000000005001e001e000000000000000000000000000100ff0100000000 ,
+        0x8112010000000000000000400000000001010101
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =8674
+            Name ="Detailbereich"
+            GUID = Begin
+                0xdcdc9ca344eeb94a9b04983cde646186
+            End
+            Begin
+                Begin Label
+                    BackStyle =1
+                    OldBorderStyle =1
+                    OverlapFlags =93
+                    Left =120
+                    Top =6750
+                    Width =9525
+                    Height =1410
+                    BackColor =14083579
+                    Name ="Bezeichnungsfeld5"
+                    Caption ="3. Vorgang abbrechen. Es ergeben sich keine Änderungen.\015\012\015\012\015\012\015"
+                        "\012"
+                    GUID = Begin
+                        0xf4eb3fd5f6340e419cb72fb5b860e69b
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =6750
+                    LayoutCachedWidth =9645
+                    LayoutCachedHeight =8160
+                    BackThemeColorIndex =5
+                    BackTint =20.0
+                    ForeThemeColorIndex =0
+                End
+                Begin Label
+                    BackStyle =1
+                    OldBorderStyle =1
+                    OverlapFlags =93
+                    Left =120
+                    Top =2265
+                    Width =9525
+                    Height =2550
+                    BackColor =13431551
+                    Name ="Bezeichnungsfeld2"
+                    Caption ="1. Der Kostenrahmen für das laufende Jahr wird anhand der tatsächlichen Werte de"
+                        "r Buchungskonten des o.g. Jahres erzeugt. Es werden nur Buchungskonten berücksic"
+                        "htigt, bei denen im früheren Jahr auch Buchungen vorhanden sind.\015\012\015\012"
+                        "Der erzeugte Kostenrahmen orientiert sich damit exakt an der Buchhaltung des ver"
+                        "gangenen Jahres. Die übernommenen Werte können jedoch ungerade sein und entsprec"
+                        "hen möglicherweise nicht dem Kostenrahmen des betreffenden Jahres.\015\012"
+                    GUID = Begin
+                        0x0fd97d8e9b856d4294de37f5066bb0f3
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =2265
+                    LayoutCachedWidth =9645
+                    LayoutCachedHeight =4815
+                    BackThemeColorIndex =7
+                    BackTint =20.0
+                    ForeThemeColorIndex =0
+                End
+                Begin CommandButton
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    Left =228
+                    Top =4197
+                    Width =3122
+                    Height =510
+                    ForeColor =0
+                    Name ="Button_IST"
+                    Caption ="Kostenrahmen aus IST-Stand"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xd66dd3999e9b3542993f2b037220f371
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =228
+                    LayoutCachedTop =4197
+                    LayoutCachedWidth =3350
+                    LayoutCachedHeight =4707
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin Label
+                    OldBorderStyle =1
+                    OverlapFlags =85
+                    Left =113
+                    Top =691
+                    Width =9525
+                    Height =1455
+                    Name ="Bezeichnungsfeld45"
+                    Caption ="Sie haben ausgewählt, dass der Kostenrahmen eines früheren Jahres für das aktuel"
+                        "le Jahr übernommen werden soll. Alle bereits vorhandenen Werte bestehender Koste"
+                        "nrahmen werden dadurch überschrieben.\015\012\015\012Hierzu stehen mehrere Auswa"
+                        "hlmöglichkeiten zur Verfügung:"
+                    GUID = Begin
+                        0x56d4abcf0db01843aa13e339c935b437
+                    End
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =691
+                    LayoutCachedWidth =9638
+                    LayoutCachedHeight =2146
+                    ForeThemeColorIndex =0
+                End
+                Begin Label
+                    OldBorderStyle =1
+                    OverlapFlags =85
+                    TextAlign =2
+                    Left =113
+                    Top =56
+                    Width =9525
+                    Height =510
+                    FontSize =16
+                    FontWeight =700
+                    ForeColor =255
+                    Name ="Überschrift"
+                    Caption ="Übernahme des Kostenrahmens"
+                    GUID = Begin
+                        0x1c40be905d3e9e4ea37aefb388ac3533
+                    End
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =9638
+                    LayoutCachedHeight =566
+                End
+                Begin Label
+                    BackStyle =1
+                    OldBorderStyle =1
+                    OverlapFlags =93
+                    Left =120
+                    Top =4920
+                    Width =9525
+                    Height =1695
+                    BackColor =14282978
+                    Name ="Bezeichnungsfeld3"
+                    Caption ="2. Der Kostenrahmen für das laufende Jahr wird anhand des Kostenrahmens des betr"
+                        "effenden Jahres erzeugt. Ob der Kostenrahmen in dem Jahr tatsächlich eingehalten"
+                        " wurde bleibt unberücksichtigt. Der erzeugte Kostenrahmen orientiert sich damit "
+                        "an der Planung des vergangenen Jahres. \015\012\015\012\015\012"
+                    GUID = Begin
+                        0x456b490bfee6504083866bf948784b56
+                    End
+                    LayoutCachedLeft =120
+                    LayoutCachedTop =4920
+                    LayoutCachedWidth =9645
+                    LayoutCachedHeight =6615
+                    BackThemeColorIndex =9
+                    BackTint =20.0
+                    ForeThemeColorIndex =0
+                End
+                Begin CommandButton
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    Left =233
+                    Top =5884
+                    Width =3122
+                    Height =510
+                    TabIndex =1
+                    ForeColor =0
+                    Name ="Button_SOLL"
+                    Caption ="Kostenrahmen aus SOLL-Stand"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xc0547e67f2317449a999d0ad151da270
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =233
+                    LayoutCachedTop =5884
+                    LayoutCachedWidth =3355
+                    LayoutCachedHeight =6394
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =215
+                    TextFontCharSet =0
+                    Left =225
+                    Top =7200
+                    Width =3122
+                    Height =510
+                    TabIndex =2
+                    ForeColor =0
+                    Name ="Button_Abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x95d073cd62ab6c4c8a5746ac86c9e08e
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =225
+                    LayoutCachedTop =7200
+                    LayoutCachedWidth =3347
+                    LayoutCachedHeight =7710
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                    Overlaps =1
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =8670
+                    Top =8280
+                    Width =960
+                    Height =340
+                    TabIndex =3
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="KR_Übernahme_Jahr"
+                    GUID = Begin
+                        0x308e3d63df75494ca2ebf79634bd4804
+                    End
+
+                    LayoutCachedLeft =8670
+                    LayoutCachedTop =8280
+                    LayoutCachedWidth =9630
+                    LayoutCachedHeight =8620
+                    BorderThemeColorIndex =-1
+                    BorderShade =100.0
+                    ThemeFontIndex =-1
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+
+
+
+'---------------------------------------------------------------------------------------
+' Prozedur       : Button_IST_Click
+' Autor          : Stefan
+' Datum          : 22.09.2018
+' Beschreibung   :
+'---------------------------------------------------------------------------------------
+'
+Public Sub Button_IST_Click()
+On Error GoTo sprFehler
+
+
+
+
+Dim intBU_ID As Long
+Dim intKostenrahmen As Double
+Dim intAnzahl As Integer
+
+Dim rst As DAO.Recordset
+                   
+
+'Jetzt den Recordset mit den vorherigen Werten öffnen
+Set rst = SPRecordset("Prod_Bericht_Buchhaltung_Listen", 1, TempVars("VER_ID").Value, 415, "", "", _
+                      TempVars("Benutzer_ID").Value, Me.KR_Übernahme_Jahr.Value & "0101", Me.KR_Übernahme_Jahr.Value & "1231")
+
+
+With rst
+     
+     If .EOF Then
+        Call Erfolgsmeldung(2, "Im eingetragenen Jahr " & Me.KR_Übernahme_Jahr.Value & " sind keine Buchungswerte vorhanden, die in den Kostenrahmen " & _
+                          "des laufenden Jahres übernommen werden können!", 2, True, False)
+        Exit Sub
+        End If
+
+     .MoveFirst
+     
+     'Für jedes Buchungskonto den Wert übernehmen
+     Do Until .EOF
+         
+        'Nur Kostenrahmen übernehmen, falls eine Gesamtsumme über 0 vorliegt
+        If .Fields("BU_Betrag").Value <> 0 Then
+           
+           'Wenn schon ein Kostenrahmen vorliegt updaten - ansonsten neu erzeugen
+           If SPCount("BU_ID", "Buchungen", "BU_Datum='" & Format(Date, "yyyy") & "0101'" & " AND BUA_ID=100 AND BK_ID=" & .Fields("BK_ID").Value) > 0 Then
+              
+              intBU_ID = SPLookup("BU_ID", "Buchungen", "BU_Datum='" & Format(Date, "yyyy") & "0101'" & " AND BUA_ID=100 AND BK_ID=" & .Fields("BK_ID").Value)
+              intKostenrahmen = SPLookup("BU_Betrag", "Buchungen", "BU_ID=" & intBU_ID)
+              
+              
+              'Code zuletzt geändert am: 08.02.2019
+              If SPAktionsabfrage("Prod_Update_Buchung", 1, intBU_ID, Null, Null, Null, Null, Null, Null, Null, Null, Null, 100, Null, Null, Null, .Fields("BU_Betrag").Value, Null, Null, Null, Null, Null, TempVars("Benutzer_ID").Value) = 0 Then
+                 Call Erfolgsmeldung(2, "Fehler beim Einstellen des Kostenrahmens!", 2, True, False)
+                 GoTo sprWeiter
+                 End If
+              
+              intAnzahl = intAnzahl + 1
+              
+              Else
+              
+              'Code zuletzt geändert am: 24.01.2020
+              intBU_ID = SPAktionsabfrage("Prod_Insert_Buchung", 1, .Fields("BK_ID").Value, Null, Null, Null, Null, Null, Null, Null, Null, 100, Null, Format(Date, "yyyy") & "0101", .Fields("BU_Betrag").Value, _
+                                          "Kostenrahmen", "", "", TempVars("Benutzer_ID").Value, 1)
+
+              intAnzahl = intAnzahl + 1
+              
+              End If
+           
+           
+           
+           End If
+         
+         
+sprWeiter:
+         
+        .MoveNext
+        Loop
+        
+     .Close
+     End With
+
+
+Set rst = Nothing
+
+
+'Erfolgsmeldung ausgeben
+Call Erfolgsmeldung(2, "Für " & intAnzahl & " Buchungskonten wurden Kostenrahmen auf Basis des Jahres " & Me.KR_Übernahme_Jahr.Value & " erzeugt / aktualisiert.", 0, True, False)
+
+
+'Formular neu laden
+Forms("Finanzmenü").Unterformular_Buchungskonten.Form.Filter = Forms("Finanzmenü").Unterformular_Buchungskonten.Form.Filter
+If Forms("Finanzmenü").Unterformular_Buchungskonten.Form.FilterOn = False Then Forms("Finanzmenü").Unterformular_Buchungskonten.Form.FilterOn = True
+
+
+'Formular einfach schließen
+DoCmd.Close acForm, "Kostenrahmen übernehmen", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kostenrahmen übernehmen", "Button_IST_Click")
+
+End Sub
+
+
+
+'---------------------------------------------------------------------------------------
+' Prozedur       : Button_SOLL_Click
+' Autor          : Stefan
+' Datum          : 22.09.2018
+' Beschreibung   :
+'---------------------------------------------------------------------------------------
+'
+Public Sub Button_SOLL_Click()
+On Error GoTo sprFehler
+
+
+
+
+Dim intBU_ID As Long
+Dim intKostenrahmen As Double
+Dim intAnzahl As Integer
+
+Dim rst As DAO.Recordset
+                   
+
+'Jetzt den Recordset mit den vorherigen Werten öffnen
+Set rst = SPRecordset("Prod_Bericht_Buchhaltung_Listen", 1, TempVars("VER_ID").Value, 417, "", "", _
+                      TempVars("Benutzer_ID").Value, Me.KR_Übernahme_Jahr.Value & "0101", Me.KR_Übernahme_Jahr.Value & "1231")
+
+
+With rst
+     
+     If .EOF Then
+        Call Erfolgsmeldung(2, "Im eingetragenen Jahr " & Me.KR_Übernahme_Jahr.Value & " sind keine Angaben zu Kostenrahmen vorhanden, die in den Kostenrahmen " & _
+                          "des laufenden Jahres übernommen werden können!", 2, True, False)
+        Exit Sub
+        End If
+
+     .MoveFirst
+     
+     'Für jedes Buchungskonto den Wert übernehmen
+     Do Until .EOF
+         
+        'Nur Kostenrahmen übernehmen, falls eine Gesamtsumme über 0 vorliegt
+        If .Fields("BU_Betrag").Value <> 0 Then
+           
+           'Wenn schon ein Kostenrahmen vorliegt updaten - ansonsten neu erzeugen
+           If SPCount("BU_ID", "Buchungen", "BU_Datum='" & Format(Date, "yyyy") & "0101'" & " AND BUA_ID=100 AND BK_ID=" & .Fields("BK_ID").Value) > 0 Then
+              
+              intBU_ID = SPLookup("BU_ID", "Buchungen", "BU_Datum='" & Format(Date, "yyyy") & "0101'" & " AND BUA_ID=100 AND BK_ID=" & .Fields("BK_ID").Value)
+              intKostenrahmen = SPLookup("BU_Betrag", "Buchungen", "BU_ID=" & intBU_ID)
+              
+              'Code zuletzt geändert am: 08.02.2019
+              If SPAktionsabfrage("Prod_Update_Buchung", 1, intBU_ID, Null, Null, Null, Null, Null, Null, Null, Null, Null, 100, Null, Null, Null, .Fields("BU_Betrag").Value, Null, Null, Null, Null, Null, TempVars("Benutzer_ID").Value) = 0 Then
+                 Call Erfolgsmeldung(2, "Fehler beim Einstellen des Kostenrahmens!", 2, True, False)
+                 GoTo sprWeiter
+                 End If
+              
+              intAnzahl = intAnzahl + 1
+              
+              Else
+              
+              'Code zuletzt geändert am: 24.01.2020
+              intBU_ID = SPAktionsabfrage("Prod_Insert_Buchung", 1, .Fields("BK_ID").Value, Null, Null, Null, Null, Null, Null, Null, Null, 100, Null, Format(Date, "yyyy") & "0101", .Fields("BU_Betrag").Value, _
+                                          "Kostenrahmen", "", "", TempVars("Benutzer_ID").Value, 1)
+
+              intAnzahl = intAnzahl + 1
+              
+              End If
+           
+           
+           
+           End If
+         
+         
+sprWeiter:
+         
+        .MoveNext
+        Loop
+        
+     .Close
+     End With
+
+
+Set rst = Nothing
+
+
+'Erfolgsmeldung ausgeben
+Call Erfolgsmeldung(2, "Für " & intAnzahl & " Buchungskonten wurden Kostenrahmen auf Basis des Jahres " & Me.KR_Übernahme_Jahr.Value & " erzeugt / aktualisiert.", 0, True, False)
+
+
+'Formular neu laden
+Forms("Finanzmenü").Unterformular_Buchungskonten.Form.Filter = Forms("Finanzmenü").Unterformular_Buchungskonten.Form.Filter
+If Forms("Finanzmenü").Unterformular_Buchungskonten.Form.FilterOn = False Then Forms("Finanzmenü").Unterformular_Buchungskonten.Form.FilterOn = True
+
+
+'Formular einfach schließen
+DoCmd.Close acForm, "Kostenrahmen übernehmen", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kostenrahmen übernehmen", "Button_SOLL_Click")
+
+End Sub
+
+
+
+Public Sub Button_Abbrechen_Click()
+On Error GoTo sprFehler
+
+
+'Formular einfach schließen
+DoCmd.Close acForm, "Kostenrahmen übernehmen", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kostenrahmen übernehmen", "Button_Abbrechen_Click")
+
+End Sub

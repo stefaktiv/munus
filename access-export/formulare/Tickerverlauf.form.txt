@@ -1,0 +1,763 @@
+Version =20
+VersionRequired =20
+Checksum =41048768
+Begin Form
+    PopUp = NotDefault
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    OrderByOn = NotDefault
+    AllowDesignChanges = NotDefault
+    ScrollBars =2
+    ViewsAllowed =1
+    TabularCharSet =162
+    PictureSizeMode =1
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =15876
+    DatasheetFontHeight =11
+    ItemSuffix =87
+    Left =5376
+    Top =2508
+    Right =21504
+    Bottom =14976
+    DatasheetGridlinesColor =15062992
+    OrderBy ="Ticker_ID DESC"
+    RecSrcDt = Begin
+        0xcc48d1ba9da4e440
+    End
+    GUID = Begin
+        0x97c5b8ee9627ea4fb263395ee89753de
+    End
+    RecordSource ="Tickerverlauf"
+    Caption ="Tickerverlauf"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb0040300010041340000000001000000e8c61e150100000000000000444e2e01 ,
+        0xa27a346bffff0000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe230000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    OnLoad ="[Event Procedure]"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    PictureSizeMode =4
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00d40503030000010009009a0b3408640001000501b00401000100 ,
+        0xb0040300010041003400000034000000000000000600340048bdff1cf8c3ff1c ,
+        0xc064f71c00005101c0355201887c2f0116dcde77000000000000000000000000 ,
+        0x6ca92f01c0350000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000000000000000000000000000000000000000000050524956 ,
+        0xe230000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000180000000000102710271027 ,
+        0x000010270000000000000000b000a40300000000000000000000000000000000 ,
+        0x0000000000000000030000000000000030021000503403002888040000000000 ,
+        0x00000000000000000000000000000000000000000000000046469ff205000000 ,
+        0x04000000ff00ff00010000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0100000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000b0000000534d544a000000001000a000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x3002000045424441000001000100000001000000010000000100000000000000 ,
+        0x5300740061006e00640061007200640000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000001000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =0
+            FontSize =11
+            BorderColor =-2147483609
+            ForeColor =-2147483615
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+            BorderColor =-2147483609
+        End
+        Begin Image
+            BackStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin CommandButton
+            TextFontCharSet =0
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =-2147483609
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            BackStyle =1
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin BoundObjectFrame
+            SizeMode =3
+            BorderLineStyle =0
+            BackStyle =0
+            Width =4536
+            Height =2835
+            LabelX =-1701
+            BorderColor =-2147483609
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ListBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            Height =1417
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin ComboBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin UnboundObjectFrame
+            BackStyle =0
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin ToggleButton
+            TextFontCharSet =0
+            Width =283
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Tab
+            TextFontCharSet =0
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Attachment
+            BackStyle =0
+            BorderLineStyle =0
+            PictureSizeMode =3
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+            LabelX =-1701
+        End
+        Begin EmptyCell
+            Height =240
+            GridlineColor =12632256
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin FormHeader
+            Height =397
+            Name ="Formularkopf"
+            GUID = Begin
+                0xa83564cf630e324d9bf5475829db2c8e
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =828
+                    Top =36
+                    Width =1152
+                    Height =312
+                    Name ="Ticker_Datum_Bez"
+                    Caption ="Datum"
+                    GUID = Begin
+                        0xde785d76ef8717469493072fa029aff3
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    LayoutCachedLeft =828
+                    LayoutCachedTop =36
+                    LayoutCachedWidth =1980
+                    LayoutCachedHeight =348
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =2
+                    Left =2052
+                    Top =36
+                    Width =756
+                    Height =312
+                    Name ="Ticker_Uhrzeit_Bez"
+                    Caption ="Uhrzeit"
+                    GUID = Begin
+                        0x2628a63de3b0a643be17e940481a5aa2
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    LayoutCachedLeft =2052
+                    LayoutCachedTop =36
+                    LayoutCachedWidth =2808
+                    LayoutCachedHeight =348
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GroupTable =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =2
+                    Left =14088
+                    Top =36
+                    Width =1308
+                    Height =312
+                    Name ="Ticker_Warnhinweis_Bez"
+                    Caption ="Warnhinweis"
+                    GUID = Begin
+                        0x525d549af0bf3e478bf928be3cb55492
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    LayoutCachedLeft =14088
+                    LayoutCachedTop =36
+                    LayoutCachedWidth =15396
+                    LayoutCachedHeight =348
+                    ColumnStart =4
+                    ColumnEnd =4
+                    LayoutGroup =1
+                    GroupTable =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =1
+                    Left =60
+                    Top =36
+                    Width =690
+                    Height =312
+                    ForeColor =-2147483614
+                    Name ="Ticker_ID_Bez"
+                    Caption ="ID"
+                    GUID = Begin
+                        0x3faba715ecc645458ecd1db44114271c
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =36
+                    LayoutCachedWidth =750
+                    LayoutCachedHeight =348
+                    LayoutGroup =1
+                    GroupTable =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =2880
+                    Top =36
+                    Width =11130
+                    Height =312
+                    Name ="Ticker_Text_Bez"
+                    Caption ="Meldungstext *)"
+                    GUID = Begin
+                        0x0c7f81482ac09d419101f835c55f0cb7
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =2880
+                    LayoutCachedTop =36
+                    LayoutCachedWidth =14010
+                    LayoutCachedHeight =348
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =1
+                End
+            End
+        End
+        Begin Section
+            CanGrow = NotDefault
+            CanShrink = NotDefault
+            Height =453
+            Name ="Detailbereich"
+            GUID = Begin
+                0x5a3247f0f394fe40ab24433d749eedac
+            End
+            AlternateBackColor =15527148
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =828
+                    Top =36
+                    Width =1152
+                    Height =312
+                    TabIndex =1
+                    ForeColor =-2147483615
+                    Name ="Ticker_Datum"
+                    ControlSource ="Ticker_Datum"
+                    Format ="Short Date"
+                    GUID = Begin
+                        0x0dead633a3295f49bbd5ca0195289237
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =828
+                    LayoutCachedTop =36
+                    LayoutCachedWidth =1980
+                    LayoutCachedHeight =348
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GroupTable =1
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =2052
+                    Top =36
+                    Width =756
+                    Height =312
+                    TabIndex =2
+                    ForeColor =-2147483615
+                    Name ="Ticker_Uhrzeit"
+                    ControlSource ="Ticker_Uhrzeit"
+                    Format ="Short Time"
+                    ConditionalFormat = Begin
+                        0x0100000066000000010000000000000005000000000000000200000001000000 ,
+                        0xff000000ffffff00000000000000000000000000000000000000000000000000 ,
+                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                        0x300000000000
+                    End
+                    GUID = Begin
+                        0x2514658d4ef0594a956786c684bb379a
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =2052
+                    LayoutCachedTop =36
+                    LayoutCachedWidth =2808
+                    LayoutCachedHeight =348
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    ConditionalFormat14 = Begin
+                        0x010001000000000000000500000001000000ff000000ffffff00010000003000 ,
+                        0x000000000000000000000000000000000000000000
+                    End
+                    GroupTable =1
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =14088
+                    Top =36
+                    Width =1308
+                    Height =312
+                    TabIndex =4
+                    ForeColor =-2147483615
+                    Name ="Ticker_Warnhinweis"
+                    ControlSource ="Ticker_Warnhinweis"
+                    GUID = Begin
+                        0x0d2fc0d4af3dbf4db023a031435f5981
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =14088
+                    LayoutCachedTop =36
+                    LayoutCachedWidth =15396
+                    LayoutCachedHeight =348
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =4
+                    ColumnEnd =4
+                    LayoutGroup =1
+                    GroupTable =1
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =60
+                    Top =36
+                    Width =690
+                    Height =312
+                    ForeColor =-2147483614
+                    Name ="Ticker_ID"
+                    ControlSource ="Ticker_ID"
+                    GUID = Begin
+                        0x9e86e620912c724d8b992979b72ec50d
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    BottomPadding =38
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =36
+                    LayoutCachedWidth =750
+                    LayoutCachedHeight =348
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =1
+                    GroupTable =1
+                End
+                Begin TextBox
+                    Locked = NotDefault
+                    CanGrow = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2880
+                    Top =36
+                    Width =11130
+                    Height =312
+                    TabIndex =3
+                    ForeColor =-2147483615
+                    Name ="Ticker_Text"
+                    ControlSource ="Ticker_Text"
+                    OnDblClick ="[Event Procedure]"
+                    ControlTipText ="Ticker_Text"
+                    GUID = Begin
+                        0x1605fa0115aa914596344ab3887ce9e8
+                    End
+                    GroupTable =1
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =2880
+                    LayoutCachedTop =36
+                    LayoutCachedWidth =14010
+                    LayoutCachedHeight =348
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =3
+                    ColumnEnd =3
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =1
+                End
+            End
+        End
+        Begin FormFooter
+            Height =680
+            Name ="Formularfuß"
+            GUID = Begin
+                0x81c3e13bd3206749bfb7ddce25caa4e5
+            End
+            Begin
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =60
+                    Top =113
+                    Width =2204
+                    Height =460
+                    ForeColor =0
+                    Name ="Button_Schließen"
+                    Caption ="Schließen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xf0d39d5e475ce44189b15d5978533bd1
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =2264
+                    LayoutCachedHeight =573
+                    WebImagePaddingLeft =3
+                    WebImagePaddingTop =3
+                    WebImagePaddingRight =2
+                    WebImagePaddingBottom =2
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =2880
+                    Top =120
+                    Width =7605
+                    Height =315
+                    Name ="Bezeichnungsfeld86"
+                    Caption ="*) Wurde eine Datei ausgegeben, so kann diese mit Doppelklick geöffnet werden"
+                    GUID = Begin
+                        0xbdcfd5ffa7255242bf8db9e4561fa930
+                    End
+                    GroupTable =2
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =2880
+                    LayoutCachedTop =120
+                    LayoutCachedWidth =10485
+                    LayoutCachedHeight =435
+                    LayoutGroup =2
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =2
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+
+
+Private Sub Form_Load()
+On Error GoTo sprFehler
+
+
+Me.OrderBy = "Ticker_ID DESC"
+Me.OrderByOn = True
+
+Me.Button_schließen.SetFocus
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Tickerverlauf", "Form_Load")
+
+End Sub
+
+
+
+Public Sub Button_schließen_Click()
+On Error GoTo sprFehler
+
+
+DoCmd.Close acForm, "Tickerverlauf", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Tickerverlauf", "Button_schließen_Click")
+
+End Sub
+
+
+
+Private Sub Ticker_Text_DblClick(Cancel As Integer)
+On Error GoTo sprFehler
+
+
+Dim strSpeicherpfad As String
+
+If Leer(Me!Ticker_Dateiaufruf.Value) = True Then Exit Sub
+
+
+strSpeicherpfad = Me!Ticker_Dateiaufruf.Value
+
+
+If strSpeicherpfad = vbNullString Then Exit Sub
+
+'Wenn der Speicherpfad nicht leer ist - prüfen, ob der Pfad vorhanden ist
+If Dir(strSpeicherpfad) <> "" Then
+   Call ShellExecute(0, "open", strSpeicherpfad, "", "", vbNormalFocus)
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Tickerverlauf", "Ticker_Text_DblClick")
+
+End Sub

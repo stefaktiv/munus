@@ -1,0 +1,292 @@
+Bereich;Formular;Aktion;Aufruf;Parameter;Steuerelement;Wert;Antworten;Bild;Bemerkung
+Aktionen Verband;Verbände;Prüfen;Verbände;VER_Name='Testlauf Verband';COUNT(*);0;;;keine Reste eines abgebrochenen Laufs? (sonst testlauf_aufraeumen.sql ausführen)
+Aktionen Verband;Hauptmenü;Klick;Button_VER_erstellen_Click;;Button_VER_erstellen;;Testlauf Verband;Verband_angelegt;anlegen (Eingabe der Bezeichnung)
+Aktionen Verband;Verband Menü;Eingabe;;;VER_Kürzel;TLV;;Verband_Kürzel_eingegeben;ändern
+Aktionen Verband;Verband Menü;Klick;Button_übernehmen_Click;;Button_übernehmen;;;;übernehmen
+Aktionen Verband;Verbände;Prüfen;Verbände;VER_Name='Testlauf Verband';VER_Kürzel;TLV;;;gespeichert?
+Aktionen Verband;Verband Menü;Prozedur;Aufruf_VER_Menü;{ID:VER_ID,Verbände,VER_Name='Testlauf Verband'}|1;;;;Verband_wieder_geöffnet;
+Aktionen Verband;Verband Menü;Eingabe;;;VER_Kürzel;XXX;;;ändern und abbrechen
+Aktionen Verband;Verband Menü;Klick;Button_abbrechen_Click;;Button_abbrechen;;Ja;;Abbruchwarnung mit Ja bestätigen
+Aktionen Verband;Verbände;Prüfen;Verbände;VER_Name='Testlauf Verband';VER_Kürzel;TLV;;;Abbrechen hat nichts gespeichert?
+Aktionen Verband;Verband Menü;Prozedur;Aufruf_VER_Menü;{ID:VER_ID,Verbände,VER_Name='Testlauf Verband'}|1;;;;;
+Aktionen Verband;Verband Menü;Klick;Button_Verband_löschen_Click;;Button_Verband_löschen;;Ja|Ja|Ja;Verband_gelöscht;löschen, Sicherheitsfragen mit Ja
+Aktionen Verband;Verbände;Prüfen;Verbände;VER_Name='Testlauf Verband';COUNT(*);0;;;gelöscht?
+Aktionen Verband;Verband Menü;Schließen;;;;;;;
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Termin';COUNT(*);0;;;keine Reste eines abgebrochenen Laufs? (sonst testlauf_aufraeumen.sql ausführen)
+Aktionen Kalender;Hauptmenü;Klick;Kalender_neu_Click;;Kalender_neu;;;Kalender_angelegt;anlegen
+Aktionen Kalender;Kalender Menü;Eingabe;;;Kal_Titel;Testlauf Termin;;Kalender_Titel_eingegeben;
+Aktionen Kalender;Kalender Menü;Eingabe;;;Kal_Typ_Klartext;60;;;Typ Feier (Katalog 45)
+Aktionen Kalender;Kalender Menü;Eingabe;;;Kal_Ort;Gemeindehaus;;;
+Aktionen Kalender;Kalender Menü;Eingabe;;;Kal_Beginn_Zeit;18:30;;;
+Aktionen Kalender;Kalender Menü;Eingabe;;;Kal_Ende_Zeit;20:00;;Kalender_Felder_eingegeben;Format TT.MM.JJJJ und HH:MM
+Aktionen Kalender;Kalender Menü;Klick;Button_übernehmen_Click;;Button_übernehmen;;;;übernehmen
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Termin';COUNT(*);1;;;gespeichert?
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Termin' AND Kal_Typ=60 AND Kal_Ort='Gemeindehaus' AND Kal_Beginn_Zeit='18:30' AND Kal_Ende_Zeit='20:00';COUNT(*);1;;;Typ, Ort und Uhrzeit gespeichert?
+Aktionen Kalender;Kalender Menü;Prozedur;Aufruf_Kalendermenü;{ID:Kal_ID,Kalender,Kal_Titel='Testlauf Termin'}|1;;;;Kalender_wieder_geöffnet;
+Aktionen Kalender;Kalender Menü;Reiter;;;RegisterStr1;1;;;Reiter Personen
+Aktionen Kalender;Kalender Menü;Klick;Button_Neu_Click;;Kal_Unterformular_Personen.Button_Neu;;;Kalender_Person_suchen;Person verknüpfen
+Aktionen Kalender;Kalender Menü;Wert;;;Kal_Unterformular_Personen.Pers_ID;4001;;;Suchbegriff
+Aktionen Kalender;Kalender Menü;Klick;Button_Suchen_Click;;Kal_Unterformular_Personen.Button_Suchen;;;Kalender_Person_Suchtreffer;
+Aktionen Kalender;Kalender Menü;Klick;Button_übernehmen_Click;;Kal_Unterformular_Personen.Button_Übernehmen;;;Kalender_Person_verknüpft;
+Aktionen Kalender;KalVerknüpfung;Prüfen;KalVerknüpfung;Pers_ID=4001 AND Kal_ID IN (SELECT Kal_ID FROM Kalender WHERE Kal_Titel='Testlauf Termin');COUNT(*);1;;;verknüpft?
+Aktionen Kalender;Kalender Menü;Klick;Button_löschen_Click;;Kal_Unterformular_Personen.Button_Löschen;;Ja;Kalender_Person_gelöst;Verknüpfung lösen
+Aktionen Kalender;KalVerknüpfung;Prüfen;KalVerknüpfung;Pers_ID=4001 AND Kal_ID IN (SELECT Kal_ID FROM Kalender WHERE Kal_Titel='Testlauf Termin');COUNT(*);0;;;gelöst?
+Aktionen Kalender;Kalender Menü;Klick;Button_Neu_Click;;Kal_Unterformular_Personen.Button_Neu;;;Kalender_Person_suchen_2;noch einmal verknüpfen (Löschen des Eintrags löst sie mit)
+Aktionen Kalender;Kalender Menü;Wert;;;Kal_Unterformular_Personen.Pers_ID;4001;;;Suchbegriff
+Aktionen Kalender;Kalender Menü;Klick;Button_Suchen_Click;;Kal_Unterformular_Personen.Button_Suchen;;;Kalender_Person_Suchtreffer_2;
+Aktionen Kalender;Kalender Menü;Klick;Button_übernehmen_Click;;Kal_Unterformular_Personen.Button_Übernehmen;;;Kalender_Person_verknüpft_2;
+Aktionen Kalender;KalVerknüpfung;Prüfen;KalVerknüpfung;Pers_ID=4001 AND Kal_ID IN (SELECT Kal_ID FROM Kalender WHERE Kal_Titel='Testlauf Termin');COUNT(*);1;;;verknüpft?
+Aktionen Kalender;Kalender Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;löschen
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Termin';COUNT(*);0;;;gelöscht?
+Aktionen Kalender;KalVerknüpfung;Prüfen;KalVerknüpfung;Kal_ID NOT IN (SELECT Kal_ID FROM Kalender);COUNT(*);0;;;keine verwaisten Verknüpfungen?
+Aktionen Kalender;Kalender Menü;Schließen;;;;;;;
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel LIKE 'Testlauf Import%';COUNT(*);0;;;keine Reste eines abgebrochenen Laufs? (sonst testlauf_aufraeumen.sql ausführen)
+Aktionen Kalender;Hauptmenü;Klick;Kalender_Import_Click;;Kalender_Import;;Datei:Kalender_Import.xlsx|Ja;Kalender_Import;Termine aus Excel einlesen (Testdatei Kalender_Import.xlsx)
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel LIKE 'Testlauf Import%';COUNT(*);3;;;eingelesen?
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Import Einschulung' AND Kal_Typ=20 AND Kal_Beginn_Datum='20000901' AND Kal_Ganzer_Tag=1;COUNT(*);1;;;Datum und Typ richtig?
+Aktionen Kalender;KalVerknüpfung;Prüfen;KalVerknüpfung;Kal_ID IN (SELECT Kal_ID FROM Kalender WHERE Kal_Titel LIKE 'Testlauf Import%');COUNT(*);3;;;Personen verknüpft?
+Aktionen Kalender;Hauptmenü;Klick;Kalender_Import_Click;;Kalender_Import;;Datei:Kalender_Import.xlsx;Kalender_Import_erneut;zweites Einlesen: alle Termine schon vorhanden
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel LIKE 'Testlauf Import%';COUNT(*);3;;;keine Doppelten?
+Aktionen Kalender;Hauptmenü;Reiter;;;Hauptmenü_Register;4;;;Seite Kalender
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_Suchbegriff;Testlauf Import;;;Suchbegriff
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_von;01.01.2000;;;Zeitraum
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_bis;31.12.2030;;;
+Aktionen Kalender;Hauptmenü;Klick;Button_Filter_Click;;Unterformular_Kalendereinträge.Button_Filter;;;Kalender_gefiltert;drei Termine aus dem Import
+Aktionen Kalender;Person Menü;Prozedur;Aufruf_Personenmenü;4002|0;;;;;
+Aktionen Kalender;Person Menü;Reiter;;;Personenmenü;13;;Kalender_Termine_Person;Reiter Termine (Termin aus dem Import)
+Aktionen Kalender;Person Menü;Schließen;;;;;;;
+Aktionen Kalender;Hauptmenü;Klick;Button_Filter_löschen_Click;;Unterformular_Kalendereinträge.Button_Filter_löschen;;;;Filter zurücksetzen
+Aktionen Kalender;Kalender Menü;Prozedur;Aufruf_Kalendermenü;{ID:Kal_ID,Kalender,Kal_Titel='Testlauf Import Einschulung'}|1;;;;;
+Aktionen Kalender;Kalender Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;löschen
+Aktionen Kalender;Kalender Menü;Prozedur;Aufruf_Kalendermenü;{ID:Kal_ID,Kalender,Kal_Titel='Testlauf Import Feier'}|1;;;;;
+Aktionen Kalender;Kalender Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;löschen
+Aktionen Kalender;Kalender Menü;Prozedur;Aufruf_Kalendermenü;{ID:Kal_ID,Kalender,Kal_Titel='Testlauf Import ohne Typ'}|1;;;;;
+Aktionen Kalender;Kalender Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;löschen
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel LIKE 'Testlauf Import%';COUNT(*);0;;;gelöscht?
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Serie';COUNT(*);0;;;keine Reste eines abgebrochenen Laufs?
+Aktionen Kalender;Hauptmenü;Klick;Kalender_neu_Click;;Kalender_neu;;;Kalender_Serie_angelegt;Serie anlegen
+Aktionen Kalender;Kalender Menü;Eingabe;;;Kal_Titel;Testlauf Serie;;;
+Aktionen Kalender;Kalender Menü;Eingabe;;;Kal_Beginn_Datum;05.01.2026;;;Montag
+Aktionen Kalender;Kalender Menü;Eingabe;;;Kal_Serie;-1;;;Terminserie
+Aktionen Kalender;Kalender Menü;Eingabe;;;Kal_Serienmuster_Klartext;20;;;wöchentlich (Montag aus dem Beginn vorbelegt)
+Aktionen Kalender;Kalender Menü;Eingabe;;;Kal_Woche_Do;-1;;;und donnerstags
+Aktionen Kalender;Kalender Menü;Eingabe;;;Kal_Seriendauer_Anzahl;6;;Kalender_Serie_eingegeben;nach 6 Terminen
+Aktionen Kalender;Kalender Menü;Klick;Button_übernehmen_Click;;Button_übernehmen;;;;übernehmen
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Serie' AND Kal_Serie=1 AND Kal_Serienmuster=20 AND Kal_Serienmuster_Anzahl=1 AND Kal_Serienmuster_Tage=18 AND Kal_Seriendauer_Anzahl=6 AND Kal_Serienende_Datum='20260122';COUNT(*);1;;;Serie gespeichert, Ende aus der Anzahl berechnet (22.01.2026)?
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Serie' AND (SELECT COUNT(*) FROM dbo.Kalender_Serientermine('20260101', '20260131') T WHERE T.Kal_ID=Kalender.Kal_ID)=6;COUNT(*);1;;;6 Termine im Januar 2026?
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_Suchbegriff;Testlauf Serie;;;Suchbegriff
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_von;01.01.2026;;;Zeitraum
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_bis;31.01.2026;;;
+Aktionen Kalender;Hauptmenü;Klick;Button_Filter_Click;;Unterformular_Kalendereinträge.Button_Filter;;;Kalender_Serie_Liste;die 6 Termine der Serie einzeln
+Aktionen Kalender;Kalender Menü;Prozedur;Kalender_Termin_öffnen;{ID:Kal_ID,Kalender,Kal_Titel='Testlauf Serie'}|12.01.2026|2||1;;;Ja;Kalender_Serie_Einzeltermin;Termin am 12.01.2026 aus der Serie herauslösen
+Aktionen Kalender;KalAusnahme;Prüfen;KalAusnahme;KalAus_Datum='20260112' AND KalAus_Ersatz_Kal_ID IS NOT NULL AND Kal_ID IN (SELECT Kal_ID FROM Kalender WHERE Kal_Titel='Testlauf Serie' AND Kal_Serie=1);COUNT(*);1;;;Ausnahme vermerkt?
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Serie' AND Kal_Serie=0 AND Kal_Beginn_Datum='20260112';COUNT(*);1;;;Einzeltermin angelegt?
+Aktionen Kalender;Kalender Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;Einzeltermin löschen: der Termin fällt aus
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Serie' AND Kal_Serie=1 AND (SELECT COUNT(*) FROM dbo.Kalender_Serientermine('20260101', '20260131') T WHERE T.Kal_ID=Kalender.Kal_ID)=5;COUNT(*);1;;;nur noch 5 Termine im Januar?
+Aktionen Kalender;KalAusnahme;Prüfen;KalAusnahme;KalAus_Ersatz_Kal_ID IS NULL AND Kal_ID IN (SELECT Kal_ID FROM Kalender WHERE Kal_Titel='Testlauf Serie');COUNT(*);1;;;Ausnahme bleibt (ohne Einzeltermin)?
+Aktionen Kalender;Hauptmenü;Klick;Button_Filter_Click;;Unterformular_Kalendereinträge.Button_Filter;;;Kalender_Serie_Liste_Ausnahme;12.01.2026 fehlt
+Aktionen Kalender;Kalender Menü;Prozedur;Aufruf_Kalendermenü;{ID:Kal_ID,Kalender,Kal_Titel='Testlauf Serie' AND Kal_Serie=1}|1;;;;Kalender_Serie_Menü;Serie im Kalendermenü
+Aktionen Kalender;Kalender Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;Serie löschen
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Serie';COUNT(*);0;;;gelöscht?
+Aktionen Kalender;KalAusnahme;Prüfen;KalAusnahme;Kal_ID NOT IN (SELECT Kal_ID FROM Kalender);COUNT(*);0;;;keine verwaisten Ausnahmen?
+Aktionen Kalender;Person Menü;Prozedur;Aufruf_Personenmenü;4002|1;;;;;Geburtstag von Alex Beispiel (03.03.1985) in den Kalender
+Aktionen Kalender;Person Menü;Eingabe;;;Pers_Geburtstag_Kalender;-1;;Kalender_Geburtstag_angekreuzt;in Kalender
+Aktionen Kalender;Person Menü;Klick;Button_übernehmen_Click;;Button_übernehmen;;;;übernehmen
+Aktionen Kalender;Personen;Prüfen;Personen;Pers_ID=4002 AND Pers_Geburtstag_Kalender=1;COUNT(*);1;;;gespeichert?
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_Suchbegriff;Geburtstag;;;
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_von;01.01.2026;;;
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_bis;31.12.2026;;;
+Aktionen Kalender;Hauptmenü;Klick;Button_Filter_Click;;Unterformular_Kalendereinträge.Button_Filter;;;Kalender_Geburtstag;Geburtstag Alex Beispiel (41) am 03.03.2026
+Aktionen Kalender;Person Menü;Prozedur;Aufruf_Personenmenü;4002|1;;;;;wieder zurücksetzen
+Aktionen Kalender;Person Menü;Eingabe;;;Pers_Geburtstag_Kalender;0;;;
+Aktionen Kalender;Person Menü;Klick;Button_übernehmen_Click;;Button_übernehmen;;;;übernehmen
+Aktionen Kalender;Personen;Prüfen;Personen;Pers_ID=4002 AND Pers_Geburtstag_Kalender=1;COUNT(*);0;;;zurückgesetzt?
+Aktionen Kalender;Hauptmenü;Klick;Button_Filter_löschen_Click;;Unterformular_Kalendereinträge.Button_Filter_löschen;;;;Filter zurücksetzen
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel LIKE 'Testlauf Outlook%';COUNT(*);0;;;keine Reste eines abgebrochenen Laufs? (sonst testlauf_aufraeumen.sql ausführen)
+Aktionen Kalender;Hauptmenü;Prozedur;Testlauf_Kalender_PST;;;;;;Testdatei Testlauf_Kalender.pst mit Terminen in Outlook anlegen
+Aktionen Kalender;Hauptmenü;Klick;Kalender_Outlook_Import_Click;;Kalender_Outlook_Import;;Nein|Datei:Testlauf_Kalender.pst|01.01.2026|4001|Ja|Nein|Ja;Kalender_Outlook_Import;Termine aus der PST-Datei ab 01.01.2026 einlesen, alle mit Person 4001 verknüpfen, neue Kategorie nicht anlegen
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel LIKE 'Testlauf Outlook%';COUNT(*);4;;;eingelesen (ohne den alten Termin, mit dem verschobenen Termin der Serie)?
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Outlook Termin' AND Kal_Typ=60 AND Kal_Ort='Gemeindehaus' AND Kal_Beginn_Datum='20260210' AND Kal_Beginn_Zeit='18:30' AND Kal_Ende_Zeit='20:00' AND Kal_UID<>'';COUNT(*);1;;;Uhrzeit, Ort, Kategorie Feier als Typ, Outlook-Kennung?
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Outlook ganztägig' AND Kal_Ganzer_Tag=1 AND Kal_Beginn_Datum='20260314' AND Kal_Ende_Datum='20260315' AND Kal_Typ IS NULL;COUNT(*);1;;;ganztägig über zwei Tage, ohne Typ?
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Outlook Serie' AND Kal_Serie=1 AND Kal_Serienmuster=20 AND Kal_Serienmuster_Tage=18 AND Kal_Serienende_Datum='20260122' AND Kal_Beginn_Zeit='17:00';COUNT(*);1;;;Serie montags und donnerstags bis 22.01.2026?
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel='Testlauf Outlook Serie' AND (SELECT COUNT(*) FROM dbo.Kalender_Serientermine('20260101', '20260131') T WHERE T.Kal_ID=Kalender.Kal_ID)=4;COUNT(*);1;;;4 Termine im Januar (6 ohne die beiden Ausnahmen)?
+Aktionen Kalender;KalAusnahme;Prüfen;KalAusnahme;Kal_ID IN (SELECT Kal_ID FROM Kalender WHERE Kal_Titel='Testlauf Outlook Serie');COUNT(*);2;;;zwei Ausnahmen?
+Aktionen Kalender;KalAusnahme;Prüfen;KalAusnahme;KalAus_Datum='20260115' AND KalAus_Ersatz_Kal_ID IN (SELECT Kal_ID FROM Kalender WHERE Kal_Titel='Testlauf Outlook Serie verschoben' AND Kal_Serie=0 AND Kal_Beginn_Zeit='19:00');COUNT(*);1;;;verschobener Termin als Einzeltermin?
+Aktionen Kalender;KalVerknüpfung;Prüfen;KalVerknüpfung;Pers_ID=4009 AND Kal_ID IN (SELECT Kal_ID FROM Kalender WHERE Kal_Titel='Testlauf Outlook Termin');COUNT(*);1;;;Teilnehmer über die E-Mail-Adresse verknüpft?
+Aktionen Kalender;KalVerknüpfung;Prüfen;KalVerknüpfung;Pers_ID=4001 AND Kal_ID IN (SELECT Kal_ID FROM Kalender WHERE Kal_Titel LIKE 'Testlauf Outlook%');COUNT(*);4;;;alle Termine mit Person 4001 verknüpft?
+Aktionen Kalender;Katalogwerte;Prüfen;Katalogwerte;Kat_Schlüssel=45 AND Kat_Klartext='Testlauf Kategorie';COUNT(*);0;;;Kategorie nicht angelegt?
+Aktionen Kalender;Hauptmenü;Klick;Kalender_Outlook_Import_Click;;Kalender_Outlook_Import;;Nein|Datei:Testlauf_Kalender.pst|01.01.2026;Kalender_Outlook_Import_erneut;zweites Einlesen: alle Termine schon vorhanden
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel LIKE 'Testlauf Outlook%';COUNT(*);4;;;keine Doppelten?
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_Suchbegriff;Testlauf Outlook;;;Suchbegriff
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_von;01.01.2026;;;Zeitraum
+Aktionen Kalender;Hauptmenü;Wert;;;Unterformular_Kalendereinträge.Filter_bis;31.03.2026;;;
+Aktionen Kalender;Hauptmenü;Klick;Button_Filter_Click;;Unterformular_Kalendereinträge.Button_Filter;;;Kalender_Outlook_Liste;Termine aus Outlook in der Liste
+Aktionen Kalender;Hauptmenü;Klick;Button_Filter_löschen_Click;;Unterformular_Kalendereinträge.Button_Filter_löschen;;;;Filter zurücksetzen
+Aktionen Kalender;Kalender Menü;Prozedur;Aufruf_Kalendermenü;{ID:Kal_ID,Kalender,Kal_Titel='Testlauf Outlook Serie verschoben'}|1;;;;;
+Aktionen Kalender;Kalender Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;löschen
+Aktionen Kalender;Kalender Menü;Prozedur;Aufruf_Kalendermenü;{ID:Kal_ID,Kalender,Kal_Titel='Testlauf Outlook Serie'}|1;;;;;
+Aktionen Kalender;Kalender Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;löschen
+Aktionen Kalender;Kalender Menü;Prozedur;Aufruf_Kalendermenü;{ID:Kal_ID,Kalender,Kal_Titel='Testlauf Outlook ganztägig'}|1;;;;;
+Aktionen Kalender;Kalender Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;löschen
+Aktionen Kalender;Kalender Menü;Prozedur;Aufruf_Kalendermenü;{ID:Kal_ID,Kalender,Kal_Titel='Testlauf Outlook Termin'}|1;;;;;
+Aktionen Kalender;Kalender Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;löschen
+Aktionen Kalender;Kalender;Prüfen;Kalender;Kal_Titel LIKE 'Testlauf Outlook%';COUNT(*);0;;;gelöscht?
+Aktionen Kalender;KalAusnahme;Prüfen;KalAusnahme;Kal_ID NOT IN (SELECT Kal_ID FROM Kalender);COUNT(*);0;;;keine verwaisten Ausnahmen?
+Aktionen Kalender;KalVerknüpfung;Prüfen;KalVerknüpfung;Kal_ID NOT IN (SELECT Kal_ID FROM Kalender);COUNT(*);0;;;keine verwaisten Verknüpfungen?
+Aktionen Person;Personen;Prüfen;Personen;Pers_Nachname='Testlauf' AND Pers_Vorname='Paula';COUNT(*);0;;;keine Reste eines abgebrochenen Laufs? (sonst testlauf_aufraeumen.sql ausführen)
+Aktionen Person;Hauptmenü;Reiter;;;Hauptmenü_Register;8;;;Seite Personen
+Aktionen Person;Hauptmenü;Eingabe;;;Pers_Nachname;Testlauf;;;Suchfelder
+Aktionen Person;Hauptmenü;Eingabe;;;Pers_Vorname;Paula;;;
+Aktionen Person;Hauptmenü;Wert;;;Pers_Geschlecht;20;;;Pflichtfeld (Katalog 23, 20 = weiblich), sonst bricht die Plausibilitätsprüfung beim Übernehmen ab
+Aktionen Person;Hauptmenü;Klick;Pers_erstellen_Click;;Pers_erstellen;;;Person_gesucht;Suche zum Anlegen
+Aktionen Person;Hauptmenü;Klick;Button_Neu_Click;;Hauptmenü_Unterformular_Suchtreffer.Button_Neu;;Ja|Ja;Person_angelegt;in den Suchtreffern neu anlegen
+Aktionen Person;Personen;Prüfen;Personen;Pers_Nachname='Testlauf' AND Pers_Vorname='Paula';COUNT(*);1;;;angelegt?
+Aktionen Person;Person Menü;Eingabe;;;Pers_Hinweistext;Testlauf: geändert;;Person_Hinweis_eingegeben;ändern
+Aktionen Person;Person Menü;Klick;Button_übernehmen_Click;;Button_übernehmen;;;;übernehmen
+Aktionen Person;Personen;Prüfen;Personen;Pers_ID=(SELECT MAX(Pers_ID) FROM Personen WHERE Pers_Nachname='Testlauf' AND Pers_Vorname='Paula');Pers_Hinweistext;Testlauf: geändert;;;gespeichert?
+Aktionen Person;Person Menü;Prozedur;Aufruf_Personenmenü;{ID:Pers_ID,Personen,Pers_Nachname='Testlauf' AND Pers_Vorname='Paula'}|1;;;;Person_wieder_geöffnet;
+Aktionen Verknüpfungen;Person Menü;Reiter;;;Personenmenü;8;;;Reiter Gemeinde
+Aktionen Verknüpfungen;Person Menü;Klick;Button_Neu_Click;;Person_Unterformular_Gemeinden.Button_Neu;;;Gemeinde_suchen;Gemeinde zuordnen
+Aktionen Verknüpfungen;Person Menü;Wert;;;Person_Unterformular_Gemeinden.Gmd_Name;Beispielgemeinde;;;Suchbegriff
+Aktionen Verknüpfungen;Person Menü;Klick;Button_Suchen_Click;;Person_Unterformular_Gemeinden.Button_Suchen;;;Gemeinde_Suchtreffer;
+Aktionen Verknüpfungen;Person Menü;Klick;Button_übernehmen_Click;;Person_Unterformular_Gemeinden.Button_Übernehmen;;OK;Gemeinde_verknüpft;öffnet das Gemeindemitarbeiter Menü
+Aktionen Verknüpfungen;PersGmd;Prüfen;PersGmd;Gmd_ID=5001 AND Pers_ID IN (SELECT Pers_ID FROM Personen WHERE Pers_Nachname='Testlauf' AND Pers_Vorname='Paula');COUNT(*);1;;;verknüpft?
+Aktionen Verknüpfungen;Gemeindemitarbeiter Menü;Klick;Button_übernehmen_Click;;Button_übernehmen;;;;schließen
+Aktionen Verknüpfungen;Person Menü;Klick;Button_löschen_Click;;Person_Unterformular_Gemeinden.Button_Löschen;;Ja;Gemeinde_Verknüpfung_gelöscht;Verknüpfung lösen
+Aktionen Verknüpfungen;PersGmd;Prüfen;PersGmd;Gmd_ID=5001 AND Pers_ID IN (SELECT Pers_ID FROM Personen WHERE Pers_Nachname='Testlauf' AND Pers_Vorname='Paula');COUNT(*);0;;;gelöst?
+Aktionen Verknüpfungen;Person Menü;Reiter;;;Personenmenü;9;;;Reiter Verbände
+Aktionen Verknüpfungen;Person Menü;Klick;Button_Neu_Click;;Person_Unterformular_VER.Button_Neu;;;Verband_auswählen;eigener Verband ist vorbelegt
+Aktionen Verknüpfungen;Person Menü;Klick;Button_Suchen_Click;;Person_Unterformular_VER.Button_Suchen;;;Verband_verknüpft;
+Aktionen Verknüpfungen;PersVER;Prüfen;PersVER;VER_ID=1 AND Pers_ID IN (SELECT Pers_ID FROM Personen WHERE Pers_Nachname='Testlauf' AND Pers_Vorname='Paula');COUNT(*);1;;;verknüpft?
+Aktionen Verknüpfungen;Person Menü;Klick;Button_löschen_Click;;Person_Unterformular_VER.Button_Löschen;;Ja;Verband_Verknüpfung_gelöscht;Verknüpfung lösen
+Aktionen Verknüpfungen;PersVER;Prüfen;PersVER;VER_ID=1 AND Pers_ID IN (SELECT Pers_ID FROM Personen WHERE Pers_Nachname='Testlauf' AND Pers_Vorname='Paula');COUNT(*);0;;;gelöst?
+Aktionen Verknüpfungen;Person Menü;Reiter;;;Personenmenü;3;;;Reiter Jugendringe
+Aktionen Verknüpfungen;Person Menü;Klick;Button_Neu_Click;;Person_Unterformular_JUR.Button_Neu;;;Jugendring_suchen;Jugendring zuordnen
+Aktionen Verknüpfungen;Person Menü;Wert;;;Person_Unterformular_JUR.JUR_Ort;Musterkreis;;;Suchbegriff
+Aktionen Verknüpfungen;Person Menü;Klick;Button_Suchen_Click;;Person_Unterformular_JUR.Button_Suchen;;;Jugendring_Suchtreffer;
+Aktionen Verknüpfungen;Person Menü;Klick;Button_übernehmen_Click;;Person_Unterformular_JUR.Button_Übernehmen;;;Jugendring_verknüpft;
+Aktionen Verknüpfungen;PersJUR;Prüfen;PersJUR;JUR_ID=801 AND Pers_ID IN (SELECT Pers_ID FROM Personen WHERE Pers_Nachname='Testlauf' AND Pers_Vorname='Paula');COUNT(*);1;;;verknüpft?
+Aktionen Verknüpfungen;Person Menü;Klick;Button_löschen_Click;;Person_Unterformular_JUR.Button_Löschen;;Ja;Jugendring_Verknüpfung_gelöscht;Verknüpfung lösen
+Aktionen Verknüpfungen;PersJUR;Prüfen;PersJUR;JUR_ID=801 AND Pers_ID IN (SELECT Pers_ID FROM Personen WHERE Pers_Nachname='Testlauf' AND Pers_Vorname='Paula');COUNT(*);0;;;gelöst?
+Aktionen Person;Person Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;löschen
+Aktionen Person;Personen;Prüfen;Personen;Pers_Nachname='Testlauf' AND Pers_Vorname='Paula';COUNT(*);0;;;gelöscht?
+Aktionen Person;Person Menü;Schließen;;;;;;;
+Aktionen Person;Hauptmenü;Klick;Pers_Suchfelder_leeren_Click;;Pers_Suchfelder_leeren;;;;
+Aktionen Gemeinde;Gemeinden;Prüfen;Gemeinden;Gmd_Name='Testlauf Gemeinde';COUNT(*);0;;;keine Reste eines abgebrochenen Laufs? (sonst testlauf_aufraeumen.sql ausführen)
+Aktionen Gemeinde;Hauptmenü;Reiter;;;Hauptmenü_Register;3;;;Seite Gemeinden
+Aktionen Gemeinde;Hauptmenü;Eingabe;;;Unterformular_Gemeinde.Gmd_Name;Testlauf Gemeinde;;;Suchfelder
+Aktionen Gemeinde;Hauptmenü;Eingabe;;;Unterformular_Gemeinde.Gmd_Ort;Musterstadt;;;
+Aktionen Gemeinde;Hauptmenü;Klick;Gmd_erstellen_Click;;Gmd_erstellen;;Ja|Ja;Gemeinde_gesucht;Suche zum Anlegen
+Aktionen Gemeinde;Hauptmenü;Klick;Button_Neu_Click;;Hauptmenü_Unterformular_Suchtreffer.Button_Neu;;Ja|Ja;Gemeinde_angelegt;in den Suchtreffern neu anlegen
+Aktionen Gemeinde;Gemeinden;Prüfen;Gemeinden;Gmd_Name='Testlauf Gemeinde';COUNT(*);1;;;angelegt?
+Aktionen Gemeinde;Gemeinde Menü;Eingabe;;;Gmd_Konfession;Testlauf-Konfession;;Gemeinde_geändert;ändern
+Aktionen Gemeinde;Gemeinde Menü;Klick;Button_übernehmen_Click;;Button_übernehmen;;;;übernehmen
+Aktionen Gemeinde;Gemeinden;Prüfen;Gemeinden;Gmd_Name='Testlauf Gemeinde';Gmd_Konfession;Testlauf-Konfession;;;gespeichert?
+Aktionen Gemeinde;Gemeinde Menü;Prozedur;Aufruf_Gemeindemenü;{ID:Gmd_ID,Gemeinden,Gmd_Name='Testlauf Gemeinde'}|1;;;;Gemeinde_wieder_geöffnet;
+Aktionen Gemeinde;Gemeinde Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;löschen
+Aktionen Gemeinde;Gemeinden;Prüfen;Gemeinden;Gmd_Name='Testlauf Gemeinde';COUNT(*);0;;;gelöscht?
+Aktionen Gemeinde;Gemeinde Menü;Schließen;;;;;;;
+Aktionen Gemeinde;Hauptmenü;Klick;Gmd_Suchfelder_leeren_Click;;Gmd_Suchfelder_leeren;;;;
+Aktionen Mailversand;Freizeit Menü;Prozedur;Aufruf_Freizeitmenü;1001|1;;;;;Mail an Teilnehmer, Bezugspersonen, Mitarbeiter
+Aktionen Mailversand;Freizeit Menü;Klick;Button_Email_an_TN_Click;;Button_Email_an_TN;;;Freizeit_Mail_Teilnehmer;sonst Outlook-Fenster, im Testlauf Versand an die Testdomain
+Aktionen Mailversand;Freizeit Menü;Klick;Button_Email_an_BP_Click;;Button_Email_an_BP;;;Freizeit_Mail_Bezugspersonen;
+Aktionen Mailversand;Freizeit Menü;Klick;Button_Email_an_MA_Click;;Button_Email_an_MA;;;Freizeit_Mail_Mitarbeiter;
+Aktionen Mailversand;Freizeit Menü;Schließen;;;;;;;
+Aktionen Mailversand;Verband Menü;Prozedur;Aufruf_VER_Menü;1|1;;;;;Mail an Mitarbeiter und Vorstand des Verbands
+Aktionen Mailversand;Verband Menü;Reiter;;;Gemeindemenü;5;;;Hauptamtliche Mitarbeiter
+Aktionen Mailversand;Verband Menü;Klick;Button_Email_Click;;VER_Unterformular_Hauptamtliche.Button_Email;;;Verband_Mail_Hauptamtliche;
+Aktionen Mailversand;Verband Menü;Reiter;;;Gemeindemenü;6;;;Vorstand
+Aktionen Mailversand;Verband Menü;Klick;Button_Email_Click;;VER_Unterformular_Vorstand.Button_Email;;;Verband_Mail_Vorstand;
+Aktionen Mailversand;Verband Menü;Reiter;;;Gemeindemenü;7;;;Ehrenamtliche Mitarbeiter
+Aktionen Mailversand;Verband Menü;Klick;Button_Email_Click;;VER_Unterformular_Ehrenamtliche.Button_Email;;;Verband_Mail_Ehrenamtliche;
+Aktionen Mailversand;Verband Menü;Schließen;;;;;;;
+Aktionen Online;XML;Prüfen;XML;XML_Nachname='Testlauf';COUNT(*);0;;;keine Reste eines abgebrochenen Laufs? (sonst testlauf_aufraeumen.sql ausführen)
+Aktionen Online;Personen;Prüfen;Personen;Pers_Nachname='Testlauf' AND Pers_Vorname='Paula';COUNT(*);0;;;keine Reste eines abgebrochenen Laufs? (sonst testlauf_aufraeumen.sql ausführen)
+Aktionen Online;Katalogverwaltung Menü;Prozedur;Button_Katalogverwaltung;Nothing;;;;;
+Aktionen Online;Katalogverwaltung Menü;Klick;Button_online_stellen_Click;;Button_online_stellen;;Ja;Katalogwerte_online;alle Katalogwerte auf den Testwebspace
+Aktionen Online;Katalogverwaltung Menü;Schließen;;;;;;;
+Aktionen Online;Datenbankmenü;Prozedur;Aufruf_Datenbankmenue;;;;;;
+Aktionen Online;Datenbankmenü;Klick;Button_online_Click;;Button_online;;Ja;Datenbankeinstellungen_online;Datenbankeinstellungen auf den Testwebspace
+Aktionen Online;Datenbankmenü;Schließen;;;;;;;
+Aktionen Online;Freizeit Menü;Prozedur;Aufruf_Freizeitmenü;1001|1;;;;;
+Aktionen Online;Freizeit Menü;Klick;Button_online_stellen_Click;;Button_online_stellen;;Ja;Freizeit_online;Freizeit 1001 online stellen
+Aktionen Online;Freizeiten;Prüfen;Freizeiten;FZ_ID=1001 AND FZ_online=1;COUNT(*);1;;;online?
+Aktionen Online;Freizeit Menü;Webseite;;{Wert:FZ_online_URL,Freizeiten,FZ_ID=1001};;Sommerfreizeit am See;;;Anmeldeformular auf dem Testwebspace zeigt die Freizeit
+Aktionen Online;Freizeit Menü;Webformular;;{Wert:FZ_online_URL,Freizeiten,FZ_ID=1001};;nachname=Testlauf|vorname=Paula|email={Mail:paula.testlauf};;;Testanmeldung wie ein Browser (Seiten im Laufordner, Bestätigungsmail an die Testdomain)
+Aktionen Online;Freizeit Menü;Schließen;;;;;;;
+Aktionen Online;Hauptmenü;Prozedur;Datenimport_Anmeldungen;;;;;Anmeldungen_eingelesen;Online-Anmeldungen einlesen
+Aktionen Online;XML;Prüfen;XML;XML_Nachname='Testlauf';COUNT(*);1;;;Testanmeldung eingelesen?
+Aktionen Online;Import Menü;Prozedur;Aufruf_Importmenü;{ID:ID,XML,XML_Nachname='Testlauf'};;;;Import_Menü;Testanmeldung im Import Menü
+Aktionen Online;Import Menü;Klick;Button_weiter_Click;;Button_weiter;;;Import_weiter;Import starten: legt Person und Anmeldung an und öffnet das Anmeldemenü
+Aktionen Online;PersFZ;Prüfen;PersFZ;FZ_ID=1001 AND Pers_ID IN (SELECT Pers_ID FROM Personen WHERE Pers_Nachname='Testlauf' AND Pers_Vorname='Paula');COUNT(*);1;;;Anmeldung übernommen?
+Aktionen Online;Anmeldung Menü;Bild;;;;;;Anmeldung_übernommen;
+Aktionen Online;Anmeldung Menü;Schließen;;;;;;;
+Aktionen Online;Person Menü;Prozedur;Aufruf_Personenmenü;{ID:Pers_ID,Personen,Pers_Nachname='Testlauf' AND Pers_Vorname='Paula'}|1;;;;;übernommene Person wieder entfernen
+Aktionen Online;Person Menü;Klick;Button_löschen_Click;;Button_löschen;;Ja|Ja;;löschen (mit der Anmeldung)
+Aktionen Online;Personen;Prüfen;Personen;Pers_Nachname='Testlauf' AND Pers_Vorname='Paula';COUNT(*);0;;;gelöscht?
+Aktionen Online;Person Menü;Schließen;;;;;;;
+Aktionen Online;Freizeit Menü;Prozedur;Aufruf_Freizeitmenü;1001|1;;;;;
+Aktionen Online;Freizeit Menü;Klick;Button_online_entfernen_Click;;Button_online_entfernen;;Ja;Freizeit_online_entfernt;Freizeit 1001 vom Testwebspace entfernen
+Aktionen Online;Freizeiten;Prüfen;Freizeiten;FZ_ID=1001 AND FZ_online=1;COUNT(*);0;;;entfernt?
+Aktionen Online;Freizeit Menü;Klick;Button_online_stellen_Click;;Button_online_stellen;;Ja;;wieder online stellen (Ausgangszustand)
+Aktionen Online;Freizeiten;Prüfen;Freizeiten;FZ_ID=1001 AND FZ_online=1;COUNT(*);1;;;wieder online?
+Aktionen Online;Freizeit Menü;Schließen;;;;;;;
+Aktionen Dateien;Dokumentenspeicher;Prüfen;Dokumentenspeicher;FZ_ID=1001;COUNT(*);0;;;keine Dokumente zur Freizeit 1001 (Reste eines abgebrochenen Laufs: testlauf_aufraeumen.sql)
+Aktionen Dateien;Freizeit Menü;Prozedur;Aufruf_Freizeitmenü;1001|1;;;;;
+Aktionen Dateien;Freizeit Menü;Reiter;;;Register_Freizeitmenü;6;;;Reiter Dokumente
+Aktionen Dateien;Freizeit Menü;Klick;Button_Neu_Click;;Freizeit_Unterformular_Dokumente.Button_Neu;;Datei:Testdokument.pdf;Dokument_hochgeladen;Dateiauswahl im Testlauf: Testlauf\Dateien\Testdokument.pdf
+Aktionen Dateien;Dokumentenspeicher;Prüfen;Dokumentenspeicher;FZ_ID=1001 AND DS_Dateiname='Testdokument';COUNT(*);1;;;gespeichert?
+Aktionen Dateien;Freizeit Menü;Klick;Button_Abbrechen_Click;;Freizeit_Unterformular_Dokumente.Button_Abbrechen;;Ja;;zurück zur Liste der Dokumente
+Aktionen Dateien;Freizeit Menü;Klick;Button_löschen_Click;;Freizeit_Unterformular_Dokumente.Button_löschen;;Ja;Dokument_gelöscht;das einzige Dokument der Freizeit löschen
+Aktionen Dateien;Dokumentenspeicher;Prüfen;Dokumentenspeicher;FZ_ID=1001;COUNT(*);0;;;gelöscht?
+Aktionen Dateien;Freizeit Menü;Schließen;;;;;;;
+Aktionen Dateien;Benutzer Menü;Prozedur;Aufruf_Benutzermenü;1;;;;;
+Aktionen Dateien;Benutzer Menü;Klick;Button_Speicherpfad_wählen_Click;;Button_Speicherpfad_wählen;;;Speicherpfad_gewählt;Ordnerauswahl im Testlauf: Testlauf\Dateien\
+Aktionen Dateien;Benutzer Menü;Klick;Button_Abbrechen_Click;;Button_Abbrechen;;Ja;;nicht speichern
+Aktionen Dateien;Benutzer Menü;Schließen;;;;;;;
+Aktionen Qualifikationen;Führungszeugnisse;Prüfen;Führungszeugnisse;Pers_ID=4009 AND FÜZ_Hinweistext='Testlauf';COUNT(*);0;;;keine Reste eines abgebrochenen Laufs? (sonst testlauf_aufraeumen.sql ausführen)
+Aktionen Qualifikationen;Qualifikationen;Prüfen;Qualifikationen;Pers_ID=4009 AND QF_Hinweistext='Testlauf';COUNT(*);0;;;keine Reste eines abgebrochenen Laufs? (sonst testlauf_aufraeumen.sql ausführen)
+Aktionen Qualifikationen;Person Menü;Prozedur;Aufruf_Personenmenü;4009|1;;;;;Sara Vorlage, Mitarbeiterin der Freizeit 1004
+Aktionen Qualifikationen;Person Menü;Reiter;;;Personenmenü;7;;;Reiter Führungszeugnis
+Aktionen Qualifikationen;Person Menü;Klick;Button_Neu_Click;;Person_Unterformular_Führungszeugnis.Button_Neu;;Ja;Führungszeugnis_neu;neuer Eintrag (wird sofort angelegt und protokolliert)
+Aktionen Qualifikationen;Person Menü;Eingabe;;;Person_Unterformular_Führungszeugnis.FÜZ_Ausstellungsdatum;{Heute};;;
+Aktionen Qualifikationen;Person Menü;Eingabe;;;Person_Unterformular_Führungszeugnis.FÜZ_eingesehen_am;{Heute};;;
+Aktionen Qualifikationen;Person Menü;Eingabe;;;Person_Unterformular_Führungszeugnis.FÜZ_ohne_Einträge;-1;;;
+Aktionen Qualifikationen;Person Menü;Eingabe;;;Person_Unterformular_Führungszeugnis.FÜZ_Hinweistext;Testlauf;;Führungszeugnis_ausgefüllt;
+Aktionen Qualifikationen;Person Menü;Klick;Button_übernehmen_Click;;Person_Unterformular_Führungszeugnis.Button_übernehmen;;;;übernehmen (Spiegeleintrag in der Zentraldatei)
+Aktionen Qualifikationen;Führungszeugnisse;Prüfen;Führungszeugnisse;Pers_ID=4009 AND FÜZ_Hinweistext='Testlauf' AND FÜZ_ohne_Einträge=1;COUNT(*);1;;;gespeichert?
+Aktionen Qualifikationen;Verbände;Prüfen;Verbände;VER_ID=1 AND (ISNULL(VER_Zentralaustausch,0)=0 OR EXISTS (SELECT 1 FROM Zentraldateien.dbo.Führungszeugnisse Z WHERE Z.Pers_ID=4009 AND Z.VER_ID=1 AND Z.FÜZ_Hinweistext='Testlauf'));COUNT(*);1;;;in der Zentraldatei (falls der Verband zentral austauscht)?
+Aktionen Qualifikationen;Person Menü;Klick;Button_Zentraldatei_Click;;Person_Unterformular_Führungszeugnis.Button_Zentraldatei;;;Führungszeugnis_Zentraldatei;Abgleich mit der Zentraldatei
+Aktionen Qualifikationen;Person Menü;Reiter;;;Personenmenü;11;;;Reiter Qualifikationen
+Aktionen Qualifikationen;Person Menü;Klick;Button_Neu_Click;;Person_Unterformular_Qualifikationen.Button_Neu;;Ja;Qualifikation_neu;neuer Eintrag
+Aktionen Qualifikationen;Person Menü;Eingabe;;;Person_Unterformular_Qualifikationen.QF_Art_Klartext;1100;;;Katalog 18: Juleica-Inhaber
+Aktionen Qualifikationen;Person Menü;Eingabe;;;Person_Unterformular_Qualifikationen.QF_Hinweistext;Testlauf;;Qualifikation_ausgefüllt;
+Aktionen Qualifikationen;Person Menü;Klick;Button_übernehmen_Click;;Person_Unterformular_Qualifikationen.Button_übernehmen;;;;übernehmen
+Aktionen Qualifikationen;Qualifikationen;Prüfen;Qualifikationen;Pers_ID=4009 AND QF_Hinweistext='Testlauf' AND QF_Art=1100;COUNT(*);1;;;gespeichert?
+Aktionen Qualifikationen;Verbände;Prüfen;Verbände;VER_ID=1 AND (ISNULL(VER_Zentralaustausch,0)=0 OR EXISTS (SELECT 1 FROM Zentraldateien.dbo.Qualifikationen Z WHERE Z.Pers_ID=4009 AND Z.VER_ID=1 AND Z.QF_Hinweistext='Testlauf'));COUNT(*);1;;;in der Zentraldatei (falls der Verband zentral austauscht)?
+Aktionen Qualifikationen;Person Menü;Klick;Button_Zentraldatei_Click;;Person_Unterformular_Qualifikationen.Button_Zentraldatei;;;Qualifikation_Zentraldatei;Abgleich mit der Zentraldatei
+Aktionen Qualifikationen;Person Menü;Schließen;;;;;;;
+Aktionen Qualifikationen;Führungszeugnis Menü;Prozedur;Aufruf_Führungszeugnis_Menü;;;;;Führungszeugnis_Menü;mit dem Eintrag der Testperson
+Aktionen Qualifikationen;Führungszeugnis Menü;Schließen;;;;;;;
+Aktionen Qualifikationen;Qualifikationen Menü;Prozedur;Aufruf_Qualifikationen_Menü;;;;;Qualifikationen_Menü;
+Aktionen Qualifikationen;Qualifikationen Menü;Schließen;;;;;;;
+Aktionen Qualifikationen;QS Menü;Prozedur;Aufruf_QS_Menü;;;;;QS_Menü;
+Aktionen Qualifikationen;QS Menü;Schließen;;;;;;;
+Aktionen Qualifikationen;Freizeit Menü;Prozedur;Aufruf_Freizeitmenü;1004|1;;;;;Freizeit mit der Testperson als Mitarbeiterin
+Aktionen Qualifikationen;Freizeit Menü;Klick;FÜZ_Vorschau_Click;;FÜZ_Vorschau;;;Bericht_Führungszeugnisse;eingesehene Führungszeugnisse
+Aktionen Qualifikationen;Freizeit Menü;Schließen;;;Berichte;;;;
+Aktionen Qualifikationen;Freizeit Menü;Klick;FÜZ_Mail_PDF_oV_Click;;FÜZ_Mail_PDF_oV;;;;per E-Mail an die Freizeitleitung (Testdomain)
+Aktionen Qualifikationen;Freizeit Menü;Schließen;;;Berichte;;;;
+Aktionen Qualifikationen;Freizeit Menü;Klick;Mitarbeiterliste_Q_Vorschau_Click;;Mitarbeiterliste_Q_Vorschau;;;Bericht_Mitarbeiter_Qualifikation;Mitarbeiterliste mit Qualifikation
+Aktionen Qualifikationen;Freizeit Menü;Schließen;;;Berichte;;;;
+Aktionen Qualifikationen;Freizeit Menü;Schließen;;;;;;;
+Aktionen Qualifikationen;Person Menü;Prozedur;Aufruf_Personenmenü;4009|1;;;;;aufräumen
+Aktionen Qualifikationen;Person Menü;Reiter;;;Personenmenü;7;;;
+Aktionen Qualifikationen;Person Menü;Klick;Button_löschen_Click;;Person_Unterformular_Führungszeugnis.Button_löschen;;Ja|Ja;Führungszeugnis_gelöscht;der einzige Eintrag der Testperson
+Aktionen Qualifikationen;Führungszeugnisse;Prüfen;Führungszeugnisse;Pers_ID=4009 AND FÜZ_Hinweistext='Testlauf';COUNT(*);0;;;gelöscht?
+Aktionen Qualifikationen;Verbände;Prüfen;Verbände;VER_ID=1 AND NOT EXISTS (SELECT 1 FROM Zentraldateien.dbo.Führungszeugnisse Z WHERE Z.Pers_ID=4009 AND Z.VER_ID=1 AND Z.FÜZ_Hinweistext='Testlauf');COUNT(*);1;;;auch in der Zentraldatei gelöscht?
+Aktionen Qualifikationen;Person Menü;Reiter;;;Personenmenü;11;;;
+Aktionen Qualifikationen;Person Menü;Klick;Button_löschen_Click;;Person_Unterformular_Qualifikationen.Button_löschen;;Ja|Ja;Qualifikation_gelöscht;der einzige Eintrag der Testperson
+Aktionen Qualifikationen;Qualifikationen;Prüfen;Qualifikationen;Pers_ID=4009 AND QF_Hinweistext='Testlauf';COUNT(*);0;;;gelöscht?
+Aktionen Qualifikationen;Verbände;Prüfen;Verbände;VER_ID=1 AND NOT EXISTS (SELECT 1 FROM Zentraldateien.dbo.Qualifikationen Z WHERE Z.Pers_ID=4009 AND Z.VER_ID=1 AND Z.QF_Hinweistext='Testlauf');COUNT(*);1;;;auch in der Zentraldatei gelöscht?
+Aktionen Qualifikationen;Person Menü;Schließen;;;;;;;

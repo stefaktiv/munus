@@ -1,0 +1,125 @@
+Version =20
+VersionRequired =20
+Checksum =50455004
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    TabularCharSet =186
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =9807
+    DatasheetFontHeight =11
+    ItemSuffix =1
+    Right =15435
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xa98822e6f478e340
+    End
+    GUID = Begin
+        0xeebf482b5249de47ac8ca4dfd05dcddb
+    End
+    DatasheetFontName ="Calibri"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Section
+            Height =6859
+            Name ="Detailbereich"
+            GUID = Begin
+                0x399089b8f9a4784390392020cf88659a
+            End
+            Begin
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =8560
+                    Top =6349
+                    Width =1065
+                    Height =390
+                    Name ="Button_schließen"
+                    Caption ="Schließen"
+                    GUID = Begin
+                        0x9b45b6112fa08a4bba6669898fbe6c23
+                    End
+                    OnClickEmMacro = Begin
+                        Version =196611
+                        ColumnsShown =8
+                        Begin
+                            Action ="Close"
+                            Argument ="-1"
+                            Argument =""
+                            Argument ="0"
+                        End
+                    End
+
+                    LayoutCachedLeft =8560
+                    LayoutCachedTop =6349
+                    LayoutCachedWidth =9625
+                    LayoutCachedHeight =6739
+                    WebImagePaddingLeft =2
+                    WebImagePaddingTop =2
+                    WebImagePaddingRight =1
+                    WebImagePaddingBottom =1
+                End
+                Begin Label
+                    OldBorderStyle =1
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    Left =113
+                    Top =226
+                    Width =9525
+                    Height =6015
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld45"
+                    Caption ="Zu unterscheiden ist:\015\012\015\0121. Absage der Freizeitanmeldung durch den "
+                        "Verband (z.B. aufgrund zu geringer Teilnehmerzahl)\015\012\015\0122. Stornierung durc"
+                        "h den Teilnehmer (z.B. aufgrund von Krankheit oder sonstigen Gründen):\015\012\015"
+                        "\012Bei der Stornierung können Stornokosten in folgender Höhe fällig werden:\015"
+                        "\012a) bis zum 60. Tag vor Reiseantritt: 10% des Reisepreises\015\012b) vom 59. "
+                        "bis 30. Tag vor Reiseantritt: 20 % des Reisepreises\015\012c) vom 29. bis 15. Ta"
+                        "g vor Reiseantritt: 40 % des Reisepreises\015\012d) vom 14. bis 8. Tag vor Reise"
+                        "antritt: 60 % des Reisepreises\015\012e) vom 7. bis 1. Tag vor Reiseantritt: 80 "
+                        "% des Reisepreises\015\012e) am Tag des Reiseantritts: 80% zuzüglich ggf. weiter"
+                        "er angefallener Kosten\015\012\015\012Springt eine geeignete Ersatzperson ein, s"
+                        "o können Kosten in Höhe von 30 Euro für die Umbuchung verlangt werden.\015\012\015"
+                        "\012Die Datenbank berechnet anhand der o.g. Werte die Stornokosten. Der tatsächl"
+                        "ich berechnete Betrag kann jedoch frei geändert werden (bis zum Wert 0 Euro). Es"
+                        " muss aber stets eine Buchung der Buchungsart \"Stornokosten\" bestehen bleiben."
+                        " Daher kann diese Buchung nicht gelöscht werden."
+                    GUID = Begin
+                        0xf5e65392c8578443971d42b4893f4bf3
+                    End
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =226
+                    LayoutCachedWidth =9638
+                    LayoutCachedHeight =6241
+                End
+            End
+        End
+    End
+End

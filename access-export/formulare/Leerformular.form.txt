@@ -1,0 +1,44 @@
+Version =20
+VersionRequired =20
+Checksum =2142496107
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =4365
+    DatasheetFontHeight =11
+    Right =16140
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xaf92f1640c54e340
+    End
+    GUID = Begin
+        0xa64586a860622a4b879c5a1342d2afbc
+    End
+    DatasheetFontName ="Calibri"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Section
+            Height =2948
+            Name ="Detailbereich"
+            GUID = Begin
+                0xabc96a9d76c1ef409b8f6a24bb6d1ce1
+            End
+        End
+    End
+End

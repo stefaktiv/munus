@@ -1,0 +1,1469 @@
+Version =20
+VersionRequired =20
+Checksum =-407925415
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    DataEntry = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    TabularCharSet =162
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =15137
+    DatasheetFontHeight =11
+    ItemSuffix =47
+    Right =13662
+    Bottom =9282
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xee4c531fbf53e440
+    End
+    GUID = Begin
+        0x580a718acaf92f4b91684c7a01eaf020
+    End
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004134009f072e1c464e01707c4a50189f072e189f072e28464e01 ,
+        0x917c4a50701e0000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    OnLoad ="[Event Procedure]"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    OrderByOnLoad =0
+    OrderByOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            SpecialEffect =3
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin Image
+            BackStyle =0
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin CheckBox
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            SpecialEffect =3
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ComboBox
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderThemeColorIndex =1
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            BorderShade =65.0
+            ShowPageHeaderAndPageFooter =1
+        End
+        Begin Tab
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Page
+            Width =1701
+            Height =1701
+        End
+        Begin Section
+            CanGrow = NotDefault
+            Height =6804
+            Name ="Detailbereich"
+            GUID = Begin
+                0x4d76190243eed4468d86e1d902829782
+            End
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2356
+                    Top =283
+                    Width =1365
+                    Height =317
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="Abr_ID"
+                    Format ="\"Abr-\"#"
+                    GUID = Begin
+                        0xb55cf12be013af48a28ee3880e7684b3
+                    End
+
+                    LayoutCachedLeft =2356
+                    LayoutCachedTop =283
+                    LayoutCachedWidth =3721
+                    LayoutCachedHeight =600
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =283
+                            Width =2007
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Abr_ID_Bez"
+                            Caption ="Abr_ID"
+                            GUID = Begin
+                                0x22ae0c75af90c44bae2fe74ac3b6774a
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =283
+                            LayoutCachedWidth =2290
+                            LayoutCachedHeight =600
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2356
+                    Top =674
+                    Width =1362
+                    Height =317
+                    TabIndex =1
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Abr_Datum"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x511383391aef6b49ba8b4dad108549c8
+                    End
+
+                    LayoutCachedLeft =2356
+                    LayoutCachedTop =674
+                    LayoutCachedWidth =3718
+                    LayoutCachedHeight =991
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =674
+                            Width =2007
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Straße_Bezeichnungsfeld"
+                            Caption ="Datum"
+                            GUID = Begin
+                                0x7e2d761081ba1e478f718e37a1a06fa6
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =674
+                            LayoutCachedWidth =2290
+                            LayoutCachedHeight =991
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =7604
+                    Top =2588
+                    TabIndex =11
+                    Name ="Abr_Ehrenamtspauschale"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0xba9e6aab6ef75349b6fb6a3219aac0b6
+                    End
+
+                    LayoutCachedLeft =7604
+                    LayoutCachedTop =2588
+                    LayoutCachedWidth =7864
+                    LayoutCachedHeight =2828
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =5531
+                            Top =2516
+                            Width =2007
+                            Height =312
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Abr_Ehrenamtspauschale_Bez"
+                            Caption ="Ehrenamtspauschale"
+                            GUID = Begin
+                                0xe35718eb88e281488b30e9bfe065b407
+                            End
+                            LayoutCachedLeft =5531
+                            LayoutCachedTop =2516
+                            LayoutCachedWidth =7538
+                            LayoutCachedHeight =2828
+                        End
+                    End
+                End
+                Begin Line
+                    OverlapFlags =85
+                    Left =170
+                    Top =6033
+                    Width =12758
+                    Height =15
+                    BorderColor =-2147483609
+                    Name ="Linie44"
+                    GUID = Begin
+                        0x3ab07335c665ad4aa2326913226151ef
+                    End
+                    LayoutCachedLeft =170
+                    LayoutCachedTop =6033
+                    LayoutCachedWidth =12928
+                    LayoutCachedHeight =6048
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =170
+                    Top =6147
+                    Width =2144
+                    Height =510
+                    TabIndex =15
+                    Name ="Button_Übernehmen"
+                    Caption ="Übernehmen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xa368075346b92047a8736c98b1d9bd7e
+                    End
+
+                    LayoutCachedLeft =170
+                    LayoutCachedTop =6147
+                    LayoutCachedWidth =2314
+                    LayoutCachedHeight =6657
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =2375
+                    Top =6147
+                    Width =2144
+                    Height =510
+                    TabIndex =16
+                    Name ="Button_Abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x5e6b963f9d766b47a42d67b8d3e15665
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =2375
+                    LayoutCachedTop =6147
+                    LayoutCachedWidth =4519
+                    LayoutCachedHeight =6657
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2186
+                    Top =5329
+                    Width =1131
+                    Height =256
+                    FontSize =8
+                    TabIndex =17
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="Abr_Anlagedatum"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xec3dc69ad3cbeb499879aff5ffd39ee7
+                    End
+
+                    LayoutCachedLeft =2186
+                    LayoutCachedTop =5329
+                    LayoutCachedWidth =3317
+                    LayoutCachedHeight =5585
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =5334
+                            Width =1836
+                            Height =252
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld25"
+                            Caption ="Abrechnung angelegt am:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0xb46f9d817548f94493b6b5743d192c63
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =5334
+                            LayoutCachedWidth =2119
+                            LayoutCachedHeight =5586
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =4347
+                    Top =5330
+                    Width =8088
+                    Height =256
+                    FontSize =8
+                    TabIndex =18
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="Abr_angelegt_durch"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x2dd5f10787227940b2dabebd7e9c4aae
+                    End
+
+                    LayoutCachedLeft =4347
+                    LayoutCachedTop =5330
+                    LayoutCachedWidth =12435
+                    LayoutCachedHeight =5586
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =3660
+                            Top =5329
+                            Width =615
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld26"
+                            Caption ="durch:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0x496cfdf2b87d124b84ea641887cae01e
+                            End
+                            LayoutCachedLeft =3660
+                            LayoutCachedTop =5329
+                            LayoutCachedWidth =4275
+                            LayoutCachedHeight =5585
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =2186
+                    Top =5669
+                    Width =1131
+                    Height =256
+                    FontSize =8
+                    TabIndex =19
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="Abr_Letzte_Änderung"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xcd2ada10dc9b844787dd0be806092fb2
+                    End
+
+                    LayoutCachedLeft =2186
+                    LayoutCachedTop =5669
+                    LayoutCachedWidth =3317
+                    LayoutCachedHeight =5925
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =5670
+                            Width =1836
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld27"
+                            Caption ="Letzte Änderung am:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0xdcd69d59872cfb49b324540bf1b6460d
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =5670
+                            LayoutCachedWidth =2119
+                            LayoutCachedHeight =5926
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =4347
+                    Top =5670
+                    Width =8088
+                    Height =256
+                    FontSize =8
+                    TabIndex =20
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="Abr_geändert_durch"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xc89d22f4b0229942be631a76b37c6383
+                    End
+
+                    LayoutCachedLeft =4347
+                    LayoutCachedTop =5670
+                    LayoutCachedWidth =12435
+                    LayoutCachedHeight =5926
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =3660
+                            Top =5669
+                            Width =630
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld28"
+                            Caption ="durch:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0xd3bda340bd7d694c97fa1483dd94e172
+                            End
+                            LayoutCachedLeft =3660
+                            LayoutCachedTop =5669
+                            LayoutCachedWidth =4290
+                            LayoutCachedHeight =5925
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5159
+                    Top =680
+                    Width =1134
+                    Height =317
+                    TabIndex =2
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Abr_Uhrzeit_von"
+                    Format ="Short Time"
+                    AfterUpdate ="[Event Procedure]"
+                    InputMask ="00:00;0;"
+                    GUID = Begin
+                        0x871490a68291cb4888bb692225b109eb
+                    End
+
+                    LayoutCachedLeft =5159
+                    LayoutCachedTop =680
+                    LayoutCachedWidth =6293
+                    LayoutCachedHeight =997
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =3968
+                            Top =680
+                            Width =1140
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld14"
+                            Caption ="Uhrzeit von"
+                            GUID = Begin
+                                0x362db82c431de8418a06bf3316f19d88
+                            End
+                            LayoutCachedLeft =3968
+                            LayoutCachedTop =680
+                            LayoutCachedWidth =5108
+                            LayoutCachedHeight =995
+                        End
+                    End
+                End
+                Begin TextBox
+                    DecimalPlaces =0
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =7710
+                    Top =680
+                    Width =1134
+                    Height =317
+                    TabIndex =3
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Abr_Uhrzeit_bis"
+                    Format ="Short Time"
+                    AfterUpdate ="[Event Procedure]"
+                    InputMask ="00:00;0;"
+                    GUID = Begin
+                        0x46d769f65ca1144cac7b79f09201eaa0
+                    End
+
+                    LayoutCachedLeft =7710
+                    LayoutCachedTop =680
+                    LayoutCachedWidth =8844
+                    LayoutCachedHeight =997
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =6576
+                            Top =680
+                            Width =1065
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld16"
+                            Caption ="Uhrzeit bis"
+                            GUID = Begin
+                                0xab9c39b179056c47a40b64d8a3352bc3
+                            End
+                            LayoutCachedLeft =6576
+                            LayoutCachedTop =680
+                            LayoutCachedWidth =7641
+                            LayoutCachedHeight =995
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =2356
+                    Top =2097
+                    Width =1362
+                    Height =317
+                    TabIndex =7
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Abr_Anzahl_Stunden"
+                    Format ="General Number"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x7a06b778a2f4ae49987a7912f4e4f604
+                    End
+
+                    LayoutCachedLeft =2356
+                    LayoutCachedTop =2097
+                    LayoutCachedWidth =3718
+                    LayoutCachedHeight =2414
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =283
+                            Top =2097
+                            Width =2007
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld18"
+                            Caption ="Anzahl Stunden"
+                            GUID = Begin
+                                0x1b1e31d259bcf440b5c338ee59df7281
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =2097
+                            LayoutCachedWidth =2290
+                            LayoutCachedHeight =2414
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =2356
+                    Top =2516
+                    Width =1362
+                    Height =317
+                    TabIndex =8
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Abr_Anzahl_Minuten"
+                    Format ="General Number"
+                    AfterUpdate ="[Event Procedure]"
+                    OnExit ="[Event Procedure]"
+                    GUID = Begin
+                        0x14fdbdb8042a0544ae95ba9836a24083
+                    End
+
+                    LayoutCachedLeft =2356
+                    LayoutCachedTop =2516
+                    LayoutCachedWidth =3718
+                    LayoutCachedHeight =2833
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =283
+                            Top =2516
+                            Width =2007
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld20"
+                            Caption ="Anzahl Minuten"
+                            GUID = Begin
+                                0xfad68ac64619144d958d088479e5a87c
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =2516
+                            LayoutCachedWidth =2290
+                            LayoutCachedHeight =2833
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =2356
+                    Top =2953
+                    Width =1362
+                    Height =317
+                    TabIndex =9
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Abr_Stundensatz"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x16724a18a045754a881ce54150bdf99c
+                    End
+
+                    LayoutCachedLeft =2356
+                    LayoutCachedTop =2953
+                    LayoutCachedWidth =3718
+                    LayoutCachedHeight =3270
+                    CurrencySymbol ="€"
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =283
+                            Top =2953
+                            Width =2007
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld22"
+                            Caption ="Stundensatz"
+                            GUID = Begin
+                                0x812e6792daf28d41a7496fd927c3bc33
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =2953
+                            LayoutCachedWidth =2290
+                            LayoutCachedHeight =3270
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    BorderWidth =3
+                    OverlapFlags =85
+                    TextAlign =2
+                    IMESentenceMode =3
+                    Left =2356
+                    Top =3390
+                    Width =1362
+                    Height =317
+                    TabIndex =10
+                    BackColor =10092543
+                    BorderColor =0
+                    ForeColor =-2147483615
+                    Name ="Gesamtbetrag"
+                    ControlSource ="=([Abr_Stundensatz]*[Abr_Anzahl_Stunden])+(([Abr_Stundensatz]*[Abr_Anzahl_Minute"
+                        "n])/60)"
+                    Format ="#,##0.00 €;-#,##0.00 €"
+                    GUID = Begin
+                        0xfd273a770832b5458e574c03ff732588
+                    End
+
+                    LayoutCachedLeft =2356
+                    LayoutCachedTop =3390
+                    LayoutCachedWidth =3718
+                    LayoutCachedHeight =3707
+                    BorderThemeColorIndex =0
+                    CurrencySymbol ="€"
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =283
+                            Top =3390
+                            Width =2007
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld24"
+                            Caption ="Gesamtbetrag"
+                            GUID = Begin
+                                0x17cb3e60aab645409702b20d1e5a9938
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =3390
+                            LayoutCachedWidth =2290
+                            LayoutCachedHeight =3707
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =7604
+                    Top =3025
+                    TabIndex =12
+                    Name ="Abr_Übungsleiterpauschale"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x6b28932b35216e44a3c644eaaf800a8b
+                    End
+
+                    LayoutCachedLeft =7604
+                    LayoutCachedTop =3025
+                    LayoutCachedWidth =7864
+                    LayoutCachedHeight =3265
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            Left =5531
+                            Top =2953
+                            Width =2007
+                            Height =312
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Abr_Übungsleiterpauschale_Bez"
+                            Caption ="Übungsleiterpausch."
+                            GUID = Begin
+                                0x99948f596981564eb3dd853f6291783c
+                            End
+                            LayoutCachedLeft =5531
+                            LayoutCachedTop =2953
+                            LayoutCachedWidth =7538
+                            LayoutCachedHeight =3265
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =7604
+                    Top =3462
+                    TabIndex =13
+                    Name ="Abr_Kostenvoranschlag"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x795615cc4fd2f149b5467c921168344a
+                    End
+
+                    LayoutCachedLeft =7604
+                    LayoutCachedTop =3462
+                    LayoutCachedWidth =7864
+                    LayoutCachedHeight =3702
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            Left =5531
+                            Top =3390
+                            Width =2007
+                            Height =312
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Abr_Kostenvoranschlag_Bez"
+                            Caption ="Kostenvoranschlag"
+                            GUID = Begin
+                                0x0ab8402f00b69045996edd7bd183ae3b
+                            End
+                            LayoutCachedLeft =5531
+                            LayoutCachedTop =3390
+                            LayoutCachedWidth =7538
+                            LayoutCachedHeight =3702
+                        End
+                    End
+                End
+                Begin ComboBox
+                    LimitToList = NotDefault
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    ColumnCount =2
+                    Left =2356
+                    Top =1077
+                    Width =6521
+                    Height =315
+                    TabIndex =4
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    ColumnInfo ="\"\";\"\";\"\";\"\";\"10\";\"100\""
+                    GUID = Begin
+                        0x74738141ee31804cb22db932e63309cc
+                    End
+                    Name ="VER_Name"
+                    RowSourceType ="Table/Query"
+                    RowSource ="SELECT VER_ID, VER_Name FROM [ptProd_Aufruf_Abrechnung_VER_Abr]"
+                    ColumnWidths ="0;2026"
+                    AfterUpdate ="[Event Procedure]"
+                    OnChange ="[Event Procedure]"
+                    AllowValueListEdits =0
+
+                    LayoutCachedLeft =2356
+                    LayoutCachedTop =1077
+                    LayoutCachedWidth =8877
+                    LayoutCachedHeight =1392
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =283
+                            Top =1079
+                            Width =2007
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld32"
+                            Caption ="Abrechnung für Verband"
+                            GUID = Begin
+                                0xf214287ac07fad47a5e1822336d28f07
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1079
+                            LayoutCachedWidth =2290
+                            LayoutCachedHeight =1394
+                        End
+                    End
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =3968
+                    Top =283
+                    Width =1380
+                    Height =317
+                    TabIndex =5
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="VER_ID"
+                    Format ="\"Verband-\"#"
+                    GUID = Begin
+                        0xbc56dd3ab5714246aed6cbf34de1dd1b
+                    End
+
+                    LayoutCachedLeft =3968
+                    LayoutCachedTop =283
+                    LayoutCachedWidth =5348
+                    LayoutCachedHeight =600
+                End
+                Begin TextBox
+                    EnterKeyBehavior = NotDefault
+                    ScrollBars =2
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2356
+                    Top =4081
+                    Width =6537
+                    Height =1037
+                    TabIndex =14
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Abr_Zusatztext"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0xab1b5f5b77bb5c4f840176432a50d0ab
+                    End
+
+                    LayoutCachedLeft =2356
+                    LayoutCachedTop =4081
+                    LayoutCachedWidth =8893
+                    LayoutCachedHeight =5118
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =283
+                            Top =4081
+                            Width =2007
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld36"
+                            Caption ="Zusatztext"
+                            GUID = Begin
+                                0x82e560b8753fba448e0f1b694813c5c2
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =4081
+                            LayoutCachedWidth =2290
+                            LayoutCachedHeight =4398
+                        End
+                    End
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5499
+                    Top =283
+                    Width =1380
+                    Height =317
+                    TabIndex =6
+                    BorderColor =10658208
+                    ForeColor =-2147483614
+                    Name ="Auf_ID"
+                    Format ="\"Auf-\"#"
+                    GUID = Begin
+                        0x16b74cbd88426641bd421129e10a069e
+                    End
+
+                    LayoutCachedLeft =5499
+                    LayoutCachedTop =283
+                    LayoutCachedWidth =6879
+                    LayoutCachedHeight =600
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2356
+                    Top =1530
+                    Width =6521
+                    Height =317
+                    TabIndex =21
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Auf_Titel"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x2c134d119cc90842a7ec11cccaa89efe
+                    End
+
+                    LayoutCachedLeft =2356
+                    LayoutCachedTop =1530
+                    LayoutCachedWidth =8877
+                    LayoutCachedHeight =1847
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextAlign =1
+                            Left =283
+                            Top =1530
+                            Width =2007
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld44"
+                            Caption ="Auftrag"
+                            GUID = Begin
+                                0x01803e2dd9f9c243bf24804451192d01
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1530
+                            LayoutCachedWidth =2290
+                            LayoutCachedHeight =1847
+                        End
+                    End
+                End
+                Begin Subform
+                    OverlapFlags =85
+                    Left =9070
+                    Top =283
+                    Width =5961
+                    Height =4821
+                    TabIndex =22
+                    BorderColor =10921638
+                    Name ="Unterformular_Aufträge"
+                    SourceObject ="Form.Abrechnung Einfachtreffer Aufträge"
+                    GUID = Begin
+                        0x84549e257f23934e961ecab1f1550bf8
+                    End
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =9070
+                    LayoutCachedTop =283
+                    LayoutCachedWidth =15031
+                    LayoutCachedHeight =5104
+                End
+                Begin CheckBox
+                    Visible = NotDefault
+                    OverlapFlags =85
+                    Left =6973
+                    Top =340
+                    Width =227
+                    Height =227
+                    TabIndex =23
+                    Name ="Datenänderung"
+                    DefaultValue ="0"
+                    GUID = Begin
+                        0x4a183d9b8fbe954da80c7773258940f4
+                    End
+
+                    LayoutCachedLeft =6973
+                    LayoutCachedTop =340
+                    LayoutCachedWidth =7200
+                    LayoutCachedHeight =567
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+
+Private Sub Form_Load()
+On Error GoTo sprFehler
+
+
+Dim intDummyVariable As Long
+
+intDummyVariable = Me.VER_Name.ListCount
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Abrechnung Einfachtreffer", "Form_Load")
+
+End Sub
+
+
+Public Sub Button_übernehmen_Click()
+On Error GoTo sprFehler
+
+
+
+'Erst prüfen, ob alle nötigen Datenfelder eingetragen sind
+If Me.Abr_Anzahl_Minuten.Value = 0 And Me.Abr_Anzahl_Stunden.Value = 0 Then
+   Call Erfolgsmeldung(2, "Es muss eine Anzahl von Minuten oder Stunden eingetragen werden!", 2, True, False)
+   Exit Sub
+   End If
+
+
+'Prüfen, ob ein Verband eingetragen ist, ansonsten ggf. den Musterjugendverband ergänzen
+If Me.VER_ID.Value = 0 Then
+   If Me.VER_Name.Value = "Musterjugendverband e.V." Then
+      Me.VER_ID.Value = 1
+      Else
+      Call Erfolgsmeldung(2, "Bitte zuerst einen Verband aus der Liste auswählen!", 2, True, False)
+      Exit Sub
+      End If
+   End If
+   
+
+'Prüfen, ob etwas geändert wurde, falls ja, dann die Änderungen zurückschreiben
+If Me.Datenänderung.Value = True Then
+   
+   If SPAktionsabfrage("Prod_Update_Abrechnung", 1, Me.Abr_ID.Value, Me.VER_ID.Value, Null, Me.Auf_ID.Value, SQLDatum(Me.Abr_Datum.Value), CNullString(Me.Abr_Uhrzeit_von.Value), CNullString(Me.Abr_Uhrzeit_bis.Value), _
+                       CIntNull(Me.Abr_Anzahl_Stunden.Value), CIntNull(Me.Abr_Anzahl_Minuten.Value), Me.Abr_Stundensatz.Value, CInt(Me.Abr_Ehrenamtspauschale.Value), _
+                       CInt(Me.Abr_Übungsleiterpauschale.Value), CInt(Me.Abr_Kostenvoranschlag.Value), CNullString(Me.Abr_Zusatztext.Value), BenutzerID, 1) = 0 Then
+      Call Erfolgsmeldung(2, "Fehler beim Updaten der Abrechnung!", 3, True, False)
+      End If
+
+   End If
+
+
+Call Formular_schließen
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Abrechnung Einfachtreffer", "Button_übernehmen_Click")
+
+End Sub
+
+
+Public Sub Button_Abbrechen_Click()
+
+'Auf Abbrüche bei erfolgter Datenänderung reagieren
+If Abbruchwarnung(Me.Datenänderung.Value) = False Then Exit Sub
+
+Call Formular_schließen
+
+End Sub
+
+
+Private Sub Formular_schließen()
+On Error GoTo sprFehler
+
+
+'Formular schließen und speichern
+DoCmd.Close acForm, "Abrechnung Einfachtreffer", acSaveNo
+   
+'Das Unterformular einstellen
+Forms("Datenbankabrechnungsmenü").Unterformular_Abrechnungen.SourceObject = "Abrechnungen Mehrfachtreffer"
+Forms("Datenbankabrechnungsmenü").Unterformular_Abrechnungen.Form.OrderBy = "Abr_Kostenvoranschlag,Abr_Datum DESC,Abr_ID"
+Forms("Datenbankabrechnungsmenü").Unterformular_Abrechnungen.Form.OrderByOn = True
+   
+'Die Auftragsübersicht im Menü aktualisieren
+Forms("Datenbankabrechnungsmenü").Unterformular_Aufträge.Form.Filter = Forms("Datenbankabrechnungsmenü").Unterformular_Aufträge.Form.Filter
+
+'Die Gesamtübersicht im Menü aktualisieren
+Forms("Datenbankabrechnungsmenü").Unterformular_Übersicht.Form.Filter = Forms("Datenbankabrechnungsmenü").Unterformular_Übersicht.Form.Filter
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Abrechnung Einfachtreffer", "Formular_schließen")
+
+End Sub
+
+
+
+
+Private Sub VER_Name_Change()
+
+
+On Error GoTo sprFehler
+
+Me.VER_ID.Value = Me.VER_Name.Column(0)
+
+
+'Jetzt noch den Filter des Unterformulars setzen
+Forms("Datenbankabrechnungsmenü").Unterformular_Abrechnungen.Form.Unterformular_Aufträge.Form.Filter = "Auf_erledigt=0 AND VER_ID=" & Me.VER_ID.Value
+Forms("Datenbankabrechnungsmenü").Unterformular_Abrechnungen.Form.Unterformular_Aufträge.Form.FilterOn = True
+
+
+
+On Error GoTo 0
+Exit Sub
+
+sprFehler:
+
+
+If Fehler_Entwickler() = True Then Stop: Resume
+   
+Call Fehler("Form_Abrechnung Einfachtreffer", "VER_Name_Change", 0, Err.Description)
+
+
+
+End Sub
+
+
+
+Private Sub Auf_Titel_Change()
+
+Dim intAuf_ID As Integer
+
+On Error GoTo sprFehler
+
+
+intAuf_ID = DLookup("Auf_ID", "ptProd_Aufruf_Abrechnung_Aufträge", "Auf_Titel='" & Me.Auf_Titel.Value & "'")
+
+If intAuf_ID = 0 Then GoTo sprFehler
+
+
+Me.Auf_ID.Value = intAuf_ID
+
+
+
+On Error GoTo 0
+Exit Sub
+
+
+
+sprFehler:
+
+Call Fehler("Form_Abrechnung Einfachtreffer", "Auf_Titel_Change", 0, Err.Description)
+End Sub
+
+
+
+
+Private Sub Abr_Anzahl_Minuten_Exit(Cancel As Integer)
+On Error GoTo sprFehler
+
+
+
+If Me.Abr_Anzahl_Minuten.Value > 59 Then
+   Me.Abr_Anzahl_Stunden.Value = Me.Abr_Anzahl_Stunden.Value + Int(Me.Abr_Anzahl_Minuten.Value / 60)
+   Me.Abr_Anzahl_Minuten.Value = Me.Abr_Anzahl_Minuten.Value - (Int(Me.Abr_Anzahl_Minuten.Value / 60) * 60)
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Abrechnung Einfachtreffer", "Abr_Anzahl_Minuten_Exit")
+
+End Sub
+
+
+
+Public Sub Abr_Datum_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub Abr_Uhrzeit_von_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub Abr_Uhrzeit_bis_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub VER_Name_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+
+Public Sub Auf_Titel_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+
+Public Sub Abr_Anzahl_Stunden_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+
+Public Sub Abr_Anzahl_Minuten_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+
+Public Sub Abr_Stundensatz_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+
+Public Sub Abr_Ehrenamtspauschale_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+
+
+Public Sub Abr_Übungsleiterpauschale_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+
+
+Public Sub Abr_Kostenvoranschlag_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+
+
+Public Sub Abr_Zusatztext_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub

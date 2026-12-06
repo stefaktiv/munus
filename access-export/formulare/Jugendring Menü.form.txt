@@ -1,0 +1,1382 @@
+Version =20
+VersionRequired =20
+Checksum =-361603349
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    TabularCharSet =162
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =17348
+    DatasheetFontHeight =11
+    ItemSuffix =85
+    Right =17145
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0x786bd555a987e440
+    End
+    GUID = Begin
+        0x6eaa5de3bd876241ab94d3b17ff0d6a7
+    End
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x580203000100413400e7d5201c46ce01707cec5048e7d52048e7d5202846ce01 ,
+        0x917cec5078970000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    OrderByOnLoad =0
+    OrderByOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004100340000005c356f4490c3cf0190c3cf0100000000a0000000 ,
+        0x090000000c3f1401b6a6de007f000000000000006115000000000000acea1301 ,
+        0xc000be1148000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            SpecialEffect =3
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Image
+            BackStyle =0
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin OptionGroup
+            SpecialEffect =3
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ComboBox
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =12632256
+        End
+        Begin Tab
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Page
+            Width =1701
+            Height =1701
+        End
+        Begin Section
+            CanGrow = NotDefault
+            Height =9184
+            Name ="Detailbereich"
+            GUID = Begin
+                0xdd4993e302993d4f96ec88e81095c1f0
+            End
+            Begin
+                Begin Tab
+                    OverlapFlags =85
+                    Left =285
+                    Top =285
+                    Width =15873
+                    Height =8793
+                    TabIndex =3
+                    Name ="RegisterStr16"
+                    GUID = Begin
+                        0x0eb998d7265b3a40864dd36a25d0a6e9
+                    End
+
+                    LayoutCachedLeft =285
+                    LayoutCachedTop =285
+                    LayoutCachedWidth =16158
+                    LayoutCachedHeight =9078
+                    Begin
+                        Begin Page
+                            OverlapFlags =87
+                            Left =383
+                            Top =728
+                            Width =15675
+                            Height =8250
+                            Name ="JUR_Seite_Grunddaten"
+                            Caption ="Jugendring"
+                            GUID = Begin
+                                0xc9addb4b86297643b8cb46d731b4f93e
+                            End
+                            LayoutCachedLeft =383
+                            LayoutCachedTop =728
+                            LayoutCachedWidth =16058
+                            LayoutCachedHeight =8978
+                            WebImagePaddingLeft =4
+                            WebImagePaddingTop =4
+                            WebImagePaddingRight =4
+                            WebImagePaddingBottom =4
+                            Begin
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OverlapFlags =215
+                                    TextFontCharSet =0
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =2288
+                                    Top =850
+                                    Width =1440
+                                    Height =317
+                                    BorderColor =10658208
+                                    ForeColor =-2147483614
+                                    Name ="JUR_ID"
+                                    Format ="\"Jugendring-\"#"
+                                    GUID = Begin
+                                        0x97ca50846070c743aceed83f78988894
+                                    End
+
+                                    LayoutCachedLeft =2288
+                                    LayoutCachedTop =850
+                                    LayoutCachedWidth =3728
+                                    LayoutCachedHeight =1167
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextFontCharSet =0
+                                            TextAlign =1
+                                            Left =566
+                                            Top =850
+                                            Width =1639
+                                            Height =317
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="JUR_ID_Bezeichnungsfeld"
+                                            Caption ="ID"
+                                            GUID = Begin
+                                                0x526459ce26594746b414da25bac355a8
+                                            End
+                                            LayoutCachedLeft =566
+                                            LayoutCachedTop =850
+                                            LayoutCachedWidth =2205
+                                            LayoutCachedHeight =1167
+                                        End
+                                    End
+                                End
+                                Begin ComboBox
+                                    LimitToList = NotDefault
+                                    OverlapFlags =215
+                                    TextFontCharSet =0
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =2288
+                                    Top =1247
+                                    Width =2400
+                                    Height =317
+                                    TabIndex =1
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    ColumnInfo ="\"\";\"\";\"10\";\"510\""
+                                    GUID = Begin
+                                        0x9394adfc01b2074d9b44a863706fcaf8
+                                    End
+                                    Name ="JUR_Art"
+                                    RowSourceType ="Table/Query"
+                                    RowSource ="SELECT Kat_Klartext FROM [ptProd_Aufruf_Katalogwerte_37]"
+                                    AfterUpdate ="[Event Procedure]"
+                                    OnChange ="[Event Procedure]"
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =2288
+                                    LayoutCachedTop =1247
+                                    LayoutCachedWidth =4688
+                                    LayoutCachedHeight =1564
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextFontCharSet =0
+                                            TextAlign =1
+                                            Left =566
+                                            Top =1247
+                                            Width =1639
+                                            Height =317
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="JUR_Art_Bezeichnung"
+                                            Caption ="Art"
+                                            GUID = Begin
+                                                0xb9f6c7b3dbfef94e82ed97a30faaad72
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =566
+                                            LayoutCachedTop =1247
+                                            LayoutCachedWidth =2205
+                                            LayoutCachedHeight =1564
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextFontCharSet =0
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =2289
+                                    Top =1682
+                                    Width =5691
+                                    Height =317
+                                    TabIndex =2
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="JUR_Ort"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xefa1d2b5bc3cfd468d8b1eaa64151d9f
+                                    End
+
+                                    LayoutCachedLeft =2289
+                                    LayoutCachedTop =1682
+                                    LayoutCachedWidth =7980
+                                    LayoutCachedHeight =1999
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextFontCharSet =0
+                                            Left =566
+                                            Top =1682
+                                            Width =1639
+                                            Height =317
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="JUR_Ort_Bezeichnungsfeld"
+                                            Caption ="Ort"
+                                            GUID = Begin
+                                                0x30c3a58d6b65f7428b5c9d0fce898ec3
+                                            End
+                                            LayoutCachedLeft =566
+                                            LayoutCachedTop =1682
+                                            LayoutCachedWidth =2205
+                                            LayoutCachedHeight =1999
+                                        End
+                                    End
+                                End
+                                Begin ComboBox
+                                    LimitToList = NotDefault
+                                    OverlapFlags =215
+                                    TextFontCharSet =0
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =2288
+                                    Top =2097
+                                    Width =5691
+                                    Height =317
+                                    TabIndex =3
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    ColumnInfo ="\"\";\"\";\"10\";\"510\""
+                                    GUID = Begin
+                                        0xb1b7e6cb9ebb344ba33f98250ab572f6
+                                    End
+                                    Name ="JUR_Bezirk"
+                                    RowSourceType ="Table/Query"
+                                    RowSource ="SELECT Kat_Klartext FROM [ptProd_Aufruf_Katalogwerte_38] ORDER BY Kat_Klartext"
+                                    AfterUpdate ="[Event Procedure]"
+                                    TopPadding =113
+                                    AllowValueListEdits =0
+
+                                    LayoutCachedLeft =2288
+                                    LayoutCachedTop =2097
+                                    LayoutCachedWidth =7979
+                                    LayoutCachedHeight =2414
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextFontCharSet =0
+                                            TextAlign =1
+                                            Left =566
+                                            Top =2097
+                                            Width =1639
+                                            Height =317
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="JUR_Bezirk_Bezeichnung"
+                                            Caption ="Bezirk"
+                                            GUID = Begin
+                                                0xe8644a68b556b943ab5e7cc0b3d3f0c5
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =566
+                                            LayoutCachedTop =2097
+                                            LayoutCachedWidth =2205
+                                            LayoutCachedHeight =2414
+                                        End
+                                    End
+                                End
+                                Begin CommandButton
+                                    OverlapFlags =215
+                                    TextFontCharSet =0
+                                    Left =1809
+                                    Top =2471
+                                    Width =396
+                                    Height =340
+                                    TabIndex =4
+                                    ForeColor =-2147483615
+                                    Name ="Button_Linkaufruf"
+                                    Caption ="Befehl66"
+                                    OnClick ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x91fe33ab3c289c4396d62d999744d406
+                                    End
+                                    ImageData = Begin
+                                        0x2800000010000000100000000100200000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000009070603090706080 ,
+                                        0x906850c0806850f0806050f0805840c070584080705040300000000000000000 ,
+                                        0x0000000000000000000000000000000000000000a0786060907060e0907050ff ,
+                                        0x706840ff906840ffb06840ff906040ff805040ff705040e07050406000000000 ,
+                                        0x00000000000000000000000000000000a0806060a07860f0c08060ff807830ff ,
+                                        0x607820ff506040ff906040ffc06840ffb06040ff905840ff705040f070504060 ,
+                                        0x000000000000000000000000b0807030a07860e0d08860fff08860ffd08040ff ,
+                                        0x608820ff308820ff606830ff706840ffb06840ffb06040ff905840ff705040e0 ,
+                                        0x705040300000000000000000b0807080c08870fff09860fff09060ffc08860ff ,
+                                        0x508040ff409820ff408830ff707040ffb06840ff806040ff606040ff605840ff ,
+                                        0x705840800000000000000000b08070c0e09870ffffa070ffe09070ff707850ff ,
+                                        0x50a840ff50a830ff809830ffd07850ff707040ff506840ff307810ff606830ff ,
+                                        0x805840c00000000000000000b08870f0f0b890fff0a880ff607860ff609850ff ,
+                                        0x60b040ff90a040ffe08860ffd08050ff507050ff408830ff309010ff408020ff ,
+                                        0x806050f00000000000000000b08870f0ffb8a0ffa09880ff40a850ff60b850ff ,
+                                        0x909860ffe09870ffe09060ffe08860ff60a030ff40a020ff409820ff408820ff ,
+                                        0x806850f00000000000000000b08870c0e0b8a0ff90b880ff50c870ff50c870ff ,
+                                        0x80a070ffc0a070ffd09870ffe09060ffa09840ff50a830ff40a020ff508830ff ,
+                                        0x906850c00000000000000000b0907080b0a080ff90d0a0ff70e090ff90e0a0ff ,
+                                        0x80e8a0ffa0d090ffb0a870fff09870ffe09060ff50a830ff50a830ff708840ff ,
+                                        0x907060800000000000000000b0907030b09080e090c8a0ffa0e8b0ffd0f0c0ff ,
+                                        0xd0f8d0fff0f8d0ffb0e8b0ff809860ffd09840ffb09040ff609840ff907050e0 ,
+                                        0x90706030000000000000000000000000b0908070b0a080f0b0d8b0ffd0f0d0ff ,
+                                        0xe0f8d0ff80b070ff80d890ff50b070ff908840ffd08860ffa07860f0a0786060 ,
+                                        0x0000000000000000000000000000000000000000b0908070b09080e0c0c0a0ff ,
+                                        0xd0e0c0ffb0e8b0ff80e0a0ff60b870ffa08850ffa07860e0a080606000000000 ,
+                                        0x000000000000000000000000000000000000000000000000b0908030b0908080 ,
+                                        0xb09080c0b09080f0c09880f0b09080c0b0807080b08070300000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+                                        0x0000000000000000
+                                    End
+
+                                    LayoutCachedLeft =1809
+                                    LayoutCachedTop =2471
+                                    LayoutCachedWidth =2205
+                                    LayoutCachedHeight =2811
+                                    WebImagePaddingLeft =4
+                                    WebImagePaddingTop =4
+                                    WebImagePaddingRight =3
+                                    WebImagePaddingBottom =3
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =2289
+                                    Top =2494
+                                    Width =5691
+                                    Height =317
+                                    TabIndex =5
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="JUR_Homepage"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xdc8842b680965a4ab4ad928065bb2d56
+                                    End
+
+                                    LayoutCachedLeft =2289
+                                    LayoutCachedTop =2494
+                                    LayoutCachedWidth =7980
+                                    LayoutCachedHeight =2811
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextFontCharSet =0
+                                            Left =566
+                                            Top =2494
+                                            Width =1189
+                                            Height =317
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="JUR_Homepage_Bezeichnungsfeld"
+                                            Caption ="Homepage"
+                                            GUID = Begin
+                                                0xcf4d72e8e830cd41a95a8842d26b2028
+                                            End
+                                            LayoutCachedLeft =566
+                                            LayoutCachedTop =2494
+                                            LayoutCachedWidth =1755
+                                            LayoutCachedHeight =2811
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    EnterKeyBehavior = NotDefault
+                                    ScrollBars =2
+                                    OverlapFlags =215
+                                    TextFontCharSet =0
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =2289
+                                    Top =2888
+                                    Width =11481
+                                    Height =2732
+                                    TabIndex =6
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="JUR_Zusatz"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x859d484f7d6c8c4e87915d7080411ddf
+                                    End
+
+                                    LayoutCachedLeft =2289
+                                    LayoutCachedTop =2888
+                                    LayoutCachedWidth =13770
+                                    LayoutCachedHeight =5620
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextFontCharSet =0
+                                            Left =566
+                                            Top =2888
+                                            Width =1639
+                                            Height =317
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="JUR_Zusatz_Bezeichnungsfeld"
+                                            Caption ="Zusatz"
+                                            GUID = Begin
+                                                0x44c307a09086e149bb280721398edca4
+                                            End
+                                            LayoutCachedLeft =566
+                                            LayoutCachedTop =2888
+                                            LayoutCachedWidth =2205
+                                            LayoutCachedHeight =3205
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OldBorderStyle =0
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =2289
+                                    Top =5782
+                                    Width =1131
+                                    Height =256
+                                    FontSize =8
+                                    TabIndex =7
+                                    BorderColor =-2147483616
+                                    ForeColor =-2147483614
+                                    Name ="JUR_Anlagedatum"
+                                    FontName ="Tahoma"
+                                    GUID = Begin
+                                        0x911645655501564a8ff74b6b107b5b40
+                                    End
+
+                                    LayoutCachedLeft =2289
+                                    LayoutCachedTop =5782
+                                    LayoutCachedWidth =3420
+                                    LayoutCachedHeight =6038
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =566
+                                            Top =5782
+                                            Width =1650
+                                            Height =255
+                                            FontSize =8
+                                            BorderColor =-2147483616
+                                            ForeColor =-2147483614
+                                            Name ="Bezeichnungsfeld36"
+                                            Caption ="Jugendring angelegt am:"
+                                            FontName ="Tahoma"
+                                            GUID = Begin
+                                                0xd17b814073e5a44db317adff74052f02
+                                            End
+                                            LayoutCachedLeft =566
+                                            LayoutCachedTop =5782
+                                            LayoutCachedWidth =2216
+                                            LayoutCachedHeight =6037
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OldBorderStyle =0
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =4364
+                                    Top =5782
+                                    Width =7491
+                                    Height =256
+                                    FontSize =8
+                                    TabIndex =8
+                                    BorderColor =-2147483616
+                                    ForeColor =-2147483614
+                                    Name ="JUR_angelegt_durch"
+                                    FontName ="Tahoma"
+                                    GUID = Begin
+                                        0x8cfc22f80f37ee4aa0a2a219ff4543ac
+                                    End
+
+                                    LayoutCachedLeft =4364
+                                    LayoutCachedTop =5782
+                                    LayoutCachedWidth =11855
+                                    LayoutCachedHeight =6038
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =3627
+                                            Top =5782
+                                            Width =615
+                                            Height =256
+                                            FontSize =8
+                                            BorderColor =-2147483616
+                                            ForeColor =-2147483614
+                                            Name ="FZ_angelegt-Bezeichnungsfeld"
+                                            Caption ="durch:"
+                                            FontName ="Tahoma"
+                                            EventProcPrefix ="FZ_angelegt_Bezeichnungsfeld"
+                                            GUID = Begin
+                                                0xa0e40f55008ea94394ec89a7562b316f
+                                            End
+                                            LayoutCachedLeft =3627
+                                            LayoutCachedTop =5782
+                                            LayoutCachedWidth =4242
+                                            LayoutCachedHeight =6038
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OldBorderStyle =0
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =2289
+                                    Top =6122
+                                    Width =1131
+                                    Height =256
+                                    FontSize =8
+                                    TabIndex =9
+                                    BorderColor =-2147483616
+                                    ForeColor =-2147483614
+                                    Name ="JUR_Letzte_Änderung"
+                                    FontName ="Tahoma"
+                                    GUID = Begin
+                                        0xf21e4b0e227e5f468195ef81c7a1722e
+                                    End
+
+                                    LayoutCachedLeft =2289
+                                    LayoutCachedTop =6122
+                                    LayoutCachedWidth =3420
+                                    LayoutCachedHeight =6378
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =566
+                                            Top =6122
+                                            Width =1635
+                                            Height =256
+                                            FontSize =8
+                                            BorderColor =-2147483616
+                                            ForeColor =-2147483614
+                                            Name ="FZ_Letzte_Änderung_Bezeichnungsfeld"
+                                            Caption ="Letzte Änderung am:"
+                                            FontName ="Tahoma"
+                                            GUID = Begin
+                                                0x6d3e6784d79ec04f89cf270e016aed85
+                                            End
+                                            LayoutCachedLeft =566
+                                            LayoutCachedTop =6122
+                                            LayoutCachedWidth =2201
+                                            LayoutCachedHeight =6378
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OldBorderStyle =0
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =4364
+                                    Top =6122
+                                    Width =7491
+                                    Height =256
+                                    FontSize =8
+                                    TabIndex =10
+                                    BorderColor =-2147483616
+                                    ForeColor =-2147483614
+                                    Name ="JUR_geändert_durch"
+                                    FontName ="Tahoma"
+                                    GUID = Begin
+                                        0x8bc86305de5c73439260e1493efba2f1
+                                    End
+
+                                    LayoutCachedLeft =4364
+                                    LayoutCachedTop =6122
+                                    LayoutCachedWidth =11855
+                                    LayoutCachedHeight =6378
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =3627
+                                            Top =6122
+                                            Width =630
+                                            Height =256
+                                            FontSize =8
+                                            BorderColor =-2147483616
+                                            ForeColor =-2147483614
+                                            Name ="FZ_geändert_durch_Bezeichnungsfeld"
+                                            Caption ="durch:"
+                                            FontName ="Tahoma"
+                                            GUID = Begin
+                                                0x46d2786207212542a149c1e1e3bc128f
+                                            End
+                                            LayoutCachedLeft =3627
+                                            LayoutCachedTop =6122
+                                            LayoutCachedWidth =4257
+                                            LayoutCachedHeight =6378
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    Visible = NotDefault
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =15477
+                                    Top =793
+                                    Width =456
+                                    Height =360
+                                    TabIndex =11
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483614
+                                    Name ="Aufrufart"
+                                    GUID = Begin
+                                        0x759623f88c4d3640aa81c8148e1a1620
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =15477
+                                    LayoutCachedTop =793
+                                    LayoutCachedWidth =15933
+                                    LayoutCachedHeight =1153
+                                End
+                                Begin CheckBox
+                                    Visible = NotDefault
+                                    SpecialEffect =2
+                                    OverlapFlags =215
+                                    Left =15137
+                                    Top =793
+                                    Width =227
+                                    Height =227
+                                    TabIndex =12
+                                    Name ="Datenänderung"
+                                    DefaultValue ="0"
+                                    GUID = Begin
+                                        0x022ebd1af036d4469a59bd0c150ac0cc
+                                    End
+
+                                    LayoutCachedLeft =15137
+                                    LayoutCachedTop =793
+                                    LayoutCachedWidth =15364
+                                    LayoutCachedHeight =1020
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                            End
+                        End
+                        Begin Page
+                            OverlapFlags =247
+                            Left =383
+                            Top =728
+                            Width =15675
+                            Height =8250
+                            Name ="JUR_Seite_Mitarbeiter"
+                            Caption ="Mitarbeiter"
+                            GUID = Begin
+                                0x7ee3bec205c3014aaa51e52b4dc9b463
+                            End
+                            LayoutCachedLeft =383
+                            LayoutCachedTop =728
+                            LayoutCachedWidth =16058
+                            LayoutCachedHeight =8978
+                            WebImagePaddingLeft =4
+                            WebImagePaddingTop =4
+                            WebImagePaddingRight =4
+                            WebImagePaddingBottom =4
+                            Begin
+                                Begin Subform
+                                    OverlapFlags =247
+                                    Left =567
+                                    Top =851
+                                    Width =15309
+                                    Height =7088
+                                    Name ="JUR_Unterformular_Mitarbeiter"
+                                    SourceObject ="Form.JURPers MA Mehrfachtreffer"
+                                    GUID = Begin
+                                        0xce4e86ed6abcb74c861731cf4d935743
+                                    End
+
+                                    LayoutCachedLeft =567
+                                    LayoutCachedTop =851
+                                    LayoutCachedWidth =15876
+                                    LayoutCachedHeight =7939
+                                End
+                            End
+                        End
+                        Begin Page
+                            OverlapFlags =247
+                            Left =383
+                            Top =728
+                            Width =15675
+                            Height =8250
+                            Name ="JUR_Seite_Adressen"
+                            Caption ="Adressen"
+                            GUID = Begin
+                                0x028822de52715740b6383b6f88475cbe
+                            End
+                            LayoutCachedLeft =383
+                            LayoutCachedTop =728
+                            LayoutCachedWidth =16058
+                            LayoutCachedHeight =8978
+                            WebImagePaddingLeft =4
+                            WebImagePaddingTop =4
+                            WebImagePaddingRight =4
+                            WebImagePaddingBottom =4
+                            Begin
+                                Begin Subform
+                                    OverlapFlags =247
+                                    Left =567
+                                    Top =851
+                                    Width =15309
+                                    Height =7088
+                                    Name ="JUR_Unterformular_Adressen"
+                                    SourceObject ="Form.Adresse Mehrfachtreffer"
+                                    GUID = Begin
+                                        0x341377e582a9ab4998b5b90df252fe72
+                                    End
+
+                                    LayoutCachedLeft =567
+                                    LayoutCachedTop =851
+                                    LayoutCachedWidth =15876
+                                    LayoutCachedHeight =7939
+                                End
+                            End
+                        End
+                        Begin Page
+                            OverlapFlags =247
+                            Left =383
+                            Top =728
+                            Width =15675
+                            Height =8250
+                            Name ="JUR_Seite_Email"
+                            Caption ="Email"
+                            GUID = Begin
+                                0x4711ee049ab1c243b669ad6f1b69717c
+                            End
+                            LayoutCachedLeft =383
+                            LayoutCachedTop =728
+                            LayoutCachedWidth =16058
+                            LayoutCachedHeight =8978
+                            WebImagePaddingLeft =4
+                            WebImagePaddingTop =4
+                            WebImagePaddingRight =4
+                            WebImagePaddingBottom =4
+                            Begin
+                                Begin Subform
+                                    OverlapFlags =247
+                                    Left =567
+                                    Top =851
+                                    Width =15309
+                                    Height =7088
+                                    Name ="JUR_Unterformular_Email"
+                                    SourceObject ="Form.Email Mehrfachtreffer"
+                                    GUID = Begin
+                                        0xd9522e93453d914abe36e2ac04dc1983
+                                    End
+
+                                    LayoutCachedLeft =567
+                                    LayoutCachedTop =851
+                                    LayoutCachedWidth =15876
+                                    LayoutCachedHeight =7939
+                                End
+                            End
+                        End
+                        Begin Page
+                            OverlapFlags =247
+                            Left =383
+                            Top =728
+                            Width =15675
+                            Height =8250
+                            Name ="JUR_Seite_Rufnummern"
+                            Caption ="Telefon"
+                            GUID = Begin
+                                0x55722a61e3dc7b458ba9bd4e60599c7f
+                            End
+                            LayoutCachedLeft =383
+                            LayoutCachedTop =728
+                            LayoutCachedWidth =16058
+                            LayoutCachedHeight =8978
+                            WebImagePaddingLeft =4
+                            WebImagePaddingTop =4
+                            WebImagePaddingRight =4
+                            WebImagePaddingBottom =4
+                            Begin
+                                Begin Subform
+                                    OverlapFlags =247
+                                    Left =567
+                                    Top =851
+                                    Width =15309
+                                    Height =7088
+                                    Name ="JUR_Unterformular_Telefon"
+                                    SourceObject ="Form.Rufnummer Mehrfachtreffer"
+                                    GUID = Begin
+                                        0xca10090999eece4f81e468ca99b6a57e
+                                    End
+
+                                    LayoutCachedLeft =567
+                                    LayoutCachedTop =851
+                                    LayoutCachedWidth =15876
+                                    LayoutCachedHeight =7939
+                                End
+                            End
+                        End
+                        Begin Page
+                            OverlapFlags =247
+                            Left =383
+                            Top =728
+                            Width =15675
+                            Height =8250
+                            Name ="JUR_Seite_VER_Gemeinden"
+                            Caption ="Verbands-Gemeinden"
+                            GUID = Begin
+                                0xe65a7f42e6541c4ab387f90ae68501e1
+                            End
+                            LayoutCachedLeft =383
+                            LayoutCachedTop =728
+                            LayoutCachedWidth =16058
+                            LayoutCachedHeight =8978
+                            WebImagePaddingLeft =4
+                            WebImagePaddingTop =4
+                            WebImagePaddingRight =4
+                            WebImagePaddingBottom =4
+                            Begin
+                                Begin Subform
+                                    OverlapFlags =247
+                                    Left =567
+                                    Top =851
+                                    Width =15309
+                                    Height =7088
+                                    Name ="JUR_Unterformular_Gemeinde"
+                                    SourceObject ="Form.JURGmd Mehrfachtreffer"
+                                    GUID = Begin
+                                        0xad0fd7cd0fac1c4293a2cb44e2937cbb
+                                    End
+
+                                    LayoutCachedLeft =567
+                                    LayoutCachedTop =851
+                                    LayoutCachedWidth =15876
+                                    LayoutCachedHeight =7939
+                                End
+                            End
+                        End
+                        Begin Page
+                            OverlapFlags =247
+                            Left =383
+                            Top =728
+                            Width =15675
+                            Height =8250
+                            Name ="JUR_Seite_VER_Vertreter"
+                            Caption ="Verbands-Vertreter"
+                            GUID = Begin
+                                0x7c27a8f2fd40404cb97f35bfaee55a9f
+                            End
+                            LayoutCachedLeft =383
+                            LayoutCachedTop =728
+                            LayoutCachedWidth =16058
+                            LayoutCachedHeight =8978
+                            WebImagePaddingLeft =4
+                            WebImagePaddingTop =4
+                            WebImagePaddingRight =4
+                            WebImagePaddingBottom =4
+                            Begin
+                                Begin Subform
+                                    OverlapFlags =247
+                                    Left =567
+                                    Top =851
+                                    Width =15309
+                                    Height =7088
+                                    Name ="JUR_Unterformular_VER_Vertreter"
+                                    SourceObject ="Form.JURPers Verband Mehrfachtreffer"
+                                    GUID = Begin
+                                        0xeb05e13017bd324887d3037ef302cfd7
+                                    End
+
+                                    LayoutCachedLeft =567
+                                    LayoutCachedTop =851
+                                    LayoutCachedWidth =15876
+                                    LayoutCachedHeight =7939
+                                End
+                            End
+                        End
+                        Begin Page
+                            Visible = NotDefault
+                            Enabled = NotDefault
+                            OverlapFlags =247
+                            Left =383
+                            Top =728
+                            Width =15675
+                            Height =8250
+                            Name ="JUR_Seite_Listen"
+                            Caption ="Listen"
+                            GUID = Begin
+                                0x7264306bd4f47a4284ff4ebed64b0236
+                            End
+                            LayoutCachedLeft =383
+                            LayoutCachedTop =728
+                            LayoutCachedWidth =16058
+                            LayoutCachedHeight =8978
+                            WebImagePaddingLeft =4
+                            WebImagePaddingTop =4
+                            WebImagePaddingRight =4
+                            WebImagePaddingBottom =4
+                        End
+                    End
+                End
+                Begin CommandButton
+                    OverlapFlags =247
+                    Left =567
+                    Top =8278
+                    Width =2142
+                    Height =567
+                    Name ="Button_übernehmen"
+                    Caption ="Übernehmen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xef65b69524c0184e96aeaa1dd763fb06
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =567
+                    LayoutCachedTop =8278
+                    LayoutCachedWidth =2709
+                    LayoutCachedHeight =8845
+                    WebImagePaddingLeft =4
+                    WebImagePaddingTop =4
+                    WebImagePaddingRight =3
+                    WebImagePaddingBottom =3
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =247
+                    Left =2834
+                    Top =8278
+                    Width =2142
+                    Height =567
+                    TabIndex =1
+                    Name ="Button_abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xc67b7be6c6b8c14d98f5227f76319146
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =2834
+                    LayoutCachedTop =8278
+                    LayoutCachedWidth =4976
+                    LayoutCachedHeight =8845
+                    WebImagePaddingLeft =4
+                    WebImagePaddingTop =4
+                    WebImagePaddingRight =3
+                    WebImagePaddingBottom =3
+                    Overlaps =1
+                End
+                Begin CommandButton
+                    OverlapFlags =247
+                    Left =5102
+                    Top =8277
+                    Width =2142
+                    Height =567
+                    TabIndex =2
+                    Name ="Button_löschen"
+                    Caption ="Löschen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x901e4d5a2747194c827fe9c303cc9394
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =5102
+                    LayoutCachedTop =8277
+                    LayoutCachedWidth =7244
+                    LayoutCachedHeight =8844
+                    WebImagePaddingLeft =4
+                    WebImagePaddingTop =4
+                    WebImagePaddingRight =3
+                    WebImagePaddingBottom =3
+                    Overlaps =1
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+Public Sub JUR_Art_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub JUR_Ort_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub JUR_Bezirk_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub JUR_Homepage_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub JUR_Zusatz_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub Button_Linkaufruf_Click()
+
+If Linkaufruf(Me.JUR_Homepage.Value) = False Then
+   Call Erfolgsmeldung(2, "Fehler beim Aufruf der eingetragenen Webseite!", 2, True, False)
+   End If
+
+End Sub
+
+
+Public Sub Button_übernehmen_Click()
+On Error GoTo sprFehler
+
+
+
+'Formular schließen, falls Option "Jugendring ansehen" ausgewählt wurde
+If Me.Aufrufart.Value = 0 Then
+   DoCmd.Close acForm, "Jugendring Menü", acSaveNo
+   Exit Sub
+   End If
+
+
+'*** Falls etwas geändert wurde, die Änderungen zurückschreiben ***
+If Me.Datenänderung.Value = True Then
+   
+   If SPAktionsabfrage("Prod_Update_JUR", 1, Me.JUR_ID.Value, Me.JUR_Art.Value, Me.JUR_Ort.Value, Me.JUR_Bezirk.Value, Me.JUR_Homepage.Value, _
+                       Me.JUR_Zusatz.Value, -1, TempVars("Benutzer_ID").Value, 2) = 0 Then
+      Call Erfolgsmeldung(2, "Fehler beim Updaten des Jugendrings!", 3, True, False)
+      Exit Sub
+      End If
+   
+   End If
+
+
+'Formular schließen
+DoCmd.Close acForm, "Jugendring Menü", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Jugendring Menü", "Button_übernehmen_Click")
+
+End Sub
+
+Public Sub Button_Abbrechen_Click()
+On Error GoTo sprFehler
+
+
+
+'Auf Abbrüche bei erfolgter Datenänderung reagieren
+If Abbruchwarnung(Me.Datenänderung.Value) = False Then Exit Sub
+
+'Die Variable zurücksetzen
+Me.Datenänderung.Value = False
+
+'Ausstieg, falls keine der vorherigen Optionen zugetroffen ist
+DoCmd.Close acForm, "Jugendring Menü", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Jugendring Menü", "Button_Abbrechen_Click")
+
+End Sub
+
+
+Public Sub Button_löschen_Click()
+
+On Error GoTo sprFehler
+
+Dim intJUR_ID As Integer
+
+
+
+'Variablen befüllen
+intJUR_ID = Me.JUR_ID.Value
+If Me.JUR_Art.Value <> "" Then strSucheJURName = Me.JUR_Art.Value
+If Me.JUR_Ort.Value <> "" Then strSucheJUR_Ort = Me.JUR_Ort.Value
+If Me.JUR_Bezirk.Value <> "" Then strSucheJUR_Bezirk = Me.JUR_Bezirk.Value
+If Me.JUR_Homepage.Value <> "" Then strSucheJURHomepage = Me.JUR_Homepage.Value
+If Me.JUR_Zusatz.Value <> "" Then strSucheJURZusatz = Me.JUR_Zusatz.Value
+
+
+'Vor dem Löschvorgang noch einmal warnen und nachfragen, ob wirklich gelöscht werden soll
+Select Case Meldung("ACHTUNG!" & vbCrLf & vbCrLf & _
+                   "Ein Kreisjugendring sollte niemals leichtfertig gelöscht werden!" & vbCrLf & vbCrLf & vbCrLf & _
+                   "Wollen Sie den Jugendring" & vbCrLf & vbCrLf & _
+                   "Name:" & vbTab & vbTab & strSucheJURName & vbCrLf & _
+                   "Ort:" & vbTab & vbTab & strSucheJUR_Ort & vbCrLf & _
+                   "Bezirk:" & vbTab & vbTab & strSucheJUR_Bezirk & vbCrLf & _
+                   "trotzdem löschen?", vbYesNo + vbExclamation)
+       
+       'Bei falscher Anwahl wieder aussteigen
+       Case vbNo
+            Exit Sub
+       
+       End Select
+
+
+
+'Abbrechen ohne zu speichern
+DoCmd.Close acForm, "Jugendring Menü", acSaveNo
+
+
+If SPAktionsabfrage("Prod_Delete_JUR", 1, intJUR_ID) = 0 Then GoTo sprFehler
+
+
+'Meldung, dass der Jugendring erfolgreich gelöscht wurde
+Call Erfolgsmeldung(2, "Der Datensatz des " & strSucheJURName & " " & strSucheJUR_Ort & " wurde erfolgreich gelöscht!", 0, True, False, vbInformation, "Jugendring gelöscht")
+
+
+
+
+
+On Error GoTo 0
+Exit Sub
+
+sprFehler:
+
+
+If Fehler_Entwickler() = True Then Stop: Resume
+
+
+   
+Call Fehler("Form_Jugendring Menü", "Button_löschen_Click", 0, Err.Description)
+
+
+End Sub
+
+
+
+Private Sub JUR_Art_Change()
+On Error GoTo sprFehler
+
+
+
+'Bei Bezirks- und Landesjugendring Ort und Bezirk sperren
+If Me.JUR_Art.Value = "Bezirksjugendring" Then
+   Me.JUR_Ort.Value = ""
+   Me.JUR_Ort.enabled = False
+   Me.JUR_Bezirk.enabled = True
+   Else
+      
+   If Me.JUR_Art.Value = "Landesjugendring" Then
+      Me.JUR_Ort.enabled = False
+      Me.JUR_Bezirk.enabled = False
+      Me.JUR_Bezirk.Value = ""
+      Else
+      Me.JUR_Ort.enabled = True
+      Me.JUR_Bezirk.enabled = True
+      End If
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Jugendring Menü", "JUR_Art_Change")
+
+End Sub

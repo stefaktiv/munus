@@ -1,0 +1,90 @@
+Version =20
+VersionRequired =20
+Checksum =1574334377
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =5215
+    DatasheetFontHeight =11
+    Right =15645
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xaf92f1640c54e340
+    End
+    GUID = Begin
+        0xbab7d41b23217441938eafbfeb902c5d
+    End
+    DatasheetFontName ="Calibri"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =5102
+            Name ="Detailbereich"
+            GUID = Begin
+                0xabc96a9d76c1ef409b8f6a24bb6d1ce1
+            End
+            Begin
+                Begin Label
+                    OverlapFlags =85
+                    TextAlign =2
+                    Left =628
+                    Top =618
+                    Width =3900
+                    Height =3300
+                    FontSize =16
+                    FontWeight =700
+                    BorderColor =-2147483633
+                    ForeColor =2366701
+                    Name ="BU_Datum_Bez"
+                    Caption ="Die aufgerufene Buchung ist gesperrt (z.B. aufgrund eines gesperrten Buchungsjah"
+                        "res). \015\012\015\012Sie kann daher nicht bearbeitet werden!"
+                    GUID = Begin
+                        0x08e3ed3a3f71fc45b34cd090c21a876a
+                    End
+                    TopPadding =31
+                    LayoutCachedLeft =628
+                    LayoutCachedTop =618
+                    LayoutCachedWidth =4528
+                    LayoutCachedHeight =3918
+                    ThemeFontIndex =-1
+                    BackThemeColorIndex =-1
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+            End
+        End
+    End
+End

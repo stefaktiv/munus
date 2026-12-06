@@ -1,0 +1,42 @@
+# Datenbanken (Echtdaten!)
+*.accdb
+*.mdb
+*.laccdb
+*.bak
+*.mdf
+*.ldf
+# Zugangsdaten und Zertifikate
+*.ovpn
+*.pem
+*.key
+*.pfx
+.env
+config.local.*
+# Lokale Konfiguration mit echten Werten (Vorlagen: *_muster.php)
+DBConnect.inc.php
+verbandinfo.php
+
+# Hochgeladene Dateien der Onlinekomponente (Dokumentenspeicher)
+uploads/
+
+# Datenbank-Dumps mit Daten nie einchecken. Erlaubt sind nur die Strukturskripte:
+# sql/schema.sql, sql/testdaten.sql, die SQL-Server-Skripte und die Access-Abfragen
+*.sql
+!sql/schema.sql
+!sql/testdaten.sql
+!sql-server/**/*.sql
+!access-export/abfragen/*.sql
+
+# Datenexporte aus bestehenden Datenbanken (nur maskiert sichten, nie einchecken)
+daten-export/
+# Python
+__pycache__/
+
+# Lokale Einstellungen des Testlaufs (Kennwort, eigene Adressen)
+Testlauf.ini
+
+# Installationsprogramm: lokale Dateien (Datenbanken, Treiberpaket) und Ergebnis
+*.accde
+installer/lokal/*
+!installer/lokal/LIESMICH.md
+installer/*.exe

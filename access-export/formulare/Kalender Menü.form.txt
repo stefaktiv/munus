@@ -1,0 +1,3494 @@
+Version =20
+VersionRequired =20
+PublishOption =1
+Checksum =-186892148
+Begin Form
+    AllowFilters = NotDefault
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    AllowDeletions = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =16215
+    DatasheetFontHeight =11
+    ItemSuffix =4
+    Right =17145
+    Bottom =12390
+    DatasheetGridlinesColor =15132391
+    RecSrcDt = Begin
+        0xc33ec59abb22e640
+    End
+    GUID = Begin
+        0xc4c96181582f1f448a6fd5598521fc4a
+    End
+    DatasheetFontName ="Calibri"
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =15921906
+    DatasheetGridlinesColor12 =0
+    FitToScreen =1
+    DatasheetBackThemeColorIndex =1
+    BorderThemeColorIndex =3
+    ThemeFontIndex =1
+    ForeThemeColorIndex =0
+    AlternateBackThemeColorIndex =1
+    AlternateBackShade =95.0
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =0
+            BorderTint =50.0
+            ForeThemeColorIndex =0
+            ForeTint =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            FontName ="Calibri"
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =1
+            Gradient =12
+            BackThemeColorIndex =4
+            BackTint =60.0
+            BorderLineStyle =0
+            BorderColor =16777215
+            BorderThemeColorIndex =4
+            BorderTint =60.0
+            ThemeFontIndex =1
+            HoverThemeColorIndex =4
+            HoverTint =40.0
+            PressedThemeColorIndex =4
+            PressedShade =75.0
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin TextBox
+            AddColon = NotDefault
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ThemeFontIndex =1
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin ComboBox
+            AddColon = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+            ThemeFontIndex =1
+            BackThemeColorIndex =1
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            ForeThemeColorIndex =2
+            ForeShade =50.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Tab
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            ThemeFontIndex =0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+            UseTheme =1
+            Shape =3
+            BackThemeColorIndex =1
+            BackShade =85.0
+            BorderLineStyle =0
+            BorderColor =16777215
+            BorderThemeColorIndex =2
+            BorderTint =60.0
+            HoverThemeColorIndex =1
+            PressedThemeColorIndex =1
+            HoverForeThemeColorIndex =0
+            HoverForeTint =75.0
+            PressedForeThemeColorIndex =0
+            PressedForeTint =75.0
+            ForeThemeColorIndex =0
+            ForeTint =75.0
+        End
+        Begin Page
+            Width =1701
+            Height =1701
+            BorderThemeColorIndex =1
+            BorderShade =65.0
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin Section
+            Height =9185
+            Name ="Detailbereich"
+            GUID = Begin
+                0xcc94d1a62e769042be6612f31308c3d9
+            End
+            Begin
+                Begin Tab
+                    OverlapFlags =85
+                    Left =283
+                    Top =283
+                    Width =15875
+                    Height =8800
+                    Name ="RegisterStr1"
+                    GUID = Begin
+                        0x1f68bcb0af006f44a5865bdd5f5fc883
+                    End
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =283
+                    LayoutCachedTop =283
+                    LayoutCachedWidth =16158
+                    LayoutCachedHeight =9083
+                    ThemeFontIndex =1
+                    UseTheme =0
+                    BackThemeColorIndex =-1
+                    BackShade =100.0
+                    BorderColor =0
+                    BorderThemeColorIndex =-1
+                    BorderTint =100.0
+                    HoverThemeColorIndex =-1
+                    PressedThemeColorIndex =-1
+                    HoverForeThemeColorIndex =-1
+                    HoverForeTint =100.0
+                    PressedForeThemeColorIndex =-1
+                    PressedForeTint =100.0
+                    ForeThemeColorIndex =-1
+                    ForeTint =100.0
+                    Begin
+                        Begin Page
+                            OverlapFlags =87
+                            Left =383
+                            Top =728
+                            Width =15675
+                            Height =8257
+                            BorderColor =10921638
+                            Name ="Reiter_Kalender"
+                            Caption ="Kalendereintrag"
+                            GUID = Begin
+                                0xc0e287d7a0a3cd489cbf96bd1572aed8
+                            End
+                            GridlineColor =10921638
+                            LayoutCachedLeft =383
+                            LayoutCachedTop =728
+                            LayoutCachedWidth =16058
+                            LayoutCachedHeight =8985
+                            WebImagePaddingLeft =4
+                            WebImagePaddingTop =4
+                            WebImagePaddingRight =4
+                            WebImagePaddingBottom =4
+                            Begin
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =2448
+                                    Top =865
+                                    Width =1440
+                                    Height =317
+                                    BorderColor =10658208
+                                    ForeColor =-2147483614
+                                    Name ="Kal_ID"
+                                    TabIndex =0
+                                    Format ="\"Kal-\"#"
+                                    GUID = Begin
+                                        0x2a270608806a1d4aa5f21b8739f16c36
+                                    End
+
+                                    LayoutCachedLeft =2448
+                                    LayoutCachedTop =865
+                                    LayoutCachedWidth =3888
+                                    LayoutCachedHeight =1182
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =463
+                                            Top =865
+                                            Width =1867
+                                            Height =317
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="Org_ID_Bez"
+                                            Caption ="ID"
+                                            GUID = Begin
+                                                0x73efc76b1a7257469b8f98a8ead6ed3e
+                                            End
+                                            LayoutCachedLeft =463
+                                            LayoutCachedTop =865
+                                            LayoutCachedWidth =2330
+                                            LayoutCachedHeight =1182
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =3978
+                                    Top =865
+                                    Width =9694
+                                    Height =317
+                                    TabIndex =1
+                                    BorderColor =10658208
+                                    ForeColor =-2147483614
+                                    Name ="Kal_UID"
+                                    GUID = Begin
+                                        0xc76a0090d0e6874a9701f340583361bf
+                                    End
+
+                                    LayoutCachedLeft =3978
+                                    LayoutCachedTop =865
+                                    LayoutCachedWidth =13672
+                                    LayoutCachedHeight =1182
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin CheckBox
+                                    Visible = NotDefault
+                                    SpecialEffect =2
+                                    OverlapFlags =215
+                                    Left =15034
+                                    Top =808
+                                    Width =227
+                                    Height =227
+                                    TabIndex =41
+                                    Name ="Datenänderung"
+                                    DefaultValue ="0"
+                                    GUID = Begin
+                                        0x7ee857c153030145a43604318b145f81
+                                    End
+
+                                    LayoutCachedLeft =15034
+                                    LayoutCachedTop =808
+                                    LayoutCachedWidth =15261
+                                    LayoutCachedHeight =1035
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin TextBox
+                                    Visible = NotDefault
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =15374
+                                    Top =808
+                                    Width =456
+                                    Height =360
+                                    TabIndex =42
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483614
+                                    Name ="Aufrufart"
+                                    GUID = Begin
+                                        0x6ddb3f77b7cd5b4ba4367bb2a735ca7a
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =15374
+                                    LayoutCachedTop =808
+                                    LayoutCachedWidth =15830
+                                    LayoutCachedHeight =1168
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =2448
+                                    Top =1320
+                                    Width =5691
+                                    Height =317
+                                    TabIndex =2
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Titel"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xb3346758d1ffe040b154d6defebf7490
+                                    End
+
+                                    LayoutCachedLeft =2448
+                                    LayoutCachedTop =1320
+                                    LayoutCachedWidth =8139
+                                    LayoutCachedHeight =1637
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =467
+                                            Top =1320
+                                            Width =1867
+                                            Height =317
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld89"
+                                            Caption ="Titel"
+                                            GUID = Begin
+                                                0x8954dc3c784fe64287842838df70a8b3
+                                            End
+                                            LayoutCachedLeft =467
+                                            LayoutCachedTop =1320
+                                            LayoutCachedWidth =2334
+                                            LayoutCachedHeight =1637
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin ComboBox
+                                    LimitToList = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    ColumnCount =2
+                                    Left =9300
+                                    Top =1320
+                                    Width =4371
+                                    Height =317
+                                    TabIndex =3
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483615
+                                    ColumnInfo ="\"\";\"\";\"\";\"\";\"10\";\"510\""
+                                    GUID = Begin
+                                        0xf3d7e09c23d741219e147f5e0f65c5c8
+                                    End
+                                    Name ="Kal_Typ_Klartext"
+                                    AfterUpdate ="[Event Procedure]"
+                                    ListWidth =4300
+                                    RowSourceType ="Table/Query"
+                                    RowSource ="SELECT Kat_Wert, Kat_Klartext FROM ptProd_Aufruf_Katalogwerte_45 ORDER BY Kat_Klartext"
+                                    ColumnWidths ="0;4000"
+                                    TopPadding =113
+                                    AllowValueListEdits =0
+
+                                    ShowOnlyRowSourceValues =255
+                                    LayoutCachedLeft =9300
+                                    LayoutCachedTop =1320
+                                    LayoutCachedWidth =13671
+                                    LayoutCachedHeight =1637
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =8400
+                                            Top =1320
+                                            Width =848
+                                            Height =317
+                                            BorderColor =-2147483609
+                                            ForeColor =-2147483615
+                                            Name ="Kal_Typ_Klartext_Bez"
+                                            Caption ="Typ:"
+                                            GUID = Begin
+                                                0x05094486b4d14324b9e0779307cae9d8
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =8400
+                                            LayoutCachedTop =1320
+                                            LayoutCachedWidth =9248
+                                            LayoutCachedHeight =1637
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    Visible = NotDefault
+                                    TabStop = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =14810
+                                    Top =1320
+                                    Width =1020
+                                    Height =340
+                                    TabIndex =38
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483614
+                                    Name ="Kal_Typ"
+                                    GUID = Begin
+                                        0x3c1d5a58fc4545d6a44e7e21bf437587
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =14810
+                                    LayoutCachedTop =1320
+                                    LayoutCachedWidth =15830
+                                    LayoutCachedHeight =1660
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =2448
+                                    Top =1772
+                                    Width =2151
+                                    Height =340
+                                    TabIndex =4
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Beginn_Datum"
+                                    Format ="dd/mm/yyyy"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xd84f6fa4e67efd40afe3cb345d4c5ae1
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =2448
+                                    LayoutCachedTop =1772
+                                    LayoutCachedWidth =4599
+                                    LayoutCachedHeight =2112
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =463
+                                            Top =1772
+                                            Width =1867
+                                            Height =340
+                                            BorderColor =-2147483609
+                                            ForeColor =-2147483615
+                                            Name ="Geburtsdatum_Bezeichnungsfeld"
+                                            Caption ="Beginn Datum:"
+                                            GUID = Begin
+                                                0x8330459d5d451e42acaa5121e41eea25
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =463
+                                            LayoutCachedTop =1772
+                                            LayoutCachedWidth =2330
+                                            LayoutCachedHeight =2112
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =5793
+                                    Top =1772
+                                    Width =2151
+                                    Height =340
+                                    TabIndex =5
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Beginn_Zeit"
+                                    Format ="hh:nn"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xa78b1e50f8936a4d81ade3c38f02ef07
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =5793
+                                    LayoutCachedTop =1772
+                                    LayoutCachedWidth =7944
+                                    LayoutCachedHeight =2112
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =4883
+                                            Top =1772
+                                            Width =848
+                                            Height =340
+                                            BorderColor =-2147483609
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld104"
+                                            Caption ="Uhrzeit:"
+                                            GUID = Begin
+                                                0xd191ff4145dff94fbdf8bda1b5d19464
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =4883
+                                            LayoutCachedTop =1772
+                                            LayoutCachedWidth =5731
+                                            LayoutCachedHeight =2112
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =9300
+                                    Top =1772
+                                    Width =4371
+                                    Height =340
+                                    TabIndex =6
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Ort"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x58a9d328d3f44fa2b70474fb6645a8e2
+                                    End
+
+                                    LayoutCachedLeft =9300
+                                    LayoutCachedTop =1772
+                                    LayoutCachedWidth =13671
+                                    LayoutCachedHeight =2112
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =8400
+                                            Top =1772
+                                            Width =848
+                                            Height =340
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="Kal_Ort_Bez"
+                                            Caption ="Ort:"
+                                            GUID = Begin
+                                                0xf9c0d8a7710e4e5a8c62ee9374e67fca
+                                            End
+                                            LayoutCachedLeft =8400
+                                            LayoutCachedTop =1772
+                                            LayoutCachedWidth =9248
+                                            LayoutCachedHeight =2112
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =2448
+                                    Top =2226
+                                    Width =2151
+                                    Height =340
+                                    TabIndex =7
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Ende_Datum"
+                                    Format ="dd/mm/yyyy"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x9c74964871af384aaf5aa83cd2c6f207
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =2448
+                                    LayoutCachedTop =2226
+                                    LayoutCachedWidth =4599
+                                    LayoutCachedHeight =2566
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =463
+                                            Top =2226
+                                            Width =1867
+                                            Height =340
+                                            BorderColor =-2147483609
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld102"
+                                            Caption ="Ende:"
+                                            GUID = Begin
+                                                0x0d66d521983d64478e72ec0e67463c1e
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =463
+                                            LayoutCachedTop =2226
+                                            LayoutCachedWidth =2330
+                                            LayoutCachedHeight =2566
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =5793
+                                    Top =2226
+                                    Width =2151
+                                    Height =340
+                                    TabIndex =8
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Ende_Zeit"
+                                    Format ="hh:nn"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xa70d005e4d926e46b7e618f67a132651
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =5793
+                                    LayoutCachedTop =2226
+                                    LayoutCachedWidth =7944
+                                    LayoutCachedHeight =2566
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =4883
+                                            Top =2226
+                                            Width =848
+                                            Height =340
+                                            BorderColor =-2147483609
+                                            ForeColor =-2147483615
+                                            Name ="Bezeichnungsfeld106"
+                                            Caption ="Uhrzeit:"
+                                            GUID = Begin
+                                                0xdfbd46587ce9794f909931d78d3ab841
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =4883
+                                            LayoutCachedTop =2226
+                                            LayoutCachedWidth =5731
+                                            LayoutCachedHeight =2566
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin CheckBox
+                                    OverlapFlags =215
+                                    Left =2448
+                                    Top =2736
+                                    Width =227
+                                    Height =227
+                                    TabIndex =9
+                                    Name ="Kal_Ganzer_Tag"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x598d4d91189341438ade180e7b36fb34
+                                    End
+
+                                    LayoutCachedLeft =2448
+                                    LayoutCachedTop =2736
+                                    LayoutCachedWidth =2675
+                                    LayoutCachedHeight =2963
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin CheckBox
+                                    OverlapFlags =215
+                                    Left =7400
+                                    Top =2736
+                                    Width =227
+                                    Height =227
+                                    TabIndex =10
+                                    Name ="Kal_unscharf"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xb61f3fc8068a478995c3206e04d2cfbc
+                                    End
+
+                                    LayoutCachedLeft =7400
+                                    LayoutCachedTop =2736
+                                    LayoutCachedWidth =7627
+                                    LayoutCachedHeight =2963
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =4883
+                                    Top =2679
+                                    Width =2400
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_unscharf_Bez"
+                                    Caption ="Zeitpunkt unscharf:"
+                                    GUID = Begin
+                                        0x300f7baaa30c40e3ab031db709e177b4
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =4883
+                                    LayoutCachedTop =2679
+                                    LayoutCachedWidth =7283
+                                    LayoutCachedHeight =3019
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =7800
+                                    Top =2679
+                                    Width =5871
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_unscharf_Hinweis"
+                                    Caption ="(irgendwann zwischen Beginn und Ende)"
+                                    GUID = Begin
+                                        0x0a74300e856447b88c62759fbe9c69a7
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =7800
+                                    LayoutCachedTop =2679
+                                    LayoutCachedWidth =13671
+                                    LayoutCachedHeight =3019
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin CheckBox
+                                    OverlapFlags =215
+                                    Left =2448
+                                    Top =3190
+                                    Width =227
+                                    Height =227
+                                    TabIndex =11
+                                    Name ="Kal_Serie"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x615f4a7c2abf844082b5d051ed199f04
+                                    End
+
+                                    LayoutCachedLeft =2448
+                                    LayoutCachedTop =3190
+                                    LayoutCachedWidth =2675
+                                    LayoutCachedHeight =3417
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin ComboBox
+                                    LimitToList = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    ColumnCount =2
+                                    Left =3700
+                                    Top =3135
+                                    Width =2600
+                                    Height =340
+                                    TabIndex =12
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483615
+                                    ColumnInfo ="\"\";\"\";\"\";\"\";\"10\";\"510\""
+                                    GUID = Begin
+                                        0xc21c0d6e4ccf584d88411fff1884c183
+                                    End
+                                    Name ="Kal_Serienmuster_Klartext"
+                                    AfterUpdate ="[Event Procedure]"
+                                    ListWidth =2600
+                                    RowSourceType ="Table/Query"
+                                    RowSource ="SELECT Kat_Wert, Kat_Klartext FROM ptProd_Aufruf_Katalogwerte_46 ORDER"
+                                        " BY Kat_Wert"
+                                    ColumnWidths ="0;2500"
+                                    TopPadding =113
+                                    AllowValueListEdits =0
+
+                                    ShowOnlyRowSourceValues =255
+                                    LayoutCachedLeft =3700
+                                    LayoutCachedTop =3135
+                                    LayoutCachedWidth =6300
+                                    LayoutCachedHeight =3475
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =2794
+                                            Top =3135
+                                            Width =850
+                                            Height =340
+                                            BorderColor =-2147483609
+                                            ForeColor =-2147483615
+                                            Name ="Kal_Serienmuster_Klartext_Bez"
+                                            Caption ="Muster:"
+                                            GUID = Begin
+                                                0xf604aa70a7192b4081cdf8d0972999a5
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =2794
+                                            LayoutCachedTop =3135
+                                            LayoutCachedWidth =3644
+                                            LayoutCachedHeight =3475
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =6950
+                                    Top =3135
+                                    Width =600
+                                    Height =340
+                                    TabIndex =13
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Serienmuster_Anzahl"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xa63f52c446ecc04ea246ea07020650d0
+                                    End
+
+                                    LayoutCachedLeft =6950
+                                    LayoutCachedTop =3135
+                                    LayoutCachedWidth =7550
+                                    LayoutCachedHeight =3475
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =6450
+                                            Top =3135
+                                            Width =450
+                                            Height =340
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="Kal_Serienmuster_Anzahl_Bez"
+                                            Caption ="alle"
+                                            GUID = Begin
+                                                0x7dfe8ca4d53fb442af1c4f3090c669c1
+                                            End
+                                            LayoutCachedLeft =6450
+                                            LayoutCachedTop =3135
+                                            LayoutCachedWidth =6900
+                                            LayoutCachedHeight =3475
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =7650
+                                    Top =3135
+                                    Width =1300
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Intervall_Einheit"
+                                    Caption ="Wochen"
+                                    GUID = Begin
+                                        0x07b9e79cf61a493195f156e3b08cafc1
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =7650
+                                    LayoutCachedTop =3135
+                                    LayoutCachedWidth =8950
+                                    LayoutCachedHeight =3475
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =9100
+                                    Top =3135
+                                    Width =4571
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Serie_Text_Anzeige"
+                                    Caption =""
+                                    GUID = Begin
+                                        0x49c0c9b0cede49149109bf1038948242
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =9100
+                                    LayoutCachedTop =3135
+                                    LayoutCachedWidth =13671
+                                    LayoutCachedHeight =3475
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    Visible = NotDefault
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =463
+                                    Top =3135
+                                    Width =13208
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Herkunft_Hinweis"
+                                    Caption =""
+                                    GUID = Begin
+                                        0x958fd316ff1c4eb1aa6730510cb7f141
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =463
+                                    LayoutCachedTop =3135
+                                    LayoutCachedWidth =13671
+                                    LayoutCachedHeight =3475
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =2794
+                                    Top =3590
+                                    Width =850
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Serie_am_Bez"
+                                    Caption ="am:"
+                                    GUID = Begin
+                                        0x64156d107ca341a0b8a080e05a2fbf70
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =2794
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =3644
+                                    LayoutCachedHeight =3930
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin CheckBox
+                                    OverlapFlags =215
+                                    Left =3700
+                                    Top =3645
+                                    Width =227
+                                    Height =227
+                                    TabIndex =14
+                                    Name ="Kal_Woche_Mo"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xc4d1d401ee1b47c49f975c30e67931d3
+                                    End
+
+                                    LayoutCachedLeft =3700
+                                    LayoutCachedTop =3645
+                                    LayoutCachedWidth =3927
+                                    LayoutCachedHeight =3872
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =4000
+                                    Top =3590
+                                    Width =500
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Woche_Mo_Bez"
+                                    Caption ="Mo"
+                                    GUID = Begin
+                                        0xcf4b5f160668416897d8e7810e6d05dd
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =4000
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =4500
+                                    LayoutCachedHeight =3930
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin CheckBox
+                                    OverlapFlags =215
+                                    Left =4550
+                                    Top =3645
+                                    Width =227
+                                    Height =227
+                                    TabIndex =15
+                                    Name ="Kal_Woche_Di"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x41b88cc2faa446288e50fbc7ca2f5f3b
+                                    End
+
+                                    LayoutCachedLeft =4550
+                                    LayoutCachedTop =3645
+                                    LayoutCachedWidth =4777
+                                    LayoutCachedHeight =3872
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =4850
+                                    Top =3590
+                                    Width =500
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Woche_Di_Bez"
+                                    Caption ="Di"
+                                    GUID = Begin
+                                        0x73cb2cf485d5467ea2d844395c00197c
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =4850
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =5350
+                                    LayoutCachedHeight =3930
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin CheckBox
+                                    OverlapFlags =215
+                                    Left =5400
+                                    Top =3645
+                                    Width =227
+                                    Height =227
+                                    TabIndex =16
+                                    Name ="Kal_Woche_Mi"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x69cb628fb8ae4fd1a1ed9db074f9ee08
+                                    End
+
+                                    LayoutCachedLeft =5400
+                                    LayoutCachedTop =3645
+                                    LayoutCachedWidth =5627
+                                    LayoutCachedHeight =3872
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =5700
+                                    Top =3590
+                                    Width =500
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Woche_Mi_Bez"
+                                    Caption ="Mi"
+                                    GUID = Begin
+                                        0xf4b24c8f60ba4a748f21055c93c9b92a
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =5700
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =6200
+                                    LayoutCachedHeight =3930
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin CheckBox
+                                    OverlapFlags =215
+                                    Left =6250
+                                    Top =3645
+                                    Width =227
+                                    Height =227
+                                    TabIndex =17
+                                    Name ="Kal_Woche_Do"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x6dfe16f0eb9447e79873bd4a23536f91
+                                    End
+
+                                    LayoutCachedLeft =6250
+                                    LayoutCachedTop =3645
+                                    LayoutCachedWidth =6477
+                                    LayoutCachedHeight =3872
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =6550
+                                    Top =3590
+                                    Width =500
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Woche_Do_Bez"
+                                    Caption ="Do"
+                                    GUID = Begin
+                                        0xa16853d559c04092b3e378190c767df4
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =6550
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =7050
+                                    LayoutCachedHeight =3930
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin CheckBox
+                                    OverlapFlags =215
+                                    Left =7100
+                                    Top =3645
+                                    Width =227
+                                    Height =227
+                                    TabIndex =18
+                                    Name ="Kal_Woche_Fr"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xa7946e6f223c42aa8a38b6d344bc2f66
+                                    End
+
+                                    LayoutCachedLeft =7100
+                                    LayoutCachedTop =3645
+                                    LayoutCachedWidth =7327
+                                    LayoutCachedHeight =3872
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =7400
+                                    Top =3590
+                                    Width =500
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Woche_Fr_Bez"
+                                    Caption ="Fr"
+                                    GUID = Begin
+                                        0x0ad5594926c94238abe7d559610a1819
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =7400
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =7900
+                                    LayoutCachedHeight =3930
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin CheckBox
+                                    OverlapFlags =215
+                                    Left =7950
+                                    Top =3645
+                                    Width =227
+                                    Height =227
+                                    TabIndex =19
+                                    Name ="Kal_Woche_Sa"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x8b968e346f6744f680be49bdc0a86e5d
+                                    End
+
+                                    LayoutCachedLeft =7950
+                                    LayoutCachedTop =3645
+                                    LayoutCachedWidth =8177
+                                    LayoutCachedHeight =3872
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =8250
+                                    Top =3590
+                                    Width =500
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Woche_Sa_Bez"
+                                    Caption ="Sa"
+                                    GUID = Begin
+                                        0x77ddf8e4d4024c3780ef63a55f1ff05c
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =8250
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =8750
+                                    LayoutCachedHeight =3930
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin CheckBox
+                                    OverlapFlags =215
+                                    Left =8800
+                                    Top =3645
+                                    Width =227
+                                    Height =227
+                                    TabIndex =20
+                                    Name ="Kal_Woche_So"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x81e32b872836474e886e053b7a50ce5b
+                                    End
+
+                                    LayoutCachedLeft =8800
+                                    LayoutCachedTop =3645
+                                    LayoutCachedWidth =9027
+                                    LayoutCachedHeight =3872
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =9100
+                                    Top =3590
+                                    Width =500
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Woche_So_Bez"
+                                    Caption ="So"
+                                    GUID = Begin
+                                        0x594c90e45dbc4e259bd300ad19006fb8
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =9100
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =9600
+                                    LayoutCachedHeight =3930
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =3700
+                                    Top =3590
+                                    Width =600
+                                    Height =340
+                                    TabIndex =21
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Serie_Tag"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x240f3b1d49b342dd899ef710c55ba005
+                                    End
+
+                                    LayoutCachedLeft =3700
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =4300
+                                    LayoutCachedHeight =3930
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =4320
+                                            Top =3590
+                                            Width =200
+                                            Height =340
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="Kal_Serie_Tag_Bez"
+                                            Caption ="."
+                                            GUID = Begin
+                                                0xa16595875c9d4b618925237991904f3c
+                                            End
+                                            LayoutCachedLeft =4320
+                                            LayoutCachedTop =3590
+                                            LayoutCachedWidth =4520
+                                            LayoutCachedHeight =3930
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin ComboBox
+                                    LimitToList = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    ColumnCount =2
+                                    Left =7000
+                                    Top =3590
+                                    Width =1600
+                                    Height =340
+                                    TabIndex =24
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483615
+                                    ColumnInfo ="\"\";\"\";\"\";\"\";\"10\";\"510\""
+                                    GUID = Begin
+                                        0x8d3d20022b834f4f971e284ee34ce5b8
+                                    End
+                                    Name ="Kal_Serie_Monat"
+                                    AfterUpdate ="[Event Procedure]"
+                                    ListWidth =1600
+                                    RowSourceType ="Value List"
+                                    RowSource ="1;Januar;2;Februar;3;März;4;April;5;Mai;6;Juni;7;Juli;8;August;9;Septe"
+                                        "mber;10;Oktober;11;November;12;Dezember"
+                                    ColumnWidths ="0;1500"
+                                    TopPadding =113
+                                    AllowValueListEdits =0
+
+                                    ShowOnlyRowSourceValues =255
+                                    LayoutCachedLeft =7000
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =8600
+                                    LayoutCachedHeight =3930
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =6550
+                                            Top =3590
+                                            Width =400
+                                            Height =340
+                                            BorderColor =-2147483609
+                                            ForeColor =-2147483615
+                                            Name ="Kal_Serie_Monat_Bez"
+                                            Caption ="im"
+                                            GUID = Begin
+                                                0xec254f2f1f9b4597867e2d20048e21d5
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =6550
+                                            LayoutCachedTop =3590
+                                            LayoutCachedWidth =6950
+                                            LayoutCachedHeight =3930
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin ComboBox
+                                    LimitToList = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    ColumnCount =2
+                                    Left =4900
+                                    Top =3590
+                                    Width =1500
+                                    Height =340
+                                    TabIndex =23
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483615
+                                    ColumnInfo ="\"\";\"\";\"\";\"\";\"10\";\"510\""
+                                    GUID = Begin
+                                        0x82f360f0e23e4d72b34359b1c2fed244
+                                    End
+                                    Name ="Kal_Serie_Wochentag"
+                                    AfterUpdate ="[Event Procedure]"
+                                    ListWidth =1500
+                                    RowSourceType ="Value List"
+                                    RowSource ="2;Montag;4;Dienstag;8;Mittwoch;16;Donnerstag;32;Freitag;64;Samstag;1;S"
+                                        "onntag"
+                                    ColumnWidths ="0;1400"
+                                    TopPadding =113
+                                    AllowValueListEdits =0
+
+                                    ShowOnlyRowSourceValues =255
+                                    LayoutCachedLeft =4900
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =6400
+                                    LayoutCachedHeight =3930
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =4850
+                                            Top =3590
+                                            Width =40
+                                            Height =340
+                                            BorderColor =-2147483609
+                                            ForeColor =-2147483615
+                                            Name ="Kal_Serie_Wochentag_Bez"
+                                            Caption =""
+                                            GUID = Begin
+                                                0x71c34e2044dc4f72acfece237daede0d
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =4850
+                                            LayoutCachedTop =3590
+                                            LayoutCachedWidth =4890
+                                            LayoutCachedHeight =3930
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin ComboBox
+                                    LimitToList = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    ColumnCount =2
+                                    Left =3700
+                                    Top =3590
+                                    Width =1100
+                                    Height =340
+                                    TabIndex =22
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483615
+                                    ColumnInfo ="\"\";\"\";\"\";\"\";\"10\";\"510\""
+                                    GUID = Begin
+                                        0x52cfac18c45148878e12e905f64ea5db
+                                    End
+                                    Name ="Kal_Serie_Instanz"
+                                    AfterUpdate ="[Event Procedure]"
+                                    ListWidth =1100
+                                    RowSourceType ="Value List"
+                                    RowSource ="1;1.;2;2.;3;3.;4;4.;5;letzten"
+                                    ColumnWidths ="0;1000"
+                                    TopPadding =113
+                                    AllowValueListEdits =0
+
+                                    ShowOnlyRowSourceValues =255
+                                    LayoutCachedLeft =3700
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =4800
+                                    LayoutCachedHeight =3930
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =3650
+                                            Top =3590
+                                            Width =40
+                                            Height =340
+                                            BorderColor =-2147483609
+                                            ForeColor =-2147483615
+                                            Name ="Kal_Serie_Instanz_Bez"
+                                            Caption =""
+                                            GUID = Begin
+                                                0xe5fa873f9c6c44ea929c92509cddb67b
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =3650
+                                            LayoutCachedTop =3590
+                                            LayoutCachedWidth =3690
+                                            LayoutCachedHeight =3930
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =3700
+                                    Top =4045
+                                    Width =1500
+                                    Height =340
+                                    TabIndex =25
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Serienende_Datum"
+                                    AfterUpdate ="[Event Procedure]"
+                                    Format ="dd/mm/yyyy"
+                                    GUID = Begin
+                                        0x0ad97f544616044f871a74cba0436c0c
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =3700
+                                    LayoutCachedTop =4045
+                                    LayoutCachedWidth =5200
+                                    LayoutCachedHeight =4385
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            TextAlign =1
+                                            Left =2794
+                                            Top =4045
+                                            Width =850
+                                            Height =340
+                                            BorderColor =-2147483609
+                                            ForeColor =-2147483615
+                                            Name ="Kal_Serienende_Datum_Bez"
+                                            Caption ="bis:"
+                                            GUID = Begin
+                                                0xf31e695da3462344a4ea000d542ac0fe
+                                            End
+                                            TopPadding =113
+                                            LayoutCachedLeft =2794
+                                            LayoutCachedTop =4045
+                                            LayoutCachedWidth =3644
+                                            LayoutCachedHeight =4385
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =6650
+                                    Top =4045
+                                    Width =600
+                                    Height =340
+                                    TabIndex =26
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Seriendauer_Anzahl"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x2124f7f42a5d7d4eaf8931b0816e70ea
+                                    End
+
+                                    LayoutCachedLeft =6650
+                                    LayoutCachedTop =4045
+                                    LayoutCachedWidth =7250
+                                    LayoutCachedHeight =4385
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =5400
+                                            Top =4045
+                                            Width =1200
+                                            Height =340
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="Kal_Seriendauer_Anzahl_Bez"
+                                            Caption ="oder nach"
+                                            GUID = Begin
+                                                0x3214d57bae32c443a9ecf2904a4db5ab
+                                            End
+                                            LayoutCachedLeft =5400
+                                            LayoutCachedTop =4045
+                                            LayoutCachedWidth =6600
+                                            LayoutCachedHeight =4385
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =7350
+                                    Top =4045
+                                    Width =1200
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Seriendauer_Einheit"
+                                    Caption ="Terminen"
+                                    GUID = Begin
+                                        0xa205711d038544dbade277619231ac80
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =7350
+                                    LayoutCachedTop =4045
+                                    LayoutCachedWidth =8550
+                                    LayoutCachedHeight =4385
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =8700
+                                    Top =4045
+                                    Width =4971
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Serie_Ende_Hinweis"
+                                    Caption ="(beides leer: Serie ohne Ende)"
+                                    GUID = Begin
+                                        0x093649f44e1a4b689b3bfd2a54cff67a
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =8700
+                                    LayoutCachedTop =4045
+                                    LayoutCachedWidth =13671
+                                    LayoutCachedHeight =4385
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin TextBox
+                                    EnterKeyBehavior = NotDefault
+                                    ScrollBars =2
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =2448
+                                    Top =4560
+                                    Width =11223
+                                    Height =1500
+                                    TabIndex =27
+                                    BorderColor =10658208
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Beschreibung"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x9b14acbcec145e48982183aa6b7bc6e9
+                                    End
+
+                                    LayoutCachedLeft =2448
+                                    LayoutCachedTop =4560
+                                    LayoutCachedWidth =13671
+                                    LayoutCachedHeight =6060
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =463
+                                            Top =4560
+                                            Width =1867
+                                            Height =317
+                                            BorderColor =-2147483633
+                                            ForeColor =-2147483615
+                                            Name ="Org_Zusatz_Bez"
+                                            Caption ="Beschreibung"
+                                            GUID = Begin
+                                                0xf97aa825a224a54186ff0dfc204cb01e
+                                            End
+                                            LayoutCachedLeft =463
+                                            LayoutCachedTop =4560
+                                            LayoutCachedWidth =2330
+                                            LayoutCachedHeight =4877
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin CheckBox
+                                    SpecialEffect =2
+                                    OverlapFlags =215
+                                    Left =2448
+                                    Top =6250
+                                    Width =227
+                                    Height =227
+                                    TabIndex =28
+                                    Name ="Kal_aktuell"
+                                    AfterUpdate ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x4f1f11bdd97c114d9bf16e610dec6bcb
+                                    End
+
+                                    LayoutCachedLeft =2448
+                                    LayoutCachedTop =6250
+                                    LayoutCachedWidth =2675
+                                    LayoutCachedHeight =6477
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OldBorderStyle =0
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =2504
+                                    Top =6873
+                                    Width =1131
+                                    Height =256
+                                    FontSize =8
+                                    TabIndex =29
+                                    BorderColor =-2147483616
+                                    ForeColor =-2147483614
+                                    Name ="Kal_Anlagedatum"
+                                    Format ="dd/mm/yyyy"
+                                    FontName ="Tahoma"
+                                    GUID = Begin
+                                        0xfc0ea7b0cc272c45a05ad631368cb26a
+                                    End
+
+                                    LayoutCachedLeft =2504
+                                    LayoutCachedTop =6873
+                                    LayoutCachedWidth =3635
+                                    LayoutCachedHeight =7129
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =467
+                                            Top =6873
+                                            Width =1980
+                                            Height =255
+                                            FontSize =8
+                                            BorderColor =-2147483616
+                                            ForeColor =-2147483614
+                                            Name ="Org_Anlagedatum_Bez"
+                                            Caption ="Eintrag angelegt am:"
+                                            FontName ="Tahoma"
+                                            GUID = Begin
+                                                0xb015ec626eefb048a2a595f59f9594a6
+                                            End
+                                            LayoutCachedLeft =467
+                                            LayoutCachedTop =6873
+                                            LayoutCachedWidth =2447
+                                            LayoutCachedHeight =7128
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OldBorderStyle =0
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =4829
+                                    Top =6873
+                                    Width =7491
+                                    Height =256
+                                    FontSize =8
+                                    TabIndex =30
+                                    BorderColor =-2147483616
+                                    ForeColor =-2147483614
+                                    Name ="Kal_angelegt_durch_Klartext"
+                                    FontName ="Tahoma"
+                                    GUID = Begin
+                                        0xbe8bfc8badcaf444bc64bd44b6684888
+                                    End
+
+                                    LayoutCachedLeft =4829
+                                    LayoutCachedTop =6873
+                                    LayoutCachedWidth =12320
+                                    LayoutCachedHeight =7129
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =4092
+                                            Top =6873
+                                            Width =615
+                                            Height =256
+                                            FontSize =8
+                                            BorderColor =-2147483616
+                                            ForeColor =-2147483614
+                                            Name ="Org_angelegt_durch_Bez"
+                                            Caption ="durch:"
+                                            FontName ="Tahoma"
+                                            GUID = Begin
+                                                0xbe698ef40401aa46af185d48d33cdff9
+                                            End
+                                            LayoutCachedLeft =4092
+                                            LayoutCachedTop =6873
+                                            LayoutCachedWidth =4707
+                                            LayoutCachedHeight =7129
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OldBorderStyle =0
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =2504
+                                    Top =7213
+                                    Width =1131
+                                    Height =256
+                                    FontSize =8
+                                    TabIndex =31
+                                    BorderColor =-2147483616
+                                    ForeColor =-2147483614
+                                    Name ="Kal_Letzte_Änderung"
+                                    Format ="dd/mm/yyyy"
+                                    FontName ="Tahoma"
+                                    GUID = Begin
+                                        0x95458d79d65a6d43a2f9fc78b80a782d
+                                    End
+
+                                    LayoutCachedLeft =2504
+                                    LayoutCachedTop =7213
+                                    LayoutCachedWidth =3635
+                                    LayoutCachedHeight =7469
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =463
+                                            Top =7213
+                                            Width =1980
+                                            Height =256
+                                            FontSize =8
+                                            BorderColor =-2147483616
+                                            ForeColor =-2147483614
+                                            Name ="Org_Letzte_Änderung_Bez"
+                                            Caption ="Letzte Änderung am:"
+                                            FontName ="Tahoma"
+                                            GUID = Begin
+                                                0x5ac8f778cf6b5d4fb7af6332c54c5f9c
+                                            End
+                                            LayoutCachedLeft =463
+                                            LayoutCachedTop =7213
+                                            LayoutCachedWidth =2443
+                                            LayoutCachedHeight =7469
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin TextBox
+                                    Enabled = NotDefault
+                                    Locked = NotDefault
+                                    OldBorderStyle =0
+                                    OverlapFlags =215
+                                    IMESentenceMode =3
+                                    Left =4829
+                                    Top =7213
+                                    Width =7491
+                                    Height =256
+                                    FontSize =8
+                                    TabIndex =32
+                                    BorderColor =-2147483616
+                                    ForeColor =-2147483614
+                                    Name ="Kal_geändert_durch_Klartext"
+                                    FontName ="Tahoma"
+                                    GUID = Begin
+                                        0x771121cad3af17468b9a2f28073b2b0f
+                                    End
+
+                                    LayoutCachedLeft =4829
+                                    LayoutCachedTop =7213
+                                    LayoutCachedWidth =12320
+                                    LayoutCachedHeight =7469
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    Begin
+                                        Begin Label
+                                            OverlapFlags =215
+                                            Left =4092
+                                            Top =7213
+                                            Width =630
+                                            Height =256
+                                            FontSize =8
+                                            BorderColor =-2147483616
+                                            ForeColor =-2147483614
+                                            Name ="Org_geändert_durch_Bez"
+                                            Caption ="durch:"
+                                            FontName ="Tahoma"
+                                            GUID = Begin
+                                                0x7bc0f1be070a784bb099b10b34a19286
+                                            End
+                                            LayoutCachedLeft =4092
+                                            LayoutCachedTop =7213
+                                            LayoutCachedWidth =4722
+                                            LayoutCachedHeight =7469
+                                            ThemeFontIndex =-1
+                                            BackThemeColorIndex =-1
+                                            BorderThemeColorIndex =-1
+                                            BorderTint =100.0
+                                            ForeThemeColorIndex =-1
+                                            ForeTint =100.0
+                                            GridlineThemeColorIndex =-1
+                                            GridlineShade =100.0
+                                        End
+                                    End
+                                End
+                                Begin CommandButton
+                                    OverlapFlags =215
+                                    Left =463
+                                    Top =8278
+                                    Width =2142
+                                    Height =567
+                                    TabIndex =33
+                                    ForeColor =-2147483630
+                                    Name ="Button_übernehmen"
+                                    Caption ="Übernehmen"
+                                    OnClick ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x761395f29b1fe04aad4f2d5fdc9fc396
+                                    End
+                                    ImageData = Begin
+                                        0x00000000
+                                    End
+
+                                    LayoutCachedLeft =463
+                                    LayoutCachedTop =8278
+                                    LayoutCachedWidth =2605
+                                    LayoutCachedHeight =8845
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    UseTheme =0
+                                    Shape =0
+                                    Gradient =0
+                                    BackThemeColorIndex =-1
+                                    BackTint =100.0
+                                    BorderColor =0
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ThemeFontIndex =-1
+                                    HoverThemeColorIndex =-1
+                                    HoverTint =100.0
+                                    PressedThemeColorIndex =-1
+                                    PressedShade =100.0
+                                    HoverForeThemeColorIndex =-1
+                                    HoverForeTint =100.0
+                                    PressedForeThemeColorIndex =-1
+                                    PressedForeTint =100.0
+                                    WebImagePaddingLeft =4
+                                    WebImagePaddingTop =4
+                                    WebImagePaddingRight =3
+                                    WebImagePaddingBottom =3
+                                End
+                                Begin CommandButton
+                                    OverlapFlags =215
+                                    Left =2730
+                                    Top =8278
+                                    Width =2142
+                                    Height =567
+                                    TabIndex =34
+                                    ForeColor =-2147483630
+                                    Name ="Button_abbrechen"
+                                    Caption ="Abbrechen"
+                                    OnClick ="[Event Procedure]"
+                                    GUID = Begin
+                                        0x4758e72530804549ac43438c16757d60
+                                    End
+                                    ImageData = Begin
+                                        0x00000000
+                                    End
+
+                                    LayoutCachedLeft =2730
+                                    LayoutCachedTop =8278
+                                    LayoutCachedWidth =4872
+                                    LayoutCachedHeight =8845
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    UseTheme =0
+                                    Shape =0
+                                    Gradient =0
+                                    BackThemeColorIndex =-1
+                                    BackTint =100.0
+                                    BorderColor =0
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ThemeFontIndex =-1
+                                    HoverThemeColorIndex =-1
+                                    HoverTint =100.0
+                                    PressedThemeColorIndex =-1
+                                    PressedShade =100.0
+                                    HoverForeThemeColorIndex =-1
+                                    HoverForeTint =100.0
+                                    PressedForeThemeColorIndex =-1
+                                    PressedForeTint =100.0
+                                    WebImagePaddingLeft =4
+                                    WebImagePaddingTop =4
+                                    WebImagePaddingRight =3
+                                    WebImagePaddingBottom =3
+                                End
+                                Begin CommandButton
+                                    OverlapFlags =215
+                                    Left =4998
+                                    Top =8278
+                                    Width =2142
+                                    Height =567
+                                    TabIndex =35
+                                    ForeColor =-2147483630
+                                    Name ="Button_löschen"
+                                    Caption ="Löschen"
+                                    OnClick ="[Event Procedure]"
+                                    GUID = Begin
+                                        0xb10353558490a947accbc104c1e45522
+                                    End
+                                    ImageData = Begin
+                                        0x00000000
+                                    End
+
+                                    LayoutCachedLeft =4998
+                                    LayoutCachedTop =8278
+                                    LayoutCachedWidth =7140
+                                    LayoutCachedHeight =8845
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                    UseTheme =0
+                                    Shape =0
+                                    Gradient =0
+                                    BackThemeColorIndex =-1
+                                    BackTint =100.0
+                                    BorderColor =0
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ThemeFontIndex =-1
+                                    HoverThemeColorIndex =-1
+                                    HoverTint =100.0
+                                    PressedThemeColorIndex =-1
+                                    PressedShade =100.0
+                                    HoverForeThemeColorIndex =-1
+                                    HoverForeTint =100.0
+                                    PressedForeThemeColorIndex =-1
+                                    PressedForeTint =100.0
+                                    WebImagePaddingLeft =4
+                                    WebImagePaddingTop =4
+                                    WebImagePaddingRight =3
+                                    WebImagePaddingBottom =3
+                                End
+                                Begin TextBox
+                                    Visible = NotDefault
+                                    TabStop = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =14810
+                                    Top =3135
+                                    Width =1020
+                                    Height =340
+                                    TabIndex =36
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483614
+                                    Name ="Kal_Serienmuster"
+                                    GUID = Begin
+                                        0x04c1f17ffce7c8458326576c2499bf6b
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =14810
+                                    LayoutCachedTop =3135
+                                    LayoutCachedWidth =15830
+                                    LayoutCachedHeight =3475
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin TextBox
+                                    Visible = NotDefault
+                                    TabStop = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =13673
+                                    Top =3135
+                                    Width =1020
+                                    Height =340
+                                    TabIndex =37
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483614
+                                    Name ="Kal_Serienmuster_Tage"
+                                    GUID = Begin
+                                        0xfe1d2bc10a05634bb8f26ee749001434
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =13673
+                                    LayoutCachedTop =3135
+                                    LayoutCachedWidth =14693
+                                    LayoutCachedHeight =3475
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin TextBox
+                                    Visible = NotDefault
+                                    TabStop = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =14810
+                                    Top =3590
+                                    Width =1020
+                                    Height =340
+                                    TabIndex =39
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483614
+                                    Name ="Kal_Serie_Herkunft_ID"
+                                    GUID = Begin
+                                        0x5d8907e79def4396a73bc3dfa8624179
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =14810
+                                    LayoutCachedTop =3590
+                                    LayoutCachedWidth =15830
+                                    LayoutCachedHeight =3930
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin TextBox
+                                    Visible = NotDefault
+                                    TabStop = NotDefault
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    IMESentenceMode =3
+                                    Left =14810
+                                    Top =4045
+                                    Width =1020
+                                    Height =340
+                                    TabIndex =40
+                                    BorderColor =-2147483609
+                                    ForeColor =-2147483614
+                                    Name ="Kal_Serie_Herkunft_Datum"
+                                    Format ="dd/mm/yyyy"
+                                    GUID = Begin
+                                        0xaefed17cfaff41db99e1440f70f7c426
+                                    End
+                                    TopPadding =113
+
+                                    LayoutCachedLeft =14810
+                                    LayoutCachedTop =4045
+                                    LayoutCachedWidth =15830
+                                    LayoutCachedHeight =4385
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderShade =100.0
+                                    ThemeFontIndex =-1
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =467
+                                    Top =6194
+                                    Width =1867
+                                    Height =315
+                                    ForeColor =-2147483615
+                                    Name ="Kal_aktuell_Bez"
+                                    Caption ="Eintrag aktuell"
+                                    GUID = Begin
+                                        0xf62f8112267ef34780ef7ab6693334c6
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =467
+                                    LayoutCachedTop =6194
+                                    LayoutCachedWidth =2334
+                                    LayoutCachedHeight =6509
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =463
+                                    Top =2679
+                                    Width =1867
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Ganzer_Tag_Bez"
+                                    Caption ="Ganzer Tag:"
+                                    GUID = Begin
+                                        0xe1a2ab034615b046b04c31a05c5c4370
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =463
+                                    LayoutCachedTop =2679
+                                    LayoutCachedWidth =2330
+                                    LayoutCachedHeight =3019
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                                Begin Label
+                                    BackStyle =1
+                                    OverlapFlags =215
+                                    TextAlign =1
+                                    Left =463
+                                    Top =3133
+                                    Width =1867
+                                    Height =340
+                                    ForeColor =-2147483615
+                                    Name ="Kal_Serie_Bez"
+                                    Caption ="Terminserie:"
+                                    GUID = Begin
+                                        0x451ce2168b2e7c41a787675162e2b82f
+                                    End
+                                    TopPadding =113
+                                    LayoutCachedLeft =463
+                                    LayoutCachedTop =3133
+                                    LayoutCachedWidth =2330
+                                    LayoutCachedHeight =3473
+                                    ThemeFontIndex =-1
+                                    BackThemeColorIndex =-1
+                                    BorderThemeColorIndex =-1
+                                    BorderTint =100.0
+                                    ForeThemeColorIndex =-1
+                                    ForeTint =100.0
+                                    GridlineThemeColorIndex =-1
+                                    GridlineShade =100.0
+                                End
+                            End
+                        End
+                        Begin Page
+                            OverlapFlags =247
+                            Left =383
+                            Top =728
+                            Width =15675
+                            Height =8257
+                            BorderColor =10921638
+                            Name ="Reiter_Personen"
+                            Caption ="Personen"
+                            GUID = Begin
+                                0x0b35ec3f5adc47b0a8c1c7c9218aaf30
+                            End
+                            GridlineColor =10921638
+                            LayoutCachedLeft =383
+                            LayoutCachedTop =728
+                            LayoutCachedWidth =16058
+                            LayoutCachedHeight =8985
+                            WebImagePaddingLeft =4
+                            WebImagePaddingTop =4
+                            WebImagePaddingRight =4
+                            WebImagePaddingBottom =4
+                            Begin
+                                Begin Subform
+                                    OverlapFlags =247
+                                    Left =567
+                                    Top =851
+                                    Width =15309
+                                    Height =7088
+                                    Name ="Kal_Unterformular_Personen"
+                                    SourceObject ="Form.KalPers Mehrfachtreffer"
+                                    GUID = Begin
+                                        0x3a6c47e3a67c41d2bc86b5bc033a33ee
+                                    End
+
+                                    LayoutCachedLeft =567
+                                    LayoutCachedTop =851
+                                    LayoutCachedWidth =15876
+                                    LayoutCachedHeight =7939
+                                End
+                            End
+                        End
+                    End
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+Public Sub Button_übernehmen_Click()
+On Error GoTo sprFehler
+
+
+'Formular schließen, falls Option "Kalendereintrag ansehen" ausgewählt wurde
+If Aufrufart_Menü(Me) = 0 Then
+   DoCmd.Close acForm, "Kalender Menü", acSaveNo
+   Exit Sub
+   End If
+
+
+'*** Falls etwas geändert wurde, Eingaben prüfen und die Änderungen zurückschreiben ***
+If Me.Datenänderung.Value = True Then
+
+   If Eingaben_prüfen() = False Then Exit Sub
+
+   'Wochentage der Serie: wöchentlich aus den Kästchen, am n-ten Wochentag aus der Auswahl
+   Select Case Serie_Muster()
+          Case 20:      Me.Kal_Serienmuster_Tage.Value = Wochentage_Maske()
+          Case 31, 41:  Me.Kal_Serienmuster_Tage.Value = CNullLong(Me.Kal_Serie_Wochentag.Value)
+          Case Else:    Me.Kal_Serienmuster_Tage.Value = Null
+          End Select
+
+   'Bei einer Anzahl von Terminen berechnet der Server das Serienende
+   If Serie_Muster() <> 0 And Leer(Me.Kal_Seriendauer_Anzahl.Value) = False Then Me.Kal_Serienende_Datum.Value = Null
+
+   If SPAktionsabfrage("Prod_Update_Kalender", 1, Me.Kal_ID.Value, CNullString(Me.Kal_UID.Value), CNullString(Me.Kal_Titel.Value), _
+                       SQLDatum(Me.Kal_Beginn_Datum.Value), SQLZeit(Me.Kal_Beginn_Zeit.Value), SQLDatum(Me.Kal_Ende_Datum.Value), SQLZeit(Me.Kal_Ende_Zeit.Value), _
+                       CInt(Nz(Me.Kal_Ganzer_Tag.Value, 0)), IIf(Serie_Muster() <> 0, 1, 0), Serie_Wert(Me.Kal_Serienmuster.Value), _
+                       Serie_Wert(Me.Kal_Serienmuster_Anzahl.Value), Serie_Wert(Me.Kal_Serienmuster_Tage.Value), _
+                       Serie_Wert(Me.Kal_Seriendauer_Anzahl.Value), IIf(Serie_Muster() <> 0, SQLDatum(Me.Kal_Serienende_Datum.Value), Null), _
+                       CNullString(Me.Kal_Beschreibung.Value), _
+                       CInt(Nz(Me.Kal_aktuell.Value, 0)), TempVars("Benutzer_ID").Value, 2, _
+                       CNullLong(Me.Kal_Typ.Value), CInt(Nz(Me.Kal_unscharf.Value, 0)), Text_oder_Null(Me.Kal_Ort.Value), _
+                       Serie_Wert(Me.Kal_Serie_Tag.Value), Serie_Wert(Me.Kal_Serie_Monat.Value), Serie_Wert(Me.Kal_Serie_Instanz.Value)) = 0 Then
+      Call Erfolgsmeldung(2, "Fehler beim Speichern des Kalendereintrags!", 3, True, False)
+      Exit Sub
+      End If
+
+   End If
+
+
+'Die Kalendereinträge im Hauptmenü und im Person Menü neu laden (auch geänderte Personen)
+Call Kalenderlisten_aktualisieren
+
+
+'Formular schließen
+Me.Datenänderung.Value = False
+DoCmd.Close acForm, "Kalender Menü", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Button_übernehmen_Click")
+
+End Sub
+
+
+
+'---------------------------------------------------------------------------------------
+' Prüft die Eingaben vor dem Speichern: Titel und Beginn sind Pflicht, ein leeres Ende
+' wird auf den Beginn gesetzt, das Ende darf nicht vor dem Beginn liegen. Bei ganztägigen
+' Einträgen werden die Uhrzeiten geleert. Serien: siehe Serie_prüfen.
+'---------------------------------------------------------------------------------------
+'
+Private Function Eingaben_prüfen() As Boolean
+On Error GoTo sprFehler
+
+Dim dBeginn As Date
+Dim dEnde As Date
+
+
+If Len(Trim$(Nz(Me.Kal_Titel.Value, vbNullString))) = 0 Then
+   Call Meldung("Bitte geben Sie einen Titel für den Kalendereintrag ein.", vbExclamation, "Kalendereintrag")
+   Me.Kal_Titel.SetFocus
+   Exit Function
+   End If
+
+If IsDate(Me.Kal_Beginn_Datum.Value) = False Then
+   Call Meldung("Bitte geben Sie ein gültiges Datum für den Beginn ein (TT.MM.JJJJ).", vbExclamation, "Kalendereintrag")
+   Me.Kal_Beginn_Datum.SetFocus
+   Exit Function
+   End If
+
+If Leer(Me.Kal_Ende_Datum.Value) = True Then
+   Me.Kal_Ende_Datum.Value = Me.Kal_Beginn_Datum.Value
+   ElseIf IsDate(Me.Kal_Ende_Datum.Value) = False Then
+   Call Meldung("Bitte geben Sie ein gültiges Datum für das Ende ein (TT.MM.JJJJ) oder lassen Sie das Feld leer.", vbExclamation, "Kalendereintrag")
+   Me.Kal_Ende_Datum.SetFocus
+   Exit Function
+   End If
+
+If Nz(Me.Kal_Ganzer_Tag.Value, 0) <> 0 Then
+   Me.Kal_Beginn_Zeit.Value = Null
+   Me.Kal_Ende_Zeit.Value = Null
+   End If
+
+dBeginn = DateValue(Me.Kal_Beginn_Datum.Value)
+dEnde = DateValue(Me.Kal_Ende_Datum.Value)
+If IsDate(Me.Kal_Beginn_Zeit.Value) = True Then dBeginn = dBeginn + TimeValue(Me.Kal_Beginn_Zeit.Value)
+If IsDate(Me.Kal_Ende_Zeit.Value) = True Then dEnde = dEnde + TimeValue(Me.Kal_Ende_Zeit.Value)
+
+If dEnde < dBeginn Then
+   Call Meldung("Das Ende des Kalendereintrags liegt vor dem Beginn. Bitte prüfen Sie Datum und Uhrzeit.", vbExclamation, "Kalendereintrag")
+   Me.Kal_Ende_Datum.SetFocus
+   Exit Function
+   End If
+
+If Nz(Me.Kal_Serie.Value, 0) <> 0 Then
+   If Serie_prüfen() = False Then Exit Function
+   End If
+
+Eingaben_prüfen = True
+
+Exit Function
+
+sprFehler:
+Eingaben_prüfen = False
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Eingaben_prüfen")
+
+End Function
+
+
+
+
+'---------------------------------------------------------------------------------------
+' Prüft die Angaben zur Serie (Muster, Intervall, Wochentage, Tag, Monat, Ende)
+'---------------------------------------------------------------------------------------
+'
+Private Function Serie_prüfen() As Boolean
+On Error GoTo sprFehler
+
+Dim intMuster As Integer
+
+
+intMuster = Serie_Muster()
+If intMuster = 0 Then
+   Call Meldung("Bitte wählen Sie ein Muster für die Serie aus (täglich, wöchentlich, monatlich oder jährlich).", vbExclamation, "Terminserie")
+   Me.Kal_Serienmuster_Klartext.SetFocus
+   Exit Function
+   End If
+
+If Leer(Me.Kal_Serienmuster_Anzahl.Value) = True Then Me.Kal_Serienmuster_Anzahl.Value = 1
+If Ganzzahl_im_Bereich(Me.Kal_Serienmuster_Anzahl.Value, 1, 99) = False Then
+   Call Meldung("Bitte geben Sie bei ""alle"" eine Zahl von 1 bis 99 ein.", vbExclamation, "Terminserie")
+   Me.Kal_Serienmuster_Anzahl.SetFocus
+   Exit Function
+   End If
+
+If intMuster = 20 And Wochentage_Maske() = 0 Then
+   Call Meldung("Bitte kreuzen Sie mindestens einen Wochentag an.", vbExclamation, "Terminserie")
+   Me.Kal_Woche_Mo.SetFocus
+   Exit Function
+   End If
+
+If (intMuster = 30 Or intMuster = 40) And Ganzzahl_im_Bereich(Me.Kal_Serie_Tag.Value, 1, 31) = False Then
+   Call Meldung("Bitte geben Sie den Tag im Monat ein (1 bis 31).", vbExclamation, "Terminserie")
+   Me.Kal_Serie_Tag.SetFocus
+   Exit Function
+   End If
+
+If (intMuster = 31 Or intMuster = 41) And (Leer(Me.Kal_Serie_Instanz.Value) = True Or Leer(Me.Kal_Serie_Wochentag.Value) = True) Then
+   Call Meldung("Bitte wählen Sie aus, am wievielten Wochentag die Termine liegen (z. B. 1. Sonntag).", vbExclamation, "Terminserie")
+   Me.Kal_Serie_Instanz.SetFocus
+   Exit Function
+   End If
+
+If (intMuster = 40 Or intMuster = 41) And Leer(Me.Kal_Serie_Monat.Value) = True Then
+   Call Meldung("Bitte wählen Sie den Monat aus.", vbExclamation, "Terminserie")
+   Me.Kal_Serie_Monat.SetFocus
+   Exit Function
+   End If
+
+If Leer(Me.Kal_Seriendauer_Anzahl.Value) = False Then
+   If Ganzzahl_im_Bereich(Me.Kal_Seriendauer_Anzahl.Value, 1, 999) = False Then
+      Call Meldung("Bitte geben Sie bei ""oder nach"" eine Anzahl von 1 bis 999 Terminen ein oder lassen Sie das Feld leer.", vbExclamation, "Terminserie")
+      Me.Kal_Seriendauer_Anzahl.SetFocus
+      Exit Function
+      End If
+   ElseIf Leer(Me.Kal_Serienende_Datum.Value) = False Then
+   If IsDate(Me.Kal_Serienende_Datum.Value) = False Then
+      Call Meldung("Bitte geben Sie ein gültiges Serienende ein (TT.MM.JJJJ) oder lassen Sie das Feld leer.", vbExclamation, "Terminserie")
+      Me.Kal_Serienende_Datum.SetFocus
+      Exit Function
+      End If
+   If DateValue(Me.Kal_Serienende_Datum.Value) < DateValue(Me.Kal_Beginn_Datum.Value) Then
+      Call Meldung("Das Serienende liegt vor dem Beginn.", vbExclamation, "Terminserie")
+      Me.Kal_Serienende_Datum.SetFocus
+      Exit Function
+      End If
+   End If
+
+Serie_prüfen = True
+
+Exit Function
+
+sprFehler:
+Serie_prüfen = False
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Serie_prüfen")
+
+End Function
+
+
+
+'Ganze Zahl zwischen lngVon und lngBis?
+Private Function Ganzzahl_im_Bereich(varWert As Variant, lngVon As Long, lngBis As Long) As Boolean
+
+If IsNumeric(varWert) = False Then Exit Function
+If CDbl(varWert) <> Int(CDbl(varWert)) Then Exit Function
+Ganzzahl_im_Bereich = (CDbl(varWert) >= lngVon And CDbl(varWert) <= lngBis)
+
+End Function
+
+
+
+'Muster der Serie (Katalog 46); 0, wenn keine Serie
+Private Function Serie_Muster() As Integer
+
+If Nz(Me.Kal_Serie.Value, 0) = 0 Then Exit Function
+If IsNull(Me.Kal_Serie_Herkunft_ID.Value) = False Then Exit Function
+Serie_Muster = Nz(Me.Kal_Serienmuster.Value, 0)
+
+End Function
+
+
+
+'Werte der Serie nur übergeben, wenn der Eintrag eine Serie ist
+Private Function Serie_Wert(varWert As Variant) As Variant
+
+If Serie_Muster() = 0 Then
+   Serie_Wert = Null
+   Else
+   Serie_Wert = CNullLong(varWert)
+   End If
+
+End Function
+
+
+
+'Wochentage der Kästchen als Summe wie in Outlook (So 1, Mo 2, Di 4, Mi 8, Do 16, Fr 32, Sa 64)
+Private Function Wochentage_Maske() As Long
+
+Wochentage_Maske = IIf(Nz(Me.Kal_Woche_So.Value, 0) <> 0, 1, 0) + IIf(Nz(Me.Kal_Woche_Mo.Value, 0) <> 0, 2, 0) + _
+                   IIf(Nz(Me.Kal_Woche_Di.Value, 0) <> 0, 4, 0) + IIf(Nz(Me.Kal_Woche_Mi.Value, 0) <> 0, 8, 0) + _
+                   IIf(Nz(Me.Kal_Woche_Do.Value, 0) <> 0, 16, 0) + IIf(Nz(Me.Kal_Woche_Fr.Value, 0) <> 0, 32, 0) + _
+                   IIf(Nz(Me.Kal_Woche_Sa.Value, 0) <> 0, 64, 0)
+
+End Function
+
+
+
+'---------------------------------------------------------------------------------------
+' Wochentage aus Kal_Serienmuster_Tage in die Kästchen bzw. die Auswahl übernehmen
+' (beim Öffnen aus Aufruf_Kalendermenü)
+'---------------------------------------------------------------------------------------
+'
+Public Sub Wochentage_setzen()
+On Error GoTo sprFehler
+
+Dim lngMaske As Long
+
+lngMaske = Nz(Me.Kal_Serienmuster_Tage.Value, 0)
+Me.Kal_Woche_So.Value = ((lngMaske And 1) <> 0)
+Me.Kal_Woche_Mo.Value = ((lngMaske And 2) <> 0)
+Me.Kal_Woche_Di.Value = ((lngMaske And 4) <> 0)
+Me.Kal_Woche_Mi.Value = ((lngMaske And 8) <> 0)
+Me.Kal_Woche_Do.Value = ((lngMaske And 16) <> 0)
+Me.Kal_Woche_Fr.Value = ((lngMaske And 32) <> 0)
+Me.Kal_Woche_Sa.Value = ((lngMaske And 64) <> 0)
+
+Select Case lngMaske
+       Case 1, 2, 4, 8, 16, 32, 64
+            Me.Kal_Serie_Wochentag.Value = lngMaske
+       Case Else
+            Me.Kal_Serie_Wochentag.Value = Null
+       End Select
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Wochentage_setzen")
+
+End Sub
+
+
+
+'---------------------------------------------------------------------------------------
+' Leere Angaben zur Serie aus dem Beginn vorbelegen (nach Wahl des Musters)
+'---------------------------------------------------------------------------------------
+'
+Private Sub Serie_vorbelegen()
+On Error GoTo sprFehler
+
+Dim dBeginn As Date
+
+If IsDate(Me.Kal_Beginn_Datum.Value) = False Then Exit Sub
+dBeginn = DateValue(Me.Kal_Beginn_Datum.Value)
+
+If Leer(Me.Kal_Serienmuster_Anzahl.Value) = True Then Me.Kal_Serienmuster_Anzahl.Value = 1
+
+Select Case Serie_Muster()
+       Case 20
+            If Wochentage_Maske() = 0 Then Me.Controls("Kal_Woche_" & Choose(Weekday(dBeginn, vbSunday), "So", "Mo", "Di", "Mi", "Do", "Fr", "Sa")).Value = True
+       Case 30, 40
+            If Leer(Me.Kal_Serie_Tag.Value) = True Then Me.Kal_Serie_Tag.Value = Day(dBeginn)
+       Case 31, 41
+            If Leer(Me.Kal_Serie_Instanz.Value) = True Then Me.Kal_Serie_Instanz.Value = (Day(dBeginn) - 1) \ 7 + 1
+            If Leer(Me.Kal_Serie_Wochentag.Value) = True Then Me.Kal_Serie_Wochentag.Value = 2 ^ (Weekday(dBeginn, vbSunday) - 1)
+       End Select
+
+Select Case Serie_Muster()
+       Case 40, 41
+            If Leer(Me.Kal_Serie_Monat.Value) = True Then Me.Kal_Serie_Monat.Value = Month(dBeginn)
+       End Select
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Serie_vorbelegen")
+
+End Sub
+
+
+
+'---------------------------------------------------------------------------------------
+' Felder der Serie nach Muster ein- und ausblenden, Beschreibung der Serie in Worten
+' (auch für herausgelöste Einzeltermine: Hinweis statt Serie)
+'---------------------------------------------------------------------------------------
+'
+Public Sub Serie_anpassen()
+On Error GoTo sprFehler
+
+Dim bHerkunft As Boolean
+Dim bSerie As Boolean
+Dim intMuster As Integer
+Dim varTag As Variant
+
+
+bHerkunft = (IsNull(Me.Kal_Serie_Herkunft_ID.Value) = False)
+Me.Kal_Herkunft_Hinweis.visible = bHerkunft
+If bHerkunft = True Then
+   Me.Kal_Herkunft_Hinweis.Caption = "Einzeltermin aus einer Terminserie (dort ursprünglich am " & _
+                                     Format(Me.Kal_Serie_Herkunft_Datum.Value, "dd.mm.yyyy") & ")"
+   End If
+Me.Kal_Serie.visible = Not bHerkunft
+Me.Kal_Serie_Bez.visible = Not bHerkunft
+
+bSerie = (Nz(Me.Kal_Serie.Value, 0) <> 0) And Not bHerkunft
+intMuster = IIf(bSerie, Nz(Me.Kal_Serienmuster.Value, 0), 0)
+
+Me.Kal_Serienmuster_Klartext.visible = bSerie
+Me.Kal_Serienmuster_Anzahl.visible = bSerie
+Me.Kal_Intervall_Einheit.visible = bSerie
+Me.Kal_Serie_Text_Anzeige.visible = bSerie
+Me.Kal_Serienende_Datum.visible = bSerie
+Me.Kal_Seriendauer_Anzahl.visible = bSerie
+Me.Kal_Seriendauer_Einheit.visible = bSerie
+Me.Kal_Serie_Ende_Hinweis.visible = bSerie
+Me.Kal_Serie_am_Bez.visible = (intMuster <> 0)
+
+For Each varTag In Array("Mo", "Di", "Mi", "Do", "Fr", "Sa", "So")
+    Me.Controls("Kal_Woche_" & varTag).visible = (intMuster = 20)
+    Me.Controls("Kal_Woche_" & varTag & "_Bez").visible = (intMuster = 20)
+    Next varTag
+
+Me.Kal_Serie_Tag.visible = (intMuster = 30 Or intMuster = 40)
+Me.Kal_Serie_Instanz.visible = (intMuster = 31 Or intMuster = 41)
+Me.Kal_Serie_Wochentag.visible = (intMuster = 31 Or intMuster = 41)
+Me.Kal_Serie_Monat.visible = (intMuster = 40 Or intMuster = 41)
+
+Select Case intMuster
+       Case 10:      Me.Kal_Intervall_Einheit.Caption = "Tage"
+       Case 20:      Me.Kal_Intervall_Einheit.Caption = "Wochen"
+       Case 30, 31:  Me.Kal_Intervall_Einheit.Caption = "Monate"
+       Case 40, 41:  Me.Kal_Intervall_Einheit.Caption = "Jahre"
+       Case Else:    Me.Kal_Intervall_Einheit.Caption = ""
+       End Select
+
+If intMuster = 0 Then
+   Me.Kal_Serie_Text_Anzeige.Caption = ""
+   Else
+   Me.Kal_Serie_Text_Anzeige.Caption = Kalender_Serie_Text(intMuster, Me.Kal_Serienmuster_Anzahl.Value, _
+                                       IIf(intMuster = 20, Wochentage_Maske(), Me.Kal_Serie_Wochentag.Value), _
+                                       Me.Kal_Serie_Tag.Value, Me.Kal_Serie_Monat.Value, Me.Kal_Serie_Instanz.Value, _
+                                       Me.Kal_Beginn_Datum.Value, Me.Kal_Serienende_Datum.Value, Me.Kal_Seriendauer_Anzahl.Value)
+   End If
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Serie_anpassen")
+
+End Sub
+
+
+
+'Leere Texte als Null übergeben
+Private Function Text_oder_Null(varWert As Variant) As Variant
+
+If Len(Trim$(Nz(varWert, vbNullString))) = 0 Then
+   Text_oder_Null = Null
+   Else
+   Text_oder_Null = Trim$(varWert)
+   End If
+
+End Function
+
+
+
+'---------------------------------------------------------------------------------------
+' Uhrzeitfelder bei ganztägigen Einträgen ausblenden
+'---------------------------------------------------------------------------------------
+'
+Public Sub Zeitfelder_anpassen()
+On Error GoTo sprFehler
+
+Dim bZeit As Boolean
+
+bZeit = (Nz(Me.Kal_Ganzer_Tag.Value, 0) = 0)
+Me.Kal_Beginn_Zeit.visible = bZeit
+Me.Kal_Ende_Zeit.visible = bZeit
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Zeitfelder_anpassen")
+
+End Sub
+
+
+
+'---------------------------------------------------------------------------------------
+' Prozedur       : Button_löschen_Click
+' Datum          : 21.05.2018
+'---------------------------------------------------------------------------------------
+'
+Public Sub Button_löschen_Click()
+On Error GoTo sprFehler
+
+
+
+'Ausstieg, falls fehlerhafter Aufruf
+If Aufrufart_Menü(Me) = 0 Then Exit Sub
+If TempVars("Benutzer_Datenlöschung").Value = 0 Then Exit Sub
+
+
+'Sicherheitsabfrage
+Select Case Meldung("Soll der Kalendereintrag '" & Nz(Me.Kal_Titel.Value, "") & "' wirklich gelöscht werden?" & vbCrLf & vbCrLf & _
+                    "Der Eintrag und seine Verknüpfungen können anschließend nicht wieder hergestellt werden.", _
+                    vbYesNo + vbExclamation, "Sicherheitsfrage vor dem Löschen eines Kalendereintrags")
+       Case vbNo
+            Exit Sub
+       End Select
+
+
+'Jetzt den Kalendereintrag löschen
+If SPAktionsabfrage("Prod_Delete_Kalender", 1, Me.Kal_ID.Value) = 0 Then
+   Call Erfolgsmeldung(2, "Fehler beim Löschen des Kalendereintrags", 2, True, False, vbExclamation, "Fehler beim Löschen des Kalendereintrags")
+   Else
+   Call Erfolgsmeldung(2, "Kalendereintrag gelöscht", 0, True, False)
+   End If
+
+'Die Liste im Hauptmenü aktualisieren
+Call Kalenderlisten_aktualisieren
+
+'Jetzt das Menü schließen
+Me.Datenänderung.Value = False
+DoCmd.Close acForm, "Kalender Menü", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Button_löschen_Click")
+
+End Sub
+
+
+
+Public Sub Button_Abbrechen_Click()
+On Error GoTo sprFehler
+
+
+'Auf Abbrüche bei erfolgter Datenänderung reagieren
+If Abbruchwarnung(Me.Datenänderung.Value) = False Then Exit Sub
+
+'Die Variable zurücksetzen
+Me.Datenänderung.Value = False
+
+'Menü schließen
+DoCmd.Close acForm, "Kalender Menü", acSaveNo
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Button_Abbrechen_Click")
+
+End Sub
+
+
+
+
+
+
+Public Sub Kal_Titel_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+
+Public Sub Kal_Typ_Klartext_AfterUpdate()
+On Error GoTo sprFehler
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+Me.Kal_Typ.Value = Me.Kal_Typ_Klartext.Column(0)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Kal_Typ_Klartext_AfterUpdate")
+
+End Sub
+
+
+
+Public Sub Kal_Ort_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+
+Public Sub Kal_Beginn_Datum_AfterUpdate()
+On Error GoTo sprFehler
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+'Ein leeres oder früheres Ende auf den Beginn setzen
+If IsDate(Me.Kal_Beginn_Datum.Value) = True Then
+   If IsDate(Me.Kal_Ende_Datum.Value) = False Then
+      Me.Kal_Ende_Datum.Value = Me.Kal_Beginn_Datum.Value
+      ElseIf DateValue(Me.Kal_Ende_Datum.Value) < DateValue(Me.Kal_Beginn_Datum.Value) Then
+      Me.Kal_Ende_Datum.Value = Me.Kal_Beginn_Datum.Value
+      End If
+   End If
+
+Call Serie_anpassen
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Kal_Beginn_Datum_AfterUpdate")
+
+End Sub
+
+
+
+Public Sub Kal_Beginn_Zeit_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+
+
+Public Sub Kal_Ende_Datum_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+
+Public Sub Kal_Ende_Zeit_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+
+Public Sub Kal_Ganzer_Tag_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+Call Zeitfelder_anpassen
+
+End Sub
+
+
+
+Public Sub Kal_unscharf_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+
+
+Public Sub Kal_Serie_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+Call Serie_vorbelegen
+Call Serie_anpassen
+
+End Sub
+
+
+
+Public Sub Kal_Serienmuster_Klartext_AfterUpdate()
+On Error GoTo sprFehler
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+Me.Kal_Serienmuster.Value = Me.Kal_Serienmuster_Klartext.Value
+Call Serie_vorbelegen
+Call Serie_anpassen
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Kal_Serienmuster_Klartext_AfterUpdate")
+
+End Sub
+
+
+
+'Übrige Angaben zur Serie: Änderung merken und die Beschreibung der Serie erneuern
+Private Sub Serie_geändert(intArt As Integer)
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, intArt)
+Call Serie_anpassen
+
+End Sub
+
+Public Sub Kal_Serienmuster_Anzahl_AfterUpdate()
+Call Serie_geändert(1)
+End Sub
+
+Public Sub Kal_Serie_Tag_AfterUpdate()
+Call Serie_geändert(1)
+End Sub
+
+Public Sub Kal_Serie_Instanz_AfterUpdate()
+Call Serie_geändert(1)
+End Sub
+
+Public Sub Kal_Serie_Wochentag_AfterUpdate()
+Call Serie_geändert(1)
+End Sub
+
+Public Sub Kal_Serie_Monat_AfterUpdate()
+Call Serie_geändert(1)
+End Sub
+
+Public Sub Kal_Woche_Mo_AfterUpdate()
+Call Serie_geändert(2)
+End Sub
+
+Public Sub Kal_Woche_Di_AfterUpdate()
+Call Serie_geändert(2)
+End Sub
+
+Public Sub Kal_Woche_Mi_AfterUpdate()
+Call Serie_geändert(2)
+End Sub
+
+Public Sub Kal_Woche_Do_AfterUpdate()
+Call Serie_geändert(2)
+End Sub
+
+Public Sub Kal_Woche_Fr_AfterUpdate()
+Call Serie_geändert(2)
+End Sub
+
+Public Sub Kal_Woche_Sa_AfterUpdate()
+Call Serie_geändert(2)
+End Sub
+
+Public Sub Kal_Woche_So_AfterUpdate()
+Call Serie_geändert(2)
+End Sub
+
+'Serienende: Datum oder Anzahl von Terminen, nicht beides
+Public Sub Kal_Serienende_Datum_AfterUpdate()
+On Error GoTo sprFehler
+
+If Leer(Me.Kal_Serienende_Datum.Value) = False Then Me.Kal_Seriendauer_Anzahl.Value = Null
+Call Serie_geändert(1)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Kal_Serienende_Datum_AfterUpdate")
+
+End Sub
+
+Public Sub Kal_Seriendauer_Anzahl_AfterUpdate()
+On Error GoTo sprFehler
+
+If Leer(Me.Kal_Seriendauer_Anzahl.Value) = False Then Me.Kal_Serienende_Datum.Value = Null
+Call Serie_geändert(1)
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_Kalender Menü", "Kal_Seriendauer_Anzahl_AfterUpdate")
+
+End Sub
+
+
+
+Public Sub Kal_Beschreibung_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+
+Public Sub Kal_aktuell_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Form, Me.ActiveControl.Name, 2)
+
+End Sub

@@ -1,0 +1,1294 @@
+Version =20
+VersionRequired =20
+Checksum =1171185845
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    RecordLocks =2
+    TabularCharSet =162
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =15026
+    DatasheetFontHeight =11
+    ItemSuffix =24
+    Right =13662
+    Bottom =9282
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xa675b8b47486e440
+    End
+    GUID = Begin
+        0x13a9214ce36b324592b310b27e80108e
+    End
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004134006fef379c4b4e00707cd469686fef37686fef37a84b4e00 ,
+        0x917cd46960d70000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            SpecialEffect =3
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin Image
+            BackStyle =0
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin CheckBox
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            SpecialEffect =3
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ComboBox
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin UnboundObjectFrame
+            SpecialEffect =2
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+        End
+        Begin Tab
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Page
+            Width =1701
+            Height =1701
+        End
+        Begin Section
+            Height =6691
+            Name ="Detailbereich"
+            GUID = Begin
+                0xf2433e99bf36aa478cbde6f34976c42d
+            End
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1813
+                    Top =4648
+                    Width =1131
+                    Height =256
+                    FontSize =8
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="PersVER_Anlagedatum"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x14f75249bf3f864ebf944830dbcababa
+                    End
+
+                    LayoutCachedLeft =1813
+                    LayoutCachedTop =4648
+                    LayoutCachedWidth =2944
+                    LayoutCachedHeight =4904
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =113
+                            Top =4648
+                            Width =1640
+                            Height =255
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld25"
+                            Caption ="Verband angelegt am:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0xed0a6c694c227e45a99af5881d8e7d82
+                            End
+                            LayoutCachedLeft =113
+                            LayoutCachedTop =4648
+                            LayoutCachedWidth =1753
+                            LayoutCachedHeight =4903
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =3885
+                    Top =4648
+                    Width =7881
+                    Height =256
+                    FontSize =8
+                    TabIndex =1
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="PersVER_angelegt_durch"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0xb0d042198cd9e94285a09fa80aadd1a3
+                    End
+
+                    LayoutCachedLeft =3885
+                    LayoutCachedTop =4648
+                    LayoutCachedWidth =11766
+                    LayoutCachedHeight =4904
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =3148
+                            Top =4648
+                            Width =615
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld26"
+                            Caption ="durch:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0xaca66ffcb4b21146ba81f536c287c24a
+                            End
+                            LayoutCachedLeft =3148
+                            LayoutCachedTop =4648
+                            LayoutCachedWidth =3763
+                            LayoutCachedHeight =4904
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =1813
+                    Top =4988
+                    Width =1131
+                    Height =256
+                    FontSize =8
+                    TabIndex =2
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="PersVER_Letzte_Änderung"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x348a1ad2af3474459ac484cbc672b030
+                    End
+
+                    LayoutCachedLeft =1813
+                    LayoutCachedTop =4988
+                    LayoutCachedWidth =2944
+                    LayoutCachedHeight =5244
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =113
+                            Top =4988
+                            Width =1640
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld27"
+                            Caption ="Letzte Änderung am:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0x9d299b52e4758a4eb77bb3a812b8205d
+                            End
+                            LayoutCachedLeft =113
+                            LayoutCachedTop =4988
+                            LayoutCachedWidth =1753
+                            LayoutCachedHeight =5244
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    IMESentenceMode =3
+                    Left =3885
+                    Top =4988
+                    Width =7881
+                    Height =256
+                    FontSize =8
+                    TabIndex =3
+                    BorderColor =-2147483616
+                    ForeColor =-2147483614
+                    Name ="PersVER_geändert_durch"
+                    FontName ="Tahoma"
+                    GUID = Begin
+                        0x7e3f4d878d0901499da97ee8d8ac956f
+                    End
+
+                    LayoutCachedLeft =3885
+                    LayoutCachedTop =4988
+                    LayoutCachedWidth =11766
+                    LayoutCachedHeight =5244
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            Left =3148
+                            Top =4988
+                            Width =630
+                            Height =256
+                            FontSize =8
+                            BorderColor =-2147483616
+                            ForeColor =-2147483614
+                            Name ="Bezeichnungsfeld28"
+                            Caption ="durch:"
+                            FontName ="Tahoma"
+                            GUID = Begin
+                                0x4d2c2dfc05f2724eb6231b1aacd5a352
+                            End
+                            LayoutCachedLeft =3148
+                            LayoutCachedTop =4988
+                            LayoutCachedWidth =3778
+                            LayoutCachedHeight =5244
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =2126
+                    Top =283
+                    Width =1440
+                    Height =317
+                    TabIndex =4
+                    BorderColor =-2147483614
+                    ForeColor =-2147483614
+                    Name ="PersVER_ID"
+                    Format ="\"PersVER-\"#"
+                    GUID = Begin
+                        0x18bb697332678344a6d36a7dbc245e9c
+                    End
+
+                    LayoutCachedLeft =2126
+                    LayoutCachedTop =283
+                    LayoutCachedWidth =3566
+                    LayoutCachedHeight =600
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =139
+                            Top =283
+                            Width =1785
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Gmd_ID_Bezeichnungsfeld"
+                            Caption ="PersVER_ID"
+                            GUID = Begin
+                                0x8cf0478f36f94540b4fd95b38859a5f3
+                            End
+                            LayoutCachedLeft =139
+                            LayoutCachedTop =283
+                            LayoutCachedWidth =1924
+                            LayoutCachedHeight =600
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2100
+                    Top =1889
+                    TabIndex =5
+                    Name ="PersVER_Vorstand"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x9974d7d28d1b74448973663ede6e988e
+                    End
+
+                    LayoutCachedLeft =2100
+                    LayoutCachedTop =1889
+                    LayoutCachedWidth =2360
+                    LayoutCachedHeight =2129
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =113
+                            Top =1814
+                            Width =1785
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="PersVER_Vorstand_Bez"
+                            Caption ="Vorstandsmitglied"
+                            GUID = Begin
+                                0x69c8d5a4dfa39b4f8dfc7a7e80946a45
+                            End
+                            LayoutCachedLeft =113
+                            LayoutCachedTop =1814
+                            LayoutCachedWidth =1898
+                            LayoutCachedHeight =2129
+                        End
+                    End
+                End
+                Begin ComboBox
+                    LimitToList = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    IMESentenceMode =3
+                    Left =2126
+                    Top =713
+                    Width =4578
+                    Height =315
+                    TabIndex =6
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    ColumnInfo ="\"\";\"\";\"10\";\"510\""
+                    GUID = Begin
+                        0x1188a2514aa3ec4b9204a455125305e7
+                    End
+                    Name ="PersVER_Arbeitsbereich"
+                    RowSourceType ="Table/Query"
+                    RowSource ="SELECT Kat_Klartext FROM ptProd_Aufruf_Katalogwerte_6"
+                    AfterUpdate ="[Event Procedure]"
+                    AllowValueListEdits =0
+
+                    LayoutCachedLeft =2126
+                    LayoutCachedTop =713
+                    LayoutCachedWidth =6704
+                    LayoutCachedHeight =1028
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =139
+                            Top =713
+                            Width =1785
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="PersVER_Arbeitsbereich_Bez"
+                            Caption ="Arbeitsbereich"
+                            GUID = Begin
+                                0xe4c14bc60595ba408ede67b822c78670
+                            End
+                            LayoutCachedLeft =139
+                            LayoutCachedTop =713
+                            LayoutCachedWidth =1924
+                            LayoutCachedHeight =1028
+                        End
+                    End
+                End
+                Begin ComboBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    IMESentenceMode =3
+                    Left =2126
+                    Top =1141
+                    Width =4578
+                    Height =315
+                    TabIndex =7
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    ColumnInfo ="\"\";\"\";\"10\";\"510\""
+                    GUID = Begin
+                        0x2b372bc0edf09d449535bc3a30721044
+                    End
+                    Name ="PersVER_Funktion"
+                    RowSourceType ="Table/Query"
+                    RowSource ="SELECT Kat_Klartext FROM ptProd_Aufruf_Katalogwerte_7"
+                    AfterUpdate ="[Event Procedure]"
+                    OnChange ="[Event Procedure]"
+                    AllowValueListEdits =0
+
+                    LayoutCachedLeft =2126
+                    LayoutCachedTop =1141
+                    LayoutCachedWidth =6704
+                    LayoutCachedHeight =1456
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =139
+                            Top =1141
+                            Width =1785
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld11"
+                            Caption ="Funktion"
+                            GUID = Begin
+                                0xc9039af623f0bf41b97919135db8885c
+                            End
+                            LayoutCachedLeft =139
+                            LayoutCachedTop =1141
+                            LayoutCachedWidth =1924
+                            LayoutCachedHeight =1456
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2100
+                    Top =2285
+                    Height =195
+                    TabIndex =8
+                    Name ="PersVER_Hauptamtlich"
+                    AfterUpdate ="[Event Procedure]"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x154f9617491c384e9b869ac740b773db
+                    End
+
+                    LayoutCachedLeft =2100
+                    LayoutCachedTop =2285
+                    LayoutCachedWidth =2360
+                    LayoutCachedHeight =2480
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =113
+                            Top =2242
+                            Width =1785
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="PersVER_Hauptamtlich_Bez"
+                            Caption ="Hauptamtlich"
+                            GUID = Begin
+                                0xd963fed7c0e02c47b8a2bd9b58f2ccb7
+                            End
+                            LayoutCachedLeft =113
+                            LayoutCachedTop =2242
+                            LayoutCachedWidth =1898
+                            LayoutCachedHeight =2557
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4056
+                    Top =2240
+                    Width =1290
+                    Height =317
+                    TabIndex =9
+                    BorderColor =-2147483614
+                    ForeColor =-2147483615
+                    Name ="PersVER_Hauptamtlich_Stundenzahl"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0xf50f9a2f5fc102478952b7e4508d0d42
+                    End
+
+                    LayoutCachedLeft =4056
+                    LayoutCachedTop =2240
+                    LayoutCachedWidth =5346
+                    LayoutCachedHeight =2557
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =2468
+                            Top =2240
+                            Width =1485
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld6"
+                            Caption ="Stundenanteil"
+                            GUID = Begin
+                                0x87999a43e24f4f46bee582068a1acade
+                            End
+                            LayoutCachedLeft =2468
+                            LayoutCachedTop =2240
+                            LayoutCachedWidth =3953
+                            LayoutCachedHeight =2557
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2100
+                    Top =2848
+                    TabIndex =10
+                    Name ="PersVER_aktuell"
+                    AfterUpdate ="[Event Procedure]"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x78c5111ec5670a4d873ce29a861b7bf7
+                    End
+
+                    LayoutCachedLeft =2100
+                    LayoutCachedTop =2848
+                    LayoutCachedWidth =2360
+                    LayoutCachedHeight =3088
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =113
+                            Top =2779
+                            Width =1785
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="PersVER_aktuell_Bez"
+                            Caption ="aktuell"
+                            GUID = Begin
+                                0xf3f452134efca1459c9aeb8ff55980a7
+                            End
+                            LayoutCachedLeft =113
+                            LayoutCachedTop =2779
+                            LayoutCachedWidth =1898
+                            LayoutCachedHeight =3094
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4056
+                    Top =2777
+                    Width =1290
+                    Height =317
+                    TabIndex =11
+                    BorderColor =-2147483614
+                    ForeColor =-2147483615
+                    Name ="PersVER_aktuell_seit"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x7d78a2931da00149921f8d73a31a0612
+                    End
+
+                    LayoutCachedLeft =4056
+                    LayoutCachedTop =2777
+                    LayoutCachedWidth =5346
+                    LayoutCachedHeight =3094
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =2468
+                            Top =2777
+                            Width =1485
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld10"
+                            Caption ="aktuell seit"
+                            GUID = Begin
+                                0x1e78bc69e09668428c0d24d2ccb4f0b5
+                            End
+                            LayoutCachedLeft =2468
+                            LayoutCachedTop =2777
+                            LayoutCachedWidth =3953
+                            LayoutCachedHeight =3094
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2100
+                    Top =3245
+                    TabIndex =12
+                    Name ="PersVER_inaktuell"
+                    AfterUpdate ="[Event Procedure]"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xe8fd3a5f4f65e04d917482bc59daf8b9
+                    End
+
+                    LayoutCachedLeft =2100
+                    LayoutCachedTop =3245
+                    LayoutCachedWidth =2360
+                    LayoutCachedHeight =3485
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =113
+                            Top =3207
+                            Width =1785
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="PersVER_inaktuell_Bez"
+                            Caption ="inaktuell"
+                            GUID = Begin
+                                0xd0fe9149cc4fbe488a525d6bde61878d
+                            End
+                            LayoutCachedLeft =113
+                            LayoutCachedTop =3207
+                            LayoutCachedWidth =1898
+                            LayoutCachedHeight =3522
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4056
+                    Top =3205
+                    Width =1290
+                    Height =317
+                    TabIndex =13
+                    BorderColor =-2147483614
+                    ForeColor =-2147483615
+                    Name ="PersVER_inaktuell_seit"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x9921e4b826e8464dacc7dd63ea2d2c85
+                    End
+
+                    LayoutCachedLeft =4056
+                    LayoutCachedTop =3205
+                    LayoutCachedWidth =5346
+                    LayoutCachedHeight =3522
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =2468
+                            Top =3205
+                            Width =1485
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld14"
+                            Caption ="inaktuell seit"
+                            GUID = Begin
+                                0xbdcc8ede3a21424bb375f3c18a9c1ab7
+                            End
+                            LayoutCachedLeft =2468
+                            LayoutCachedTop =3205
+                            LayoutCachedWidth =3953
+                            LayoutCachedHeight =3522
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2100
+                    Top =3678
+                    TabIndex =14
+                    Name ="PersVER_gewählt"
+                    AfterUpdate ="[Event Procedure]"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x39408930e9220943bdb9d8725fef5420
+                    End
+
+                    LayoutCachedLeft =2100
+                    LayoutCachedTop =3678
+                    LayoutCachedWidth =2360
+                    LayoutCachedHeight =3918
+                    Begin
+                        Begin Label
+                            BackStyle =1
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =113
+                            Top =3635
+                            Width =1785
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="PersVER_gewählt_Bez"
+                            Caption ="gewählt"
+                            GUID = Begin
+                                0x921221eae60c1247b4fb777292a6d627
+                            End
+                            LayoutCachedLeft =113
+                            LayoutCachedTop =3635
+                            LayoutCachedWidth =1898
+                            LayoutCachedHeight =3950
+                        End
+                    End
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =4056
+                    Top =3633
+                    Width =1290
+                    Height =317
+                    TabIndex =15
+                    BorderColor =-2147483614
+                    ForeColor =-2147483615
+                    Name ="PersVER_letzte_Wahl"
+                    AfterUpdate ="[Event Procedure]"
+                    GUID = Begin
+                        0x6e8803a132ae154284094d79eb1e1de9
+                    End
+
+                    LayoutCachedLeft =4056
+                    LayoutCachedTop =3633
+                    LayoutCachedWidth =5346
+                    LayoutCachedHeight =3950
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =2468
+                            Top =3633
+                            Width =1485
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld18"
+                            Caption ="letzte Wahl am"
+                            GUID = Begin
+                                0x36b7689415a3bb4e849f96b075167fd1
+                            End
+                            LayoutCachedLeft =2468
+                            LayoutCachedTop =3633
+                            LayoutCachedWidth =3953
+                            LayoutCachedHeight =3950
+                        End
+                    End
+                End
+                Begin CheckBox
+                    Visible = NotDefault
+                    OverlapFlags =85
+                    Left =14683
+                    Top =56
+                    Width =227
+                    Height =227
+                    TabIndex =16
+                    Name ="Datenänderung"
+                    DefaultValue ="0"
+                    GUID = Begin
+                        0xeb10d7a470c2ce45b523dbcb57b4b540
+                    End
+
+                    LayoutCachedLeft =14683
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =14910
+                    LayoutCachedHeight =283
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =113
+                    Top =5782
+                    Width =2144
+                    Height =510
+                    TabIndex =17
+                    Name ="Button_Übernehmen"
+                    Caption ="Übernehmen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x32f38cb901cc3a48921c9ea5f14caf2c
+                    End
+
+                    LayoutCachedLeft =113
+                    LayoutCachedTop =5782
+                    LayoutCachedWidth =2257
+                    LayoutCachedHeight =6292
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =2318
+                    Top =5782
+                    Width =2144
+                    Height =510
+                    TabIndex =18
+                    Name ="Button_Abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xc22f712dc4237e469bfc25a18f1835df
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =2318
+                    LayoutCachedTop =5782
+                    LayoutCachedWidth =4462
+                    LayoutCachedHeight =6292
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =4530
+                    Top =5782
+                    Width =2144
+                    Height =510
+                    TabIndex =19
+                    Name ="Button_Löschen"
+                    Caption ="Löschen"
+                    GUID = Begin
+                        0xd4abef821294a943ad79e1da0de506aa
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =4530
+                    LayoutCachedTop =5782
+                    LayoutCachedWidth =6674
+                    LayoutCachedHeight =6292
+                    WebImagePaddingLeft =5
+                    WebImagePaddingTop =5
+                    WebImagePaddingRight =4
+                    WebImagePaddingBottom =4
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =3685
+                    Top =283
+                    Width =1440
+                    Height =317
+                    TabIndex =20
+                    BorderColor =-2147483614
+                    ForeColor =-2147483614
+                    Name ="VER_ID"
+                    GUID = Begin
+                        0xfc96c2b1c5443640b080c8d11edcdb45
+                    End
+
+                    LayoutCachedLeft =3685
+                    LayoutCachedTop =283
+                    LayoutCachedWidth =5125
+                    LayoutCachedHeight =600
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =5272
+                    Top =283
+                    Width =1440
+                    Height =317
+                    TabIndex =21
+                    BorderColor =-2147483614
+                    ForeColor =-2147483614
+                    Name ="Pers_ID"
+                    GUID = Begin
+                        0xdf3f58ac2b276d4a97458297381899a0
+                    End
+
+                    LayoutCachedLeft =5272
+                    LayoutCachedTop =283
+                    LayoutCachedWidth =6712
+                    LayoutCachedHeight =600
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+
+
+Public Sub Button_übernehmen_Click()
+On Error GoTo sprFehler
+
+
+
+'Eingaben prüfen
+If Me.PersVER_Funktion.Value = "" Or IsNull(Me.PersVER_Funktion.Value) Then
+   Meldung "Sie müssen eine Funktion auswählen!", vbExclamation
+   Exit Sub
+   End If
+If Me.PersVER_Arbeitsbereich.Value = "" Or IsNull(Me.PersVER_Arbeitsbereich.Value) Then
+   Meldung "Sie müssen einen Arbeitsbereich auswählen!", vbExclamation
+   Exit Sub
+   End If
+   
+
+'Prüfen, ob etwas geändert wurde, falls ja, dann die Änderungen zurückschreiben
+If Me.Datenänderung.Value = True Then
+   If SPAktionsabfrage("Prod_Update_PersVER", 1, Me.PersVER_ID.Value, CIntNull(Me.VER_ID.Value), CIntNull(Me.Pers_ID.Value), CNullString(Me.PersVER_Arbeitsbereich.Value), _
+                       CNullString(Me.PersVER_Funktion.Value), CInt(Me.PersVER_Vorstand.Value), CInt(Me.PersVER_Hauptamtlich.Value), _
+                       CNull(Me.PersVER_Hauptamtlich_Stundenzahl.Value), CInt(Me.PersVER_aktuell.Value), SQLDatum(Me.PersVER_aktuell_seit.Value), _
+                       CInt(Me.PersVER_inaktuell.Value), SQLDatum(Me.PersVER_inaktuell_seit.Value), CInt(Me.PersVER_gewählt.Value), SQLDatum(Me.PersVER_letzte_Wahl.Value), _
+                       TempVars("Benutzer_ID").Value, 1) = 0 Then
+      Call Erfolgsmeldung(2, "Fehler beim Updaten der Verbindung zwischen Person und Verband!", 3, True, False)
+      End If
+
+   End If
+
+
+Call Formular_schließen
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_PersVER Einfachtreffer", "Button_übernehmen_Click")
+
+End Sub
+
+
+Public Sub Button_Abbrechen_Click()
+
+'Auf Abbrüche bei erfolgter Datenänderung reagieren
+If Abbruchwarnung(Me.Datenänderung.Value) = False Then Exit Sub
+
+Call Formular_schließen
+
+End Sub
+
+
+Private Sub Formular_schließen()
+On Error GoTo sprFehler
+
+
+
+'Das Formular schließen ohne zu speichern
+DoCmd.Close acForm, "PersVER Einfachtreffer", acSaveNo
+
+
+'Das Unterformular einstellen
+'Jetzt das Ursprungsformular übernehmen
+Forms("Person Menü").Person_Unterformular_VER.SourceObject = "PersVER Mehrfachtreffer"
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_PersVER Einfachtreffer", "Formular_schließen")
+
+End Sub
+
+
+
+
+
+Public Sub Button_löschen_Click()
+
+'Noch einmal nachfragen
+Select Case Meldung("Soll die Verbindung zwischen der Person und dem Verband wirklich gelöscht werden?", vbQuestion + vbYesNo, "Sicherheitsabfrage vor Datenlöschung")
+        
+       Case vbNo
+            Exit Sub
+            
+       End Select
+
+
+'Jetzt die gespeicherte Prozedur zum löschen von Datensätzen aufrufen
+If SPAktionsabfrage("Prod_Delete_PersVER", 1, Me!PersVER_ID.Value) = 0 Then
+   Call Erfolgsmeldung(2, "Fehler beim Löschen der Verknüpfung zwischen Person und dem Verband!", 2, True)
+   Else
+   Call Erfolgsmeldung(2, "Die Verknüpfung zwischen Person und dem Verband wurde erfolgreich gelöscht!", 0, True)
+   End If
+
+
+Call Formular_schließen
+
+End Sub
+
+
+
+
+Private Sub PersVER_Funktion_Change()
+
+Call Voreinstellungen_PersVER_Einfachtreffer(Forms(Me.Parent.Name).Controls(Me.Parent.ActiveControl.Name).Form, 1)
+
+End Sub
+
+
+Public Sub PersVER_Hauptamtlich_Click()
+
+Call Voreinstellungen_PersVER_Einfachtreffer(Forms(Me.Parent.Name).Controls(Me.Parent.ActiveControl.Name).Form, 2)
+
+End Sub
+
+
+Public Sub PersVER_aktuell_Click()
+
+Call Voreinstellungen_PersVER_Einfachtreffer(Forms(Me.Parent.Name).Controls(Me.Parent.ActiveControl.Name).Form, 3)
+
+End Sub
+
+
+Public Sub PersVER_inaktuell_Click()
+
+Call Voreinstellungen_PersVER_Einfachtreffer(Forms(Me.Parent.Name).Controls(Me.Parent.ActiveControl.Name).Form, 4)
+
+End Sub
+
+
+Public Sub PersVER_gewählt_Click()
+
+Call Voreinstellungen_PersVER_Einfachtreffer(Forms(Me.Parent.Name).Controls(Me.Parent.ActiveControl.Name).Form, 5)
+
+End Sub
+
+
+
+Public Sub PersVER_Arbeitsbereich_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub PersVER_Funktion_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub PersVER_Vorstand_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+
+Public Sub PersVER_Hauptamtlich_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+
+Public Sub PersVER_aktuell_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+
+
+Public Sub PersVER_inaktuell_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+
+
+Public Sub PersVER_gewählt_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 2)
+
+End Sub
+
+
+
+Public Sub PersVER_Hauptamtlich_Stundenzahl_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+Public Sub PersVER_aktuell_seit_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub PersVER_inaktuell_seit_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub
+
+
+Public Sub PersVER_letzte_Wahl_AfterUpdate()
+
+Call Formular_Datenänderung(Me.Parent.ActiveControl.Form, Me.ActiveControl.Name, 1)
+
+End Sub

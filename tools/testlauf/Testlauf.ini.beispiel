@@ -1,0 +1,44 @@
+; Munus Testlauf - lokale Einstellungen
+; Als Testlauf.ini in den Ordner "<Ordner der Datenbank>\Testlauf" kopieren und anpassen.
+; Diese Datei gehoert nicht ins Repository (Kennwort, eigene Adressen).
+
+; Anmeldung fuer den Nachtlauf (Makro "Testlauf")
+Benutzer_ID=1
+Kennwort=munus
+
+; Wartezeit nach jedem Schritt vor dem Screenshot (Millisekunden)
+Wartezeit_ms=800
+
+; Access nach dem Nachtlauf beenden (ja/nein)
+Beenden=nein
+
+; Anderes Raster verwenden (Standard: Testraster.csv im Testlauf-Ordner)
+; Raster=C:\Munus\Testlauf\Testraster.csv
+
+; Mailversand im Testlauf: Alle Empfaenger werden auf diese Domain umgeschrieben
+; (vorname.nachname@example.org -> vorname.nachname@<Maildomain>). Ohne Eintrag wird
+; keine Mail versendet, sie steht nur im Protokoll. Nur eine eigene Testdomain mit
+; Sammelpostfach eintragen; die Domain gehoert nicht ins Repository.
+; Maildomain=example.org
+
+; Hoechstzahl versendeter Mails je Lauf (Standard 100)
+; Mails_max=100
+
+; Wartezeit nach dem Schliessen von Berichten (Millisekunden, Standard 2000); laengere
+; Pausen vermeiden Abstuerze der Datenbankengine (ACECORE.DLL) bei schneller Folge
+; Warten_Berichte_ms=2000
+
+; --- Bilder fuer das Handbuch (siehe README, Abschnitt "Handbuch") ---
+; Bildausschnitt: Fenster (Standard, ganzes Access-Fenster) oder Formular (nur das aktive
+; Formular bzw. der Bericht; dazu Steuerelemente.csv mit der Lage der Steuerelemente)
+; Bildausschnitt=Formular
+
+; Meldefenster, Eingaben und Dialogformulare kurz anzeigen und aufnehmen
+; (<Bild>_Meldung<n>.png, <Bild>_Dialog<n>.png, Statusmeldungen als <Bild>_Status.png)
+; Meldungsbilder=ja
+
+; Jede Mail zusaetzlich als <Bild>_Mail<n>.html im Laufordner speichern (auch ohne Versand)
+; Mails_speichern=ja
+
+; Fuer den Handbuchlauf: keine Mail versenden
+; Mails_max=0

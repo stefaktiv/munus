@@ -1,0 +1,924 @@
+Version =20
+VersionRequired =20
+Checksum =454901345
+Begin Report
+    LayoutForPrint = NotDefault
+    DividingLines = NotDefault
+    AllowDesignChanges = NotDefault
+    DateGrouping =1
+    GrpKeepTogether =1
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =11283
+    DatasheetFontHeight =11
+    ItemSuffix =74
+    Right =13662
+    Bottom =7122
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xee37b2bb5883e440
+    End
+    GUID = Begin
+        0x8cda8caea926474099baa8810b471d82
+    End
+    RecordSource ="ptProd_Bericht_Gemeindelisten_ÜB"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x1c0100001c0100001c0100001c01000000000000132c0000023e000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303bf0002010009009a0b3408640001000700fdff02000100 ,
+        0xfdff03000000413400000000070000002000000000484901c83c171110494901 ,
+        0xe5f1931b79c00000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    FilterOnLoad =0
+    FitToPage =1
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303bf0002010009009a0b3408640001000700fdff02000100 ,
+        0xfdff030000004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontFamily =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin Image
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            OldBorderStyle =0
+            TextFontFamily =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            FontName ="Calibri"
+            AsianLineBreak =1
+            ShowDatePicker =0
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin UnboundObjectFrame
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+        End
+        Begin Section
+            KeepTogether = NotDefault
+            CanGrow = NotDefault
+            Height =15874
+            Name ="Detailbereich"
+            GUID = Begin
+                0xb0b326c16c0be6499d99215e69987a95
+            End
+            Begin
+                Begin Label
+                    FontUnderline = NotDefault
+                    TextFontCharSet =0
+                    TextAlign =2
+                    TextFontFamily =34
+                    Left =398
+                    Top =2888
+                    Width =9765
+                    Height =645
+                    FontSize =24
+                    Name ="Bezeichnungsfeld16"
+                    Caption ="Überprüfung von Mitarbeiterdaten"
+                    GUID = Begin
+                        0xbd10afafe6189542bd74202c1d26c659
+                    End
+                    LayoutCachedLeft =398
+                    LayoutCachedTop =2888
+                    LayoutCachedWidth =10163
+                    LayoutCachedHeight =3533
+                End
+                Begin TextBox
+                    TextFontCharSet =0
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =2156
+                    Top =6458
+                    Width =5664
+                    Height =345
+                    FontSize =12
+                    Name ="Text17"
+                    ControlSource ="=[Pers_Vorname] & \" \" & [Pers_Nachname]"
+                    GUID = Begin
+                        0x65321d6e26cc62428f605a84672f3b59
+                    End
+
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =6458
+                    LayoutCachedWidth =7820
+                    LayoutCachedHeight =6803
+                    Begin
+                        Begin Label
+                            TextFontCharSet =0
+                            TextFontFamily =34
+                            Left =398
+                            Top =6458
+                            Width =1695
+                            Height =345
+                            FontSize =12
+                            Name ="Bezeichnungsfeld18"
+                            Caption ="Name:"
+                            GUID = Begin
+                                0x5a6e9d512c8e2b4baccf2936235ef6f2
+                            End
+                            LayoutCachedLeft =398
+                            LayoutCachedTop =6458
+                            LayoutCachedWidth =2093
+                            LayoutCachedHeight =6803
+                        End
+                    End
+                End
+                Begin TextBox
+                    TextFontCharSet =0
+                    TextAlign =1
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =2156
+                    Top =6857
+                    Width =5664
+                    Height =345
+                    FontSize =12
+                    TabIndex =1
+                    Name ="Text19"
+                    ControlSource ="=[Pers_Geburtsdatum] & \" in \" & [Pers_Geburtsort]"
+                    GUID = Begin
+                        0xc9352b120891f445887d3044856acb33
+                    End
+
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =6857
+                    LayoutCachedWidth =7820
+                    LayoutCachedHeight =7202
+                    Begin
+                        Begin Label
+                            TextFontCharSet =0
+                            TextFontFamily =34
+                            Left =402
+                            Top =6857
+                            Width =1695
+                            Height =345
+                            FontSize =12
+                            Name ="Bezeichnungsfeld20"
+                            Caption ="Geburtstag/-ort:"
+                            GUID = Begin
+                                0x75bd9d2acff75748952cda3bd1b5e963
+                            End
+                            LayoutCachedLeft =402
+                            LayoutCachedTop =6857
+                            LayoutCachedWidth =2097
+                            LayoutCachedHeight =7202
+                        End
+                    End
+                End
+                Begin TextBox
+                    TextFontCharSet =0
+                    TextAlign =1
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =2156
+                    Top =7479
+                    Width =5664
+                    Height =345
+                    FontSize =12
+                    TabIndex =2
+                    Name ="Text25"
+                    ControlSource ="=[Adr_Straße] & \" \" & [Adr_Nr_von] & \" \" & [Adr_Buchstabe]"
+                    GUID = Begin
+                        0x6975f7903d20f446a40635cbaa1031bb
+                    End
+
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =7479
+                    LayoutCachedWidth =7820
+                    LayoutCachedHeight =7824
+                    Begin
+                        Begin Label
+                            TextFontCharSet =0
+                            TextFontFamily =34
+                            Left =398
+                            Top =7477
+                            Width =1695
+                            Height =345
+                            FontSize =12
+                            Name ="Bezeichnungsfeld26"
+                            Caption ="Straße, Nr.:"
+                            GUID = Begin
+                                0x730d7cec721ee545aa628f0f70efed6c
+                            End
+                            LayoutCachedLeft =398
+                            LayoutCachedTop =7477
+                            LayoutCachedWidth =2093
+                            LayoutCachedHeight =7822
+                        End
+                    End
+                End
+                Begin TextBox
+                    TextFontCharSet =0
+                    TextAlign =1
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =2156
+                    Top =7876
+                    Width =5664
+                    Height =345
+                    FontSize =12
+                    TabIndex =3
+                    Name ="Text27"
+                    ControlSource ="=[Adr_PLZ] & \" \" & [Adr_Ort]"
+                    GUID = Begin
+                        0xc5eeb4a4ae7b524bb35eacb2be6afff9
+                    End
+
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =7876
+                    LayoutCachedWidth =7820
+                    LayoutCachedHeight =8221
+                    Begin
+                        Begin Label
+                            TextFontCharSet =0
+                            TextFontFamily =34
+                            Left =398
+                            Top =7874
+                            Width =1695
+                            Height =345
+                            FontSize =12
+                            Name ="Bezeichnungsfeld28"
+                            Caption ="PLZ, Ort:"
+                            GUID = Begin
+                                0x624501e85adfac45bab6386995be5c83
+                            End
+                            LayoutCachedLeft =398
+                            LayoutCachedTop =7874
+                            LayoutCachedWidth =2093
+                            LayoutCachedHeight =8219
+                        End
+                    End
+                End
+                Begin Line
+                    Left =398
+                    Top =7364
+                    Width =9356
+                    BorderColor =-2147483615
+                    Name ="Linie29"
+                    GUID = Begin
+                        0x2a1c2be572142b4db48bd0c644adcac5
+                    End
+                    LayoutCachedLeft =398
+                    LayoutCachedTop =7364
+                    LayoutCachedWidth =9754
+                    LayoutCachedHeight =7364
+                End
+                Begin Line
+                    Left =398
+                    Top =8328
+                    Width =9356
+                    BorderColor =-2147483615
+                    Name ="Linie30"
+                    GUID = Begin
+                        0x02ae01aae9732e4c888b7a47125b468c
+                    End
+                    LayoutCachedLeft =398
+                    LayoutCachedTop =8328
+                    LayoutCachedWidth =9754
+                    LayoutCachedHeight =8328
+                End
+                Begin TextBox
+                    TextFontCharSet =0
+                    TextAlign =1
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =2156
+                    Top =8499
+                    Width =3174
+                    Height =345
+                    FontSize =12
+                    TabIndex =4
+                    Name ="Text31"
+                    ControlSource ="=\"(\" & [Tel_Vorwahl] & \")\" & \" \" & [Tel_Rufnummer]"
+                    GUID = Begin
+                        0x9131398dcba35f43ae573231c89fbd02
+                    End
+
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =8499
+                    LayoutCachedWidth =5330
+                    LayoutCachedHeight =8844
+                    Begin
+                        Begin Label
+                            TextFontCharSet =0
+                            TextFontFamily =34
+                            Left =398
+                            Top =8498
+                            Width =1695
+                            Height =345
+                            FontSize =12
+                            Name ="Bezeichnungsfeld32"
+                            Caption ="Telefon:"
+                            GUID = Begin
+                                0x58fea6c1c96a1447873cec5954b91c68
+                            End
+                            LayoutCachedLeft =398
+                            LayoutCachedTop =8498
+                            LayoutCachedWidth =2093
+                            LayoutCachedHeight =8843
+                        End
+                    End
+                End
+                Begin TextBox
+                    TextFontCharSet =0
+                    TextAlign =1
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =6521
+                    Top =8498
+                    Width =3174
+                    Height =345
+                    FontSize =12
+                    TabIndex =5
+                    Name ="Text33"
+                    ControlSource ="=\"(\" & [Handy_Vorwahl] & \")\" & \" \" & [Handy_Rufnummer]"
+                    GUID = Begin
+                        0x897a846655bb8144bda2a369d3b0c111
+                    End
+
+                    LayoutCachedLeft =6521
+                    LayoutCachedTop =8498
+                    LayoutCachedWidth =9695
+                    LayoutCachedHeight =8843
+                    Begin
+                        Begin Label
+                            TextFontCharSet =0
+                            TextFontFamily =34
+                            Left =5614
+                            Top =8498
+                            Width =780
+                            Height =345
+                            FontSize =12
+                            Name ="Bezeichnungsfeld34"
+                            Caption ="Handy:"
+                            GUID = Begin
+                                0xf3719741057e7542a5f0a224312e2f95
+                            End
+                            LayoutCachedLeft =5614
+                            LayoutCachedTop =8498
+                            LayoutCachedWidth =6394
+                            LayoutCachedHeight =8843
+                        End
+                    End
+                End
+                Begin TextBox
+                    TextFontCharSet =0
+                    TextAlign =1
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =2156
+                    Top =8953
+                    Width =7539
+                    Height =345
+                    FontSize =12
+                    TabIndex =6
+                    Name ="Text36"
+                    ControlSource ="Email_Adresse"
+                    GUID = Begin
+                        0xc28b9e3d804d3b4e81d0e66fdf7e48d1
+                    End
+
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =8953
+                    LayoutCachedWidth =9695
+                    LayoutCachedHeight =9298
+                    Begin
+                        Begin Label
+                            TextFontCharSet =0
+                            TextFontFamily =34
+                            Left =402
+                            Top =8950
+                            Width =1695
+                            Height =345
+                            FontSize =12
+                            Name ="Bezeichnungsfeld37"
+                            Caption ="E-Mailadresse:"
+                            GUID = Begin
+                                0x80e49100c1d4ef449105c6c31bd8e7e5
+                            End
+                            LayoutCachedLeft =402
+                            LayoutCachedTop =8950
+                            LayoutCachedWidth =2097
+                            LayoutCachedHeight =9295
+                        End
+                    End
+                End
+                Begin TextBox
+                    TextFontCharSet =0
+                    TextAlign =1
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =2156
+                    Top =9633
+                    Width =7554
+                    Height =345
+                    FontSize =12
+                    TabIndex =7
+                    Name ="Text39"
+                    ControlSource ="=[Gmd_Name] & \" in \" & [Gmd_Ort]"
+                    GUID = Begin
+                        0x97893a1177720043bb7e71a8917564ba
+                    End
+
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =9633
+                    LayoutCachedWidth =9710
+                    LayoutCachedHeight =9978
+                    Begin
+                        Begin Label
+                            TextFontCharSet =0
+                            TextFontFamily =34
+                            Left =398
+                            Top =9632
+                            Width =1695
+                            Height =345
+                            FontSize =12
+                            Name ="Bezeichnungsfeld40"
+                            Caption ="Gemeinde:"
+                            GUID = Begin
+                                0x324eebd68fa50645b53aa668dd609828
+                            End
+                            LayoutCachedLeft =398
+                            LayoutCachedTop =9632
+                            LayoutCachedWidth =2093
+                            LayoutCachedHeight =9977
+                        End
+                    End
+                End
+                Begin Line
+                    Left =398
+                    Top =9462
+                    Width =9356
+                    BorderColor =-2147483615
+                    Name ="Linie47"
+                    GUID = Begin
+                        0x7fb756b33a2a044a8575cad4ade97317
+                    End
+                    LayoutCachedLeft =398
+                    LayoutCachedTop =9462
+                    LayoutCachedWidth =9754
+                    LayoutCachedHeight =9462
+                End
+                Begin Line
+                    Left =2156
+                    Top =10085
+                    Width =7602
+                    Height =15
+                    BorderColor =-2147483615
+                    Name ="Linie50"
+                    GUID = Begin
+                        0x73f63b259b832a458f46222cf6495343
+                    End
+                    LayoutCachedLeft =2156
+                    LayoutCachedTop =10085
+                    LayoutCachedWidth =9758
+                    LayoutCachedHeight =10100
+                End
+                Begin CheckBox
+                    SpecialEffect =2
+                    Left =4084
+                    Top =10257
+                    Width =230
+                    TabIndex =8
+                    Name ="PersGmd_Mitglied"
+                    ControlSource ="PersGmd_Mitglied"
+                    GUID = Begin
+                        0xb9ec058c8d60ed428ce27ac5295a063d
+                    End
+
+                    LayoutCachedLeft =4084
+                    LayoutCachedTop =10257
+                    LayoutCachedWidth =4314
+                    LayoutCachedHeight =10497
+                    Begin
+                        Begin Label
+                            TextFontCharSet =0
+                            TextFontFamily =34
+                            Left =2156
+                            Top =10200
+                            Width =1890
+                            Height =345
+                            FontSize =12
+                            BorderColor =-2147483633
+                            Name ="Bezeichnungsfeld265"
+                            Caption ="Gemeindemitglied"
+                            GUID = Begin
+                                0x3eebd19bd065ef4fb73628856b167ef4
+                            End
+                            LayoutCachedLeft =2156
+                            LayoutCachedTop =10200
+                            LayoutCachedWidth =4046
+                            LayoutCachedHeight =10545
+                        End
+                    End
+                End
+                Begin CheckBox
+                    SpecialEffect =2
+                    Left =6408
+                    Top =10313
+                    Height =165
+                    TabIndex =9
+                    Name ="PersGmd_Freundesliste"
+                    ControlSource ="PersGmd_Freundesliste"
+                    GUID = Begin
+                        0x98a2238f0595b04e86c657a5c502f1d0
+                    End
+
+                    LayoutCachedLeft =6408
+                    LayoutCachedTop =10313
+                    LayoutCachedWidth =6668
+                    LayoutCachedHeight =10478
+                    Begin
+                        Begin Label
+                            TextFontCharSet =0
+                            TextFontFamily =34
+                            Left =4594
+                            Top =10200
+                            Width =1755
+                            Height =345
+                            FontSize =12
+                            BorderColor =-2147483633
+                            Name ="Bezeichnungsfeld267"
+                            Caption ="Auf Freundesliste"
+                            GUID = Begin
+                                0xd97de31cec9bef43806c5ce912af56a9
+                            End
+                            LayoutCachedLeft =4594
+                            LayoutCachedTop =10200
+                            LayoutCachedWidth =6349
+                            LayoutCachedHeight =10545
+                        End
+                    End
+                End
+                Begin CheckBox
+                    SpecialEffect =2
+                    Left =8619
+                    Top =10257
+                    Width =230
+                    Height =210
+                    TabIndex =10
+                    Name ="PersGmd_Dauerbesuch"
+                    ControlSource ="PersGmd_Dauerbesuch"
+                    GUID = Begin
+                        0xc70f8a1c94ed954b92440ceec6fb472d
+                    End
+
+                    LayoutCachedLeft =8619
+                    LayoutCachedTop =10257
+                    LayoutCachedWidth =8849
+                    LayoutCachedHeight =10467
+                    Begin
+                        Begin Label
+                            TextFontCharSet =0
+                            TextFontFamily =34
+                            Left =6975
+                            Top =10200
+                            Width =1590
+                            Height =345
+                            FontSize =12
+                            BorderColor =-2147483633
+                            Name ="Bezeichnungsfeld269"
+                            Caption ="Dauerbesucher"
+                            GUID = Begin
+                                0x923d4f4f759c614281160628ea809751
+                            End
+                            LayoutCachedLeft =6975
+                            LayoutCachedTop =10200
+                            LayoutCachedWidth =8565
+                            LayoutCachedHeight =10545
+                        End
+                    End
+                End
+                Begin TextBox
+                    TextFontCharSet =0
+                    TextAlign =3
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =5896
+                    Top =15363
+                    Width =5115
+                    FontSize =8
+                    TabIndex =11
+                    Name ="Ersteller_und_Erstelldatum"
+                    ControlSource ="=\"Erstellt durch \" & [TempVars]![Benutzer_Vorname] & \" \" & [TempVars]![Benut"
+                        "zer_Nachname] & \" am \" & Now()"
+                    Format ="Long Date"
+                    GUID = Begin
+                        0xf6e4064227ec32459e9a3e8731b17556
+                    End
+
+                    LayoutCachedLeft =5896
+                    LayoutCachedTop =15363
+                    LayoutCachedWidth =11011
+                    LayoutCachedHeight =15603
+                End
+                Begin TextBox
+                    IsHyperlink = NotDefault
+                    OldBorderStyle =1
+                    TextFontCharSet =0
+                    TextAlign =2
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =756
+                    Top =3789
+                    Width =8970
+                    Height =345
+                    FontSize =12
+                    FontWeight =700
+                    TabIndex =12
+                    BackColor =10092441
+                    ForeColor =-2147483617
+                    Name ="Daten_noch_aktuell"
+                    ControlSource ="=\"Falls die unten angeführten Angaben noch aktuell sind, bitte diese Zeile ankl"
+                        "icken.\" & \"#\" & [TempVars]![DE_Online_URL] & [TempVars]![DE_PersGmd_bestätige"
+                        "n_URL] & [PersGmd_Link_ZC] & \"&pid=\" & [Pers_ID] & \"&gid=\" & [Gmd_ID] & \"&p"
+                        "gid=\" & [PersGmd_ID] & \"&rm=1\" & \"&zz=\" & Format(Now(),\"\\jyyymmdd\")"
+                    GUID = Begin
+                        0x9720a1d888791749a1948d7479e706b3
+                    End
+
+                    LayoutCachedLeft =756
+                    LayoutCachedTop =3789
+                    LayoutCachedWidth =9726
+                    LayoutCachedHeight =4134
+                End
+                Begin TextBox
+                    IsHyperlink = NotDefault
+                    OldBorderStyle =1
+                    TextFontCharSet =0
+                    TextAlign =2
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =756
+                    Top =4300
+                    Width =8970
+                    Height =345
+                    FontSize =12
+                    FontWeight =700
+                    TabIndex =13
+                    BackColor =10092543
+                    ForeColor =-2147483617
+                    Name ="Text60"
+                    ControlSource ="=\"Falls sich etwas an den Daten geändert hat, bitte diese Zeile anklicken.\" & "
+                        "\"#\" & [TempVars]![DE_Online_URL] & [TempVars]![DE_PersGmd_bestätigen_URL] & [P"
+                        "ersGmd_Link_ZC] & \"&pid=\" & [Pers_ID] & \"&gid=\" & [Gmd_ID] & \"&pgid=\" & [P"
+                        "ersGmd_ID] & \"&rm=2\" & \"&zz=\" & Format(Now(),\"\\jyyymmdd\")"
+                    GUID = Begin
+                        0xb7844ac013bb9a4d8d16f2b6a0b8b972
+                    End
+
+                    LayoutCachedLeft =756
+                    LayoutCachedTop =4300
+                    LayoutCachedWidth =9726
+                    LayoutCachedHeight =4645
+                End
+                Begin TextBox
+                    IsHyperlink = NotDefault
+                    OldBorderStyle =1
+                    TextFontCharSet =0
+                    TextAlign =2
+                    TextFontFamily =34
+                    IMESentenceMode =3
+                    Left =756
+                    Top =4810
+                    Width =8970
+                    Height =345
+                    FontSize =12
+                    FontWeight =700
+                    TabIndex =14
+                    BackColor =16764159
+                    ForeColor =-2147483617
+                    Name ="Text61"
+                    ControlSource ="=\"Falls Deine Mitarbeit in der Gemeinde komplett beendet ist, bitte diese Zeile"
+                        " anklicken.\" & \"#\" & [TempVars]![DE_Online_URL] & [TempVars]![DE_PersGmd_best"
+                        "ätigen_URL] & [PersGmd_Link_ZC] & \"&pid=\" & [Pers_ID] & \"&gid=\" & [Gmd_ID] &"
+                        " \"&pgid=\" & [PersGmd_ID] & \"&rm=3\" & \"&zz=\" & Format(Now(),\"\\jyyymmdd\")"
+                    GUID = Begin
+                        0x4b7d1778cdb83543b2edf97eff9741fe
+                    End
+
+                    LayoutCachedLeft =756
+                    LayoutCachedTop =4810
+                    LayoutCachedWidth =9726
+                    LayoutCachedHeight =5155
+                End
+                Begin Line
+                    Left =419
+                    Top =6114
+                    Width =9356
+                    BorderColor =-2147483615
+                    Name ="Linie65"
+                    GUID = Begin
+                        0xbefd7e9672f718489abfbec8bf91d0b2
+                    End
+                    LayoutCachedLeft =419
+                    LayoutCachedTop =6114
+                    LayoutCachedWidth =9775
+                    LayoutCachedHeight =6114
+                End
+                Begin Label
+                    TextFontCharSet =0
+                    TextAlign =2
+                    TextFontFamily =34
+                    Left =816
+                    Top =5318
+                    Width =8850
+                    Height =465
+                    FontSize =10
+                    Name ="Bezeichnungsfeld66"
+                    Caption ="Hinweis: ggf. zeigt der Adobe Reader nach dem Anklicken ein Infofenster mit eine"
+                        "m Sicherheitshinweis an. Der Aufruf der Webseite des Verbands muss dann mit Klick auf"
+                        " den Button \"zulassen\" erlaubt werden."
+                    GUID = Begin
+                        0xe79d7119264f5944b7ebfbc2346ce2b6
+                    End
+                    LayoutCachedLeft =816
+                    LayoutCachedTop =5318
+                    LayoutCachedWidth =9666
+                    LayoutCachedHeight =5783
+                End
+                Begin Label
+                    TextFontCharSet =0
+                    TextAlign =3
+                    TextFontFamily =34
+                    Left =5896
+                    Top =15593
+                    Width =5115
+                    Height =240
+                    FontSize =8
+                    BorderColor =-2147483633
+                    ForeColor =1279872587
+                    Name ="Bezeichnungsfeld68"
+                    Caption ="Fragen zum Datenschutz beim Verband? Hier klicken!"
+                    HyperlinkAddress ="https://www.example.org/datenschutz"
+                    GUID = Begin
+                        0x453f50e145d8d642a18c56506e8216fa
+                    End
+                    LayoutCachedLeft =5896
+                    LayoutCachedTop =15593
+                    LayoutCachedWidth =11011
+                    LayoutCachedHeight =15833
+                End
+                Begin Subform
+                    Locked = NotDefault
+                    CanGrow = NotDefault
+                    BorderWidth =2
+                    Left =396
+                    Top =10993
+                    Width =10259
+                    Height =3915
+                    TabIndex =15
+                    Name ="Unterbericht Funktionen"
+                    SourceObject ="Report.Bericht Gemeindemitarbeiter Übersicht Funktionen"
+                    EventProcPrefix ="Unterbericht_Funktionen"
+                    GUID = Begin
+                        0x6d919be8648ce848ac063a1e6be398a8
+                    End
+                    GridlineStyleLeft =1
+                    GridlineStyleTop =1
+                    GridlineStyleRight =1
+                    GridlineStyleBottom =1
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =396
+                    LayoutCachedTop =10993
+                    LayoutCachedWidth =10655
+                    LayoutCachedHeight =14908
+                    ShowPageHeaderAndPageFooter =255
+                End
+                Begin Subform
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    Width =11283
+                    Height =2323
+                    TabIndex =16
+                    Name ="Berichtskopf Vorlage"
+                    SourceObject ="Report.Berichtskopf Vorlage"
+                    EventProcPrefix ="Berichtskopf_Vorlage"
+                    GUID = Begin
+                        0x721bebaf2feae6458c571f69d6d9eb87
+                    End
+
+                    LayoutCachedWidth =11283
+                    LayoutCachedHeight =2323
+                    GridlineThemeColorIndex =-1
+                    GridlineShade =100.0
+                End
+            End
+        End
+    End
+End

@@ -1,0 +1,578 @@
+Version =20
+VersionRequired =20
+Checksum =1551591610
+Begin Form
+    RecordSelectors = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    DefaultView =0
+    ScrollBars =0
+    TabularCharSet =162
+    PictureAlignment =2
+    DatasheetGridlinesBehavior =3
+    Cycle =1
+    GridY =10
+    Width =8050
+    DatasheetFontHeight =11
+    ItemSuffix =2
+    Right =16140
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    RecSrcDt = Begin
+        0xf0c485f97487e440
+    End
+    GUID = Begin
+        0x5906ce0a7d55ff4e9562c181f2723417
+    End
+    RecordSource ="ptProd_Aufruf_Rufnummern_GXT"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010400039c00a00203030000010009009a0b3408640001000501580201000100 ,
+        0x580200000000413420323130207820323937206d6d007d002441170000000000 ,
+        0x0000000090c30000000000000000000000000000000000000000000001000000 ,
+        0x00000000000000000000000000000000000000000000000000000000a0020000 ,
+        0x000002000000160058025802000000002c01010034089a0b010034089a0b0000 ,
+        0x6400640009000100040001000000000000000000000006002200000000000000 ,
+        0x0000000001000200580258020100020003000300000000000000000000000000 ,
+        0x0000040000000000000000000000000000000300000000000000000000000000 ,
+        0x0000030001002b00010000000000000000000f00000000000000000001000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000444c4c4e616d6533323d455054554943372e444c4c000000 ,
+        0x0000000000000000020000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000030001000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    ShowPageMargins =0
+    DisplayOnSharePointSite =1
+    DatasheetAlternateBackColor =16053492
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040003dc00a00203030000010009009a0b3408640001000501580201000100 ,
+        0x5802000000004100340020003200310030002000780020003200390037002000 ,
+        0x6d006d0000000000080000001015010f949618002edc15770800000000000000 ,
+        0x00ff00008c970000000000000000000000000000000000000000000001000000 ,
+        0x00000000000000000000000000000000000000000000000000000000a0020000 ,
+        0x000002000000160058025802000000002c01010034089a0b010034089a0b0000 ,
+        0x6400640009000100040001000000000000000000000006002200000000000000 ,
+        0x0000000001000200580258020100020003000300000000000000000000000000 ,
+        0x0000040000000000000000000000000000000300000000000000000000000000 ,
+        0x0000030001002b00010000000000000000000f00000000000000000001000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000444c4c4e616d6533323d455054554943372e444c4c000000 ,
+        0x0000000000000000020000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000030001000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            FontSize =11
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            SpecialEffect =3
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+        End
+        Begin Image
+            BackStyle =0
+            OldBorderStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+        End
+        Begin CommandButton
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483630
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin CheckBox
+            SpecialEffect =2
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            SpecialEffect =3
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ComboBox
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =12632256
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Tab
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Page
+            Width =1701
+            Height =1701
+        End
+        Begin Section
+            Height =3174
+            Name ="Detailbereich"
+            GUID = Begin
+                0xfbf68f3cdb06094eb29c3354dd3e7e3f
+            End
+            Begin
+                Begin TextBox
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =1980
+                    Top =1290
+                    Width =2979
+                    Height =317
+                    TabIndex =1
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Tel_Rufnummer"
+                    ControlSource ="Tel_Rufnummer"
+                    GUID = Begin
+                        0x6ff537309b4d664e9aa44279d3dfb58a
+                    End
+
+                    LayoutCachedLeft =1980
+                    LayoutCachedTop =1290
+                    LayoutCachedWidth =4959
+                    LayoutCachedHeight =1607
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =283
+                            Top =1290
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Rufnummer von_Bezeichnungsfeld"
+                            Caption ="Rufnummer"
+                            EventProcPrefix ="Rufnummer_von_Bezeichnungsfeld"
+                            GUID = Begin
+                                0xb2144e7111b84742a85c550ea19ee79b
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1290
+                            LayoutCachedWidth =1922
+                            LayoutCachedHeight =1607
+                        End
+                    End
+                End
+                Begin TextBox
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =6443
+                    Top =1290
+                    Width =1470
+                    Height =317
+                    TabIndex =2
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Tel_Durchwahl"
+                    ControlSource ="Tel_Durchwahl"
+                    GUID = Begin
+                        0xefb7cf24416c3b42bbf4aca559536a1d
+                    End
+
+                    LayoutCachedLeft =6443
+                    LayoutCachedTop =1290
+                    LayoutCachedWidth =7913
+                    LayoutCachedHeight =1607
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            TextAlign =1
+                            Left =5253
+                            Top =1290
+                            Width =1065
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Durchwahl_Bezeichnungsfeld"
+                            Caption ="Durchwahl"
+                            GUID = Begin
+                                0x763a37c291f46b409a593604ad50de91
+                            End
+                            LayoutCachedLeft =5253
+                            LayoutCachedTop =1290
+                            LayoutCachedWidth =6318
+                            LayoutCachedHeight =1605
+                        End
+                    End
+                End
+                Begin TextBox
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    IMESentenceMode =3
+                    Left =1980
+                    Top =886
+                    Width =1440
+                    Height =317
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    Name ="Tel_Vorwahl"
+                    ControlSource ="Tel_Vorwahl"
+                    GUID = Begin
+                        0xecf399827e167a4091961eeb54087cd5
+                    End
+
+                    LayoutCachedLeft =1980
+                    LayoutCachedTop =886
+                    LayoutCachedWidth =3420
+                    LayoutCachedHeight =1203
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =886
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld24"
+                            Caption ="Vorwahl"
+                            GUID = Begin
+                                0x6b5a89914b2e3449b75bc171e1afb1f7
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =886
+                            LayoutCachedWidth =1922
+                            LayoutCachedHeight =1203
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2011
+                    Top =1893
+                    TabIndex =3
+                    Name ="Tel_dienstlich"
+                    ControlSource ="Tel_Dienstlich"
+                    GUID = Begin
+                        0x0d3df676d143ec46a45a95b334a8e91a
+                    End
+
+                    LayoutCachedLeft =2011
+                    LayoutCachedTop =1893
+                    LayoutCachedWidth =2271
+                    LayoutCachedHeight =2133
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =1816
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld29"
+                            Caption ="Dienstlich"
+                            GUID = Begin
+                                0x37560c701708db4e973eac37eb1794f0
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =1816
+                            LayoutCachedWidth =1922
+                            LayoutCachedHeight =2133
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2011
+                    Top =2347
+                    TabIndex =5
+                    Name ="Tel_Privat"
+                    ControlSource ="Tel_Privat"
+                    GUID = Begin
+                        0x0be39f1bf26e02449d9f8c8325992bbe
+                    End
+
+                    LayoutCachedLeft =2011
+                    LayoutCachedTop =2347
+                    LayoutCachedWidth =2271
+                    LayoutCachedHeight =2587
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =2270
+                            Width =1639
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld38"
+                            Caption ="Privat"
+                            GUID = Begin
+                                0x4bfe1af4fcf412449cd8881a2a91217e
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =2270
+                            LayoutCachedWidth =1922
+                            LayoutCachedHeight =2587
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =4767
+                    Top =1873
+                    TabIndex =4
+                    Name ="Tel_Handy"
+                    ControlSource ="Tel_Handy"
+                    GUID = Begin
+                        0x2bf18829103f8e4f8ca0fa8c776032d8
+                    End
+
+                    LayoutCachedLeft =4767
+                    LayoutCachedTop =1873
+                    LayoutCachedWidth =5027
+                    LayoutCachedHeight =2113
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =3747
+                            Top =1816
+                            Width =814
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld40"
+                            Caption ="Handy"
+                            GUID = Begin
+                                0x1bb2970878fc104a85644e45adfe0cd1
+                            End
+                            LayoutCachedLeft =3747
+                            LayoutCachedTop =1816
+                            LayoutCachedWidth =4561
+                            LayoutCachedHeight =2133
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =4767
+                    Top =2326
+                    TabIndex =6
+                    Name ="Tel_Fax"
+                    ControlSource ="Tel_Fax"
+                    GUID = Begin
+                        0x57c8daf109997c48a11a555be34312c6
+                    End
+
+                    LayoutCachedLeft =4767
+                    LayoutCachedTop =2326
+                    LayoutCachedWidth =5027
+                    LayoutCachedHeight =2566
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =3747
+                            Top =2270
+                            Width =469
+                            Height =317
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld43"
+                            Caption ="Fax"
+                            GUID = Begin
+                                0xf802ed3a512f0b47bda173ca9304d4ca
+                            End
+                            LayoutCachedLeft =3747
+                            LayoutCachedTop =2270
+                            LayoutCachedWidth =4216
+                            LayoutCachedHeight =2587
+                        End
+                    End
+                End
+                Begin CheckBox
+                    OverlapFlags =85
+                    Left =2011
+                    Top =2777
+                    TabIndex =7
+                    Name ="Tel_Aktuell"
+                    ControlSource ="Tel_Aktuell"
+                    GUID = Begin
+                        0x14d0265e4e9cbb4aa29641a879f49d70
+                    End
+
+                    LayoutCachedLeft =2011
+                    LayoutCachedTop =2777
+                    LayoutCachedWidth =2271
+                    LayoutCachedHeight =3017
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =2723
+                            Width =1635
+                            Height =330
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld52"
+                            Caption ="Aktuelle Rufnr."
+                            GUID = Begin
+                                0xc4cfe06c491ad048aa4e25feb276810c
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =2723
+                            LayoutCachedWidth =1918
+                            LayoutCachedHeight =3053
+                        End
+                    End
+                End
+                Begin ComboBox
+                    RowSourceTypeInt =1
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    IMESentenceMode =3
+                    Left =1980
+                    Top =453
+                    Width =1440
+                    Height =315
+                    TabIndex =8
+                    BorderColor =10658208
+                    ForeColor =-2147483615
+                    GUID = Begin
+                        0xf250ad8457389f42a351cbab40371b30
+                    End
+                    Name ="Tel_Landesvorwahl"
+                    ControlSource ="Tel_Landesvorwahl"
+                    RowSourceType ="Value List"
+                    RowSource ="\"0049\";\"0043\";\"0041\""
+                    DefaultValue ="\"0049\""
+
+                    LayoutCachedLeft =1980
+                    LayoutCachedTop =453
+                    LayoutCachedWidth =3420
+                    LayoutCachedHeight =768
+                    Begin
+                        Begin Label
+                            OverlapFlags =85
+                            TextFontCharSet =0
+                            Left =283
+                            Top =453
+                            Width =1639
+                            Height =315
+                            BorderColor =-2147483633
+                            ForeColor =-2147483615
+                            Name ="Bezeichnungsfeld23"
+                            Caption ="Landesvorwahl"
+                            GUID = Begin
+                                0x5d49528b4554de4896f7ca531f6f323b
+                            End
+                            LayoutCachedLeft =283
+                            LayoutCachedTop =453
+                            LayoutCachedWidth =1922
+                            LayoutCachedHeight =768
+                        End
+                    End
+                End
+                Begin Label
+                    FontUnderline = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =285
+                    Top =61
+                    Width =2745
+                    Height =315
+                    FontWeight =700
+                    BorderColor =-2147483633
+                    ForeColor =-2147483615
+                    Name ="Bezeichnungsfeld5"
+                    Caption ="Vorher aktuelle Rufnummer:"
+                    GUID = Begin
+                        0x773e1a6fa3b8234e820f6056e5349e27
+                    End
+                    LayoutCachedLeft =285
+                    LayoutCachedTop =61
+                    LayoutCachedWidth =3030
+                    LayoutCachedHeight =376
+                End
+            End
+        End
+    End
+End

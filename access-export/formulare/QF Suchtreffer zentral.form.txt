@@ -1,0 +1,764 @@
+Version =20
+VersionRequired =20
+Checksum =-1652463968
+Begin Form
+    RecordSelectors = NotDefault
+    MaxButton = NotDefault
+    MinButton = NotDefault
+    NavigationButtons = NotDefault
+    DividingLines = NotDefault
+    AllowAdditions = NotDefault
+    AllowDesignChanges = NotDefault
+    ViewsAllowed =1
+    TabularCharSet =162
+    PictureSizeMode =1
+    DatasheetGridlinesBehavior =3
+    GridY =10
+    Width =15088
+    DatasheetFontHeight =11
+    ItemSuffix =127
+    Right =17145
+    Bottom =12510
+    DatasheetGridlinesColor =15062992
+    OrderBy ="QF_Art, QF_gültig_von, QF_gültig_bis, QF_Stufe"
+    RecSrcDt = Begin
+        0x90906ea97f2de540
+    End
+    GUID = Begin
+        0x05f544c45079e34fabf6014e24cb9717
+    End
+    RecordSource ="ptProd_Suche_Qualifikation_zentral"
+    Caption ="Qualifikationen Treffer Zentraldatei"
+    DatasheetFontName ="Calibri"
+    PrtMip = Begin
+        0x6801000068010000680100006801000000000000201c0000e010000001000000 ,
+        0x010000006801000000000000a10700000100000001000000
+    End
+    PrtDevMode = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x010403069c00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x580203000100413400000000e8474e0020deb615f8484e00e5f100219b2dde6d ,
+        0xfeffffff592e0000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    AllowDatasheetView =0
+    FilterOnLoad =0
+    OrderByOnLoad =0
+    OrderByOnLoad =0
+    ShowPageMargins =0
+    DatasheetAlternateBackColor =16053492
+    PictureSizeMode =4
+    DatasheetGridlinesColor12 =15062992
+    FitToScreen =1
+    PrtDevModeW = Begin
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x01040306dc00f00303030000010009009a0b3408640001000501580201000100 ,
+        0x5802030001004100340000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000010000000000000001000000 ,
+        0x0200000001000000ffffffff4749533400000000000000000000000044494e55 ,
+        0x22007801d4031c008905fe6e0000000000000000000000000000000000000000 ,
+        0x00000000000000000d0000000000000002000000000001000000000000000000 ,
+        0x0000010000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x0000000000000000000000000100000000000000000000000000000000000000 ,
+        0x00000000000000000000000000000000000000000000000078010000534d544a ,
+        0x00000000100068017b00420037003100360036003100460034002d0041003400 ,
+        0x440043002d0034003300440046002d0042004300310036002d00330039004400 ,
+        0x3300330037004400310035004100390035007d000000496e70757442696e0046 ,
+        0x4f524d534f5552434500524553444c4c00556e69726573444c4c005061706572 ,
+        0x53697a65004134004d6564696154797065005354414e44415244004f75747075 ,
+        0x7442696e00466163655570004a6f62506167654f726465720052657665727365 ,
+        0x004f7269656e746174696f6e00504f52545241495400506167654f7574707574 ,
+        0x5175616c697479004e6f726d616c00436f6c6c617465004f4e00506167655363 ,
+        0x616c696e67004e6f6e65004475706c6578004e4f4e45005265736f6c7574696f ,
+        0x6e004450493630307836303000436f6c6f724d6f646500436f6c6f7200000000 ,
+        0x0000000000000000000000000000000000000000000000000000000000000000 ,
+        0x000000000000000000000000000000001c0000005634444d0100000000000000 ,
+        0x000000000000000000000000
+    End
+    NoSaveCTIWhenDisabled =1
+    Begin
+        Begin Label
+            BackStyle =0
+            TextFontCharSet =0
+            FontSize =11
+            BorderColor =-2147483609
+            ForeColor =-2147483615
+            FontName ="Calibri"
+        End
+        Begin Rectangle
+            BackStyle =0
+            BorderLineStyle =0
+            Width =850
+            Height =850
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin Line
+            BorderLineStyle =0
+            Width =1701
+            BorderColor =-2147483609
+        End
+        Begin Image
+            BackStyle =0
+            BorderLineStyle =0
+            SizeMode =3
+            PictureAlignment =2
+            Width =1701
+            Height =1701
+            BackColor =-2147483613
+            BorderColor =-2147483609
+        End
+        Begin CommandButton
+            TextFontCharSet =0
+            Width =1701
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin OptionButton
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+            BorderColor =-2147483609
+        End
+        Begin CheckBox
+            BorderLineStyle =0
+            LabelX =230
+            LabelY =-30
+        End
+        Begin OptionGroup
+            BackStyle =1
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin BoundObjectFrame
+            SizeMode =3
+            BorderLineStyle =0
+            BackStyle =0
+            Width =4536
+            Height =2835
+            LabelX =-1701
+            BorderColor =-2147483609
+        End
+        Begin TextBox
+            FELineBreak = NotDefault
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AsianLineBreak =1
+        End
+        Begin ListBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            Height =1417
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin ComboBox
+            TextFontCharSet =0
+            BorderLineStyle =0
+            Width =1701
+            LabelX =-1701
+            FontSize =11
+            BorderColor =-2147483609
+            FontName ="Calibri"
+            AllowValueListEdits =1
+            InheritValueList =1
+        End
+        Begin Subform
+            BorderLineStyle =0
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+        End
+        Begin UnboundObjectFrame
+            BackStyle =0
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin CustomControl
+            OldBorderStyle =1
+            Width =4536
+            Height =2835
+            BorderColor =-2147483609
+        End
+        Begin ToggleButton
+            TextFontCharSet =0
+            Width =283
+            Height =283
+            FontSize =11
+            FontWeight =400
+            ForeColor =-2147483616
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Tab
+            TextFontCharSet =0
+            Width =5103
+            Height =3402
+            FontSize =11
+            FontName ="Calibri"
+            BorderLineStyle =0
+        End
+        Begin Attachment
+            BackStyle =0
+            BorderLineStyle =0
+            PictureSizeMode =3
+            Width =1701
+            Height =1701
+            BorderColor =-2147483609
+            LabelX =-1701
+        End
+        Begin EmptyCell
+            Height =240
+            GridlineColor =12632256
+            GridlineThemeColorIndex =1
+            GridlineShade =65.0
+        End
+        Begin FormHeader
+            Height =1077
+            Name ="Formularkopf"
+            GUID = Begin
+                0x415ffd92a8c67f43b771a87c3a76bf4f
+            End
+            Begin
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =60
+                    Top =56
+                    Width =14112
+                    Height =360
+                    ColumnOrder =1
+                    FontWeight =700
+                    ForeColor =-2147483615
+                    Name ="Überschrift"
+                    GUID = Begin
+                        0x376685a750bf044080609997a3837938
+                    End
+                    TopPadding =113
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =14172
+                    LayoutCachedHeight =416
+                    BackThemeColorIndex =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =60
+                    Top =698
+                    Width =3114
+                    Height =315
+                    Name ="Bezeichnungsfeld81"
+                    Caption ="Verband"
+                    GUID = Begin
+                        0xa968e36a8c1482428a2d45606c72c6a5
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =698
+                    LayoutCachedWidth =3174
+                    LayoutCachedHeight =1013
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin TextBox
+                    Visible = NotDefault
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OldBorderStyle =0
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =14229
+                    Top =56
+                    Width =612
+                    Height =360
+                    ColumnOrder =0
+                    TabIndex =1
+                    ForeColor =-2147483615
+                    Name ="Pers_ID"
+                    GUID = Begin
+                        0x8d1c4155d4035046b0a892973f59ccc6
+                    End
+                    TopPadding =113
+
+                    LayoutCachedLeft =14229
+                    LayoutCachedTop =56
+                    LayoutCachedWidth =14841
+                    LayoutCachedHeight =416
+                    BackThemeColorIndex =1
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =10318
+                    Top =690
+                    Width =1440
+                    Height =315
+                    Name ="Bezeichnungsfeld57"
+                    Caption ="Beschr. gültig"
+                    GUID = Begin
+                        0xf0074cdc14995547b91ada3b1151a1c0
+                    End
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =10318
+                    LayoutCachedTop =690
+                    LayoutCachedWidth =11758
+                    LayoutCachedHeight =1005
+                    ColumnStart =3
+                    ColumnEnd =3
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =3248
+                    Top =698
+                    Width =4005
+                    Height =315
+                    Name ="QF_Art_Klartext_Bez"
+                    Caption ="Art der Qualifikation"
+                    GUID = Begin
+                        0xc183bd9edf840740b48590ed63ff6415
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =3248
+                    LayoutCachedTop =698
+                    LayoutCachedWidth =7253
+                    LayoutCachedHeight =1013
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin Label
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    Left =7328
+                    Top =698
+                    Width =2925
+                    Height =315
+                    Name ="QF_Stufe_Klartext_Bez"
+                    Caption ="Stufe der Qualifikation"
+                    GUID = Begin
+                        0x42b92b9c70060a4aa00889e97a0b8984
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    GridlineColor =10921638
+                    LayoutCachedLeft =7328
+                    LayoutCachedTop =698
+                    LayoutCachedWidth =10253
+                    LayoutCachedHeight =1013
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+            End
+        End
+        Begin Section
+            CanGrow = NotDefault
+            CanShrink = NotDefault
+            Height =453
+            Name ="Detailbereich"
+            GUID = Begin
+                0xf0d2a77e8948de4eaecf34b7b92fb20a
+            End
+            AutoHeight =255
+            AlternateBackColor =15527148
+            Begin
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =13035
+                    Top =60
+                    Width =1808
+                    Height =340
+                    ForeColor =0
+                    Name ="Button_übernehmen"
+                    Caption ="übernehmen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0x1f3e925612ec1049ab5ccbffe819fae6
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =13035
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =14843
+                    LayoutCachedHeight =400
+                    WebImagePaddingLeft =4
+                    WebImagePaddingTop =4
+                    WebImagePaddingRight =3
+                    WebImagePaddingBottom =3
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =60
+                    Top =60
+                    Width =3114
+                    Height =345
+                    TabIndex =1
+                    ForeColor =-2147483615
+                    Name ="VER_Name"
+                    ControlSource ="VER_Name"
+                    Format ="Short Date"
+                    GUID = Begin
+                        0x56377adfea8e4243a4c589c4d9042046
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =3174
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =3248
+                    Top =60
+                    Width =4005
+                    Height =345
+                    TabIndex =2
+                    ForeColor =-2147483615
+                    Name ="QF_Art_Klartext"
+                    ControlSource ="QF_Art_Klartext"
+                    GUID = Begin
+                        0x2aad01d51252be469e7b568aed5aab6b
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =3248
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =7253
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =1
+                    ColumnEnd =1
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin TextBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    EnterKeyBehavior = NotDefault
+                    OverlapFlags =85
+                    TextFontCharSet =0
+                    TextAlign =1
+                    IMESentenceMode =3
+                    Left =7328
+                    Top =60
+                    Width =2925
+                    Height =345
+                    TabIndex =3
+                    ForeColor =-2147483615
+                    Name ="QF_Stufe_Klartext"
+                    ControlSource ="QF_Stufe_Klartext"
+                    GUID = Begin
+                        0xe06933dd5af16a45b55b30e975fe5751
+                    End
+                    GroupTable =3
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =7328
+                    LayoutCachedTop =60
+                    LayoutCachedWidth =10253
+                    LayoutCachedHeight =405
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =2
+                    ColumnEnd =2
+                    LayoutGroup =1
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                    GroupTable =3
+                End
+                Begin CheckBox
+                    Enabled = NotDefault
+                    Locked = NotDefault
+                    OverlapFlags =85
+                    Left =10926
+                    Top =113
+                    Width =315
+                    Height =225
+                    TabIndex =4
+                    Name ="QF_beschränkte_Gültigkeit"
+                    ControlSource ="QF_beschränkte_Gültigkeit"
+                    DefaultValue ="0"
+                    GUID = Begin
+                        0x62c3bd5bf58a5a45a9de1f2caf71b664
+                    End
+                    RightPadding =38
+                    BottomPadding =38
+                    GridlineColor =10921638
+
+                    LayoutCachedLeft =10926
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =11241
+                    LayoutCachedHeight =338
+                    RowStart =1
+                    RowEnd =1
+                    ColumnStart =3
+                    ColumnEnd =3
+                    GridlineThemeColorIndex =1
+                    GridlineShade =65.0
+                End
+            End
+        End
+        Begin FormFooter
+            Height =850
+            Name ="Formularfuß"
+            GUID = Begin
+                0x667f0a93d37e5143b8922333a26b7c90
+            End
+            Begin
+                Begin Line
+                    OverlapFlags =85
+                    Left =62
+                    Top =113
+                    Width =15026
+                    Name ="Linie44"
+                    GUID = Begin
+                        0x62756f63556b1a469c93ede0e3016b5c
+                    End
+                    LayoutCachedLeft =62
+                    LayoutCachedTop =113
+                    LayoutCachedWidth =15088
+                    LayoutCachedHeight =113
+                End
+                Begin CommandButton
+                    OverlapFlags =85
+                    Left =60
+                    Top =228
+                    Width =2143
+                    Height =510
+                    ForeColor =0
+                    Name ="Button_Abbrechen"
+                    Caption ="Abbrechen"
+                    OnClick ="[Event Procedure]"
+                    GUID = Begin
+                        0xe5a58a798d17b647afeb977513272bec
+                    End
+                    ImageData = Begin
+                        0x00000000
+                    End
+
+                    LayoutCachedLeft =60
+                    LayoutCachedTop =228
+                    LayoutCachedWidth =2203
+                    LayoutCachedHeight =738
+                    WebImagePaddingLeft =4
+                    WebImagePaddingTop =4
+                    WebImagePaddingRight =3
+                    WebImagePaddingBottom =3
+                    Overlaps =1
+                End
+            End
+        End
+    End
+End
+CodeBehindForm
+Attribute VB_GlobalNameSpace = False
+Attribute VB_Creatable = True
+Attribute VB_PredeclaredId = True
+Attribute VB_Exposed = False
+Option Compare Database
+Option Explicit
+
+
+
+
+
+Public Sub Button_Abbrechen_Click()
+On Error GoTo sprFehler
+
+
+DoCmd.Close acForm, "QF Suchtreffer zentral", acSaveNo
+Forms("Person Menü").Person_Unterformular_Qualifikationen.SourceObject = "PersQF Mehrfachtreffer"
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_QF Suchtreffer zentral", "Button_Abbrechen_Click")
+
+End Sub
+
+Public Sub Button_übernehmen_Click()
+On Error GoTo sprFehler
+
+
+Dim intQF_ID As Long
+
+
+'Es dürfen nur exakte Treffer übernommen werden
+If Me!Trefferart.Value <> 1 Then
+   Call Erfolgsmeldung(2, "Für die direkte Übernahme eines Eintrags ist erforderlich, dass Nachname, Vorname und Geburtsdatum der Person identisch sind. Bitte kontaktieren Sie den Quell-Verband und gleichen Sie dort die Personalien ab.", 1, True, False)
+   GoTo sprAusstieg
+   End If
+
+
+'Prüfen, ob die Qualifikation bereits kopiert / übernommen wurde
+If SPCount("QF_ID", "Qualifikationen", "ZQF_ID=" & Me!ZQF_ID.Value & " AND Pers_ID=" & Me.Pers_ID.Value) > 0 Then
+   Call Erfolgsmeldung(2, "Die ausgewählte Qualifikation wurde bereits aus dem Bundesbestand kopiert und für die Person übernommen. " & _
+                          "Eine doppelte Übernahme ist nicht möglich!", 2, True, False)
+   GoTo sprAusstieg
+   End If
+
+
+
+'Vor der Datenübernahme noch einmal definitiv nachfragen
+Select Case Meldung("Sollen wirklich die Daten zur Qualifikation des anderen Verbands übernommen werden?", vbYesNo, "Sicherheitsfrage vor Datenübernahme")
+          
+       Case vbNo
+            Exit Sub
+
+       End Select
+
+
+'Jetzt den neuen Eintrag erstellen - zuletzt geändert am: 26.09.2018
+intQF_ID = SPAktionsabfrage("Prod_Insert_Qualifikation", 1, CIntNull(Me!ZQF_ID.Value), Me.Pers_ID.Value, 0, Me!VER_ID.Value, 2, _
+                            Me!QF_Art.Value, CInt(Me!QF_beschränkte_Gültigkeit.Value), SQLDatum(Me!QF_gültig_von.Value), SQLDatum(Me!QF_gültig_bis.Value), _
+                            Me!QF_Stufe.Value, Null, TempVars("Benutzer_ID").Value, 1)
+
+
+'Fehler abfangen
+If intQF_ID = 0 Then
+   Call Erfolgsmeldung(2, "Fehler beim Kopieren des Datenbankeintrags zu einer Qualifikation aus der Zentraldatei!", 3, True, False)
+   Exit Sub
+   End If
+
+
+sprAusstieg:
+
+
+'Jetzt wieder das passende Unterformular im Personenmenü anzeigen
+DoCmd.Close acForm, "QF Suchtreffer zentral", acSaveNo
+Forms("Person Menü").Person_Unterformular_Qualifikationen.SourceObject = "PersQF Mehrfachtreffer"
+
+Exit Sub
+
+sprFehler:
+If Fehler_Entwickler() = True Then Stop: Resume
+Call Fehler("Form_QF Suchtreffer zentral", "Button_übernehmen_Click")
+
+End Sub
