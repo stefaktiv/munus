@@ -16,11 +16,11 @@ CREATE PROCEDURE [dbo].[Prod_Aufruf_Abrechnungsübersicht]
 AS
 
 
-SELECT		GJ.VER_ID, GJ.VER_Name, NA_Gesamtstunden, NA_Gesamtminuten, NA_Gesamtbetrag,
+SELECT		VER.VER_ID, VER.VER_Name, NA_Gesamtstunden, NA_Gesamtminuten, NA_Gesamtbetrag,
 			EAP_Stunden, EAP_Minuten, EAP_Betrag, ÜLP_Stunden, ÜLP_Minuten, ÜLP_Betrag, 
 			Gesamtstunden, Gesamtminuten, Gesamtbetrag
 
-FROM		[Zentraldateien].[dbo].[Verbände] GJ
+FROM		[Zentraldateien].[dbo].[Verbände] VER
 			
 
 			INNER JOIN
@@ -37,7 +37,7 @@ FROM		[Zentraldateien].[dbo].[Verbände] GJ
 													
 				WHERE		A.Abr_Kostenvoranschlag = 0
 			
-				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GA ON GA.VER_ID = GJ.VER_ID
+				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GA ON GA.VER_ID = VER.VER_ID
 
 
 			LEFT OUTER JOIN
@@ -55,7 +55,7 @@ FROM		[Zentraldateien].[dbo].[Verbände] GJ
 				WHERE		A.Re_ID=0
 						AND	A.Abr_Kostenvoranschlag = 0
 			
-				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS NA ON NA.VER_ID = GJ.VER_ID
+				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS NA ON NA.VER_ID = VER.VER_ID
 
 
 			LEFT OUTER JOIN
@@ -73,7 +73,7 @@ FROM		[Zentraldateien].[dbo].[Verbände] GJ
 				WHERE		A.Abr_Kostenvoranschlag = 0
 						AND	A.Abr_Ehrenamtspauschale = 1
 			
-				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GEAP ON GEAP.VER_ID = GJ.VER_ID
+				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GEAP ON GEAP.VER_ID = VER.VER_ID
 
 
 
@@ -92,7 +92,7 @@ FROM		[Zentraldateien].[dbo].[Verbände] GJ
 				WHERE		A.Abr_Kostenvoranschlag = 0
 						AND	A.Abr_Übungsleiterpauschale = 1
 			
-				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GÜLP ON GÜLP.VER_ID = GJ.VER_ID
+				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GÜLP ON GÜLP.VER_ID = VER.VER_ID
 
 
 

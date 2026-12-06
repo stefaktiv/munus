@@ -183,6 +183,84 @@ If ($Zus_Variablen_Hash <> $Zus_Variablen_Hash_Ueberpruefung)
 
 
 
+//Angaben der Freizeit und der Gruppe aus der Datenbank lesen, nicht aus dem Formular.
+//Schutz gegen veränderte Formulare: Inhalt, Betreff und Empfänger der Bestätigungsmails
+//dürfen nicht von außen bestimmt werden.
+Conn();
+$FZ_ID = (string)Eingabe_Zahl($FZ_ID);
+$fz = db_abfrage("SELECT * FROM Freizeiten WHERE FZ_ID = ?", array($FZ_ID))->fetch();
+If (!$fz)
+   {
+   Echo ("<p class=\"error_p\">Fehler! Unter der angegebenen ID wurde keine Freizeit gefunden!</p><br></body></html>");
+   DIE();
+   }
+$FZ_Art = Funktion_Kat_Klartext(null, 2, $fz['FZ_Art']);
+If ($FZ_Art == "") { $FZ_Art = (string)$fz['FZ_Art']; }
+$FZ_Ort = (string)$fz['FZ_Ort'];
+$FZ_Land = (string)$fz['FZ_Land'];
+$FZ_Beginn = empty($fz['FZ_Beginn']) ? "" : date("d.m.Y", strtotime((string)$fz['FZ_Beginn']));
+$FZ_Ende = empty($fz['FZ_Ende']) ? "" : date("d.m.Y", strtotime((string)$fz['FZ_Ende']));
+$Datumstext = ($FZ_Beginn == $FZ_Ende) ? "am " . $FZ_Beginn : "vom " . $FZ_Beginn . " bis " . $FZ_Ende;
+$FZ_Preis = $fz['FZ_Preis'];
+$FZ_Anzahlung = $fz['FZ_Anzahlung'];
+$FZ_Titel = (string)$fz['FZ_Titel'];
+$FZ_Titel_Geschlecht = (string)$fz['FZ_Titel_Geschlecht'];
+$FZ_Geschlecht = ($FZ_Titel_Geschlecht == "die") ? "zur" : "zum";
+$FZ_online_Mail_VER = (int)$fz['FZ_online_Mail_VER'];
+$FZ_online_Mail_TN = (int)$fz['FZ_online_Mail_TN'];
+$FZ_online_Einzelanmeldung = (int)$fz['FZ_online_Einzelanmeldung'];
+$Res_Titelnanmeldung = (int)$fz['FZ_online_Gruppenanmeldung'];
+$FZ_online_Fahrgemeinschaften = (int)$fz['FZ_online_Fahrgemeinschaften'];
+$FZ_online_Geschwisterrabatt_aktiv = ((int)$fz['FZ_online_Geschwisterrabatt'] == -1) ? "-1" : "";
+$FZ_online_Optionsfeld_1_Beschr = ((int)$fz['FZ_online_Optionsfeld_1'] == -1) ? (string)$fz['FZ_online_Optionsfeld_1_Beschr'] : "";
+$FZ_online_Optionsfeld_2_Beschr = ((int)$fz['FZ_online_Optionsfeld_2'] == -1) ? (string)$fz['FZ_online_Optionsfeld_2_Beschr'] : "";
+$FZ_online_Optionsfeld_3_Beschr = ((int)$fz['FZ_online_Optionsfeld_3'] == -1) ? (string)$fz['FZ_online_Optionsfeld_3_Beschr'] : "";
+
+//Gruppenanmeldung und Einzelanmeldung nur, wenn sie für die Freizeit freigeschaltet sind
+If ($FZ_GA == "1" && $Res_Titelnanmeldung == 0)
+   {
+   Echo ("<p class=\"error_p\">Fehler! Bei der ausgewählten Freizeit sind nur Einzelanmeldungen möglich!</p><br></body></html>");
+   DIE();
+   }
+If ($Res_Zugangscode <> "" && $Res_Titelnanmeldung == 0)
+   {
+   Echo ("<p class=\"error_p\">Fehler! Bei der ausgewählten Freizeit sind nur Einzelanmeldungen möglich!</p><br></body></html>");
+   DIE();
+   }
+If ($FZ_GA <> "1" && $Res_Zugangscode == "" && $FZ_online_Einzelanmeldung == 0 && $FZ_online_Status_Person <> "Mitarbeiter")
+   {
+   Echo ("<p class=\"error_p\">Fehler! Bei der ausgewählten Freizeit sind nur Gruppenanmeldungen möglich!</p><br></body></html>");
+   DIE();
+   }
+
+//Neuer Teilnehmer einer bestehenden Gruppe: Gruppe über den Zugangscode suchen
+If ($FZ_GA <> "1" && $Res_Zugangscode <> "")
+   {
+   $gruppe = db_abfrage("SELECT * FROM Ressourcen WHERE FZ_ID = ? AND Res_Zugangscode = ?", array($FZ_ID, $Res_Zugangscode))->fetch();
+   If (!$gruppe)
+      {
+      Echo ("<p class=\"error_p\">Fehler! Mit dem eingegebenen Code konnte keine Gruppenanmeldung gefunden werden!</p><br></body></html>");
+      DIE();
+      }
+   $GL_Res_ID = $gruppe['Res_ID'];
+   $Pers_ID = $gruppe['Pers_ID'];
+   $XML_ID = $gruppe['XML_ID'];
+   $GL_Res_Titel = (string)$gruppe['Res_Titel'];
+   $Res_ID_intern = $gruppe['Res_ID_intern'];
+   $GL_Email = (string)$gruppe['Pers_Emailadresse'];
+   }
+ElseIf ($FZ_GA <> "1")
+   {
+   //Ohne Gruppe keine Angaben eines Gruppenleiters übernehmen
+   $GL_Res_ID = "";
+   $Pers_ID = "";
+   $XML_ID = "";
+   $GL_Res_Titel = "";
+   $Res_ID_intern = "";
+   $GL_Email = "";
+   }
+
+
 //Mitarbeiter nur mit gültigem Code der Mitarbeiteranmeldung (Schutz gegen veränderte Formulare)
 If ($FZ_online_Status_Person == "Mitarbeiter" && Mitarbeitercode_pruefen($FZ_ID, $ma_code) <> "ok")
    {
@@ -918,47 +996,8 @@ If ($FZO_Anzahl>0)
    }
 
 
-IF ($FZ_online_Geschwisterrabatt_aktiv<>"")
-   {
-   IF ($FZ_online_Geschwisterrabatt==-1)
-      {
-      $text . ("<tr><td>Geschwisterrabatt:</td><td>beantragt</td></tr>");    
-      }
-      ELSE
-      {
-      $text . ("<tr><td>Geschwisterrabatt:</td><td>nein</td></tr>");
-      }
-   }
-
-IF ($FZ_online_Optionsfeld_1_Beschr<>"")
-   {
-   IF ($FZ_online_Optionsfeld_1==-1)
-      {
-      $text . ("<tr><td>$FZ_online_Optionsfeld_1_Beschr:</td><td>ja</td></tr>");    
-      }
-      ELSE
-      {
-      $text . ("<tr><td>$FZ_online_Optionsfeld_1_Beschr:</td><td>nein</td></tr>");
-      }
-   }
-
-IF ($FZ_online_Optionsfeld_2_Beschr<>"")
-   {
-   IF ($FZ_online_Optionsfeld_2==-1)
-      {
-      $text . ("<tr><td>$FZ_online_Optionsfeld_2_Beschr:</td><td>ja</td></tr>");    
-      }
-      ELSE
-      {
-      $text . ("<tr><td>$FZ_online_Optionsfeld_2_Beschr:</td><td>nein</td></tr>");
-      }
-   }
-
-
-IF ($FZ_online_Optionsfeld_3<>"")
-   {
-   $text . ("<tr><td>$FZ_online_Optionsfeld_3_Beschr:</td><td>$FZ_online_Optionsfeld_3</td></tr>");    
-   }
+//Geschwisterrabatt und Optionsfelder der Freizeit
+$text .= Zusatzfelder_Mailzeilen();
 
 
 //Jetzt den restlichen Text zusammenstellen
@@ -967,7 +1006,7 @@ $text .= ("<tr><td>Anmeldedatum:</td><td>" . h($tagesdatum_formatiert) . "</td><
 <p>Falls sich Deine Anschrift, E-Mailadresse oder telefonische Erreichbarkeit in der nächsten Zeit ändert, informiere uns bitte, damit wir Deinen Eintrag in unserer Datenbank entsprechend ändern können.</p>
 <p>Liebe Grüße</p>
 <p>Dein Team des " . h($VER_mittel) . "</p><br>
-<p><b>JUGENDVERBAND <FONT COLOR='#7FBA00'>" . h($VER_Bezeichnung) . "</font></b><br>
+<p><b><FONT COLOR='#7FBA00'>" . h($VER_Bezeichnung) . "</font></b><br>
 " . h($VER_Strasse) . "<br>
 " . h($VER_PLZ_Ort) . "<br><br>
 <b>T</b> " . h($VER_Telefon) . "<br>
@@ -978,7 +1017,8 @@ $text .= ("<tr><td>Anmeldedatum:</td><td>" . h($tagesdatum_formatiert) . "</td><
 
 
 //Mail versenden, falls die Option für die Freizeit eingestellt ist
-If ($FZ_online_Mail_TN==-1)
+//Mailbegrenzung: die Anmeldung bleibt gespeichert, nur die Bestätigungsmail unterbleibt
+If ($FZ_online_Mail_TN==-1 && Mailversand_erlaubt())
    {
    Mail_senden($empfaenger, $betreff, $text, array("absendername" => $sender, "cc" => $empfaengerCC));
    }
@@ -1158,46 +1198,10 @@ If ($FZO_Anzahl>0 AND $VER_Format_Bestätigungsmails==1)
    }
 
 
-IF ($FZ_online_Geschwisterrabatt_aktiv<>"" AND $VER_Format_Bestätigungsmails==1)
+//Geschwisterrabatt und Optionsfelder der Freizeit
+If ($VER_Format_Bestätigungsmails==1)
    {
-   IF ($FZ_online_Geschwisterrabatt==-1)
-      {
-      $text . ("<tr><td>Geschwisterrabatt:</td><td>beantragt</td></tr>");    
-      }
-      ELSE
-      {
-      $text . ("<tr><td>Geschwisterrabatt:</td><td>nein</td></tr>");
-      }
-   }
-
-IF ($FZ_online_Optionsfeld_1_Beschr<>"" AND $VER_Format_Bestätigungsmails==1)
-   {
-   IF ($FZ_online_Optionsfeld_1==-1)
-      {
-      $text . ("<tr><td>$FZ_online_Optionsfeld_1_Beschr:</td><td>ja</td></tr>");    
-      }
-      ELSE
-      {
-      $text . ("<tr><td>$FZ_online_Optionsfeld_1_Beschr:</td><td>nein</td></tr>");
-      }
-   }
-
-IF ($FZ_online_Optionsfeld_2_Beschr<>"" AND $VER_Format_Bestätigungsmails==1)
-   {
-   IF ($FZ_online_Optionsfeld_2==-1)
-      {
-      $text . ("<tr><td>$FZ_online_Optionsfeld_2_Beschr:</td><td>ja</td></tr>");    
-      }
-      ELSE
-      {
-      $text . ("<tr><td>$FZ_online_Optionsfeld_2_Beschr:</td><td>nein</td></tr>");
-      }
-   }
-
-
-IF ($FZ_online_Optionsfeld_3<>"" AND $VER_Format_Bestätigungsmails==1)
-   {
-   $text . ("<tr><td>$FZ_online_Optionsfeld_3_Beschr:</td><td>$FZ_online_Optionsfeld_3</td></tr>");    
+   $text .= Zusatzfelder_Mailzeilen();
    }
 
 
@@ -1238,7 +1242,7 @@ If ($Res_Zugangscode<>"")
 
 $text .=  ("<p>Liebe Grüße</p>
 <p>" . h($VER_mittel) . " Onlinedatenbank</p><br>
-<p><b>JUGENDVERBAND <FONT COLOR='#7FBA00'>" . h($VER_Bezeichnung) . "</font></b><br>
+<p><b><FONT COLOR='#7FBA00'>" . h($VER_Bezeichnung) . "</font></b><br>
 " . h($VER_Strasse) . "<br>
 " . h($VER_PLZ_Ort) . "<br><br>
 <b>T</b> " . h($VER_Telefon) . "<br>
@@ -1288,6 +1292,24 @@ If ($Res_Zugangscode<>"")
 
 
 
+
+
+/** Zeilen der Bestätigungsmails für Geschwisterrabatt und Optionsfelder (Werte maskiert) */
+function Zusatzfelder_Mailzeilen(): string
+{
+    global $FZ_online_Geschwisterrabatt_aktiv, $FZ_online_Geschwisterrabatt;
+    $zeilen = "";
+    if ($FZ_online_Geschwisterrabatt_aktiv <> "") {
+        $zeilen .= "<tr><td>Geschwisterrabatt:</td><td>" . ($FZ_online_Geschwisterrabatt == -1 ? "beantragt" : "nein") . "</td></tr>";
+    }
+    for ($i = 1; $i <= 3; $i++) {
+        $beschreibung = (string)($GLOBALS["FZ_online_Optionsfeld_" . $i . "_Beschr"] ?? "");
+        if ($beschreibung <> "") {
+            $zeilen .= "<tr><td>" . h($beschreibung) . ":</td><td>" . h((string)($GLOBALS["FZ_online_Optionsfeld_" . $i] ?? "")) . "</td></tr>";
+        }
+    }
+    return $zeilen;
+}
 
 
 //Alle Variablen löschen

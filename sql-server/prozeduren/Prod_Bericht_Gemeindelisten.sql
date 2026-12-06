@@ -193,12 +193,12 @@ IF	@intBericht = 103
 				dbo.Personen P1		ON	PG1.Pers_ID = P1.Pers_ID
 
 				LEFT OUTER JOIN
-				dbo.PersVER PGJ		ON	P1.Pers_ID = PGJ.Pers_ID
+				dbo.PersVER PVER		ON	P1.Pers_ID = PVER.Pers_ID
 								AND	PersVER_aktuell = 1
 								AND	PersVER_Funktion LIKE '%Scout%'
 
 				LEFT OUTER JOIN
-				dbo.Personen P2		ON	PGJ.Pers_ID = P2.Pers_ID
+				dbo.Personen P2		ON	PVER.Pers_ID = P2.Pers_ID
 
 	WHERE		G.Gmd_ID = @intID 
 			AND G.Gmd_aktuell = 1

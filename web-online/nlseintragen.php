@@ -85,6 +85,13 @@ IF($fehler==TRUE)
 //Datenbankverbindung aufbauen
 Conn();
 
+//Mailbegrenzung: zu viele Anfragen von dieser Adresse abweisen (es folgt eine Bestätigungsmail)
+If (!Mailversand_erlaubt())
+   {
+   Echo Mailbegrenzung_Hinweis();
+   DIE();
+   }
+
 //Vorherige Einträge für die gleiche E-Mailadresse löschen
 $stmt = $Conn->prepare('DELETE FROM Newslettersperre WHERE NLS_Email_Adresse = :email AND NLS_synchronisiert<>-1');
 

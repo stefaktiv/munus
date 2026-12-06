@@ -105,6 +105,13 @@ IF($fehler==TRUE)
 //Datenbankverbindung aufbauen
 Conn();
 
+//Mailbegrenzung: zu viele Anfragen von dieser Adresse abweisen (es folgt eine Bestätigungsmail)
+If (!Mailversand_erlaubt())
+   {
+   Echo Mailbegrenzung_Hinweis();
+   DIE();
+   }
+
 //*** Es sollen alle Abos gelöscht werden
 if ($AlleAbosLoeschen == 1)
 {

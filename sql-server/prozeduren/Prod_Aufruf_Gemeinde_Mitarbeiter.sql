@@ -28,7 +28,7 @@ SELECT			PGMA_ID, P.Pers_ID, PG.PersGmd_ID, Pers_Nachname, Pers_Vorname,
 				PGMA_Beginn, PGMA_Ende,
 				(CASE WHEN PersGmd_inaktuell<>0 OR PGMA_inaktuell<>0 THEN 1 ELSE 0 END) AS Mitarbeit_inaktuell,
 				COUNT(DISTINCT P.Pers_ID) AS Anzahl_Mitarbeiter,
-				(CASE WHEN PGJ.Pers_ID IS NULL THEN 0 ELSE 1 END) AS Scout
+				(CASE WHEN PVER.Pers_ID IS NULL THEN 0 ELSE 1 END) AS Scout
 			   
 FROM			Personen AS P
 
@@ -48,7 +48,7 @@ FROM			Personen AS P
 				dbo.Akt_Katalogwerte(36) K36	ON	K36.Kat_Wert = PGMA.PGMA_Funktion
 
 				LEFT OUTER JOIN
-				PersVER PGJ						ON	P.Pers_ID = PGJ.Pers_ID
+				PersVER PVER						ON	P.Pers_ID = PVER.Pers_ID
 												AND	PersVER_aktuell = 1
 												AND	PersVER_Funktion LIKE '%Scout%'			
 
@@ -57,7 +57,7 @@ FROM			Personen AS P
 	GROUP BY	PGMA_ID, P.Pers_ID, PG.PersGmd_ID, Pers_Nachname, Pers_Vorname, 
 				PGMA_Art, K35.Kat_Klartext, PGMA_Funktion, K36.Kat_Klartext, 
 				PGMA_Funktion_Freitext, PersGmd_inaktuell, PGMA_Beginn, PGMA_Ende,
-				PersGmd_inaktuell, PGMA_inaktuell, PGJ.Pers_ID
+				PersGmd_inaktuell, PGMA_inaktuell, PVER.Pers_ID
 				
 			
 

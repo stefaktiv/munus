@@ -45,7 +45,16 @@ Solange `TempVars("Testlauf")` wahr ist:
 ## Ordner
 Standard ist `<Ordner der Datenbank>\Testlauf`, z. B. `C:\Munus\Testlauf`:
 - `Testlauf.ini` – lokale Einstellungen (nicht ins Repository): `Benutzer_ID`, `Kennwort`,
-  `Wartezeit_ms`, `Beenden`, optional `Raster`, `Maildomain`, `Mails_max`
+  `Wartezeit_ms`, `Beenden`, optional `Raster`, `Maildomain`, `Mails_max`, `Echtdaten_erlaubt`.
+  Die Datei enthält das Kennwort im Klartext: nur in einem Ordner ablegen, den ausschließlich
+  der Entwickler lesen kann.
+
+## Schutz echter Daten
+Der Testlauf legt Datensätze an, ändert und löscht sie. Er startet deshalb nur für Benutzer mit
+Entwicklerrechten. Auf einer Datenbank, die nicht als Schulung/Test eingestellt ist
+(Datenbankeinstellungen, Nutzungsart 90), startet er zusätzlich nur mit `Echtdaten_erlaubt=ja`
+in `Testlauf.ini`. Wird der Start abgelehnt, steht der Grund in `Testlauf_abgelehnt.txt` im
+Testlauf-Ordner.
 - `Testraster.csv` – Raster
 - `Lauf_JJJJ-MM-TT_hhmm\` – je Lauf: Screenshots (`<Nr>_<Bereich>_<Formular>_<Reiter>.png`),
   `Protokoll.csv`, `Übersicht.html` (alle Bilder nach Bereich und Formular, darunter Fehler

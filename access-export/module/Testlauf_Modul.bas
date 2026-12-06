@@ -21,6 +21,11 @@ Option Explicit
 '         ? Testlauf_starten(True, "Aktionen*")   nur die Schritte bestimmter Bereiche
 '         Makro "Testlauf" (Aufgabenplanung):  MSACCESS.EXE <Datenbank> /x Testlauf
 '
+' Schutz echter Daten: Der Testlauf startet nur für Entwickler. Auf einer Datenbank, die nicht
+' als Schulung/Test eingestellt ist (Nutzungsart 90), zusätzlich nur mit Echtdaten_erlaubt=ja
+' in Testlauf.ini. Testlauf.ini enthält das Kennwort des Testbenutzers im Klartext: nur in einem
+' Ordner ablegen, den ausschließlich der Entwickler lesen kann.
+'
 ' Bilder für das Handbuch (Testlauf.ini, tools/testlauf/README.md "Handbuch"):
 '   Bildausschnitt=Formular   nur das aktive Formular bzw. die Berichtsvorschau aufnehmen und
 '                             die Lage der Steuerelemente in Steuerelemente.csv schreiben
@@ -801,6 +806,7 @@ Dim dBeginn As Date
 Dim lngAbbruch As Long
 Dim lngNeustart As Long
 Dim lngNachholen As Long
+Dim strAblehnung As String
 
 On Error GoTo sprFehler
 
@@ -811,6 +817,15 @@ If isloaded("Hauptmenü") = False Then
    End If
 
 strOrdner = Testlauf_Ordner()
+
+'Schutz echter Daten (siehe Modulkopf)
+strAblehnung = Testlauf_Freigabe()
+If Len(strAblehnung) > 0 Then
+   Call Datei_schreiben(strOrdner & "\Testlauf_abgelehnt.txt", Format(Now, "dd.mm.yyyy hh:nn") & " " & strAblehnung)
+   If Testlauf_aktiv() = False Then Call Meldung(strAblehnung, vbExclamation, "Testlauf")
+   Exit Function
+   End If
+
 strRaster = Ini_Wert("Raster", strOrdner & "\Testraster.csv")
 If Len(Dir(strRaster)) = 0 Then
    Call Meldung("Das Raster wurde nicht gefunden:" & vbCrLf & strRaster, vbExclamation, "Testlauf")
@@ -2454,6 +2469,27 @@ Testlauf_Ordner = CurrentProject.Path & "\Testlauf"
 If Len(Dir(Testlauf_Ordner, vbDirectory)) = 0 Then MkDir Testlauf_Ordner
 
 End Function
+
+
+'---------------------------------------------------------------------------------------
+' Prozedur       : Testlauf_Freigabe
+' Beschreibung   : Leer, wenn der Testlauf starten darf, sonst der Grund der Ablehnung.
+'                  Nur Entwickler; außerhalb von Schulung/Test (Nutzungsart 90) zusätzlich
+'                  nur mit Echtdaten_erlaubt=ja in Testlauf.ini
+'---------------------------------------------------------------------------------------
+'
+Private Function Testlauf_Freigabe() As String
+
+If Nz(TempVars("Benutzer_Entwickler").Value, 0) <> -1 Then
+   Testlauf_Freigabe = "Der Testlauf ist nur für Entwickler freigegeben."
+   ElseIf Nz(TempVars("DE_DB_Nutzungsart").Value, 0) <> 90 And LCase$(Ini_Wert("Echtdaten_erlaubt", "nein")) <> "ja" Then
+   Testlauf_Freigabe = "Diese Datenbank ist nicht als Schulung/Test eingestellt. Der Testlauf kann echte Daten ändern und löschen. " & _
+                       "Wer das bewusst will, trägt in Testlauf.ini die Zeile Echtdaten_erlaubt=ja ein."
+   End If
+
+End Function
+
+
 
 
 Private Function Ini_Wert(strSchlüssel As String, strStandard As String) As String

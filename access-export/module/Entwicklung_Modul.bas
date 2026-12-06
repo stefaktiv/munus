@@ -537,53 +537,6 @@ For Each obj In Application.CurrentProject.AllForms
                        DoCmd.Save acForm, obj.Name
                        End If
                     
-'                    If InStr(1, ctl.RowSource, "Evangelisch") Then
-'                       Debug.Print "Text gefunden in Formular '" & obj.Name & "' // Dropdown-Box '" & ctl.Name & "'"
-'                       Debug.Print ctl.RowSource
-'                       Debug.Print
-                       
-'                    If InStr(1, ctl.DefaultValue, "evangelisch") Then
-'                       Debug.Print "Text gefunden in Formular '" & obj.Name & "' // Dropdown-Box '" & ctl.Name & "'"
-'                       Debug.Print ctl.DefaultValue
-                       
-                       'ctl.DefaultValue = "EFG - Evangelisch-Freikirchliche Gemeinde"
-                       'DoCmd.Save acForm, obj.Name
-'                       Debug.Print
-                       
-                       
-'                       If obj.Name = "Newsletter Suche Gmd" Then
-'                          strTemp = ctl.RowSource
-'                          Else
-'                          ctl.RowSource = strTemp
-'                          End If
-                       
-                       'ctl.RowSource = strTemp
-
-                       
-'                       strTemp = ""
-'                       strTemp = ctl.RowSource
-'                       strTemp = Replace(strTemp, "EFG - evangelisch freikirchliche Gemeinde", "EFG - Evangelisch-Freikirchliche Gemeinde", , , vbTextCompare)
-'                       strTemp = Replace(strTemp, "EMK - evangelisch methodistische Gemeinde", "EMK - Evangelisch-methodistische Gemeinde", , , vbTextCompare)
-'                       strTemp = Replace(strTemp, "EL - evangelisch lutherische Gemeinde", "EL - Evangelisch-Lutherische Kirche", , , vbTextCompare)
-'                       strTemp = Replace(strTemp, "FEG - freie evangelische Gemeinde", "FEG - Freie evangelische Gemeinde", , , vbTextCompare)
-'                       strTemp = Replace(strTemp, "FP - freikirchliche Pfingstgemeinde", "BFP - Freikirchliche Pfingstgemeinde", , , vbTextCompare)
-'                       strTemp = Replace(strTemp, "BBFP", "BFP", , , vbTextCompare)
-'                       strTemp = Replace(strTemp, "BFP - freikirchliche Pfingstgemeinde", "BFP - Freikirchliche Pfingstgemeinde", , , vbTextCompare)
-'                       strTemp = Replace(strTemp, "RK - römisch katholische Gemeinde", "RK - Römisch-katholische Kirche", , , vbTextCompare)
-'                       strTemp = Replace(strTemp, "ICF - international christian fellowship", "ICF - International Christian Fellowship", , , vbTextCompare)
-'
-'
-'                       Debug.Print strTemp
-'
-'
-'                       ctl.RowSource = strTemp
-'
-'                       strTemp = ""
-'
-                       
-                       
-'                       End If
-'
                End Select
         Next ctl
         

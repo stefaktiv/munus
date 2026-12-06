@@ -488,7 +488,7 @@ Begin Form
                     ForeColor =-2147483615
                     Name ="Org_Name"
                     ControlTipText ="Tragen Sie in das Feld 'Name der Gmd.' den Gemeindenamen ein (Bsp.: 'Agape-Gemei"
-                        "nde' oder 'EFG Musterstadt')"
+                        "nde' oder 'Gemeinde Musterstadt')"
                     GUID = Begin
                         0x3672eff180b3a343b445f3a932928157
                     End

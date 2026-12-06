@@ -166,4 +166,4 @@ INSERT INTO PersGmd_Mitarbeiter (PGMA_ID, PersGmd_ID, PGMA_Art, PGMA_Funktion, P
 -- Nur auf der zentralen Onlinekomponente; im Echtbetrieb aus der Zentraldatei hochgeladen.
 INSERT INTO Verbandsliste (VER_ID, VER_Name, VER_Kuerzel, VER_Art, VER_Webseite, VER_Online_URL, VER_Sortierung, VL_hochgeladen_am) VALUES
   (1, 'Musterjugendverband e.V.', 'MJV', 'Jugendverband', 'https://www.example.org', 'https://anmeldung.example.org', 1, NOW()),
-  (2, 'Beispieljugendwerk Nord',  'BJN', 'Jugendverband', 'https://nord.example.org', 'https://anmeldung-nord.example.org', 2, NOW());
+  (2, 'Beispieljugendverband Nord',  'BJN', 'Jugendverband', 'https://nord.example.org', 'https://anmeldung-nord.example.org', 2, NOW());

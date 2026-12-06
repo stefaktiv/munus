@@ -56,7 +56,7 @@ $sendermail = "$VER_Email";
 $text = "<html><head>";
 $empfaenger = $Email_Adresse;
 $betreff = "Newslettersperre für die E-Mailadresse $Email_Adresse (Fehler bei der Bearbeitung)";
-$text .= "<title>Newslettersperre für die E-Mailadresse $Email_Adresse (Fehler bei der Bearbeitung)</title>";
+$text .= "<title>Newslettersperre für die E-Mailadresse " . h($Email_Adresse) . " (Fehler bei der Bearbeitung)</title>";
 
 
 //Formatierung und weitere Daten im Kopf des Quellcodes
@@ -72,8 +72,8 @@ $text .= "<style type='text/css'>
 
 
 $text .= "<p><b>Hallo,</b></p>";
-$text .= "<p>Du erhältst diese automatisch generierte E-Mail, da Du vor kurzem für die E-Mailadresse $Email_Adresse eine Newslettersperre für alle Zusendungen des $VER_mittel auf unserer Webseite eingetragen hast.</p>";
-$text .= "<p>Die eingetragene E-Mailadresse $Email_Adresse ist aber gar nicht in der Datenbank des $VER_mittel gespeichert. Daher konnte auch keine Newslettersperre erfolgen.</p>";
+$text .= "<p>Du erhältst diese automatisch generierte E-Mail, da Du vor kurzem für die E-Mailadresse " . h($Email_Adresse) . " eine Newslettersperre für alle Zusendungen des $VER_mittel auf unserer Webseite eingetragen hast.</p>";
+$text .= "<p>Die eingetragene E-Mailadresse " . h($Email_Adresse) . " ist aber gar nicht in der Datenbank des $VER_mittel gespeichert. Daher konnte auch keine Newslettersperre erfolgen.</p>";
 $text .= "<p>Solltest Du noch weitere E-Mail-Adressen haben die in Frage kommen, kannst Du unter $VER_NLS_Link die entsprechende Adresse austragen.</p>";
 $text .= "<p>Viele Grüße</p>";
 $text .= "<p>Dein Team des $VER_mittel</p><br>";

@@ -372,18 +372,42 @@ function Fehlversuch_Schluessel(): string
     return hash_hmac("sha256", (string)($_SERVER['REMOTE_ADDR'] ?? ""), (string)$VER_SHA_Salt);
 }
 
-function Fehlversuche_gesperrt(string $art): bool
+function Fehlversuche_gesperrt(string $art, int $max = MUNUS_FEHLVERSUCHE_MAX): bool
 {
     db_abfrage("DELETE FROM Fehlversuche WHERE FV_Zeit < ?", array(time() - MUNUS_FEHLVERSUCHE_ZEITRAUM));
     $anzahl = (int)db_abfrage("SELECT COUNT(*) FROM Fehlversuche WHERE FV_Art = ? AND FV_Schluessel = ?",
                               array($art, Fehlversuch_Schluessel()))->fetchColumn();
-    return $anzahl >= MUNUS_FEHLVERSUCHE_MAX;
+    return $anzahl >= $max;
 }
 
 function Fehlversuch_merken(string $art): void
 {
     db_abfrage("INSERT INTO Fehlversuche (FV_Art, FV_Schluessel, FV_Zeit) VALUES (?, ?, ?)",
                array($art, Fehlversuch_Schluessel(), time()));
+}
+
+/** Mails aus öffentlichen Formularen je Absenderadresse und Zeitraum (Schutz gegen das Überfluten fremder Adressen) */
+const MUNUS_MAILS_MAX = 30;
+
+/**
+ * Prüft die Mailbegrenzung und zählt den Versand mit. Rückgabe false: In diesem Zeitraum
+ * wurden von dieser Adresse schon zu viele Mails ausgelöst, die Mail unterbleibt.
+ */
+function Mailversand_erlaubt(): bool
+{
+    if (Fehlversuche_gesperrt("Mailversand", MUNUS_MAILS_MAX)) {
+        error_log("munus: Mailbegrenzung erreicht, Mail aus öffentlichem Formular nicht verschickt");
+        return false;
+    }
+    Fehlversuch_merken("Mailversand");
+    return true;
+}
+
+/** Hinweis für die Webseite, wenn die Mailbegrenzung erreicht ist */
+function Mailbegrenzung_Hinweis(): string
+{
+    return "<p class=\"error_p\">Von Deinem Anschluss wurden in kurzer Zeit sehr viele Anfragen verschickt. "
+         . "Bitte versuche es in einer Stunde noch einmal.</p></body></html>";
 }
 
 /** Öffentliche JSON-Ausgabe für die App (lesbar von jeder Herkunft, kurz zwischenspeicherbar) */

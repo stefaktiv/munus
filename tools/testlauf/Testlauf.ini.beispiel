@@ -6,6 +6,11 @@
 Benutzer_ID=1
 Kennwort=munus
 
+; Testlauf auf einer Datenbank, die nicht als Schulung/Test eingestellt ist (Nutzungsart 90).
+; Der Testlauf aendert und loescht Daten; nur bewusst auf ja setzen. Der Testlauf startet
+; ausserdem nur fuer Benutzer mit Entwicklerrechten.
+; Echtdaten_erlaubt=nein
+
 ; Wartezeit nach jedem Schritt vor dem Screenshot (Millisekunden)
 Wartezeit_ms=800
 

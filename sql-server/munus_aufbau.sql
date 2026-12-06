@@ -9868,11 +9868,11 @@ CREATE PROCEDURE [dbo].[Prod_Aufruf_Abrechnungsübersicht]
 AS
 
 
-SELECT		GJ.VER_ID, GJ.VER_Name, NA_Gesamtstunden, NA_Gesamtminuten, NA_Gesamtbetrag,
+SELECT		VER.VER_ID, VER.VER_Name, NA_Gesamtstunden, NA_Gesamtminuten, NA_Gesamtbetrag,
 			EAP_Stunden, EAP_Minuten, EAP_Betrag, ÜLP_Stunden, ÜLP_Minuten, ÜLP_Betrag, 
 			Gesamtstunden, Gesamtminuten, Gesamtbetrag
 
-FROM		[Zentraldateien].[dbo].[Verbände] GJ
+FROM		[Zentraldateien].[dbo].[Verbände] VER
 			
 
 			INNER JOIN
@@ -9889,7 +9889,7 @@ FROM		[Zentraldateien].[dbo].[Verbände] GJ
 													
 				WHERE		A.Abr_Kostenvoranschlag = 0
 			
-				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GA ON GA.VER_ID = GJ.VER_ID
+				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GA ON GA.VER_ID = VER.VER_ID
 
 
 			LEFT OUTER JOIN
@@ -9907,7 +9907,7 @@ FROM		[Zentraldateien].[dbo].[Verbände] GJ
 				WHERE		A.Re_ID=0
 						AND	A.Abr_Kostenvoranschlag = 0
 			
-				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS NA ON NA.VER_ID = GJ.VER_ID
+				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS NA ON NA.VER_ID = VER.VER_ID
 
 
 			LEFT OUTER JOIN
@@ -9925,7 +9925,7 @@ FROM		[Zentraldateien].[dbo].[Verbände] GJ
 				WHERE		A.Abr_Kostenvoranschlag = 0
 						AND	A.Abr_Ehrenamtspauschale = 1
 			
-				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GEAP ON GEAP.VER_ID = GJ.VER_ID
+				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GEAP ON GEAP.VER_ID = VER.VER_ID
 
 
 
@@ -9944,7 +9944,7 @@ FROM		[Zentraldateien].[dbo].[Verbände] GJ
 				WHERE		A.Abr_Kostenvoranschlag = 0
 						AND	A.Abr_Übungsleiterpauschale = 1
 			
-				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GÜLP ON GÜLP.VER_ID = GJ.VER_ID
+				GROUP BY	G.VER_ID, G.VER_Name, A.Abr_Stundensatz) AS GÜLP ON GÜLP.VER_ID = VER.VER_ID
 
 
 
@@ -17226,7 +17226,7 @@ SELECT			PGMA_ID, P.Pers_ID, PG.PersGmd_ID, Pers_Nachname, Pers_Vorname,
 				PGMA_Beginn, PGMA_Ende,
 				(CASE WHEN PersGmd_inaktuell<>0 OR PGMA_inaktuell<>0 THEN 1 ELSE 0 END) AS Mitarbeit_inaktuell,
 				COUNT(DISTINCT P.Pers_ID) AS Anzahl_Mitarbeiter,
-				(CASE WHEN PGJ.Pers_ID IS NULL THEN 0 ELSE 1 END) AS Scout
+				(CASE WHEN PVER.Pers_ID IS NULL THEN 0 ELSE 1 END) AS Scout
 			   
 FROM			Personen AS P
 
@@ -17246,7 +17246,7 @@ FROM			Personen AS P
 				dbo.Akt_Katalogwerte(36) K36	ON	K36.Kat_Wert = PGMA.PGMA_Funktion
 
 				LEFT OUTER JOIN
-				PersVER PGJ						ON	P.Pers_ID = PGJ.Pers_ID
+				PersVER PVER						ON	P.Pers_ID = PVER.Pers_ID
 												AND	PersVER_aktuell = 1
 												AND	PersVER_Funktion LIKE '%Scout%'			
 
@@ -17255,7 +17255,7 @@ FROM			Personen AS P
 	GROUP BY	PGMA_ID, P.Pers_ID, PG.PersGmd_ID, Pers_Nachname, Pers_Vorname, 
 				PGMA_Art, K35.Kat_Klartext, PGMA_Funktion, K36.Kat_Klartext, 
 				PGMA_Funktion_Freitext, PersGmd_inaktuell, PGMA_Beginn, PGMA_Ende,
-				PersGmd_inaktuell, PGMA_inaktuell, PGJ.Pers_ID
+				PersGmd_inaktuell, PGMA_inaktuell, PVER.Pers_ID
 				
 			
 
@@ -35702,12 +35702,12 @@ IF	@intBericht = 103
 				dbo.Personen P1		ON	PG1.Pers_ID = P1.Pers_ID
 
 				LEFT OUTER JOIN
-				dbo.PersVER PGJ		ON	P1.Pers_ID = PGJ.Pers_ID
+				dbo.PersVER PVER		ON	P1.Pers_ID = PVER.Pers_ID
 								AND	PersVER_aktuell = 1
 								AND	PersVER_Funktion LIKE '%Scout%'
 
 				LEFT OUTER JOIN
-				dbo.Personen P2		ON	PGJ.Pers_ID = P2.Pers_ID
+				dbo.Personen P2		ON	PVER.Pers_ID = P2.Pers_ID
 
 	WHERE		G.Gmd_ID = @intID 
 			AND G.Gmd_aktuell = 1
