@@ -5,7 +5,8 @@ Munus – die offene Gemeindedatenbank / the open church database. Legacy-Versio
 
 Access-Frontend, SQL-Server-Datenbanken und Onlinekomponente laufen in einer
 Testumgebung und sind mit einem automatischen Testlauf geprüft. Noch nicht getestet sind
-das Installationsprogramm und der Bau der Android-App. Ein Benutzerhandbuch folgt.
+das Installationsprogramm und der Bau der Android-App. Das Benutzerhandbuch liegt als
+Word-Datei unter [`docs/Handbuch_Munus.docx`](docs/Handbuch_Munus.docx) (Stand 06.12.2026).
 
 ## Aufbau
 
