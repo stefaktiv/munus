@@ -17,7 +17,7 @@ SetCompressor /SOLID lzma
 ; Einstellungen (beim Übersetzen mit /D… änderbar)
 
 !define /ifndef LOKAL        "lokal"
-!define /ifndef VERSION      "241"
+!define /ifndef VERSION      "1"
 !define /ifndef OUTFILE      "Munus-Setup.exe"
 !define /ifndef HIBISCUS_URL "https://www.willuhn.de/products/hibiscus/"
 !define /ifndef ODBC_URL     "https://learn.microsoft.com/de-de/sql/connect/odbc/download-odbc-driver-for-sql-server"

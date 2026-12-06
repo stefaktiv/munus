@@ -78,7 +78,7 @@ Access verbindet sich über den **ODBC Driver 18 for SQL Server** (ohne Verschl�
    Ergebnis muss `True` sein.
 
 Erscheint beim Start ein Hinweis auf ein Update, passt die Versionsnummer nicht. Die
-Grunddaten tragen Version 241 ein.
+Grunddaten tragen Version 1 (06.12.2026) ein.
 
 Weitere Hinweise zum Start:
 - **Führungszeugnisse:** Der Hinweis, dass bei Freizeiten noch das Führungszeugnis

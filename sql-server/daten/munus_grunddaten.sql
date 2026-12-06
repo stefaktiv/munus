@@ -41,7 +41,7 @@ GO
 
 -- --- Versionsnummer (wie im Frontend) (1) ---
 SET IDENTITY_INSERT [dbo].[Version] ON
-INSERT [dbo].[Version] ([Version_ID], [Version_Nr], [Version_Datum], [Version_Zusatz]) VALUES (1, 241, CAST(N'2022-02-16T00:00:00.000' AS DateTime), N'Munus - erste Fassung der offenen Gemeindedatenbank')
+INSERT [dbo].[Version] ([Version_ID], [Version_Nr], [Version_Datum], [Version_Zusatz]) VALUES (1, 1, CAST(N'2026-12-06T00:00:00.000' AS DateTime), N'Munus 1 – erste veröffentlichte Fassung')
 GO
 SET IDENTITY_INSERT [dbo].[Version] OFF
 GO

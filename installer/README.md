@@ -79,7 +79,7 @@ Einstellungen beim Übersetzen (`/D…`, vor dem Skriptnamen):
 | `LOKAL` | `lokal` | Ordner mit den Dateien, z. B. `lokal\Beispiel` für eine eigene Fassung |
 | `VERBAND` | – | Name im Fenstertitel, z. B. `Musterjugendverband` |
 | `OUTFILE` | `Munus-Setup.exe` | Name des Installationsprogramms |
-| `VERSION` | `241` | Versionsnummer in der Systemsteuerung |
+| `VERSION` | `1` | Versionsnummer in der Systemsteuerung |
 | `HIBISCUS_URL`, `ODBC_URL` | Internetseiten | Ziel der Links |
 
 Beispiel für einen eigenen Verband (ersetzt die früheren `Setup-<Verband>.nsi`):
