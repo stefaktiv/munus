@@ -10,12 +10,14 @@ SQL Server und die Onlinekomponente installiert es nicht.
 |---|---|---|
 | Munus | immer | `Munus.accde`, `Update.accde`, Begleitdateien (falls vorhanden), Ordner `Anmeldungen`, `Dokumente`, `Vorlagen`, Schreibrechte für alle Benutzer, vertrauenswürdiger Speicherort, Startmenü |
 | Schulungsdatenbank | ja | nur wenn beim Übersetzen vorhanden; Unterordner `Schulung` mit eigener Verknüpfung |
-| ODBC Driver 18 for SQL Server | ja | wird übersprungen, wenn er schon installiert ist; ohne beigelegtes Paket öffnet sich auf Wunsch die Downloadseite von Microsoft |
+| ODBC Driver 18 for SQL Server | ja | wird übersprungen, wenn er schon installiert ist; das Installationsprogramm von Microsoft zeigt dabei seine Lizenzbedingungen an (bei `/S` gelten sie als angenommen); ohne beigelegtes Paket öffnet sich auf Wunsch die Downloadseite von Microsoft |
 | Barcode-Schrift | ja | Libre Barcode 39 aus `docs/schriften/` (SIL Open Font License), für alle Benutzer |
 | Verknüpfung auf dem Desktop | ja | für alle Benutzer |
 | Verknüpfung „Komprimieren und reparieren“ | ja | im Startmenü, mit dem gefundenen `MSACCESS.EXE` und `/compact` |
 | Hibiscus Online-Banking | nein | öffnet nur die Internetseite von Hibiscus, siehe unten |
 
+- **Lizenz:** Zuerst erscheint die Lizenz von Munus (GNU AGPL 3.0), die der Benutzer
+  annimmt. Sie liegt danach als `LICENSE.txt` im Programmordner.
 - **Standardordner:** `C:\Munus` (änderbar). Bei einer erneuten Installation schlägt das
   Programm den bisherigen Ordner vor.
 - **Erneute Installation:** Ist `Munus.accde` schon vorhanden, fragt das Programm, ob sie

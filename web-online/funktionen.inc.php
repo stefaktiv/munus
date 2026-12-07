@@ -74,6 +74,45 @@ function Funktion_Header($strTitel): string
 }
 
 /**
+ * Fußzeile für alle Seiten: Impressum und Datenschutzerklärung des Betreibers sowie der
+ * Hinweis auf den Quelltext (AGPL-3.0, Abschnitt 13: Wer eine veränderte Fassung betreibt,
+ * trägt in $VER_Quelltext die Adresse seines eigenen Quelltexts ein).
+ */
+function Seitenfuss(): string
+{
+    global $VER_Impressum, $VER_Datenschutzerklaerung, $VER_Quelltext;
+    $teile = array();
+    if ($VER_Impressum !== "") {
+        $teile[] = "<a href='" . h($VER_Impressum) . "' target='_blank' rel='noopener'>Impressum</a>";
+    }
+    $teile[] = "<a href='" . h($VER_Datenschutzerklaerung) . "' target='_blank' rel='noopener'>Datenschutz</a>";
+    $munus = "Munus, freie Software (AGPL-3.0)";
+    if ($VER_Quelltext !== "") {
+        $munus .= ": <a href='" . h($VER_Quelltext) . "' target='_blank' rel='noopener'>Quelltext</a>";
+    }
+    $teile[] = $munus;
+    return "<p class='fusszeile'>" . implode(" · ", $teile) . "</p>\n";
+}
+
+/**
+ * Rückruf für ob_start (init.inc.php): setzt die Fußzeile vor das letzte </body> einer
+ * HTML-Seite. Andere Ausgaben (XML, JSON, Dateien) bleiben unverändert.
+ */
+function Seitenfuss_einfuegen(string $ausgabe): string
+{
+    foreach (headers_list() as $kopf) {
+        if (stripos($kopf, "Content-Type:") === 0 && stripos($kopf, "text/html") === false) {
+            return $ausgabe;
+        }
+    }
+    $pos = strripos($ausgabe, "</body>");
+    if ($pos === false || stripos($ausgabe, "class='fusszeile'") !== false) {
+        return $ausgabe;
+    }
+    return substr($ausgabe, 0, $pos) . Seitenfuss() . substr($ausgabe, $pos);
+}
+
+/**
  * Prüfsumme über Formularwerte, um Manipulationen zwischen den Formularschritten
  * zu erkennen (HMAC mit dem geheimen Wert $VER_SHA_Salt).
  */

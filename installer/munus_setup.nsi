@@ -88,6 +88,10 @@ Var AccessExe         ; Pfad zu MSACCESS.EXE, leer wenn nicht gefunden
 
 !define MUI_WELCOMEPAGE_TEXT "Dieses Programm installiert das Access-Frontend von Munus auf diesem Rechner.$\r$\n$\r$\nVoraussetzung ist Microsoft Access (Microsoft 365 bzw. Office 2016 oder neuer). Die Daten liegen auf einem MS SQL Server; die Verbindung wird nach der Installation in Munus eingetragen.$\r$\n$\r$\nBitte schließen Sie Munus, bevor Sie fortfahren."
 !insertmacro MUI_PAGE_WELCOME
+; Lizenz von Munus (GNU AGPL 3.0) anzeigen; Fremdbestandteile mit eigener Lizenz nennt der Text darunter
+!define MUI_LICENSEPAGE_TEXT_TOP "Munus ist freie Software unter der GNU Affero General Public License, Version 3."
+!define MUI_LICENSEPAGE_TEXT_BOTTOM "Mit „Annehmen“ erkennen Sie die Lizenz an. Die Barcode-Schrift steht unter der SIL Open Font License; für den ODBC-Treiber gelten die Lizenzbedingungen von Microsoft, die vor seiner Installation angezeigt werden."
+!insertmacro MUI_PAGE_LICENSE "..\LICENSE"
 !insertmacro MUI_PAGE_DIRECTORY
 !insertmacro MUI_PAGE_COMPONENTS
 !insertmacro MUI_PAGE_INSTFILES
@@ -284,6 +288,7 @@ Section "Munus" SecMunus
   File "${LOKAL}\Update.accde"
 !endif
   File "munus.ico"
+  File "/oname=LICENSE.txt" "..\LICENSE"
 
   ; Begleitdateien, soweit beim Übersetzen vorhanden
   !insertmacro OptionaleDatei "Handbuch_Munus.pdf"
@@ -362,10 +367,21 @@ Section "${ODBC_TREIBER}" SecODBC
     DetailPrint "Installiere ${ODBC_TREIBER} ..."
     InitPluginsDir
     File "/oname=$PLUGINSDIR\msodbcsql.msi" "${LOKAL}\msodbcsql_x64.msi"
-    ExecWait '"$SYSDIR\msiexec.exe" /i "$PLUGINSDIR\msodbcsql.msi" /quiet /norestart IACCEPTMSODBCSQLLICENSETERMS=YES' $1
+    ${If} ${Silent}
+      ; Stille Installation (/S, z. B. Verteilung durch den Administrator): Wer sie startet,
+      ; nimmt die Lizenzbedingungen von Microsoft für den Treiber an.
+      ExecWait '"$SYSDIR\msiexec.exe" /i "$PLUGINSDIR\msodbcsql.msi" /quiet /norestart IACCEPTMSODBCSQLLICENSETERMS=YES' $1
+    ${Else}
+      ; Sonst zeigt das Installationsprogramm von Microsoft seine Lizenzbedingungen selbst an.
+      ; Lehnt der Benutzer ab, endet es mit 1602 (abgebrochen).
+      ExecWait '"$SYSDIR\msiexec.exe" /i "$PLUGINSDIR\msodbcsql.msi" /norestart' $1
+    ${EndIf}
     ${If} $1 = 3010
     ${OrIf} $1 = 1641
       SetRebootFlag true
+    ${ElseIf} $1 = 1602
+      DetailPrint "Installation des Treibers abgebrochen."
+      MessageBox MB_OK|MB_ICONEXCLAMATION "Der ${ODBC_TREIBER} wurde nicht installiert. Munus braucht ihn für die Verbindung zum SQL Server; Sie können ihn später von der Downloadseite von Microsoft installieren." /SD IDOK
     ${ElseIf} $1 <> 0
       DetailPrint "Installation des Treibers fehlgeschlagen (Rückgabewert $1)."
       MessageBox MB_OK|MB_ICONEXCLAMATION "Der ${ODBC_TREIBER} konnte nicht installiert werden (Rückgabewert $1)." /SD IDOK
@@ -472,6 +488,7 @@ Section "Uninstall"
   Delete "$INSTDIR\munus.ico"
   Delete "$INSTDIR\Munus_Speicherort.reg"
   Delete "$INSTDIR\Libre_Barcode_39_Lizenz.txt"
+  Delete "$INSTDIR\LICENSE.txt"
   !insertmacro OptionaleDateiEntfernen "Handbuch_Munus.pdf"
   !insertmacro OptionaleDateiEntfernen "Vertragsunterlagen.pdf"
 

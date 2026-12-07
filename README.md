@@ -1,11 +1,12 @@
 # munus
-Munus – die offene Gemeindedatenbank / the open church database. Legacy-Version (Access, MS SQL Server, PHP/MySQL) für Kirchen, Gemeinden und christliche Jugendarbeit. In Vorbereitung.
+Munus – die offene Gemeindedatenbank / the open church database. Legacy-Version (Access, MS SQL Server, PHP/MySQL) für Kirchen, Gemeinden und christliche Jugendarbeit.
 
 ## Stand
 
-Access-Frontend, SQL-Server-Datenbanken und Onlinekomponente laufen in einer
-Testumgebung und sind mit einem automatischen Testlauf geprüft. Noch nicht getestet sind
-das Installationsprogramm und der Bau der Android-App. Das Benutzerhandbuch liegt als
+Munus 1 ist die erste veröffentlichte Fassung (06.12.2026). Access-Frontend,
+SQL-Server-Datenbanken und Onlinekomponente sind mit einem automatischen Testlauf
+geprüft. Noch nicht unter Windows getestet sind das
+Installationsprogramm und der Bau der Android-App. Das Benutzerhandbuch liegt als
 Word-Datei unter [`docs/Handbuch_Munus.docx`](docs/Handbuch_Munus.docx) (Stand 06.12.2026).
 
 ## Aufbau
@@ -97,3 +98,10 @@ jede Gewährleistung bereitgestellt.
 - Schrift [Libre Barcode 39](https://github.com/graphicore/librebarcode) in `docs/schriften/`:
   SIL Open Font License 1.1 (siehe `OFL.txt` dort)
 - Gradle-Wrapper in `android-app/` (`gradlew`, `gradle-wrapper.jar`): Apache License 2.0
+- Schaltflächenbilder in Formularen und Berichten des Access-Frontends (`access-export/`,
+  kleine Symbole wie Häkchen, Pfeile, Drucker sowie Word- und Excel-Symbol): Sie stammen
+  aus der Bildersammlung von Microsoft Access bzw. Office. Die Rechte liegen bei Microsoft;
+  sie sind nicht Teil der AGPL. Das Menüband verweist nur auf eingebaute Office-Symbole
+  (`imageMso`) und enthält keine eigenen Kopien.
+- Microsoft, Access, Excel, Outlook, Word und Windows sind Marken der Microsoft Corporation;
+  Munus steht in keiner Verbindung zu Microsoft.

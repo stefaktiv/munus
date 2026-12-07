@@ -101,7 +101,14 @@ In `web-online/config/`:
    - **Organisation:** Name, Anschrift, E-Mail-Adressen
    - **Adressen:**
      - `$VER_Webseite_Anmeldung`: Adresse dieses Verzeichnisses, ohne `/` am Ende
-     - Datenschutzerklärung, Reisebedingungen
+     - Reisebedingungen, Impressum (`$VER_Impressum`, erscheint im Fuß jeder Seite)
+     - Datenschutzerklärung (`$VER_Datenschutzerklaerung`): Adresse der eigenen Erklärung;
+       leer lassen, um das Muster `datenschutz.php` zu verwenden
+     - Quelltext (`$VER_Quelltext`): Wer Munus verändert betreibt, trägt hier die Adresse
+       seines eigenen Quelltexts ein (AGPL-3.0, Abschnitt 13)
+   - **Datenschutz-Muster:** `$VER_Vertreter`, `$VER_Datenschutzbeauftragter`,
+     `$VER_Aufsichtsbehoerde`, `$VER_Datenschutz_Zusatz`, `$VER_Datenschutz_Stand`
+     (nur für `datenschutz.php`)
    - **Pauschalreise-Hinweis:**
      - `$VER_Pauschalreise_Veranstalter`, `$VER_Pauschalreise_Absicherung`
      - Leer lassen, wenn kein Hinweis nach Richtlinie (EU) 2015/2302 angezeigt werden soll.
@@ -169,6 +176,13 @@ Veröffentlichung werden zusätzlich als Skripte für phpMyAdmin (Reiter *SQL*) 
 sie dürfen mehrfach laufen.
 
 ## Datenschutz und Aufbewahrung
+
+`datenschutz.php` ist ein **unverbindliches Muster** einer Datenschutzerklärung nach der
+DSGVO. Es beschreibt, was die Onlinekomponente verarbeitet, und übernimmt Name, Anschrift
+und Kontakt aus `verbandinfo.php`. Vor dem Einsatz prüfen und anpassen (keine
+Rechtsberatung), vor allem Hoster, Speicherfristen und weitere Zwecke. Für kirchliche
+Träger gilt ggf. ein kirchliches Datenschutzgesetz (z. B. DSG-EKD oder KDG). Jede Seite
+zeigt im Fuß Impressum, Datenschutzerklärung und den Link zum Quelltext.
 
 Die Onlinekomponente ist ein Zwischenspeicher:
 - Access holt Anmeldungen, Rückmeldungen und Newsletter-Änderungen ab und kennzeichnet

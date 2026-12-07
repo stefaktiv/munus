@@ -1,93 +1,138 @@
-<?PHP 
+<?php
+/*****************************************************************************
+ * Datenschutzerklärung der Onlinekomponente (Muster nach DSGVO)
+ *
+ * Die Seite beschreibt, was die Onlinekomponente von Munus tatsächlich verarbeitet.
+ * Name, Anschrift und Kontakt des Verantwortlichen kommen aus config/verbandinfo.php
+ * ($VER_lang, $VER_Strasse, $VER_PLZ_Ort, $VER_Email, $VER_Vertreter,
+ * $VER_Datenschutzbeauftragter, $VER_Aufsichtsbehoerde, $VER_Datenschutz_Zusatz).
+ *
+ * WICHTIG für den Betreiber: Dies ist ein unverbindliches Muster, keine Rechtsberatung.
+ * Vor dem Einsatz prüfen und anpassen, insbesondere:
+ * - Hoster und weitere Dienstleister (Auftragsverarbeiter),
+ * - Speicherfristen in der eigenen Verwaltung,
+ * - kirchliche Träger: Statt der DSGVO gilt ggf. das Datenschutzgesetz der Kirche
+ *   (z. B. DSG-EKD oder KDG) mit eigener Aufsichtsbehörde.
+ * Wer eine eigene Datenschutzerklärung hat, trägt deren Adresse in
+ * $VER_Datenschutzerklaerung ein; diese Seite wird dann nicht verlinkt.
+ *****************************************************************************/
 
 header('Content-Type: text/html; charset=UTF-8');
 
 require_once __DIR__ . "/init.inc.php";
 
-//Kopfzeile der HTML-Datei ausgeben
-Echo ("<HTML>");
-Echo ("<HEAD>");
-Echo ("<meta http-equiv='Content-Type' content='text/html; charset=UTF-8'>");
-Echo (("<TITLE>" . h($VER_kurz) . " - Datenschutzerklärung</TITLE>"));
-Echo ("<style type='text/css'>");
-Echo ("body { background-color:#FFFFFF;");
-Echo ("margin-left:10px; }");
-Echo ("p,li,td  { font-size:80%;");
-Echo ("           line-height:100%;");
-Echo ("           font-family:Arial,sans-serif; }");
-Echo ("</style>");
-Echo ("</HEAD>");
-Echo ("<BODY>");
+$name     = h($VER_lang);
+$kurz     = h($VER_mittel);
+$mail     = "<a href='mailto:" . h($VER_Email) . "'>" . h($VER_Email) . "</a>";
+$anschrift = $name . "<br>" . h($VER_Strasse) . "<br>" . h($VER_PLZ_Ort);
+if ($VER_Telefon !== "") { $anschrift .= "<br>Telefon: " . h($VER_Telefon); }
+$anschrift .= "<br>E-Mail: " . $mail;
 
+$s  = Funktion_Header($VER_kurz . " - Datenschutzerklärung");
+$s .= "<h2>Datenschutzerklärung</h2>\n";
+$s .= "<p>Diese Erklärung informiert nach Art. 13 und 14 der Datenschutz-Grundverordnung (DSGVO) darüber, welche personenbezogenen Daten "
+    . $kurz . " auf diesen Seiten (Anmeldungen, Newsletter, Rückmeldungen) verarbeitet, zu welchem Zweck und welche Rechte Sie haben.</p>\n";
 
-Echo (("<p><b>Datenschutzerklärung des " . h($VER_mittel) . "</b></p>"));
-Echo (("<p>Wir, der " . h($VER_lang) . ", " . h($VER_Strasse) . ", " . h($VER_PLZ_Ort) . " (nachfolgend " . h($VER_mittel) . " abgekürzt), nehmen den Schutz Ihrer persönlichen Daten sehr ernst und halten uns strikt an die Regeln der Datenschutzgesetze. Personenbezogene Daten werden auf dieser Webseite nur im technisch notwendigen Umfang erhoben. In keinem Fall werden die erhobenen Daten verkauft oder aus anderen Gründen an Dritte weitergegeben.</p>"));
-Echo ("<p>Die nachfolgende Erklärung gibt Ihnen einen Überblick darüber, wie wir diesen Schutz gewährleisten und welche Art von Daten zu welchem Zweck erhoben werden.</p><br>");
+// 1. Verantwortlicher
+$s .= "<h3>1. Verantwortlicher</h3>\n<p>" . $anschrift . "</p>\n";
+if ($VER_Vertreter !== "") {
+    $s .= "<p>Vertreten durch: " . h($VER_Vertreter) . "</p>\n";
+}
+if ($VER_Datenschutzbeauftragter !== "") {
+    $s .= "<p>Datenschutzbeauftragter: " . nl2br(h($VER_Datenschutzbeauftragter)) . "</p>\n";
+}
 
-Echo ("<p><b>1. Datenerhebung und Datenspeicherung bei <u>Onlineanmeldungen</u></b></p>");
-Echo (("<p>Im Rahmen einer Anmeldung zu einer Maßnahme des " . h($VER_mittel) . ", werden folgende Daten des Teilnehmers erhoben und in der Datenbank des " . h($VER_mittel) . " gespeichert:"));
-Echo ("<ul><li>Name, Vorname, Geburtsdatum und Geschlecht des Teilnehmers</li>");
-Echo ("<li>Postanschrift des Teilnehmers</li>");
-Echo ("<li>Emailadresse des Teilnehmers</li>");
-Echo ("<li>Telefon-, Mobiltelefon- und Faxnummern (soweit angegeben)</li>");
-Echo ("<li>Religions- bzw. Gemeindezugehörigkeit (soweit angegeben)</li>");
-Echo ("<li>Datum und Uhrzeit der Anmeldung</li>");
-Echo ("<li>Die IP-Nummer und die Browserbezeichnung, von der aus die Anmeldung abgeschickt wurde</li></ul>");
+// 2. Aufruf der Seiten
+$s .= "<h3>2. Aufruf dieser Seiten</h3>\n"
+    . "<p>Beim Aufruf dieser Seiten verarbeitet der Webserver technisch notwendige Angaben (IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, "
+    . "Browserkennung). Je nach Einstellung des Hosters werden sie in Protokolldateien gespeichert und nach kurzer Zeit gelöscht. "
+    . "Sie dienen dem sicheren und störungsfreien Betrieb (Art. 6 Abs. 1 lit. f DSGVO).</p>\n"
+    . "<p>Zum Schutz vor Missbrauch werden fehlgeschlagene Codeeingaben und ausgelöste E-Mails kurzzeitig gezählt. Dabei wird nicht die "
+    . "IP-Adresse selbst gespeichert, sondern nur eine Prüfsumme davon; die Einträge werden nach spätestens einer Stunde gelöscht "
+    . "(Art. 6 Abs. 1 lit. f DSGVO).</p>\n"
+    . "<p>Diese Seiten setzen keine Cookies, binden keine Dienste Dritter ein (z. B. Schriften, Karten, Statistik) und werten Ihr "
+    . "Nutzungsverhalten nicht aus.</p>\n";
 
-Echo ("<p>Weiterhin werden je nach Maßnahme u.a. folgende Verwaltungsangaben gespeichert:");
-Echo ("<ul><li>Eingang der unterschriebenen Freizeitanmeldung</li>");
-Echo ("<li>Hinweise zur Speicherung auf der Warteliste</li>");
-Echo ("<li>Hinweise bei Ausnahmen bzgl. des Mindest- bzw. Höchstalters</li>");
-Echo ("<li>Zahlungseingänge</li>");
-Echo ("<li>Zahlungsverzug</li>");
-Echo ("<li>Rabatte und Rabattgründe</li>");
-Echo ("<li>Anmeldung mit einer bestimmten Gruppe oder Mannschaft (soweit zur Auswahl angeboten)</li>");
-Echo ("<li>Ausgewählte Workshops oder Sonderoptionen (soweit zur Auswahl angeboten)</li>");
-Echo (("<li>Angaben zu einer eventuellen Stornierung der Anmeldung oder Absage durch den " . h($VER_mittel) . "</li></ul>"));
+// 3. Anmeldung zu Veranstaltungen
+$s .= "<h3>3. Anmeldung zu Freizeiten und Veranstaltungen</h3>\n"
+    . "<p>Für eine Anmeldung verarbeiten wir die Angaben aus dem Formular:</p>\n<ul>"
+    . "<li>Name, Vorname, Geschlecht und Geburtsdatum,</li>"
+    . "<li>Anschrift und E-Mail-Adresse,</li>"
+    . "<li>Telefon-, Handy- und Faxnummer (freiwillig),</li>"
+    . "<li>Gemeinde- bzw. Religionszugehörigkeit (freiwillig, sofern abgefragt),</li>"
+    . "<li>gewählte Gruppe, Optionen und Hinweise,</li>"
+    . "<li>Datum, Uhrzeit und Browserkennung der Anmeldung.</li></ul>\n"
+    . "<p>Zweck ist die Durchführung der Veranstaltung: Platzvergabe, Bestätigung, Rechnung, Zahlungsabwicklung, Organisation vor Ort "
+    . "und die Aufsicht über die Teilnehmer. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Vertrag bzw. Vertragsanbahnung). "
+    . "Die freiwillige Angabe der Religions- oder Gemeindezugehörigkeit verarbeiten wir mit Ihrer Einwilligung "
+    . "(Art. 9 Abs. 2 lit. a DSGVO).</p>\n"
+    . "<p>Bestätigen Sie eine Anmeldung oder eine Teilnehmerbestätigung über einen Link aus einer E-Mail, speichern wir Datum, Uhrzeit "
+    . "und IP-Adresse dieser Bestätigung als Nachweis (Art. 6 Abs. 1 lit. f DSGVO).</p>\n"
+    . "<p>Angaben zur Gesundheit (z. B. Allergien, Medikamente, Schwimmfähigkeit), die wir vor einer Freizeit gesondert erfragen, "
+    . "verarbeiten wir nur mit ausdrücklicher Einwilligung (Art. 9 Abs. 2 lit. a DSGVO), bei Minderjährigen der Erziehungsberechtigten. "
+    . "Sie erhalten nur die Mitarbeiter der jeweiligen Freizeit, soweit sie sie für die Betreuung brauchen.</p>\n"
+    . "<p>Ohne die Pflichtangaben (mit * markiert) ist eine Anmeldung nicht möglich.</p>\n";
 
-Echo ("<p>Bei Freizeiten werden weiterhin mit dem sog. 'Freizeitpass' oder auf dem Anmeldeformular selbst die nachfolgenden Daten erhoben:");
-Echo ("<ul><li>Name und Erreichbarkeit des Erziehungsberechtigten (bei minderjährigen Teilnehmern)</li>");
-Echo ("<li>Die Information, ob der Teilnehmer Schwimmer oder Nichtschwimmer ist</li>");
-Echo ("<li>Die Information, ob der Teilnehmer an Unternehmungen (Ausflüge, Wanderungen etc.) teilnehmen darf</li>");
-Echo ("<li>Anschrift und Erreichbarkeit des Hausarztes des Teilnehmers</li>");
-Echo ("<li>Die Information, bei welcher Krankenkasse der Teilnehmer versichert ist</li>");
-Echo ("<li>Die Information, ob der Teilnehmer gegen Wundstarrkrampf und Zecken geimpft ist</li>");
-Echo ("<li>Die Information, ob der Teilnehmer Vegetarier ist oder spezielle Lebensmittelunverträglichkeiten bestehen</li>");
-Echo ("<li>Die Information, ob auf gesundheitliche Probleme Rücksicht genommen werden muss (Allergien, Behinderungen, Herzfehler) und ob der Teilnehmer Medikamente einnehmen muss</li></ul>");
-Echo (("<p>Diese zusätzlich erhobenen Daten dienen zur Sicherheit und zum Schutz des Freizeitteilnehmers sowie der restlichen Teilnehmer. Auf besonderen Wunsch kann nach Rücksprache mit dem " . h($VER_mittel) . " eine Weitergabe der Informationen an die Freizeitmitarbeiter unterbleiben, soweit nachvollziehbare Gründe hierfür vorliegen.</p>"));
+// 4. Fotos
+$s .= "<h3>4. Fotos und Videos</h3>\n"
+    . "<p>Bilder von Teilnehmern veröffentlichen wir nur mit Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Sie können der Veröffentlichung "
+    . "jederzeit mit Wirkung für die Zukunft widersprechen bzw. die Einwilligung widerrufen, z. B. per E-Mail an " . $mail . ".</p>\n";
 
-Echo ("<p>Eine Zusammenführung der erhobenen Daten mit anderen Datenquellen wird nicht vorgenommen. Die Daten werden im Rahmen der gesetzlichen Aufbewahrungsfristen gespeichert. Eine Löschung der kompletten Daten des Teilnehmers vor Ablauf der Speicherfristen ist nicht möglich, da im Fall einer Betriebsprüfung Geldeingänge auch nachträglich belegt werden müssen. Der Löschung steht aber nach § 20 BDSG die Sperrung der Daten gleich.</p><br>");
+// 5. Newsletter
+$s .= "<h3>5. Newsletter</h3>\n"
+    . "<p>Newsletter erhalten Sie nur, wenn Sie sie bestellt haben. Nach der Bestellung schicken wir eine E-Mail mit einem "
+    . "Bestätigungslink; erst mit der Bestätigung beginnt der Versand (Double-Opt-in). Als Nachweis speichern wir E-Mail-Adresse, "
+    . "gewählte Newsletter, Datum, Uhrzeit, IP-Adresse und Browserkennung der Bestellung. Rechtsgrundlage ist Ihre Einwilligung "
+    . "(Art. 6 Abs. 1 lit. a DSGVO). Sie können Newsletter jederzeit über den Link in jedem Newsletter";
+if ($VER_NLS_Link !== "") {
+    $s .= ", über <a href='" . h($VER_NLS_Link) . "'>diese Seite</a>";
+}
+$s .= " oder per E-Mail an " . $mail . " abbestellen.</p>\n";
 
+// 6. Gemeindemitarbeiter
+$s .= "<h3>6. Mitarbeiter in Gemeinden</h3>\n"
+    . "<p>Gemeinden melden uns ihre Mitarbeiter in der Kinder- und Jugendarbeit, damit wir sie informieren, beraten und zu "
+    . "Veranstaltungen einladen können. Gespeichert werden Name, Kontaktdaten, Gemeinde und Aufgaben. Von Zeit zu Zeit bitten wir "
+    . "per E-Mail um eine Prüfung der Angaben über einen persönlichen Link; dabei speichern wir Datum, Uhrzeit und IP-Adresse der "
+    . "Rückmeldung. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (Zusammenarbeit mit den Gemeinden), bei Angaben zur "
+    . "Gemeindezugehörigkeit Art. 9 Abs. 2 lit. d DSGVO.</p>\n";
 
-Echo ("<p><b>2. Datenerhebung und Datenspeicherung von <u>Gemeindemitarbeitern</u></b></p>");
-Echo (("<p>Laut der Grundordnung des " . h($VER_mittel) . " stellen die Kinder- Jungschar-, Pfadfinder- und Jugendgruppen die Basis der Jugendarbeit des " . h($VER_mittel) . " dar. Die Mitarbeiter der Gemeindegruppen wählen alle 2 Jahre bei der Mitarbeiterkonferenz des " . h($VER_mittel) . " die Mitglieder sowie die Leiter der Abteilungen des " . h($VER_mittel) . ".</p>"));
-Echo (("<p>Aus diesem Grund werden alle wahlberechtigten Gemeindemitarbeiter der einzelnen Gruppen erfasst und in der Datenbank des " . h($VER_mittel) . " gespeichert.</p>")); 
-Echo ("<p>Im einzelnen werden folgende Daten erhoben und gespeichert:");
-Echo ("<ul><li>Name, Vorname, Geburtsdatum und Geschlecht des Teilnehmers</li>");
-Echo ("<li>Postanschrift des Teilnehmers</li>");
-Echo ("<li>Emailadresse des Teilnehmers</li>");
-Echo ("<li>Telefon-, Mobiltelefon- und Faxnummern (soweit angegeben)</li>");
-Echo ("<li>Gemeinde und Konfession des Mitarbeiters</li>");
-Echo ("<li>Angaben zur genauen Gemeindemitarbeit und Verwendung in der Gemeinde</li>");
-Echo ("<li>Informationen zum Status der Person (Mitglied, Freundeskreis oder Dauergast)</li>");
-Echo ("<li>Unterscheidung in haupt- und ehrenamtliche Mitarbeit</li>");
-Echo ("<li>Angaben zu Beginn und Ende der Mitarbeit</li></ul>");
-Echo (("<p>Eine Zusammenführung der erhobenen Daten mit anderen Datenquellen wird nicht vorgenommen. Eine Löschung der Mitarbeiterdaten ist aufgrund der Grundordnung des " . h($VER_mittel) . " nur in Ausnahmefällen möglich, da die Informationen über die dem Verband zugehörigen Gemeindegruppen u.U. auch dem Jugendring oder anderen staatlichen Stellen nachgewiesen werden müssen. Der Löschung steht aber nach § 20 BDSG die Sperrung der Daten gleich.</p>"));
-Echo (("<p>Neben den Mitarbeitern der Kinder- Jungschar-, Pfadfinder- und Jugendgruppen werden durch den " . h($VER_mittel) . " als Teil des Erwachsenenverbandes auch Daten zu weiteren Mitarbeitern z.B. den Verantwortlichen der Gemeindebriefe o.ä. erhoben und gespeichert. Die Daten dieser Mitarbeiter können auf Wunsch gesperrt oder gelöscht werden.</p><br>"));
+// 7. Empfänger
+$s .= "<h3>7. Empfänger</h3>\n"
+    . "<p>Die Daten werden auf dem Webserver unseres Hosters gespeichert, der sie in unserem Auftrag verarbeitet (Art. 28 DSGVO), "
+    . "und in unsere Verwaltungsdatenbank übernommen. E-Mails versenden wir über unseren Mailserver. Eine Weitergabe an Dritte "
+    . "erfolgt nur, soweit sie für die Veranstaltung nötig ist (z. B. Unterkunft, Versicherung) oder wir gesetzlich dazu verpflichtet "
+    . "sind. Daten werden nicht verkauft und nicht in Länder außerhalb der EU bzw. des EWR übermittelt.</p>\n";
 
+// 8. Speicherdauer
+$s .= "<h3>8. Speicherdauer</h3>\n"
+    . "<p>Diese Seiten sind nur ein Zwischenspeicher: Anmeldungen, Rückmeldungen und Newsletter-Änderungen werden in unsere "
+    . "Verwaltungsdatenbank übernommen und danach hier gelöscht. Dort speichern wir die Daten so lange, wie sie für den jeweiligen "
+    . "Zweck nötig sind. Buchungs- und Rechnungsdaten bewahren wir nach den steuerlichen Vorschriften bis zu zehn Jahre auf "
+    . "(§ 147 Abgabenordnung). Newsletter-Daten löschen wir nach der Abbestellung; den Nachweis der Einwilligung bewahren wir "
+    . "so lange auf, wie er rechtlich benötigt wird.</p>\n";
 
-Echo ("<p><b>3. Newsletter</b></p>");
-Echo (("<p>Teilnehmer unserer Maßnahmen erhalten von uns automatisch in unregelmäßigen Abständen Informationen über weitere Veranstaltungen, Freizeiten oder Schulungen des " . h($VER_mittel) . ". Die Emailadresse des Teilnehmers kann jederzeit für Newsletter gesperrt werden. Hierzu genügt ein formloses Email an <a href='mailto:"). h($VER_Email) . ("'>" . h($VER_Email) . "</a>.</p>"));
-Echo (("<p>Gemeindemitarbeiter erhalten von uns automatisch in unregelmäßigen Abständen Informationen über die Arbeit des " . h($VER_mittel) . ". Weiterhin wird die Aktualität der Mitarbeiterdaten regelmäßig per E-Mail abgefragt. Die Emailadresse des Mitarbeiters kann jederzeit für diese Newsletter gesperrt werden. Hierzu genügt ein formloses Email an <a href='mailto:"). h($VER_Email) . ("'>" . h($VER_Email) . "</a>.</p><br>"));
+// 9. Rechte
+$s .= "<h3>9. Ihre Rechte</h3>\n"
+    . "<p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der "
+    . "Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage von "
+    . "Art. 6 Abs. 1 lit. f DSGVO (Art. 21). Eine Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen "
+    . "(Art. 7 Abs. 3 DSGVO). Wenden Sie sich dazu an " . $mail . ".</p>\n"
+    . "<p>Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO)";
+if ($VER_Aufsichtsbehoerde !== "") {
+    $s .= ", zuständig ist: " . nl2br(h($VER_Aufsichtsbehoerde));
+}
+$s .= ".</p>\n"
+    . "<p>Eine automatisierte Entscheidungsfindung einschließlich Profiling findet nicht statt.</p>\n";
 
+// Eigene Ergänzungen des Betreibers
+if ($VER_Datenschutz_Zusatz !== "") {
+    $s .= "<h3>10. Weitere Hinweise</h3>\n<p>" . nl2br(h($VER_Datenschutz_Zusatz)) . "</p>\n";
+}
 
-Echo ("<p><b>4. Auskunftsrecht</b></p>");
-Echo ("<p>Sie haben jederzeit das Recht auf Auskunft über die bezüglich Ihrer Person gespeicherten Daten, deren Herkunft und Empfänger sowie den Zweck der Speicherung.</p><br>");
+if ($VER_Datenschutz_Stand !== "") {
+    $s .= "<p>Stand: " . h($VER_Datenschutz_Stand) . "</p>\n";
+}
+$s .= "</body>\n</html>\n";
 
-Echo ("<p><b>5. Weitere Informationen</b></p>");
-Echo ("<p>Ihr Vertrauen ist uns wichtig. Daher möchten wir Ihnen jederzeit Rede und Antwort bezüglich der Verarbeitung Ihrer personenbezogenen Daten stehen. Wenn Sie Fragen haben, die Ihnen diese Datenschutzerklärung nicht beantworten konnte oder wenn Sie zu einem Punkt vertiefte Informationen wünschen, wenden Sie sich bitte jederzeit an <a href='mailto:". h($VER_Email) . ("'>" . h($VER_Email) . "</a>.</p>"));
-
-Echo ("<br><br><br><br><br><br></body>");
-Echo ("</html>");
-
-?>
+echo $s;

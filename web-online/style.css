@@ -224,3 +224,11 @@ input[name=submit]:hover {
 }
 .gm_formular button.gm_entfernen:hover { background: #fbeaea; }
 .gm_formular tr.gm_neue_aufgabe td { padding: 6px 0 10px 0; border-bottom: 1px solid #e6e6e6; }
+
+/* Fußzeile mit Impressum, Datenschutz und Quelltext (Seitenfuss in funktionen.inc.php) */
+.fusszeile {
+    margin-top: 3em;
+    padding-top: 0.5em;
+    border-top: 1px solid #DDDDDD;
+    font-size: 12px;
+}

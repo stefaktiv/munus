@@ -33,10 +33,28 @@ $VER_Kat_PGMA_Art               = (int)($VER_Kat_PGMA_Art ?? 0);
 $VER_Kat_PGMA_Funktion          = (int)($VER_Kat_PGMA_Funktion ?? 0);
 $VER_Verbandsliste_zentral      = ($VER_Verbandsliste_zentral ?? false) === true;
 $VER_App_Zusatzangaben_Arten    = array_map("intval", (array)($VER_App_Zusatzangaben_Arten ?? array(1000)));
+$VER_Impressum                  = (string)($VER_Impressum ?? "");
+$VER_Datenschutzerklaerung      = (string)($VER_Datenschutzerklaerung ?? "");
+if ($VER_Datenschutzerklaerung === "") {
+    // ohne eigene Datenschutzerklärung: das Muster dieser Onlinekomponente
+    $VER_Datenschutzerklaerung = rtrim((string)($VER_Webseite_Anmeldung ?? ""), "/") . "/datenschutz.php";
+}
+$VER_Quelltext                  = (string)($VER_Quelltext ?? "https://github.com/stefaktiv/munus");
+$VER_Vertreter                  = (string)($VER_Vertreter ?? "");
+$VER_Datenschutzbeauftragter    = (string)($VER_Datenschutzbeauftragter ?? "");
+$VER_Aufsichtsbehoerde          = (string)($VER_Aufsichtsbehoerde ?? "");
+$VER_Datenschutz_Zusatz         = (string)($VER_Datenschutz_Zusatz ?? "");
+$VER_Datenschutz_Stand          = (string)($VER_Datenschutz_Stand ?? "");
+$VER_Telefon                    = (string)($VER_Telefon ?? "");
+$VER_NLS_Link                   = (string)($VER_NLS_Link ?? "");
 require_once __DIR__ . "/db.inc.php";
 require_once __DIR__ . "/funktionen.inc.php";
 require_once __DIR__ . "/mail.inc.php";
 require_once __DIR__ . "/zugang.inc.php";
+
+// Fußzeile mit Impressum, Datenschutz und Quelltext in jede HTML-Seite einfügen
+// (Seitenfuss_einfuegen in funktionen.inc.php)
+ob_start("Seitenfuss_einfuegen");
 
 
 /** Text für die HTML-Ausgabe maskieren (Schutz gegen eingeschleusten Code) */

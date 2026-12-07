@@ -6,7 +6,7 @@
  */
 "use strict";
 
-const VERSION = "munus-app-1.0.0";
+const VERSION = "munus-app-1.0.1";
 const DATEIEN = [
   "./", "index.html", "app.js", "app.css", "manifest.webmanifest",
   "bilder/logo-96.png", "bilder/symbol-192.png", "bilder/symbol-512.png"

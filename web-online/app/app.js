@@ -10,7 +10,7 @@
  */
 "use strict";
 
-const APP_VERSION = "1.0.0";
+const APP_VERSION = "1.0.1";
 const SPEICHER_SCHLUESSEL = "munus-freizeitanmeldung";
 const CACHE_DAUER_MS = 5 * 60 * 1000;
 const HINWEIS_MAX = 250;
@@ -830,7 +830,9 @@ seiten.mehr = function () {
       location.hash = "#/freizeiten";
     } })),
     el("h2", { text: "Über diese App" }),
-    el("p", { text: `Munus Freizeitanmeldung, Version ${APP_VERSION}. Teil von Munus, der offenen Gemeindedatenbank.` }));
+    el("p", { text: `Munus Freizeitanmeldung, Version ${APP_VERSION}. Teil von Munus, der offenen Gemeindedatenbank.` }),
+    el("p", {}, "Munus ist freie Software (AGPL-3.0). ",
+      el("a", { href: "https://github.com/stefaktiv/munus", target: "_blank", rel: "noopener noreferrer", text: "Quelltext" })));
 };
 
 function sichern() {

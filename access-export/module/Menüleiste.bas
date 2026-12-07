@@ -853,8 +853,7 @@ Sub GetEnabled(control As IRibbonControl, ByRef enabled)
 On Error GoTo sprFehler
 
 
-    ' Setzen der Enabled Eigenschaft eines Ribbon Controls
-    ' Weitere Informationen: http://www.accessribbon.de/index.php?Downloads:12
+    ' Legt fest, ob ein Element des Menübands aktiv ist
 
     Select Case control.ID
         

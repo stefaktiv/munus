@@ -29,6 +29,21 @@ $VER_PersGmd_Link          = $VER_Webseite_Anmeldung . "/persgmdrueckmeldung.php
 $VER_NLS_Link              = $VER_Webseite_Anmeldung . "/newslettersperre.php";
 $VER_Datenschutzerklaerung = "https://www.example.org/datenschutz";
 $VER_Reisebedingungen      = "https://www.example.org/reisebedingungen";   // Teilnahme-/Reisebedingungen
+$VER_Impressum             = "https://www.example.org/impressum";          // erscheint im Fuß jeder Seite; "" = kein Link
+// Quelltext-Link im Fuß jeder Seite (AGPL-3.0). Wer Munus verändert und betreibt, trägt hier
+// die Adresse seines eigenen, veränderten Quelltexts ein.
+$VER_Quelltext             = "https://github.com/stefaktiv/munus";
+
+// --- Datenschutz -----------------------------------------------------------
+// Eigene Datenschutzerklärung: Adresse oben in $VER_Datenschutzerklaerung eintragen.
+// Leer ("") = das Muster datenschutz.php dieser Onlinekomponente wird verlinkt; es nutzt die
+// Angaben der Organisation und die folgenden Werte. Das Muster vor dem Einsatz prüfen und
+// anpassen (keine Rechtsberatung; kirchliche Träger: ggf. DSG-EKD oder KDG).
+$VER_Vertreter               = "Max Mustermann (1. Vorsitzender)";   // vertretungsberechtigt
+$VER_Datenschutzbeauftragter = "";   // Name und Kontakt, falls bestellt
+$VER_Aufsichtsbehoerde       = "";   // zuständige Aufsichtsbehörde mit Anschrift
+$VER_Datenschutz_Zusatz      = "";   // eigene Ergänzungen (z. B. Hoster, weitere Zwecke)
+$VER_Datenschutz_Stand       = "";   // z. B. "01.01.2027"
 
 // Hinweis auf Pauschalreisen nach Richtlinie (EU) 2015/2302 im Anmeldeformular.
 // Veranstalter = wer die Verantwortung trägt; Absicherung = wer die Insolvenzabsicherung hat.
