@@ -1,0 +1,101 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "stefaktiv/munus-web",
+    "type": "project",
+    "description": "Munus – Gemeinde- und Vereinsverwaltung als Webanwendung",
+    "keywords": [
+        "munus",
+        "verein",
+        "gemeinde",
+        "jugendarbeit",
+        "freizeiten"
+    ],
+    "license": "AGPL-3.0-only",
+    "require": {
+        "php": "^8.4",
+        "chillerlan/php-qrcode": "^5.0",
+        "dompdf/dompdf": "^3.1",
+        "filament/filament": "^5.12",
+        "laravel/framework": "^13.17",
+        "laravel/tinker": "^3.0",
+        "openspout/openspout": "^4.33",
+        "phpoffice/phpword": "^1.4",
+        "sabre/vobject": "^4.5"
+    },
+    "require-dev": {
+        "fakerphp/faker": "^1.23",
+        "laravel/pail": "^1.2.5",
+        "laravel/pao": "^1.0.6",
+        "laravel/pint": "^1.27",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^8.6",
+        "phpunit/phpunit": "^13.5.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "setup": [
+            "composer install",
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\"",
+            "@php artisan key:generate",
+            "@php artisan migrate --force"
+        ],
+        "dev": [
+            "Composer\\Config::disableProcessTimeout",
+            "@php artisan dev"
+        ],
+        "test": [
+            "@php artisan config:clear --ansi @no_additional_args",
+            "@php artisan test"
+        ],
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi",
+            "@php artisan filament:upgrade"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ],
+        "pre-package-uninstall": [
+            "Illuminate\\Foundation\\ComposerScripts::prePackageUninstall"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "audit": {
+            "ignore": {
+                "PKSA-4hy6-m98j-dz9f": "Versionsbereich der Meldung fehlerhaft (trifft jede Version); Laravel 13.46.0 ist nach der Behebung in 13.27.0. Ausnahme vom 10.12.2026, entfernen, sobald berichtigt.",
+                "PKSA-8qx3-n5y5-vvnd": "Versionsbereich der Meldung fehlerhaft (trifft jede Version); Fehler betrifft Laravel 11 und 12.0. Ausnahme vom 10.12.2026, entfernen, sobald berichtigt."
+            }
+        },
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

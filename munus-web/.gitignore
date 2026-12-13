@@ -1,0 +1,43 @@
+*.log
+.DS_Store
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+/version.txt
+
+# Filament-Dateien, werden bei composer install veröffentlicht (filament:upgrade)
+/public/css/filament
+/public/js/filament
+/public/fonts/filament
+
+# Konfiguration der Onlinekomponente (wird von einrichtung/konfiguration.php geschrieben)
+/onlinekomponente/web/config/DBConnect.inc.php
+/onlinekomponente/web/config/verbandinfo.php
+/onlinekomponente/web/version.txt
+
+# Einstellungen des Containers (docker/einstellungen.env.muster)
+/docker/.env
+/docker/daten/
+/docker/datenbank/

@@ -1,0 +1,16 @@
+{
+  "name": "Munus Freizeitanmeldung",
+  "short_name": "Freizeiten",
+  "description": "Freizeiten finden und mit gespeicherten Angaben schnell anmelden. Alle Angaben bleiben auf dem Gerät.",
+  "lang": "de",
+  "start_url": "./#/freizeiten",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf8f4",
+  "theme_color": "#8c5e1a",
+  "icons": [
+    { "src": "bilder/symbol-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "bilder/symbol-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "bilder/symbol-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

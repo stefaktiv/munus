@@ -1,0 +1,180 @@
+# munus-web: prüft jeden Stand (Codestil, Tests mit MariaDB und MySQL, PHP 8.4 und 8.5).
+# Bei einem Tag „munus-web-v<Version>“ entstehen zusätzlich das Container-Abbild
+# ghcr.io/stefaktiv/munus-web (amd64 und arm64) und das Paket munus-web-<Version>.zip mit
+# allen Abhängigkeiten als Release.
+name: munus-web
+
+on:
+  push:
+    branches: [main]
+    paths: ['munus-web/**', '.github/workflows/munus-web.yml']
+    tags: ['munus-web-v*']
+  pull_request:
+    paths: ['munus-web/**', '.github/workflows/munus-web.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: PHP ${{ matrix.php }} / ${{ matrix.datenbank.name }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['8.4', '8.5']
+        datenbank:
+          - { name: 'MariaDB 10.11', bild: 'mariadb:10.11', verbindung: mariadb }
+          - { name: 'MySQL 8.4', bild: 'mysql:8.4', verbindung: mysql }
+    services:
+      datenbank:
+        image: ${{ matrix.datenbank.bild }}
+        env:
+          MYSQL_ROOT_PASSWORD: munus
+          MYSQL_DATABASE: munus_test
+          MARIADB_ROOT_PASSWORD: munus
+          MARIADB_DATABASE: munus_test
+        ports: ['3306:3306']
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -pmunus || mariadb-admin ping -h 127.0.0.1 -pmunus"
+          --health-interval=5s --health-timeout=5s --health-retries=20
+    env:
+      DB_CONNECTION: ${{ matrix.datenbank.verbindung }}
+      DB_HOST: 127.0.0.1
+      DB_PORT: 3306
+      DB_DATABASE: munus_test
+      DB_USERNAME: root
+      DB_PASSWORD: munus
+      # Nur für den Test der Onlinekomponente, kein echter Schlüssel
+      ONLINE_TEST_ADRESSE: http://127.0.0.1:8090
+      ONLINE_TEST_SCHLUESSEL: nur-fuer-den-test-fedcba9876543210fedcba9876543210
+      ONLINE_TEST_DATENBANK: munus_online
+    defaults:
+      run:
+        working-directory: munus-web
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          extensions: mbstring, intl, pdo_mysql, sodium, zip, gd
+          coverage: none
+
+      - name: Abhängigkeiten
+        run: composer install --prefer-dist --no-interaction --no-progress
+
+      - name: Codestil
+        if: matrix.php == '8.4' && matrix.datenbank.verbindung == 'mariadb'
+        run: vendor/bin/pint --test
+
+      - name: Sicherheitsprüfung der Abhängigkeiten
+        if: matrix.php == '8.4' && matrix.datenbank.verbindung == 'mariadb'
+        run: composer audit
+
+      # Die Onlinekomponente (onlinekomponente/web) läuft für den Test mit dem PHP-Server und einer
+      # eigenen Datenbank; OnlinekomponenteTest spricht sie über die signierte Schnittstelle an.
+      - name: Onlinekomponente für den Test starten
+        env:
+          ONLINE_DB_HOST: 127.0.0.1
+          ONLINE_DB_NAME: munus_online
+          ONLINE_DB_BENUTZER: root
+          ONLINE_DB_KENNWORT: munus
+          ONLINE_ADRESSE: http://127.0.0.1:8090
+          ONLINE_HMAC_SCHLUESSEL: ${{ env.ONLINE_TEST_SCHLUESSEL }}
+          ONLINE_SHA_SALT: nur-fuer-den-test-0123456789abcdef0123456789
+          ONLINE_NUR_HTTPS: nein
+        run: |
+          php -r '$p = new PDO("mysql:host=127.0.0.1", "root", "munus"); $p->exec("CREATE DATABASE IF NOT EXISTS munus_online CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");'
+          php onlinekomponente/einrichtung/konfiguration.php onlinekomponente/web
+          php onlinekomponente/einrichtung/datenbank.php onlinekomponente/web
+          (php -S 127.0.0.1:8090 -t onlinekomponente/web > /tmp/onlinekomponente.log 2>&1 &)
+          sleep 1
+
+      - name: Tests
+        run: |
+          cp .env.example .env
+          php artisan key:generate
+          php artisan test
+      - name: Protokoll der Onlinekomponente
+        if: failure()
+        run: cat /tmp/onlinekomponente.log || true
+
+  abbild:
+    name: Container-Abbild
+    needs: tests
+    if: startsWith(github.ref, 'refs/tags/munus-web-v') || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Version
+        id: version
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/munus-web-v* ]]; then
+            echo "version=${GITHUB_REF#refs/tags/munus-web-v}" >> "$GITHUB_OUTPUT"
+            echo "tags=ghcr.io/stefaktiv/munus-web:${GITHUB_REF#refs/tags/munus-web-v},ghcr.io/stefaktiv/munus-web:latest" >> "$GITHUB_OUTPUT"
+          else
+            echo "version=main-${GITHUB_SHA::7}" >> "$GITHUB_OUTPUT"
+            echo "tags=ghcr.io/stefaktiv/munus-web:main" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: docker/build-push-action@v6
+        with:
+          context: munus-web
+          platforms: linux/amd64,linux/arm64
+          push: true
+          tags: ${{ steps.version.outputs.tags }}
+          build-args: MUNUS_VERSION=${{ steps.version.outputs.version }}
+          labels: |
+            org.opencontainers.image.source=https://github.com/stefaktiv/munus
+            org.opencontainers.image.title=munus-web
+            org.opencontainers.image.licenses=AGPL-3.0-only
+            org.opencontainers.image.version=${{ steps.version.outputs.version }}
+
+  paket:
+    name: Paket für den Webspace
+    needs: tests
+    if: startsWith(github.ref, 'refs/tags/munus-web-v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: mbstring, intl, pdo_mysql, sodium, zip, gd
+          coverage: none
+
+      - name: Paket bauen
+        working-directory: munus-web
+        run: |
+          VERSION="${GITHUB_REF#refs/tags/munus-web-v}"
+          composer install --no-dev --optimize-autoloader --prefer-dist --no-interaction --no-progress
+          CACHE_STORE=array php artisan filament:assets
+          echo "$VERSION" > version.txt
+          rm -rf tests .github docker/.env
+          cd ..
+          zip -qr "munus-web-$VERSION.zip" munus-web -x 'munus-web/.env' 'munus-web/storage/logs/*.log'
+          echo "PAKET=munus-web-$VERSION.zip" >> "$GITHUB_ENV"
+
+      - name: Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" "$PAKET" --title "munus-web ${GITHUB_REF_NAME#munus-web-v}" \
+            --notes "Webanwendung Munus 2. Installation: munus-web/docs/installation-docker.md (Docker) und munus-web/docs/installation-webspace.md (Webspace). Container-Abbild: ghcr.io/stefaktiv/munus-web:${GITHUB_REF_NAME#munus-web-v}"

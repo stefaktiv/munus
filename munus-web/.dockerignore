@@ -1,0 +1,22 @@
+# Was nicht in das Container-Abbild gehört
+.git
+.github
+.env
+.env.*
+!.env.example
+vendor
+node_modules
+tests
+docs
+onlinekomponente
+bereitstellung
+storage/app/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/logs/*
+storage/*.key
+bootstrap/cache/*.php
+public/storage
+docker/.env
+*.log
