@@ -175,8 +175,14 @@ jobs:
       - name: Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
         run: |
-          VORAB=""
-          if [[ "${GITHUB_REF_NAME#munus-web-v}" == *-* ]]; then VORAB="--prerelease"; fi
-          gh release create "$GITHUB_REF_NAME" "$PAKET" $VORAB --title "munus-web ${GITHUB_REF_NAME#munus-web-v}" \
-            --notes "Webanwendung Munus 2. Installation: munus-web/docs/installation-docker.md (Docker) und munus-web/docs/installation-webspace.md (Webspace). Container-Abbild: ghcr.io/stefaktiv/munus-web:${GITHUB_REF_NAME#munus-web-v}"
+          NOTIZ="Webanwendung Munus 2. Installation: munus-web/docs/installation-docker.md (Docker) und munus-web/docs/installation-webspace.md (Webspace). Container-Abbild: ghcr.io/stefaktiv/munus-web:${GITHUB_REF_NAME#munus-web-v}"
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            # Release wurde auf GitHub schon angelegt: nur das Paket anhängen
+            gh release upload "$GITHUB_REF_NAME" "$PAKET" --clobber
+          else
+            VORAB=""
+            if [[ "${GITHUB_REF_NAME#munus-web-v}" == *-* ]]; then VORAB="--prerelease"; fi
+            gh release create "$GITHUB_REF_NAME" "$PAKET" $VORAB --title "munus-web ${GITHUB_REF_NAME#munus-web-v}" --notes "$NOTIZ"
+          fi
