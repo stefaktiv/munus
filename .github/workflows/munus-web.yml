@@ -176,5 +176,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create "$GITHUB_REF_NAME" "$PAKET" --title "munus-web ${GITHUB_REF_NAME#munus-web-v}" \
+          VORAB=""
+          if [[ "${GITHUB_REF_NAME#munus-web-v}" == *-* ]]; then VORAB="--prerelease"; fi
+          gh release create "$GITHUB_REF_NAME" "$PAKET" $VORAB --title "munus-web ${GITHUB_REF_NAME#munus-web-v}" \
             --notes "Webanwendung Munus 2. Installation: munus-web/docs/installation-docker.md (Docker) und munus-web/docs/installation-webspace.md (Webspace). Container-Abbild: ghcr.io/stefaktiv/munus-web:${GITHUB_REF_NAME#munus-web-v}"
