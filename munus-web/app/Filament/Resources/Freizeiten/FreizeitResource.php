@@ -14,6 +14,7 @@ use App\Filament\Resources\Freizeiten\Seiten\FreizeitBearbeiten;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitenListe;
 use App\Filament\Stammdaten\Bausteine;
 use App\Filament\Verknuepfungen\AnmeldungenRelationManager;
+use App\Models\Buchungskategorie;
 use App\Models\Freizeit;
 use App\Models\Konto;
 use App\Models\Verband;
@@ -152,6 +153,25 @@ class FreizeitResource extends Resource
                         ? 'Leer = Standardkonto: '.$standard->auswahlname()
                         : 'Leer = Standardkonto des Verbands (noch nicht festgelegt, siehe Einstellungen).'),
             ]),
+            // Munus 1: Buchungskategorien für Einnahmen und Ausgaben (Eckdaten der Finanzen)
+            Section::make('Buchungskonten')->columns(2)->columnSpanFull()
+                ->description('Kategorien des Kontenrahmens, in die die Freizeit eingehängt ist. Ohne sie gehen die Buchungen nicht richtig in die Einnahmen-Überschuss-Rechnung ein.')
+                ->schema([
+                    Select::make('buchungskategorie_einnahmen_id')->label('Kategorie der Einnahmen')->native(false)
+                        ->options(fn (?Freizeit $record): array => Buchungskategorie::fuerFreizeiten($record?->buchungskategorie_einnahmen_id))
+                        ->default(fn (): ?int => Freizeit::vorgabeKategorien()['buchungskategorie_einnahmen_id'])
+                        ->placeholder('Noch keine Kategorie')
+                        ->helperText(fn (?Freizeit $record): string => ($nummer = $record?->kontonummer(true)) !== null
+                            ? 'Buchungskonto der Freizeit: '.$nummer
+                            : 'Die Freizeit wird darin mit ihrer ID als Unterkonto geführt, z. B. „80 00-17“.'),
+                    Select::make('buchungskategorie_ausgaben_id')->label('Kategorie der Ausgaben')->native(false)
+                        ->options(fn (?Freizeit $record): array => Buchungskategorie::fuerFreizeiten($record?->buchungskategorie_ausgaben_id))
+                        ->default(fn (): ?int => Freizeit::vorgabeKategorien()['buchungskategorie_ausgaben_id'])
+                        ->placeholder('Noch keine Kategorie')
+                        ->helperText(fn (?Freizeit $record): string => ($nummer = $record?->kontonummer(false)) !== null
+                            ? 'Buchungskonto der Freizeit: '.$nummer
+                            : 'Die Freizeit wird darin mit ihrer ID als Unterkonto geführt, z. B. „80 00-17“.'),
+                ]),
             Section::make('Beschreibung')->columns(2)->columnSpanFull()->schema([
                 TextInput::make('leitung')->label('Leitung')->maxLength(100),
                 TextInput::make('leistungen')->label('Leistungen')->maxLength(255)->placeholder('z. B. Unterkunft, Vollverpflegung, Programm'),

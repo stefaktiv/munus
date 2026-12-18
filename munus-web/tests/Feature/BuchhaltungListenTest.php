@@ -25,6 +25,7 @@ use App\Models\Anmeldung;
 use App\Models\Benutzer;
 use App\Models\Buchung;
 use App\Models\Buchungsart;
+use App\Models\Buchungskategorie;
 use App\Models\Buchungskonto;
 use App\Models\Buchungsschlagwort;
 use App\Models\Freizeit;
@@ -150,7 +151,23 @@ class BuchhaltungListenTest extends TestCase
     {
         $d = (new Euer(2026))->datensaetze();
         $freizeit = $this->zeile($d, 'Konto', '2026');
-        $this->assertSame(['Freizeiten', '100,00 €', '-80,00 €'], [$freizeit['_abschnitt'], $freizeit['Einnahmen'], $freizeit['Ausgaben']]);
+        $this->assertSame(['Freizeiten ohne Buchungskategorie', '100,00 €', '-80,00 €'], [$freizeit['_abschnitt'], $freizeit['Einnahmen'], $freizeit['Ausgaben']]);
+
+        // In die Kategorien eingehängt: Einnahmen unter 80, Ausgaben unter 30, Nummer wie in Munus 1
+        $this->assertSame(Freizeit::vorgabeKategorien(), [
+            'buchungskategorie_einnahmen_id' => Buchungskategorie::query()->where('nummer', 80)->value('id'),
+            'buchungskategorie_ausgaben_id' => Buchungskategorie::query()->where('nummer', 30)->value('id')]);
+        $this->freizeit->update(Freizeit::vorgabeKategorien());
+        $id = $this->freizeit->id;
+        $d = (new Euer(2026))->datensaetze();
+        $einnahmen = $this->zeile($d, 'Konto', '80 00-'.$id);
+        $ausgaben = $this->zeile($d, 'Konto', '30 00-'.$id);
+        $this->assertSame(['80 Freizeiten Einnahmen', '100,00 €', '0,00 €'], [$einnahmen['_abschnitt'], $einnahmen['Einnahmen'], $einnahmen['Ausgaben']]);
+        $this->assertSame(['30 Freizeiten Ausgaben', '0,00 €', '-80,00 €'], [$ausgaben['_abschnitt'], $ausgaben['Einnahmen'], $ausgaben['Ausgaben']]);
+        $this->assertNull($this->zeile($d, 'Konto', '2026'));
+        $this->assertSame('100,00 €', $this->zeile($d, 'Bezeichnung', 'Summe Freizeiten Einnahmen')['Einnahmen']);
+        $this->assertSame('20,00 €', $this->zeile($d, 'Bezeichnung', 'Ergebnis der EÜR 2026')['Saldo']);
+        $this->assertSame('80 00-'.$id, $this->freizeit->refresh()->kontonummer(true));
         $this->assertNull($this->zeile($d, 'Konto', '4121'), 'Die Portobuchung liegt in 2027');
 
         $k = (new EuerKostenrahmen(2027))->datensaetze();

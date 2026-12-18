@@ -33,6 +33,8 @@ use Throwable;
  * - Personen, die es schon gibt (gleicher Name und Geburtstag, siehe Dubletten), werden nicht
  *   angelegt. Kontaktdaten werden wie bei der Übernahme von Onlineanmeldungen zugeordnet: ein
  *   gleiches vorhandenes Kontaktdatum wird verknüpft, sonst neu angelegt.
+ * - Auf Wunsch werden alle Personen des Imports einer Gemeinde oder Organisation zugeordnet
+ *   (Importzuordnung), auch schon vorhandene, wenn es genau eine gleiche Person gibt.
  */
 final class Personenimport
 {
@@ -241,16 +243,20 @@ final class Personenimport
 
     /**
      * Legt die geprüften Zeilen an; Zeilen mit Fehlern und vorhandene Personen werden übersprungen.
+     * Mit einer Zuordnung kommen die neuen Personen und (falls gewünscht) eindeutig vorhandene in
+     * die Gemeinde oder Organisation; bei mehreren gleichen Personen wird nichts zugeordnet.
      *
      * @param  list<array{zeile: int, daten: array<string, mixed>, geschlecht_aus: string|null, dubletten: list<int>, fehler: list<string>, hinweise: list<string>}>  $geprueft
-     * @return array{angelegt: list<int>, vorhanden: int, fehlerhaft: int}
+     * @return array{angelegt: list<int>, vorhanden: int, fehlerhaft: int, zugeordnet: list<int>, mehrdeutig: list<int>}
      */
-    public function importieren(array $geprueft, string $dateiname): array
+    public function importieren(array $geprueft, string $dateiname, ?Importzuordnung $zuordnung = null): array
     {
         $angelegt = [];
         $vorhanden = 0;
         $fehlerhaft = 0;
-        DB::transaction(function () use ($geprueft, &$angelegt, &$vorhanden, &$fehlerhaft, $dateiname): void {
+        $zugeordnet = [];
+        $mehrdeutig = [];
+        DB::transaction(function () use ($geprueft, &$angelegt, &$vorhanden, &$fehlerhaft, &$zugeordnet, &$mehrdeutig, $dateiname, $zuordnung): void {
             foreach ($geprueft as $zeile) {
                 if ($zeile['fehler'] !== []) {
                     $fehlerhaft++;
@@ -259,20 +265,34 @@ final class Personenimport
                 }
                 if ($zeile['dubletten'] !== []) {
                     $vorhanden++;
+                    if ($zuordnung?->vorhandeneZuordnen) {
+                        if (count($zeile['dubletten']) > 1) {
+                            $mehrdeutig[] = $zeile['zeile'];
+                        } elseif ($zuordnung->zuordnen(Person::query()->findOrFail($zeile['dubletten'][0]))) {
+                            $zugeordnet[] = $zeile['dubletten'][0];
+                        }
+                    }
 
                     continue;
                 }
-                $angelegt[] = $this->anlegen($zeile['daten'])->id;
+                $person = $this->anlegen($zeile['daten']);
+                $angelegt[] = $person->id;
+                if ($zuordnung?->zuordnen($person)) {
+                    $zugeordnet[] = $person->id;
+                }
             }
             Protokolleintrag::query()->create([
                 'zeitpunkt' => now(), 'benutzer_id' => Auth::id(), 'aktion' => Protokolleintrag::ANGELEGT,
-                'tabelle' => 'personen', 'datensatz_id' => null, 'aenderungen' => ['ids' => $angelegt],
+                'tabelle' => 'personen', 'datensatz_id' => null,
+                'aenderungen' => ['ids' => $angelegt, ...($zuordnung ? ['zugeordnet' => $zugeordnet] : [])],
                 'hinweis' => Str::limit('Import aus „'.$dateiname.'“: '.count($angelegt).' Personen angelegt, '
-                    .$vorhanden.' schon vorhanden, '.$fehlerhaft.' fehlerhaft', 250),
+                    .$vorhanden.' schon vorhanden, '.$fehlerhaft.' fehlerhaft'
+                    .($zuordnung ? '; '.count($zugeordnet).' zugeordnet: '.$zuordnung->beschreibung() : ''), 250),
             ]);
         });
 
-        return ['angelegt' => $angelegt, 'vorhanden' => $vorhanden, 'fehlerhaft' => $fehlerhaft];
+        return ['angelegt' => $angelegt, 'vorhanden' => $vorhanden, 'fehlerhaft' => $fehlerhaft,
+            'zugeordnet' => $zugeordnet, 'mehrdeutig' => $mehrdeutig];
     }
 
     /** @param  array<string, mixed>  $d */

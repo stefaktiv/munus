@@ -94,9 +94,10 @@ class Buchungsart extends Modell
     /**
      * Wofür gebucht wird; danach richtet sich die Auswahl (Munus 1: Prod_Aufruf_Buchungsart).
      * „konto“: auf ein Buchungskonto, „person“: auf ein Buchungskonto mit Person, „freizeit“:
-     * auf eine Freizeit oder Anmeldung, „planung“: Planwert der Kalkulation.
+     * auf eine Freizeit (Aufrufart 5), „anmeldung“: auf eine Anmeldung (Aufrufart 1),
+     * „planung“: Planwert der Kalkulation.
      */
-    public const ZWECKE = ['konto', 'person', 'freizeit', 'planung'];
+    public const ZWECKE = ['konto', 'person', 'freizeit', 'anmeldung', 'planung'];
 
     public $incrementing = false;
 
@@ -120,9 +121,11 @@ class Buchungsart extends Modell
 
     /**
      * Passt die Art zum Zweck? Beim Verbuchen eines Umsatzes (Geldbewegung) entfallen Planwerte
-     * und Forderungen (Munus 1: Merkmal Kostenvoranschlag).
+     * und Forderungen (Munus 1: Merkmal Kostenvoranschlag). Bei Anmeldungen gibt es zuerst nur
+     * die Arten „Bei der Anmeldung von Hand“, bei stornierten Anmeldungen dazu die
+     * Stornogebühren (53); die übrigen (z. B. 51, 54, 153, 154) nur mit $weitere.
      */
-    public function passtZu(string $zweck, bool $umsatz = false): bool
+    public function passtZu(string $zweck, bool $umsatz = false, ?Anmeldung $anmeldung = null, bool $weitere = false): bool
     {
         if ($umsatz && $this->kostenvoranschlag) {
             return false;
@@ -131,9 +134,26 @@ class Buchungsart extends Modell
         return match ($zweck) {
             'konto' => ! $this->bei_anmeldung && ! $this->je_anmeldung,
             'person' => $this->mit_person && ! $this->bei_anmeldung,
-            'freizeit' => $this->bei_freizeit || $this->bei_anmeldung,
+            'freizeit' => $this->bei_freizeit && ! $this->bei_anmeldung,
+            'anmeldung' => $this->bei_anmeldung
+                && ($weitere || $this->bei_anmeldung_manuell
+                    || ($anmeldung !== null && ($anmeldung->absage || $anmeldung->stornierung) && in_array($this->id, Teilnehmerkonto::STORNOGEBUEHREN, true)))
+                && ($anmeldung === null || $this->passtZuAnmeldung($anmeldung)),
             'planung' => $this->bei_freizeit && $this->kostenvoranschlag && ! $this->bei_anmeldung,
             default => false,
+        };
+    }
+
+    /**
+     * Passt die Art zum Vorzeichen des Betrags (Munus 1: Buchungsart_auswählen)? Positive Beträge
+     * nur Arten unter 100, negative nur über 100, 100 (Kostenrahmen) beides; ohne Betrag alle.
+     */
+    public function passtZuBetrag(?float $betrag): bool
+    {
+        return match (true) {
+            $betrag === null || $betrag == 0.0 => true,
+            $betrag > 0 => $this->vorzeichen() >= 0,
+            default => $this->vorzeichen() <= 0,
         };
     }
 
@@ -142,34 +162,25 @@ class Buchungsart extends Modell
      *
      * @return list<int>
      */
-    public static function erlaubt(string $zweck, bool $umsatz = false, ?int $aktuell = null): array
+    public static function erlaubt(string $zweck, bool $umsatz = false, ?int $aktuell = null, ?float $betrag = null,
+        ?Anmeldung $anmeldung = null, bool $weitere = false): array
     {
         return self::query()->orderBy('id')->get()
-            ->filter(fn (self $a): bool => $a->id === $aktuell || $a->passtZu($zweck, $umsatz))
+            ->filter(fn (self $a): bool => $a->id === $aktuell
+                || ($a->passtZu($zweck, $umsatz, $anmeldung, $weitere) && $a->passtZuBetrag($betrag)))
             ->pluck('id')->values()->all();
     }
 
     /**
-     * Auswahlliste für einen Zweck. Bei Freizeiten gegliedert wie in Munus 1: zuerst die Arten
-     * der Freizeit, dann die üblichen der Anmeldung (Merkmal „Bei der Anmeldung von Hand“),
-     * dann die übrigen der Anmeldung (sonst meist automatisch gebucht, z. B. 51, 53, 154).
+     * Auswahlliste für einen Zweck: Nummer und Titel.
      *
-     * @return array<int|string, string|array<int, string>>
+     * @return array<int, string>
      */
-    public static function auswahl(string $zweck, bool $umsatz = false, ?int $aktuell = null): array
+    public static function auswahl(string $zweck, bool $umsatz = false, ?int $aktuell = null, ?float $betrag = null,
+        ?Anmeldung $anmeldung = null, bool $weitere = false): array
     {
-        $arten = self::query()->whereIn('id', self::erlaubt($zweck, $umsatz, $aktuell))->orderBy('id')->get();
-        $text = fn (self $a): string => $a->id.' '.$a->titel;
-        if ($zweck !== 'freizeit') {
-            return $arten->mapWithKeys(fn (self $a): array => [$a->id => $text($a)])->all();
-        }
-
-        return collect([
-            'Freizeit' => $arten->filter(fn (self $a): bool => ! $a->bei_anmeldung),
-            'Anmeldung' => $arten->filter(fn (self $a): bool => $a->bei_anmeldung_manuell),
-            'Anmeldung, seltener' => $arten->filter(fn (self $a): bool => $a->nurAutomatisch()),
-        ])->filter(fn ($gruppe): bool => $gruppe->isNotEmpty())
-            ->map(fn ($gruppe): array => $gruppe->mapWithKeys(fn (self $a): array => [$a->id => $text($a)])->all())->all();
+        return self::query()->whereIn('id', self::erlaubt($zweck, $umsatz, $aktuell, $betrag, $anmeldung, $weitere))->orderBy('id')->get()
+            ->mapWithKeys(fn (self $a): array => [$a->id => $a->id.' '.$a->titel])->all();
     }
 
     /**

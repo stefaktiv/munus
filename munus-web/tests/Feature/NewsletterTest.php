@@ -15,6 +15,7 @@ use App\Models\Person;
 use App\Models\Rolle;
 use App\Online\Abholen;
 use App\Online\Hochladen;
+use App\Versand\Abmeldung;
 use App\Versand\Empfaengerauswahl;
 use App\Versand\Serienmail;
 use Database\Seeders\MusterPersonenSeeder;
@@ -178,12 +179,20 @@ class NewsletterTest extends TestCase
         $this->assertSame('Abonnenten eines Newsletters: Rundbrief', $versand->empfaengerkreis);
         Serienmail::paket($versand);
 
+        // Abmeldung mit einem Klick (RFC 8058): Link je Adresse signiert, Groß- und Kleinschreibung gleich
+        $signatur = hash_hmac('sha256', 'newsletterabmeldung|max.mustermann@example.org', str_repeat('MusterSchluessel', 3));
+        $link = 'https://anmeldung.example.org/newsletterabmeldung.php?ea=max.mustermann%40example.org&s='.$signatur;
+        $this->assertSame($link, Abmeldung::link('max.mustermann@example.org'));
+        $this->assertSame($signatur, Abmeldung::signatur(' Max.Mustermann@Example.org '));
+        $this->assertNotSame($signatur, Abmeldung::signatur('erika.mustermann@example.org'));
+
         Mail::assertSent(SerienmailNachricht::class, 2);
         Mail::assertSent(SerienmailNachricht::class, fn (SerienmailNachricht $m): bool => $m->hasTo('max.mustermann@example.org')
             && str_contains($m->inhaltHtml, 'Lieber Max')
-            && str_contains($m->inhaltHtml, 'https://anmeldung.example.org/newslettersperre.php?ea=max.mustermann%40example.org')
-            && str_contains($m->klartext, 'Keine Newsletter mehr erhalten: https://anmeldung.example.org/newslettersperre.php?ea=max.mustermann%40example.org')
-            && $m->headers()->text['List-Unsubscribe'] === '<https://anmeldung.example.org/newslettersperre.php?ea=max.mustermann%40example.org>');
+            && str_contains($m->inhaltHtml, e($link))
+            && str_contains($m->klartext, 'Keine Newsletter mehr erhalten: '.$link)
+            && $m->headers()->text['List-Unsubscribe'] === '<'.$link.'>'
+            && $m->headers()->text['List-Unsubscribe-Post'] === 'List-Unsubscribe=One-Click');
         Mail::assertSent(SerienmailNachricht::class, fn (SerienmailNachricht $m): bool => $m->hasTo('leser@example.org')
             && str_contains($m->inhaltHtml, 'Hallo leser@example.org'));
 
@@ -193,7 +202,13 @@ class NewsletterTest extends TestCase
         $this->assertFalse($versand->newsletter);
         Serienmail::paket($versand);
         Mail::assertSent(SerienmailNachricht::class, fn (SerienmailNachricht $m): bool => $m->hasTo('erika.mustermann@example.org')
-            && ! str_contains($m->inhaltHtml, 'newslettersperre.php') && $m->headers()->text === []);
+            && ! str_contains($m->inhaltHtml, 'newsletterabmeldung.php') && $m->headers()->text === []);
+
+        // Testmail eines Newsletters: Der Abmeldelink gilt dem Benutzer, nicht dem ersten Empfänger
+        Serienmail::testmail('Rundbrief', '{Anrede}', [], Empfaengerauswahl::person($person), $this->benutzer, true);
+        Mail::assertSent(SerienmailNachricht::class, fn (SerienmailNachricht $m): bool => $m->betreffzeile === '[Testmail] Rundbrief'
+            && str_contains($m->klartext, Abmeldung::link($this->benutzer->emailadresse))
+            && ! str_contains($m->klartext, 'ea=erika.mustermann'));
 
         // Mit Newslettersperre beachten gilt die Mail als Newsletter; ohne Onlinekomponente bittet der Hinweis um Antwort
         config(['munus.online.adresse' => null]);

@@ -39,7 +39,7 @@ abstract class Buchungsliste extends Buchhaltungsliste
     public function datensaetze(): array
     {
         $buchungen = $this->abfrage()->whereBetween('datum', [$this->beginn()->toDateString(), $this->ende()->toDateString()])
-            ->with(['buchungsart', 'buchungskonto.kategorie', 'freizeit', 'person'])->orderBy('datum')->orderBy('id')->get();
+            ->with(['buchungsart', 'buchungskonto.kategorie', 'freizeit.kategorieEinnahmen', 'freizeit.kategorieAusgaben', 'person'])->orderBy('datum')->orderBy('id')->get();
         $zeilen = [];
         $summen = [];
         foreach ($buchungen as $b) {

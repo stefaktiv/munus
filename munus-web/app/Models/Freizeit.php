@@ -21,6 +21,8 @@ use Illuminate\Validation\ValidationException;
  * @property string|null $titel_zusatz
  * @property Carbon|null $beginn
  * @property Carbon|null $ende
+ * @property int|null $buchungskategorie_einnahmen_id
+ * @property int|null $buchungskategorie_ausgaben_id
  */
 class Freizeit extends Modell
 {
@@ -57,7 +59,7 @@ class Freizeit extends Modell
         'altersgruppe', 'alter_min', 'alter_max', 'teilnehmer_min', 'teilnehmer_max', 'geschlecht_egal',
         'teilnehmer_max_maennlich', 'teilnehmer_max_weiblich',
         'preis', 'anzahlung', 'mitarbeiterpreis', 'fruehbucherrabatt', 'fruehbucherrabatt_bis', 'fruehbucherpreis',
-        'gruppenrabatt', 'gruppenpreis', 'preis_hinweis', 'konto_id',
+        'gruppenrabatt', 'gruppenpreis', 'preis_hinweis', 'konto_id', 'buchungskategorie_einnahmen_id', 'buchungskategorie_ausgaben_id',
         'leitung', 'beschreibung', 'leistungen', 'leistungen_extern',
         'bestaetigungsart', 'logo', 'veroeffentlichung', 'gruppen', 'schwimmbadbesuch', 'fuehrungszeugnis_erforderlich',
         ...self::ONLINEFELDER];
@@ -80,6 +82,7 @@ class Freizeit extends Modell
             'beginn' => 'datetime', 'ende' => 'datetime', 'anmeldeschluss' => 'date', 'fruehbucherrabatt_bis' => 'date',
             'alter_min' => 'integer', 'alter_max' => 'integer', 'teilnehmer_min' => 'integer', 'teilnehmer_max' => 'integer',
             'teilnehmer_max_maennlich' => 'integer', 'teilnehmer_max_weiblich' => 'integer',
+            'buchungskategorie_einnahmen_id' => 'integer', 'buchungskategorie_ausgaben_id' => 'integer',
             'preis' => 'decimal:2', 'anzahlung' => 'decimal:2', 'mitarbeiterpreis' => 'decimal:2',
             'fruehbucherpreis' => 'decimal:2', 'gruppenpreis' => 'decimal:2',
             'geschlecht_egal' => 'boolean', 'fruehbucherrabatt' => 'boolean', 'gruppenrabatt' => 'boolean',
@@ -110,6 +113,58 @@ class Freizeit extends Modell
     public function konto(): BelongsTo
     {
         return $this->belongsTo(Konto::class);
+    }
+
+    /** Buchungskategorie der Einnahmen (Munus 1: BUK_ID_Einnahmen); die Freizeit ist darin ein Unterkonto. */
+    public function kategorieEinnahmen(): BelongsTo
+    {
+        return $this->belongsTo(Buchungskategorie::class, 'buchungskategorie_einnahmen_id');
+    }
+
+    /** Buchungskategorie der Ausgaben (Munus 1: BUK_ID_Ausgaben) */
+    public function kategorieAusgaben(): BelongsTo
+    {
+        return $this->belongsTo(Buchungskategorie::class, 'buchungskategorie_ausgaben_id');
+    }
+
+    /**
+     * Buchungskonto der Freizeit für Einnahmen oder Ausgaben wie in Munus 1: Kategorie, „00“ und
+     * die ID der Freizeit, z. B. „80 00-17“. Ohne Kategorie null.
+     */
+    public function kontonummer(bool $einnahmen): ?string
+    {
+        $kategorie = $einnahmen ? $this->kategorieEinnahmen : $this->kategorieAusgaben;
+
+        return $kategorie !== null ? sprintf('%02d 00-%d', $kategorie->nummer, $this->id) : null;
+    }
+
+    /** Fehlt eine der beiden Kategorien, gehen die Buchungen nicht richtig in die EÜR ein. */
+    public function kategorienFehlen(): bool
+    {
+        return $this->buchungskategorie_einnahmen_id === null || $this->buchungskategorie_ausgaben_id === null;
+    }
+
+    /**
+     * Vorgabe für eine neue Freizeit: die Kategorien der zuletzt angelegten Freizeit, sonst bei
+     * genau zwei Kategorien für Freizeiten die kleinere Nummer für Ausgaben, die größere für
+     * Einnahmen (wie in der Vorlage des Kontenrahmens 30 und 80).
+     *
+     * @return array{buchungskategorie_einnahmen_id: ?int, buchungskategorie_ausgaben_id: ?int}
+     */
+    public static function vorgabeKategorien(): array
+    {
+        $erlaubt = array_keys(Buchungskategorie::fuerFreizeiten());
+        $letzte = static::withTrashed()->whereNotNull('buchungskategorie_einnahmen_id')->whereNotNull('buchungskategorie_ausgaben_id')
+            ->latest('id')->first();
+        if ($letzte !== null && in_array($letzte->buchungskategorie_einnahmen_id, $erlaubt, true)
+            && in_array($letzte->buchungskategorie_ausgaben_id, $erlaubt, true)) {
+            return ['buchungskategorie_einnahmen_id' => $letzte->buchungskategorie_einnahmen_id,
+                'buchungskategorie_ausgaben_id' => $letzte->buchungskategorie_ausgaben_id];
+        }
+
+        return count($erlaubt) === 2
+            ? ['buchungskategorie_einnahmen_id' => $erlaubt[1], 'buchungskategorie_ausgaben_id' => $erlaubt[0]]
+            : ['buchungskategorie_einnahmen_id' => null, 'buchungskategorie_ausgaben_id' => null];
     }
 
     /** Konto für Zahlungen: das Konto der Freizeit, wenn es gesetzt ist, sonst das Standardkonto des Verbands */

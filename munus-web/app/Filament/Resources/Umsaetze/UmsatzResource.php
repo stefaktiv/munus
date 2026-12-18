@@ -24,6 +24,7 @@ use Filament\Resources\Resource;
 use Filament\Schemas\Components\Section;
 use Filament\Schemas\Schema;
 use Filament\Support\Enums\Alignment;
+use Filament\Support\Enums\Width;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
@@ -174,7 +175,7 @@ class UmsatzResource extends Resource
             ->fillForm(fn (Umsatz $record): array => $record->vorschlag())
             // Das Formular gehört zu einer neuen Buchung, nicht zum Umsatz der Zeile
             ->schema(fn (Schema $schema): Schema => $schema->model(Buchung::class)->components(BuchungResource::felder(umsatz: true)))
-            ->modalSubmitActionLabel('Buchen')
+            ->modalSubmitActionLabel('Buchen')->modalWidth(Width::SixExtraLarge)
             ->action(function (Umsatz $record, array $data, Action $action): void {
                 BuchungResource::sicher($action, fn (): Buchung => $record->buchungen()->create($data));
                 $rest = $record->restbetrag();

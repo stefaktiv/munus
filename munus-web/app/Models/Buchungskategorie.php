@@ -36,6 +36,19 @@ class Buchungskategorie extends Modell
         return $this->hasMany(Buchungskonto::class)->orderBy('nummer');
     }
 
+    /**
+     * Kategorien, in die sich Freizeiten einhängen lassen (Merkmal „freizeiten“, innerhalb der EÜR),
+     * nach Nummer, für die Auswahl an der Freizeit.
+     *
+     * @return array<int, string>
+     */
+    public static function fuerFreizeiten(?int ...$aktuell): array
+    {
+        return static::query()->where(fn ($q) => $q->where('freizeiten', true)->where('ausserhalb_euer', false)->where('aktuell', true))
+            ->orWhereIn('id', array_filter($aktuell))
+            ->orderBy('nummer')->get()->mapWithKeys(fn (self $k): array => [$k->id => $k->bezeichnung()])->all();
+    }
+
     /** z. B. „41 Verwaltung, Organisation“ */
     public function bezeichnung(): string
     {

@@ -29,6 +29,6 @@ class EuerEinzelposten extends Buchungsliste
     protected function abschnittVon(Buchung $buchung): ?string
     {
         return $buchung->buchungskonto ? $buchung->buchungskonto->kontonummer().' '.$buchung->buchungskonto->titel
-            : 'Freizeit: '.$buchung->freizeit?->bezeichnung();
+            : trim(($buchung->freizeit?->kontonummer($buchung->betrag > 0) ?? 'Freizeit').' '.$buchung->freizeit?->bezeichnung());
     }
 }

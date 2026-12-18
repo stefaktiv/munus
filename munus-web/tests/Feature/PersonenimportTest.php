@@ -5,9 +5,14 @@ namespace Tests\Feature;
 use App\Filament\Pages\Personenimport as ImportSeite;
 use App\Models\Adresse;
 use App\Models\Benutzer;
+use App\Models\Gemeinde;
+use App\Models\Organisation;
 use App\Models\Person;
+use App\Models\PersonGemeinde;
+use App\Models\PersonOrganisation;
 use App\Models\Protokolleintrag;
 use App\Models\Recht;
+use App\Stammdaten\Importzuordnung;
 use App\Stammdaten\Personenimport;
 use Database\Seeders\MusterStammdatenSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -116,6 +121,77 @@ class PersonenimportTest extends TestCase
         $this->assertTrue(Protokolleintrag::query()->where('hinweis', 'like', 'Import aus „liste.csv“: 2 Personen angelegt%')->exists());
     }
 
+    /** @return list<array{zeile: int, daten: array<string, mixed>, geschlecht_aus: string|null, dubletten: list<int>, fehler: list<string>, hinweise: list<string>}> */
+    private function gepruefteZeilen(string $csv): array
+    {
+        $pfad = tempnam(sys_get_temp_dir(), 'imp');
+        file_put_contents($pfad, $csv);
+        $gelesen = Personenimport::lesen($pfad, 'liste.csv');
+        @unlink($pfad);
+
+        return (new Personenimport)->pruefen($gelesen['zeilen'], Personenimport::zuordnungVorschlagen($gelesen['kopf']));
+    }
+
+    public function test_zuordnung_zu_einer_gemeinde_mit_aufgabe(): void
+    {
+        $gemeinde = Gemeinde::query()->where('name', 'Gemeinde Nord')->firstOrFail();
+        // Vorhandene Person schon in der Gemeinde (Mitglied), ohne Aufgabe
+        $vorhanden = Person::query()->create(['nachname' => 'Muster', 'vorname' => 'Mia', 'geschlecht' => 20, 'geburtsdatum' => '2010-05-05']);
+        PersonGemeinde::query()->create(['person_id' => $vorhanden->id, 'gemeinde_id' => $gemeinde->id, 'mitglied' => true, 'quelle' => 'Telefonat']);
+        // Zwei gleiche Personen: mehrdeutig
+        foreach ([1, 2] as $_) {
+            Person::query()->create(['nachname' => 'Doppelt', 'vorname' => 'Dora', 'geschlecht' => 20, 'geburtsdatum' => '2011-01-01']);
+        }
+
+        $geprueft = $this->gepruefteZeilen("Nachname;Vorname;Geburtsdatum;Geschlecht\r\n"
+            ."Neu;Nina;02.02.2012;w\r\nMuster;Mia;05.05.2010;w\r\nDoppelt;Dora;01.01.2011;w\r\n");
+        $zuordnung = Importzuordnung::ausFormular(['ziel' => 'gemeinde', 'gemeinde_id' => (string) $gemeinde->id,
+            'freundesliste' => true, 'funktion' => '10200', 'art' => '10', 'vorhandene' => true]);
+        $ergebnis = (new Personenimport)->importieren($geprueft, 'gemeinde.csv', $zuordnung);
+
+        $nina = Person::query()->where('vorname', 'Nina')->firstOrFail();
+        $this->assertSame([$nina->id, $vorhanden->id], $ergebnis['zugeordnet']);
+        $this->assertSame([4], $ergebnis['mehrdeutig'], 'Zeile 4 (Dora) gibt es zweimal');
+
+        $neu = PersonGemeinde::query()->where('person_id', $nina->id)->sole();
+        $this->assertSame([$gemeinde->id, true, false, 'Import'], [$neu->gemeinde_id, $neu->freundesliste, (bool) $neu->mitglied, $neu->quelle]);
+        $this->assertSame(['Jungschararbeit (Ehrenamtlicher Mitarbeiter)'], $neu->aufgaben->map->bezeichnung()->all());
+        $this->assertSame(today()->toDateString(), $neu->aufgaben->first()->beginn->toDateString());
+
+        // Vorhandene Zuordnung ergänzt, nicht verdoppelt
+        $alt = PersonGemeinde::query()->where('person_id', $vorhanden->id)->sole();
+        $this->assertSame([true, true, 'Telefonat', 1], [$alt->mitglied, $alt->freundesliste, $alt->quelle, $alt->aufgaben()->count()]);
+        $this->assertSame(0, PersonGemeinde::query()->whereIn('person_id', Person::query()->where('nachname', 'Doppelt')->pluck('id'))->count());
+        $this->assertTrue(Protokolleintrag::query()->where('hinweis', 'like', '%2 zugeordnet: Gemeinde Nord Musterstadt (Freundesliste, Jungschararbeit (Ehrenamtlicher Mitarbeiter))')->exists());
+
+        // Ein zweiter Import derselben Datei ändert nichts mehr
+        $wieder = (new Personenimport)->importieren($this->gepruefteZeilen("Nachname;Vorname;Geburtsdatum\r\nNeu;Nina;02.02.2012\r\n"), 'gemeinde.csv', $zuordnung);
+        $this->assertSame([[], []], [$wieder['angelegt'], $wieder['zugeordnet']]);
+        $this->assertSame(1, PersonGemeinde::query()->where('person_id', $nina->id)->sole()->aufgaben()->count());
+    }
+
+    public function test_zuordnung_zu_einer_organisation_und_ohne_vorhandene(): void
+    {
+        $organisation = Organisation::query()->where('name', 'Musterdruckerei GmbH')->firstOrFail();
+        $vorhanden = Person::query()->create(['nachname' => 'Muster', 'vorname' => 'Max', 'geschlecht' => 10, 'geburtsdatum' => '1980-03-03']);
+
+        $zuordnung = Importzuordnung::ausFormular(['ziel' => 'organisation', 'organisation_id' => $organisation->id,
+            'organisation_art' => 3, 'zusatz' => 'Vertrieb', 'vorhandene' => false]);
+        $this->assertSame('Musterdruckerei GmbH (Ansprechpartner, Vertrieb)', $zuordnung->beschreibung());
+        $ergebnis = (new Personenimport)->importieren($this->gepruefteZeilen("Nachname;Vorname;Geburtsdatum\r\n"
+            ."Neu;Nils;04.04.1990\r\nMuster;Max;03.03.1980\r\n"), 'firma.csv', $zuordnung);
+
+        $nils = Person::query()->where('vorname', 'Nils')->firstOrFail();
+        $this->assertSame([$nils->id], $ergebnis['zugeordnet']);
+        $this->assertSame([$organisation->id, 3, 'Vertrieb'], array_values(PersonOrganisation::query()->where('person_id', $nils->id)->sole()
+            ->only(['organisation_id', 'art', 'zusatz'])));
+        $this->assertSame(0, PersonOrganisation::query()->where('person_id', $vorhanden->id)->count(), 'Vorhandene nicht zugeordnet');
+
+        // Ohne Auswahl: keine Zuordnung
+        $this->assertNull(Importzuordnung::ausFormular(['ziel' => null]));
+        $this->assertNull(Importzuordnung::ausFormular(['ziel' => 'gemeinde', 'gemeinde_id' => null]));
+    }
+
     public function test_xlsx_mit_datumszellen(): void
     {
         $pfad = tempnam(sys_get_temp_dir(), 'imp').'.xlsx';
@@ -144,10 +220,18 @@ class PersonenimportTest extends TestCase
             ->assertSet('kopf', ['Nachname', 'Vorname', 'Geschlecht'])
             ->assertSchemaStateSet(['zuordnung.nachname' => 0, 'zuordnung.geschlecht' => 2])
             ->assertSee('wird angelegt')
+            ->assertDontSee('zugeordnet')
+            ->fillForm(['zuweisung.ziel' => 'gemeinde'])
+            ->call('importieren')
+            ->assertHasFormErrors(['zuweisung.gemeinde_id' => 'required'])
+            ->fillForm(['zuweisung.gemeinde_id' => Gemeinde::query()->where('name', 'Gemeinde im Tal')->value('id'), 'zuweisung.mitglied' => true])
+            ->assertSee('wird angelegt und zugeordnet')
             ->call('importieren')
             ->assertHasNoFormErrors()
+            ->assertSee('Zugeordnet: 1 Person zu Gemeinde im Tal Talhausen (Mitglied).')
             ->assertSet('kopf', []);
         $this->assertSame(20, Person::query()->where('vorname', 'Lena')->value('geschlecht'));
+        $this->assertTrue(Person::query()->where('vorname', 'Lena')->firstOrFail()->personGemeinde()->sole()->mitglied);
         $this->assertSame([], Storage::disk('local')->allFiles(ImportSeite::ORDNER), 'Datei nach dem Import gelöscht');
 
         $ohne = Benutzer::factory()->create();

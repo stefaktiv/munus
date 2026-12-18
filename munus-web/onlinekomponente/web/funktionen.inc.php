@@ -113,6 +113,24 @@ function Seitenfuss_einfuegen(string $ausgabe): string
 }
 
 /**
+ * Signatur des Abmeldelinks eines Newsletters (Abmeldung mit einem Klick). Munus bildet sie mit
+ * demselben Schlüssel ($VER_HMAC_Schluessel); die feste Vorsilbe trennt sie von den Signaturen
+ * der Schnittstelle.
+ */
+function Newsletterabmeldung_Signatur(string $email): string
+{
+    global $VER_HMAC_Schluessel;
+    return hash_hmac("sha256", "newsletterabmeldung|" . mb_strtolower(trim($email)), (string)$VER_HMAC_Schluessel);
+}
+
+/** Passt die Signatur zur Mailadresse? (zeitkonstanter Vergleich) */
+function Newsletterabmeldung_gueltig(string $email, string $signatur): bool
+{
+    return trim($email) !== "" && strlen($email) <= 255 && preg_match('/^[0-9a-f]{64}$/', $signatur) === 1
+        && hash_equals(Newsletterabmeldung_Signatur($email), $signatur);
+}
+
+/**
  * Prüfsumme über Formularwerte, um Manipulationen zwischen den Formularschritten
  * zu erkennen (HMAC mit dem geheimen Wert $VER_SHA_Salt).
  */

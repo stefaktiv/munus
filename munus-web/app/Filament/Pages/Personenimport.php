@@ -2,20 +2,30 @@
 
 namespace App\Filament\Pages;
 
+use App\Filament\Stammdaten\Bausteine;
+use App\Models\Gemeinde;
 use App\Models\Katalogwert;
+use App\Models\Organisation;
 use App\Models\Person;
+use App\Models\PersonGemeindeAufgabe;
+use App\Models\PersonOrganisation;
+use App\Stammdaten\Importzuordnung;
 use App\Stammdaten\Personenimport as Import;
 use BackedEnum;
 use Filament\Actions\Action;
 use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Select;
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Toggle;
 use Filament\Notifications\Notification;
 use Filament\Pages\Page;
 use Filament\Schemas\Components\Actions;
+use Filament\Schemas\Components\Component;
 use Filament\Schemas\Components\EmbeddedSchema;
 use Filament\Schemas\Components\Form;
 use Filament\Schemas\Components\Section;
 use Filament\Schemas\Components\Text;
+use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Illuminate\Support\Facades\Storage;
@@ -27,7 +37,8 @@ use UnitEnum;
 
 /**
  * Personen aus Excel oder CSV importieren (Munus 1: „Excelimport“; Recht „Daten importieren“).
- * Ablauf: Datei wählen, Spalten zuordnen, Vorschau prüfen, importieren.
+ * Ablauf: Datei wählen, Spalten zuordnen, auf Wunsch einer Gemeinde oder Organisation zuordnen,
+ * Vorschau prüfen, importieren.
  *
  * @property-read Schema $form
  */
@@ -95,12 +106,53 @@ class Personenimport extends Page
                 ->schema(collect(Import::FELDER)->map(fn (string $bezeichnung, string $feld): Select => Select::make('zuordnung.'.$feld)
                     ->label($bezeichnung)->options($spalten)->placeholder('nicht übernehmen')->live()
                     ->required($feld === 'nachname'))->values()->all()),
-            Section::make('3. Vorschau')->visible(fn (): bool => $this->kopf !== [])
+            Section::make('3. Zuordnung (freiwillig)')->columns(3)->visible(fn (): bool => $this->kopf !== [])
+                ->description('Alle Personen dieses Imports einer Gemeinde oder Organisation zuordnen.')
+                ->schema(self::zuordnungsfelder()),
+            Section::make('4. Vorschau')->visible(fn (): bool => $this->kopf !== [])
                 ->schema([Text::make(fn (): HtmlString => $this->vorschau())]),
             Section::make('Ergebnis')->visible(fn (): bool => $this->ergebnis !== [])
                 ->schema([Text::make(fn (): HtmlString => new HtmlString('<ul class="list-disc ps-5 text-sm">'
                     .collect($this->ergebnis)->map(fn (string $z): string => '<li>'.e($z).'</li>')->implode('').'</ul>'))]),
         ]);
+    }
+
+    /** @return list<Component> */
+    private static function zuordnungsfelder(): array
+    {
+        $ziel = fn (string $wert): \Closure => fn (Get $get): bool => $get('zuweisung.ziel') === $wert;
+
+        return [
+            Select::make('zuweisung.ziel')->label('Zuordnen zu')->placeholder('keine Zuordnung')->live()
+                ->options([Importzuordnung::GEMEINDE => 'Gemeinde', Importzuordnung::ORGANISATION => 'Organisation']),
+            Select::make('zuweisung.gemeinde_id')->label('Gemeinde')->searchable()->live()->columnSpan(2)
+                ->options(fn (): array => Gemeinde::query()->where('aktuell', true)->orderBy('name')->get()
+                    ->mapWithKeys(fn (Gemeinde $g): array => [$g->id => $g->bezeichnung()])->all())
+                ->visible($ziel(Importzuordnung::GEMEINDE))->required($ziel(Importzuordnung::GEMEINDE)),
+            Toggle::make('zuweisung.mitglied')->label('Mitglied')->live()->visible($ziel(Importzuordnung::GEMEINDE)),
+            Toggle::make('zuweisung.freundesliste')->label('Freundesliste')->live()->visible($ziel(Importzuordnung::GEMEINDE)),
+            Toggle::make('zuweisung.dauerbesuch')->label('Besucht die Gemeinde')->live()->visible($ziel(Importzuordnung::GEMEINDE)),
+            Bausteine::katalogfeld('zuweisung.funktion', 'Aufgabe', PersonGemeindeAufgabe::KATALOG_FUNKTION)->live()
+                ->placeholder('keine Aufgabe')->visible($ziel(Importzuordnung::GEMEINDE)),
+            Bausteine::katalogfeld('zuweisung.art', 'Art der Mitarbeit', PersonGemeindeAufgabe::KATALOG_ART)->live()
+                ->visible(fn (Get $get): bool => $get('zuweisung.ziel') === Importzuordnung::GEMEINDE && filled($get('zuweisung.funktion')))
+                ->required(fn (Get $get): bool => $get('zuweisung.ziel') === Importzuordnung::GEMEINDE && filled($get('zuweisung.funktion'))),
+            TextInput::make('zuweisung.funktion_freitext')->label('Bezeichnung der Aufgabe')->maxLength(50)
+                ->visible(fn (Get $get): bool => $get('zuweisung.ziel') === Importzuordnung::GEMEINDE
+                    && (int) $get('zuweisung.funktion') === PersonGemeindeAufgabe::FUNKTION_FREITEXT)
+                ->required(fn (Get $get): bool => $get('zuweisung.ziel') === Importzuordnung::GEMEINDE
+                    && (int) $get('zuweisung.funktion') === PersonGemeindeAufgabe::FUNKTION_FREITEXT),
+            Select::make('zuweisung.organisation_id')->label('Organisation')->searchable()->live()->columnSpan(2)
+                ->options(fn (): array => Organisation::query()->where('aktuell', true)->orderBy('name')->pluck('name', 'id')->all())
+                ->visible($ziel(Importzuordnung::ORGANISATION))->required($ziel(Importzuordnung::ORGANISATION)),
+            Bausteine::katalogfeld('zuweisung.organisation_art', 'Art', PersonOrganisation::KATALOG_ART)->live()
+                ->visible($ziel(Importzuordnung::ORGANISATION)),
+            TextInput::make('zuweisung.zusatz')->label('Zusatz')->maxLength(255)->columnSpan(2)
+                ->visible($ziel(Importzuordnung::ORGANISATION)),
+            Toggle::make('zuweisung.vorhandene')->label('Auch Personen zuordnen, die es schon gibt')->default(true)->live()
+                ->columnSpanFull()->visible(fn (Get $get): bool => filled($get('zuweisung.ziel')))
+                ->helperText('Nur wenn es genau eine gleiche Person gibt. Bestehende Zuordnungen bleiben und werden nur ergänzt.'),
+        ];
     }
 
     public function content(Schema $schema): Schema
@@ -149,13 +201,20 @@ class Personenimport extends Page
         $daten = $this->form->getState();
         $import = new Import;
         $geprueft = $import->pruefen($this->gelesen()['zeilen'], $daten['zuordnung'] ?? []);
-        $ergebnis = $import->importieren($geprueft, (string) $this->dateiname);
+        $zuordnung = Importzuordnung::ausFormular($daten['zuweisung'] ?? []);
+        $ergebnis = $import->importieren($geprueft, (string) $this->dateiname, $zuordnung);
 
         $zeilen = ['Angelegt: '.count($ergebnis['angelegt']).' Personen.'];
+        if ($zuordnung !== null) {
+            $anzahl = count($ergebnis['zugeordnet']);
+            $zeilen[] = 'Zugeordnet: '.$anzahl.($anzahl === 1 ? ' Person' : ' Personen').' zu '.$zuordnung->beschreibung().'.';
+        }
         foreach ($geprueft as $z) {
             $name = trim($z['daten']['vorname'].' '.$z['daten']['nachname']);
             if ($z['fehler'] !== []) {
                 $zeilen[] = "Zeile {$z['zeile']} ({$name}): nicht angelegt, ".implode(', ', $z['fehler']);
+            } elseif (in_array($z['zeile'], $ergebnis['mehrdeutig'], true)) {
+                $zeilen[] = "Zeile {$z['zeile']} ({$name}): mehrere gleiche Personen (".implode(', ', $z['dubletten']).'), nicht zugeordnet';
             } elseif ($z['dubletten'] !== []) {
                 $zeilen[] = "Zeile {$z['zeile']} ({$name}): schon vorhanden (Person ".implode(', ', $z['dubletten']).')';
             }
@@ -176,6 +235,7 @@ class Personenimport extends Page
             return new HtmlString(e($fehler->getMessage()));
         }
         $geprueft = (new Import)->pruefen(array_slice($gelesen['zeilen'], 0, self::VORSCHAU), $this->data['zuordnung'] ?? []);
+        $zuordnung = Importzuordnung::ausFormular($this->data['zuweisung'] ?? []);
         $geschlecht = fn (?int $wert): string => $wert === null ? '' : (string) Katalogwert::klartext(Person::KATALOG_GESCHLECHT, $wert);
         $kopf = ['Zeile', 'Name', 'Geburtsdatum', 'Geschlecht', 'Anschrift', 'Telefon / Mobil', 'Mail', 'Ergebnis'];
         $html = '<p class="text-sm mb-2">'.count($gelesen['zeilen']).' Zeilen in der Datei'
@@ -187,7 +247,10 @@ class Personenimport extends Page
             $nummer = fn (?array $r): string => $r === null ? '' : trim(($r['vorwahl'] ? $r['vorwahl'].' ' : '').$r['rufnummer']);
             $status = match (true) {
                 $z['fehler'] !== [] => ['#b91c1c', implode(', ', $z['fehler'])],
+                $z['dubletten'] !== [] && $zuordnung?->vorhandeneZuordnen && count($z['dubletten']) > 1 => ['#b45309', 'schon mehrfach vorhanden, wird nicht zugeordnet'],
+                $z['dubletten'] !== [] && $zuordnung?->vorhandeneZuordnen => ['#b45309', 'schon vorhanden, wird zugeordnet'],
                 $z['dubletten'] !== [] => ['#b45309', 'schon vorhanden'],
+                $zuordnung !== null => ['#15803d', 'wird angelegt und zugeordnet'],
                 default => ['#15803d', 'wird angelegt'],
             };
             $zellen = [

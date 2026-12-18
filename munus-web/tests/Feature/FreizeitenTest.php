@@ -6,12 +6,14 @@ use App\Filament\Resources\Freizeiten\Seiten\FreizeitAnlegen;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitBearbeiten;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitenListe;
 use App\Models\Benutzer;
+use App\Models\Buchungskategorie;
 use App\Models\Freizeit;
 use App\Models\Katalogwert;
 use App\Models\Person;
 use App\Models\Protokolleintrag;
 use App\Models\Rolle;
 use App\Models\Verband;
+use Database\Seeders\MusterBuchhaltungSeeder;
 use Database\Seeders\MusterFreizeitenSeeder;
 use Database\Seeders\MusterStammdatenSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -66,6 +68,35 @@ class FreizeitenTest extends TestCase
             ->assertHasFormErrors(['ende', 'alter_max', 'status'])
             ->assertSee('„Ende“ darf nicht vor „Beginn“ liegen.', false)
             ->assertSee('Muss mindestens so groß sein wie „Alter von“.', false);
+    }
+
+    public function test_neue_freizeit_erhaelt_die_buchungskategorien_wie_die_letzte(): void
+    {
+        $this->anmelden();
+        $this->seed([MusterStammdatenSeeder::class, MusterBuchhaltungSeeder::class]);
+        $kategorie = fn (int $nummer): int => Buchungskategorie::query()->where('nummer', $nummer)->value('id');
+        $sonder = Buchungskategorie::query()->create(['nummer' => 81, 'titel' => 'Freizeiten mit Zuschuss', 'freizeiten' => true]);
+
+        // Bei mehr als zwei Kategorien für Freizeiten gibt es keine Vorgabe.
+        Livewire::test(FreizeitAnlegen::class)
+            ->assertSchemaStateSet(['buchungskategorie_einnahmen_id' => null, 'buchungskategorie_ausgaben_id' => null])
+            ->fillForm(['titel' => 'Kinderfreizeit', 'beginn' => '2027-07-01 10:00', 'ende' => '2027-07-05 16:00', 'teilnehmer_max' => 20,
+                'buchungskategorie_einnahmen_id' => $sonder->id, 'buchungskategorie_ausgaben_id' => $kategorie(30)])
+            ->call('create')->assertHasNoFormErrors();
+
+        // Die nächste Freizeit übernimmt die Kategorien der letzten.
+        Livewire::test(FreizeitAnlegen::class)
+            ->assertSchemaStateSet(['buchungskategorie_einnahmen_id' => $sonder->id, 'buchungskategorie_ausgaben_id' => $kategorie(30)]);
+        $freizeit = Freizeit::query()->where('titel', 'Kinderfreizeit')->firstOrFail();
+        $this->assertSame('81 00-'.$freizeit->id, $freizeit->kontonummer(true));
+        $this->assertSame('30 00-'.$freizeit->id, $freizeit->kontonummer(false));
+        $this->assertFalse($freizeit->kategorienFehlen());
+
+        // Wählbar sind nur Kategorien für Freizeiten.
+        Livewire::test(FreizeitAnlegen::class)
+            ->fillForm(['titel' => 'Falsch', 'beginn' => '2027-07-01 10:00', 'ende' => '2027-07-05 16:00', 'teilnehmer_max' => 20,
+                'buchungskategorie_einnahmen_id' => $kategorie(83)])
+            ->call('create')->assertHasFormErrors(['buchungskategorie_einnahmen_id']);
     }
 
     public function test_anzeigen_von_zeitraum_und_alter(): void

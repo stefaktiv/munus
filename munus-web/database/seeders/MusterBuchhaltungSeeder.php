@@ -4,6 +4,7 @@ namespace Database\Seeders;
 
 use App\Models\Buchungskategorie;
 use App\Models\Buchungsschlagwort;
+use App\Models\Freizeit;
 use Illuminate\Database\Seeder;
 
 /**
@@ -45,6 +46,9 @@ class MusterBuchhaltungSeeder extends Seeder
                 $kategorie->konten()->create(['nummer' => $kontonummer, 'titel' => $kontotitel, 'aktuell' => $aktuell]);
             }
         }
+
+        // Freizeiten in die Kategorien 80 (Einnahmen) und 30 (Ausgaben) einhängen
+        Freizeit::withTrashed()->update(Freizeit::vorgabeKategorien());
 
         Buchungsschlagwort::query()->create(['titel' => 'Sozialfonds',
             'beschreibung' => 'Zuschüsse für Kinder aus Familien mit geringem Einkommen']);

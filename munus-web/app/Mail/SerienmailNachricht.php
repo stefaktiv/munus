@@ -24,10 +24,13 @@ class SerienmailNachricht extends Mailable
         public ?string $abmeldelink = null,
     ) {}
 
-    /** Bei Newslettern: Abmeldelink für die Schaltfläche der Mailprogramme (RFC 2369) */
+    /** Bei Newslettern: Abmeldelink für die Schaltfläche der Mailprogramme (RFC 2369), Abmeldung mit einem Klick (RFC 8058) */
     public function headers(): Headers
     {
-        return new Headers(text: $this->abmeldelink ? ['List-Unsubscribe' => '<'.$this->abmeldelink.'>'] : []);
+        return new Headers(text: $this->abmeldelink ? [
+            'List-Unsubscribe' => '<'.$this->abmeldelink.'>',
+            'List-Unsubscribe-Post' => 'List-Unsubscribe=One-Click',
+        ] : []);
     }
 
     public function envelope(): Envelope

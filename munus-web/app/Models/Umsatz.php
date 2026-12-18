@@ -172,7 +172,7 @@ class Umsatz extends Modell
 
         if ($rest > 0 && ($anmeldung = $this->erkannteAnmeldung()) !== null) {
             $storno = $anmeldung->stornierung || $anmeldung->absage;
-            $daten = [...$daten, 'zuordnung' => 'freizeit', 'freizeit_id' => $anmeldung->freizeit_id, 'anmeldung_id' => $anmeldung->id,
+            $daten = [...$daten, 'zuordnung' => 'anmeldung', 'freizeit_id' => $anmeldung->freizeit_id, 'anmeldung_id' => $anmeldung->id,
                 'buchungsart_id' => $storno ? Buchungsart::STORNOGEBUEHREN_GELDEINGANG : Buchungsart::TEILNEHMERGEBUEHREN_GELDEINGANG];
         }
 

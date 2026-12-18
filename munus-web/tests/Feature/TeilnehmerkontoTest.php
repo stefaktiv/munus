@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Buchhaltung\Teilnehmerkonto;
+use App\Filament\Buchhaltung\Anmeldungsbuchhaltung;
 use App\Filament\Buchhaltung\KalkulationRelationManager;
 use App\Filament\Resources\Buchungskonten\Seiten\BuchungskontenVerwalten;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitBearbeiten;
@@ -166,7 +167,39 @@ class TeilnehmerkontoTest extends TestCase
             ->filterTable('offen', true)
             ->assertCanSeeTableRecords([$paul])->assertCanNotSeeTableRecords([$lena])
             ->mountAction(TestAction::make('teilnehmerkonto')->table($paul))
-            ->assertMountedActionModalSee(['Frühbucherrabatt', '260,00 €']);
+            ->assertActionMounted(TestAction::make('teilnehmerkonto')->table($paul));
+
+        Livewire::test(Anmeldungsbuchhaltung::class, ['anmeldungId' => $paul->id])
+            ->assertSee(['Frühbucherrabatt', '260,00 €', 'Offen']);
+    }
+
+    public function test_buchung_an_der_anmeldung_wie_in_munus1(): void
+    {
+        $paul = $this->anmeldung('Paul');
+        $konto = Livewire::test(Anmeldungsbuchhaltung::class, ['anmeldungId' => $paul->id]);
+
+        // Freizeit und Anmeldung stehen fest; das Vorzeichen bestimmt die Arten (Teilnehmer: 11, 52 bzw. 111, 151, 152).
+        $konto->mountAction(TestAction::make('create')->table())
+            ->assertMountedActionModalDontSee(['Gebucht auf', 'Verknüpfte Anmeldung', 'Verknüpfte Freizeit'])
+            ->fillForm(['betrag' => 100])
+            ->assertMountedActionModalSee('11 Teilnehmergebühren Geldeingang')
+            ->assertMountedActionModalDontSee('55 ')
+            ->fillForm(['datum' => '2026-12-12', 'buchungsart_id' => Buchungsart::TEILNEHMERGEBUEHREN_GELDEINGANG, 'text' => 'Bar bezahlt'])
+            ->callMountedAction()->assertHasNoFormErrors();
+
+        $buchung = Buchung::query()->where('text', 'Bar bezahlt')->firstOrFail();
+        $this->assertSame([$paul->id, $this->freizeit->id, $paul->person_id, 100.0],
+            [$buchung->anmeldung_id, $buchung->freizeit_id, $buchung->person_id, (float) $buchung->betrag]);
+        $this->assertSame(160.0, Teilnehmerkonto::offen($paul->refresh()));
+        $konto->assertSee(['Bar bezahlt', '160,00 €']);
+
+        // Eine Ausgabeart passt nicht zu einem positiven Betrag.
+        $konto->callAction(TestAction::make('create')->table(), ['datum' => '2026-12-12', 'betrag' => 20, 'buchungsart_id' => 111])
+            ->assertHasFormErrors(['buchungsart_id']);
+
+        // Bearbeiten in derselben Maske
+        Livewire::test(Anmeldungsbuchhaltung::class, ['anmeldungId' => $paul->id])->callAction(TestAction::make('edit')->table($buchung), ['text' => 'Bar bezahlt (Quittung)'])->assertHasNoFormErrors();
+        $this->assertSame('Bar bezahlt (Quittung)', $buchung->refresh()->text);
     }
 
     public function test_ohne_buchhaltungsrecht_kein_teilnehmerkonto(): void

@@ -15,6 +15,7 @@ use App\Models\Buchung;
 use App\Models\Buchungsart;
 use App\Models\Buchungsjahr;
 use App\Models\Buchungskonto;
+use App\Models\Buchungsschlagwort;
 use App\Models\Freizeit;
 use App\Models\Person;
 use App\Models\Protokolleintrag;
@@ -69,7 +70,7 @@ class BuchungenTest extends TestCase
         return Person::query()->where('vorname', $vorname)->firstOrFail();
     }
 
-    private function anmeldung(string $vorname): Anmeldung
+    protected function anmeldung(string $vorname): Anmeldung
     {
         return Anmeldung::query()->create(['freizeit_id' => $this->freizeit->id, 'person_id' => $this->person($vorname)->id, 'status' => Anmeldung::STATUS_TEILNEHMER]);
     }
@@ -114,8 +115,8 @@ class BuchungenTest extends TestCase
         $anmeldung = $this->anmeldung('Lena');
 
         Livewire::test(BuchungenVerwalten::class)
-            ->callAction('create', ['buchungsart_id' => Buchungsart::TEILNEHMERGEBUEHREN_GELDEINGANG, 'datum' => '2026-04-01', 'betrag' => 290,
-                'zuordnung' => 'freizeit', 'freizeit_id' => $this->freizeit->id, 'anmeldung_id' => $anmeldung->id])
+            ->callAction('create', ['datum' => '2026-04-01', 'betrag' => 290, 'zuordnung' => 'anmeldung',
+                'freizeit_id' => $this->freizeit->id, 'anmeldung_id' => $anmeldung->id, 'buchungsart_id' => Buchungsart::TEILNEHMERGEBUEHREN_GELDEINGANG])
             ->assertHasNoFormErrors();
 
         $buchung = Buchung::query()->where('buchungsart_id', Buchungsart::TEILNEHMERGEBUEHREN_GELDEINGANG)->firstOrFail();
@@ -144,18 +145,50 @@ class BuchungenTest extends TestCase
         $this->assertSame([1, 21, 22, 34, 100, 101, 134, 135], Buchungsart::erlaubt('konto'));
         $this->assertSame([21, 22], Buchungsart::erlaubt('person'));
         $this->assertSame([31, 32, 33, 34, 131, 132, 133, 134, 135], Buchungsart::erlaubt('planung'));
-        $freizeit = Buchungsart::erlaubt('freizeit');
-        $this->assertContains(53, $freizeit);
-        $this->assertContains(134, $freizeit);
-        $this->assertSame([], array_values(array_intersect([21, 22, 100], $freizeit)));
+        $this->assertSame([1, 31, 32, 33, 34, 101, 131, 132, 133, 134, 135], Buchungsart::erlaubt('freizeit'));
+        $this->assertSame([11, 13, 52, 55, 111, 113, 151, 152, 155], Buchungsart::erlaubt('anmeldung'));
+        $this->assertSame([11, 13, 51, 52, 53, 54, 55, 111, 113, 151, 152, 153, 154, 155], Buchungsart::erlaubt('anmeldung', weitere: true));
         $this->assertSame([1, 21, 22, 101], Buchungsart::erlaubt('konto', umsatz: true));
-        $this->assertSame([1, 11, 13, 101, 111, 113], Buchungsart::erlaubt('freizeit', umsatz: true));
+        $this->assertSame([1, 101], Buchungsart::erlaubt('freizeit', umsatz: true));
+        $this->assertSame([11, 13, 111, 113], Buchungsart::erlaubt('anmeldung', umsatz: true));
         $this->assertContains(31, Buchungsart::erlaubt('person', aktuell: 31));
+        $this->assertSame([31 => '31 '.Buchungsart::query()->findOrFail(31)->titel], array_slice(Buchungsart::auswahl('freizeit', betrag: 5), 1, 1, true));
+    }
 
-        $gruppen = Buchungsart::auswahl('freizeit');
-        $this->assertSame(['Freizeit', 'Anmeldung', 'Anmeldung, seltener'], array_keys($gruppen));
-        $this->assertArrayHasKey(52, $gruppen['Anmeldung']);
-        $this->assertArrayHasKey(53, $gruppen['Anmeldung, seltener']);
+    public function test_vorzeichen_des_betrags_bestimmt_die_buchungsarten_wie_in_munus1(): void
+    {
+        $this->assertSame([1, 31, 32, 33, 34], Buchungsart::erlaubt('freizeit', betrag: 25));
+        $this->assertSame([101, 131, 132, 133, 134, 135], Buchungsart::erlaubt('freizeit', betrag: -25));
+        $this->assertSame([11, 13, 52, 55], Buchungsart::erlaubt('anmeldung', betrag: 25));
+        $this->assertSame([111, 113, 151, 152, 155], Buchungsart::erlaubt('anmeldung', betrag: -25));
+        $this->assertSame([1, 21, 22, 34, 100], Buchungsart::erlaubt('konto', betrag: 25));
+        $this->assertSame([100, 101, 134, 135], Buchungsart::erlaubt('konto', betrag: -25));
+
+        // Wechselt das Vorzeichen, wird eine nicht mehr passende Art geleert
+        Livewire::test(BuchungenRelationManager::class, ['ownerRecord' => $this->freizeit, 'pageClass' => FreizeitBearbeiten::class])
+            ->mountAction(TestAction::make('create')->table())
+            ->fillForm(['betrag' => 40, 'buchungsart_id' => 31])
+            ->assertSchemaStateSet(['buchungsart_id' => 31])
+            ->fillForm(['betrag' => -40])
+            ->assertSchemaStateSet(['buchungsart_id' => null]);
+
+        Livewire::test(BuchungenRelationManager::class, ['ownerRecord' => $this->freizeit, 'pageClass' => FreizeitBearbeiten::class])
+            ->callAction(TestAction::make('create')->table(), ['buchungsart_id' => 131, 'datum' => '2026-06-20', 'betrag' => 50])
+            ->assertHasFormErrors(['buchungsart_id']);
+    }
+
+    public function test_auswahlliste_zeigt_die_eintraege_des_angeklickten_feldes(): void
+    {
+        $test = Livewire::test(BuchungenRelationManager::class, ['ownerRecord' => $this->freizeit, 'pageClass' => FreizeitBearbeiten::class])
+            ->mountAction(TestAction::make('create')->table())
+            ->fillForm(['betrag' => -20])
+            ->assertMountedActionModalSee(['Buchungsart', '131 '.Buchungsart::query()->findOrFail(131)->titel])
+            ->assertMountedActionModalDontSee('Einnahme pro Teilnehmer');
+
+        $schlagwort = Buchungsschlagwort::query()->create(['titel' => 'Zeltlager Süd']);
+        $test->fillForm(['auswahlliste' => 'buchungsschlagwort_id'])->assertMountedActionModalSee('Zeltlager Süd')
+            ->fillForm(['auswahlfilter' => 'Nord'])->assertMountedActionModalDontSee('Zeltlager Süd')->assertMountedActionModalSee('Keine passenden Einträge.')
+            ->fillForm(['buchungsschlagwort_id' => $schlagwort->id])->assertSchemaStateSet(['buchungsschlagwort_id' => $schlagwort->id]);
     }
 
     public function test_formular_bietet_nur_passende_buchungsarten(): void
@@ -364,8 +397,17 @@ class BuchungenTest extends TestCase
         Buchung::query()->create(['datum' => '2026-04-01', 'betrag' => 290, 'buchungsart_id' => Buchungsart::TEILNEHMERGEBUEHREN_GELDEINGANG,
             'anmeldung_id' => $anmeldung->id, 'text' => 'Überweisung Lena']);
 
+        // Bei der Freizeit zunächst nur ihre eigenen Buchungen, die der Anmeldungen über den Filter, nach Anmeldung gruppiert
+        $reiter = Livewire::test(BuchungenRelationManager::class, ['ownerRecord' => $this->freizeit, 'pageClass' => FreizeitBearbeiten::class])
+            ->assertDontSee('Überweisung Lena')
+            ->assertSee(['Eckdaten', 'Teilnehmerbeiträge und Stornogebühren (Ist)', '290,00 €', 'fehlt (im Formular der Freizeit'])
+            ->filterTable('herkunft', 'anmeldungen')->assertSee('Überweisung Lena')->assertSee('Mustermann, Lena')
+            ->filterTable('herkunft', 'freizeit');
         Livewire::test(BuchungenRelationManager::class, ['ownerRecord' => $this->freizeit, 'pageClass' => FreizeitBearbeiten::class])
-            ->assertSee('Überweisung Lena')
+            ->mountAction(TestAction::make('create')->table())
+            ->assertMountedActionModalDontSee(['Gebucht auf', 'Gruppe oder Auswahlmöglichkeit', 'Verknüpfter Jugendring'])
+            ->assertMountedActionModalSee(['Buchungsart', 'Beleg fehlt']);
+        $reiter
             ->callAction(TestAction::make('create')->table(), ['buchungsart_id' => Buchungsart::AUSGABE, 'datum' => '2026-06-20', 'betrag' => -2400,
                 'text' => 'Miete Zeltplatz'])
             ->assertHasNoFormErrors();

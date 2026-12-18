@@ -3,6 +3,8 @@
 namespace App\Filament\Resources\Buchungen;
 
 use App\Filament\Aktionen\Vorlagenaktionen;
+use App\Filament\Formular\Auswahlfeld;
+use App\Filament\Formular\Auswahlliste;
 use App\Filament\Resources\Buchungen\Seiten\BuchungenVerwalten;
 use App\Models\Anmeldung;
 use App\Models\Buchung;
@@ -14,6 +16,7 @@ use App\Models\Gemeinde;
 use App\Models\Jugendring;
 use App\Models\Organisation;
 use App\Models\Person;
+use App\Models\Ressource;
 use App\Models\Verband;
 use BackedEnum;
 use Closure;
@@ -22,19 +25,20 @@ use Filament\Actions\CreateAction;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\EditAction;
 use Filament\Forms\Components\DatePicker;
+use Filament\Forms\Components\Hidden;
 use Filament\Forms\Components\Radio;
-use Filament\Forms\Components\Select;
-use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Notifications\Notification;
-use Filament\Resources\RelationManagers\RelationManager;
 use Filament\Resources\Resource;
+use Filament\Schemas\Components\Grid;
+use Filament\Schemas\Components\Group;
 use Filament\Schemas\Components\Section;
 use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Components\Utilities\Set;
 use Filament\Schemas\Schema;
 use Filament\Support\Enums\Alignment;
+use Filament\Support\Enums\Width;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\Summarizers\Sum;
 use Filament\Tables\Columns\TextColumn;
@@ -81,135 +85,241 @@ class BuchungResource extends Resource
     }
 
     /**
-     * Felder des Formulars. Bei einer Freizeit steht die Freizeit fest; bei einer Person die
-     * Person. Ist die Buchung gesperrt, lässt sich nur der Zusatztext ändern. Welche
-     * Buchungsarten wählbar sind, richtet sich nach dem Zweck (Buchungsart::passtZu): Planwerte
-     * der Kalkulation ($planung), beim Verbuchen eines Umsatzes ($umsatz) ohne Planwerte und
-     * Forderungen.
+     * Felder des Formulars, kompakt wie die Buchungsmaske von Munus 1: links die Angaben, die
+     * Verknüpfungen in eigenen Farben, rechts die Auswahlliste des zuletzt angeklickten Feldes.
      *
-     * @return list<Section>
+     * Bei einer Freizeit steht die Freizeit fest, bei einer Person die Person. Ist die Buchung
+     * gesperrt, lässt sich nur der Zusatztext ändern. Welche Buchungsarten wählbar sind, richtet
+     * sich nach dem Zweck (Buchungsart::passtZu: Buchungskonto, Freizeit, Anmeldung, Planwert der
+     * Kalkulation mit $planung), beim Verbuchen eines Umsatzes ($umsatz) ohne Planwerte und
+     * Forderungen, und nach dem Vorzeichen des Betrags (Buchungsart::passtZuBetrag).
+     *
+     * @return list<Grid>
      */
-    public static function felder(?Freizeit $freizeit = null, ?Person $person = null, bool $planung = false, bool $umsatz = false): array
+    public static function felder(?Freizeit $freizeit = null, ?Person $person = null, bool $planung = false, bool $umsatz = false,
+        ?Anmeldung $anmeldungFest = null): array
     {
-        $personFest = $person !== null;
+        // An der Anmeldung (Teilnehmerkonto) stehen Freizeit und Anmeldung fest.
+        $freizeit = $anmeldungFest?->freizeit ?? $freizeit;
         $gesperrt = fn (?Buchung $record): bool => (bool) $record?->istGesperrt();
         $art = fn (Get $get): ?Buchungsart => filled($get('buchungsart_id')) ? Buchungsart::query()->find($get('buchungsart_id')) : null;
         $freizeitId = fn (Get $get): ?int => $freizeit?->id ?? (filled($get('freizeit_id')) ? (int) $get('freizeit_id') : null);
-        $zuFreizeit = fn (Get $get): bool => $freizeit !== null || $get('zuordnung') === 'freizeit';
-        $zweck = fn (bool $beiFreizeit): string => match (true) {
+        $zuordnung = fn (Get $get): string => match (true) {
+            $planung => 'freizeit',
+            $anmeldungFest !== null => 'anmeldung',
+            default => $get('zuordnung') ?: ($freizeit !== null ? 'freizeit' : 'konto'),
+        };
+        $zweck = fn (string $zuordnung): string => match (true) {
             $planung => 'planung',
-            $beiFreizeit => 'freizeit',
+            $zuordnung === 'freizeit' => 'freizeit',
+            $zuordnung === 'anmeldung' => 'anmeldung',
             $person !== null => 'person',
             default => 'konto',
         };
+        $betrag = fn (Get $get): ?float => is_numeric($get('betrag')) ? (float) $get('betrag') : null;
+        $anmeldung = fn (Get $get): ?Anmeldung => $anmeldungFest ?? ($zuordnung($get) === 'anmeldung' && filled($get('anmeldung_id'))
+            ? Anmeldung::query()->find($get('anmeldung_id')) : null);
+        $erlaubt = fn (Get $get, ?Buchung $record = null): array => Buchungsart::erlaubt($zweck($zuordnung($get)), $umsatz,
+            $record?->buchungsart_id, $betrag($get), $anmeldung($get), (bool) $get('weitere_arten'));
+        // Passt die gewählte Art nach einer Änderung nicht mehr, wird sie geleert.
+        $artPruefen = function (Get $get, Set $set, ?Buchung $record) use ($erlaubt): void {
+            if (filled($get('buchungsart_id')) && ! in_array((int) $get('buchungsart_id'), $erlaubt($get, $record), true)) {
+                $set('buchungsart_id', null);
+            }
+        };
+        $zuordnungen = $planung ? [] : array_filter([
+            'konto' => $freizeit === null ? 'Buchungskonto' : null,
+            'freizeit' => 'Freizeit',
+            'anmeldung' => 'Anmeldung',
+        ]);
+
+        $links = [
+            DatePicker::make('datum')->label('Buchungsdatum')->required()->default(fn (): string => today()->toDateString())
+                ->disabled($gesperrt),
+            TextInput::make('betrag')->label('Buchungsbetrag')->required()->numeric()->suffix('€')->live(onBlur: true)
+                ->rule('not_in:0')->validationMessages(['not_in' => 'Der Betrag darf nicht 0 sein.'])
+                ->placeholder('Ausgaben negativ, z. B. -25.50')
+                ->afterStateUpdated($artPruefen)
+                ->disabled($gesperrt),
+            Radio::make('zuordnung')->label('Gebucht auf')->inline()->live()->dehydrated(false)->columnSpanFull()
+                ->options($zuordnungen)->default($freizeit !== null ? 'freizeit' : 'konto')
+                ->afterStateHydrated(function (Radio $component, ?Buchung $record): void {
+                    if ($record !== null) {
+                        $component->state(match (true) {
+                            $record->anmeldung_id !== null => 'anmeldung',
+                            $record->freizeit_id !== null => 'freizeit',
+                            default => 'konto',
+                        });
+                    }
+                })
+                ->afterStateUpdated(function (Get $get, Set $set, ?string $state, ?Buchung $record) use ($artPruefen, $freizeitId): void {
+                    if ($state === 'konto') {
+                        $set('freizeit_id', null);
+                    } else {
+                        $set('buchungskonto_id', null);
+                    }
+                    $set('anmeldung_id', null);
+                    $artPruefen($get, $set, $record);
+                    // Die Liste zeigt gleich, was als Nächstes zu wählen ist.
+                    $set(Auswahlfeld::LISTE, match (true) {
+                        $state === 'konto' => filled($get('buchungsart_id')) ? 'buchungskonto_id' : 'buchungsart_id',
+                        $freizeitId($get) === null => 'freizeit_id',
+                        $state === 'anmeldung' => 'anmeldung_id',
+                        default => 'buchungsart_id',
+                    });
+                })
+                // Bei einer Freizeit wird nur auf die Freizeit gebucht (Munus 1); Buchungen einer Anmeldung bleiben bearbeitbar.
+                ->hidden($planung || $freizeit !== null)->disabled($gesperrt),
+            Auswahlfeld::make('buchungsart_id')->label('Buchungsart')->farbe('rot')->required()->live()->columnSpanFull()
+                ->optionen(fn (Get $get, ?Buchung $record, string $suche): array => self::suchen(
+                    Buchungsart::auswahl($zweck($zuordnung($get)), $umsatz, $record?->buchungsart_id, $betrag($get), $anmeldung($get), (bool) $get('weitere_arten')), $suche))
+                ->text(fn ($wert): ?string => ($a = Buchungsart::query()->find($wert)) ? $a->id.' '.$a->titel : null)
+                ->in(fn (Get $get, ?Buchung $record): array => $erlaubt($get, $record))
+                ->validationMessages(['in' => 'Diese Buchungsart passt nicht zum Betrag oder zur Zuordnung.'])
+                ->helperText(fn (Get $get): ?string => $anmeldung($get) === null && $zuordnung($get) === 'anmeldung' ? 'Zuerst die Anmeldung wählen.' : null)
+                ->disabled($gesperrt),
+            Toggle::make('weitere_arten')->label('Weitere Buchungsarten')
+                ->helperText('Seltene Arten der Anmeldung, z. B. Teilnehmergebühren oder Gruppenrabatt.')
+                ->live()->dehydrated(false)->columnSpanFull()
+                ->afterStateUpdated($artPruefen)
+                ->visible(fn (Get $get): bool => $zuordnung($get) === 'anmeldung')->disabled($gesperrt),
+            TextInput::make('text')->label('Buchungstext')->maxLength(250)->columnSpanFull()
+                ->helperText(fn (Get $get): ?string => $art($get)?->titel_uebernehmen ? 'Bleibt es leer, wird die Buchungsart übernommen.' : null)
+                ->disabled($gesperrt),
+            // Belegnummer und „Beleg fehlt“ in einer Zeile wie in Munus 1
+            Grid::make(['default' => 1, 'sm' => 12])->columnSpanFull()->extraAttributes(['class' => 'munus-belegzeile'])->schema([
+                TextInput::make('belegnummer')->label('Belegnummer')->maxLength(50)->columnSpan(['sm' => 9])->disabled($gesperrt),
+                Toggle::make('beleg_fehlt')->label('Beleg fehlt')->inline()->inlineLabel(false)->columnSpan(['sm' => 3])
+                    ->extraFieldWrapperAttributes(['class' => 'munus-beleg-fehlt'])->disabled($gesperrt),
+            ]),
+            TextInput::make('zusatztext')->label('Zusatz (interne Notiz)')->maxLength(255)->columnSpanFull(),
+            Auswahlfeld::make('buchungsschlagwort_id')->label('Schlagwort')->farbe('grau')->columnSpanFull()
+                ->optionen(fn (?Buchung $record, string $suche): array => self::suchen(Buchungsschlagwort::query()->orderBy('titel')->get()
+                    ->filter(fn (Buchungsschlagwort $s): bool => $s->aktuell || $s->id === $record?->buchungsschlagwort_id)
+                    ->pluck('titel', 'id')->all(), $suche))
+                ->text(fn ($wert): ?string => Buchungsschlagwort::query()->find($wert)?->titel)
+                ->disabled($gesperrt),
+            Auswahlfeld::make('buchungskonto_id')->label('Buchungskonto')->farbe('blau')->live()->columnSpanFull()
+                ->optionen(fn (?Buchung $record, string $suche): array => self::suchen(Buchungskonto::query()->with('kategorie')->get()
+                    ->filter(fn (Buchungskonto $k): bool => $k->aktuell || $k->id === $record?->buchungskonto_id)
+                    ->sortBy(fn (Buchungskonto $k): string => $k->kontonummer())
+                    ->mapWithKeys(fn (Buchungskonto $k): array => [$k->id => $k->bezeichnung()])->all(), $suche))
+                ->text(fn ($wert): ?string => Buchungskonto::query()->with('kategorie')->find($wert)?->bezeichnung())
+                ->visible(fn (Get $get): bool => $zuordnung($get) === 'konto')
+                ->required(fn (Get $get): bool => $zuordnung($get) === 'konto')
+                ->dehydratedWhenHidden()->disabled($gesperrt),
+            Auswahlfeld::make('freizeit_id')->label('Verknüpfte Freizeit')->farbe('gruen')->live()->columnSpanFull()
+                ->optionen(fn (string $suche): array => Freizeit::query()->withoutTrashed()
+                    ->when($suche !== '', fn (Builder $q) => $q->where('titel', 'like', '%'.$suche.'%'))
+                    ->orderByDesc('beginn')->limit(Auswahlfeld::HOECHSTENS)->get()
+                    ->mapWithKeys(fn (Freizeit $f): array => [$f->id => $f->bezeichnung()])->all())
+                ->text(fn ($wert): ?string => Freizeit::withTrashed()->find($wert)?->bezeichnung())
+                ->afterStateUpdated(function (Get $get, Set $set) use ($zuordnung): void {
+                    $set('anmeldung_id', null);
+                    $set('ressource_id', null);
+                    $set(Auswahlfeld::LISTE, $zuordnung($get) === 'anmeldung' ? 'anmeldung_id' : 'buchungsart_id');
+                })
+                ->visible(fn (Get $get): bool => $freizeit === null && $zuordnung($get) !== 'konto')
+                ->required(fn (Get $get): bool => $freizeit === null && $zuordnung($get) !== 'konto')
+                ->dehydratedWhenHidden($freizeit === null)->disabled($gesperrt),
+            Auswahlfeld::make('anmeldung_id')->label('Verknüpfte Anmeldung')->farbe('tuerkis')->live()->columnSpanFull()
+                ->optionen(fn (Get $get, string $suche): array => ($id = $freizeitId($get)) === null ? [] : self::suchen(Anmeldung::query()
+                    ->where('freizeit_id', $id)->when($person, fn (Builder $q) => $q->where('person_id', $person->id))->with('person')->get()
+                    ->sortBy(fn (Anmeldung $a): string => $a->person->name())
+                    ->mapWithKeys(fn (Anmeldung $a): array => [$a->id => self::anmeldungstext($a)])->all(), $suche))
+                ->text(fn ($wert): ?string => ($a = Anmeldung::query()->with('person')->find($wert)) ? self::anmeldungstext($a) : null)
+                ->afterStateUpdated(function (Get $get, Set $set, ?Buchung $record) use ($artPruefen): void {
+                    $artPruefen($get, $set, $record);
+                    $set(Auswahlfeld::LISTE, 'buchungsart_id');
+                })
+                ->helperText(fn (Get $get): ?string => $freizeitId($get) === null ? 'Zuerst die Freizeit wählen.' : null)
+                ->visible(fn (Get $get): bool => $anmeldungFest === null && $zuordnung($get) === 'anmeldung')
+                ->required(fn (Get $get): bool => $anmeldungFest === null && $zuordnung($get) === 'anmeldung')
+                ->disabled($gesperrt),
+            Auswahlfeld::make('ressource_id')->label('Gruppe oder Auswahlmöglichkeit')->farbe('gruen')->columnSpanFull()
+                ->optionen(fn (Get $get, string $suche): array => ($id = $freizeitId($get)) === null ? [] : self::suchen(Freizeit::query()->find($id)
+                    ?->ressourcen()->orderBy('titel')->pluck('titel', 'id')->all() ?? [], $suche))
+                ->text(fn ($wert): ?string => Ressource::query()->find($wert)?->titel)
+                // Gruppe oder Option gehört zu einer Anmeldung, nicht zu allgemeinen Freizeitkosten.
+                ->visible(fn (Get $get): bool => $zuordnung($get) === 'anmeldung' && $freizeitId($get) !== null)
+                ->disabled($gesperrt),
+            Auswahlfeld::make('person_id')->label('Verknüpfte Person')->farbe('gelb')->columnSpanFull()
+                ->optionen(fn (string $suche): array => Person::query()->withoutTrashed()->nichtAnonymisiert()
+                    ->when($suche !== '', fn (Builder $q) => $q->where(fn (Builder $q) => $q->where('nachname', 'like', '%'.$suche.'%')
+                        ->orWhere('vorname', 'like', '%'.$suche.'%')))
+                    ->orderBy('nachname')->orderBy('vorname')->limit(Auswahlfeld::HOECHSTENS)->get()
+                    ->mapWithKeys(fn (Person $p): array => [$p->id => $p->auswahltext()])->all())
+                ->text(fn ($wert): ?string => Person::withTrashed()->find($wert)?->auswahltext())
+                ->visible(fn (Get $get): bool => $person === null && ($a = $art($get)) !== null && ! $a->bei_anmeldung && ($a->mit_person || $a->person_pflicht))
+                ->required(fn (Get $get): bool => (bool) $art($get)?->person_pflicht)
+                ->disabled($gesperrt),
+            self::stammdatenfeld('organisation_id', 'Verknüpfte Organisation', 'beige', Organisation::class)->disabled($gesperrt),
+            self::stammdatenfeld('gemeinde_id', 'Verknüpfte Gemeinde', 'violett', Gemeinde::class)->disabled($gesperrt),
+            self::stammdatenfeld('verband_id', 'Verknüpfter Verband', 'orange', Verband::class)->disabled($gesperrt),
+        ];
 
         return [
-            Section::make('Buchung')->columns(2)->columnSpanFull()
-                ->description(fn (?Buchung $record): ?string => ($grund = $record?->sperrgrund())
-                    ? "Nur der Zusatztext lässt sich ändern, weil {$grund}. Korrekturen gehen über „Stornieren“." : null)
-                ->schema([
-                    Select::make('buchungsart_id')->label('Buchungsart')->required()->live()->searchable()
-                        ->options(fn (Get $get, ?Buchung $record): array => Buchungsart::auswahl($zweck($zuFreizeit($get)), $umsatz, $record?->buchungsart_id))
-                        ->in(fn (Get $get, ?Buchung $record): array => Buchungsart::erlaubt($zweck($zuFreizeit($get)), $umsatz, $record?->buchungsart_id))
-                        ->validationMessages(['in' => 'Diese Buchungsart ist hier nicht vorgesehen.'])
-                        ->afterStateUpdated(fn (Set $set) => $set('anmeldung_id', null))
-                        ->disabled($gesperrt),
-                    DatePicker::make('datum')->label('Datum')->required()->default(fn (): string => today()->toDateString())
-                        ->disabled($gesperrt),
-                    TextInput::make('betrag')->label('Betrag')->required()->numeric()->suffix('€')
-                        ->rule('not_in:0')->validationMessages(['not_in' => 'Der Betrag darf nicht 0 sein.'])
-                        ->helperText('Einnahmen positiv, Ausgaben negativ (z. B. -25.50).')
-                        ->disabled($gesperrt),
-                    TextInput::make('text')->label('Buchungstext')->maxLength(250)
-                        ->helperText(fn (Get $get): ?string => $art($get)?->titel_uebernehmen ? 'Bleibt es leer, wird die Buchungsart übernommen.' : null)
-                        ->disabled($gesperrt),
-                    Radio::make('zuordnung')->label('Gebucht auf')->inline()->live()->dehydrated(false)
-                        ->options(['konto' => 'Buchungskonto', 'freizeit' => 'Freizeit'])->default('konto')
-                        ->afterStateHydrated(function (Radio $component, ?Buchung $record): void {
-                            if ($record !== null) {
-                                $component->state($record->freizeit_id !== null ? 'freizeit' : 'konto');
-                            }
-                        })
-                        ->afterStateUpdated(function (Get $get, Set $set, string $state) use ($zweck, $umsatz): void {
-                            $set($state === 'konto' ? 'freizeit_id' : 'buchungskonto_id', null);
-                            $set('anmeldung_id', null);
-                            if (filled($get('buchungsart_id')) && ! in_array((int) $get('buchungsart_id'), Buchungsart::erlaubt($zweck($state === 'freizeit'), $umsatz), true)) {
-                                $set('buchungsart_id', null);
-                            }
-                        })
-                        ->hidden($freizeit !== null)->disabled($gesperrt)->columnSpanFull(),
-                    Select::make('buchungskonto_id')->label('Buchungskonto')->searchable()
-                        ->options(fn (?Buchung $record): array => Buchungskonto::query()->with('kategorie')->get()
-                            ->filter(fn (Buchungskonto $k): bool => $k->aktuell || $k->id === $record?->buchungskonto_id)
-                            ->sortBy(fn (Buchungskonto $k): string => $k->kontonummer())
-                            ->mapWithKeys(fn (Buchungskonto $k): array => [$k->id => $k->bezeichnung()])->all())
-                        ->visible(fn (Get $get): bool => ! $zuFreizeit($get))
-                        ->required(fn (Get $get): bool => ! $zuFreizeit($get))
-                        ->dehydratedWhenHidden()->disabled($gesperrt),
-                    Select::make('freizeit_id')->label('Freizeit')->searchable()->live()
-                        ->relationship('freizeit', 'titel', fn (Builder $query) => $query->withoutTrashed()->orderByDesc('beginn'))
-                        ->getOptionLabelFromRecordUsing(fn (Freizeit $record): string => $record->bezeichnung())
-                        ->afterStateUpdated(fn (Set $set) => $set('anmeldung_id', null))
-                        ->visible(fn (Get $get): bool => $freizeit === null && $zuFreizeit($get))
-                        ->required(fn (Get $get): bool => $freizeit === null && $zuFreizeit($get))
-                        ->dehydratedWhenHidden($freizeit === null)->disabled($gesperrt),
-                    Select::make('anmeldung_id')->label('Anmeldung')->searchable()
-                        ->options(fn (Get $get, ?Buchung $record): array => ($id = $freizeitId($get)) === null ? [] : Anmeldung::query()
-                            ->where('freizeit_id', $id)->when($person, fn (Builder $q) => $q->where('person_id', $person->id))->with('person')->get()
-                            ->filter(fn (Anmeldung $a): bool => $a->id === $record?->anmeldung_id || ($art($get)?->passtZuAnmeldung($a) ?? true))
-                            ->sortBy(fn (Anmeldung $a): string => $a->person->name())
-                            ->mapWithKeys(fn (Anmeldung $a): array => [$a->id => $a->person->name().' ('.$a->stand().')'])->all())
-                        ->helperText('Es erscheinen nur Anmeldungen, die zur Buchungsart passen.')
-                        ->visible(fn (Get $get): bool => $zuFreizeit($get) && ($art($get)?->bei_anmeldung ?? false))
-                        ->required(fn (Get $get): bool => $zuFreizeit($get) && ($art($get)?->bei_anmeldung ?? false))
-                        ->disabled($gesperrt),
-                    Select::make('person_id')->label('Person')->searchable()
-                        ->relationship('person', 'nachname', fn (Builder $query) => $query->withoutTrashed())
-                        ->getOptionLabelFromRecordUsing(fn (Person $record): string => $record->auswahltext())
-                        ->visible(fn (Get $get): bool => ! $personFest && ($a = $art($get)) !== null && ! $a->bei_anmeldung && ($a->mit_person || $a->person_pflicht))
-                        ->required(fn (Get $get): bool => (bool) $art($get)?->person_pflicht)
-                        ->disabled($gesperrt),
-                    Select::make('buchungsschlagwort_id')->label('Schlagwort')->searchable()
-                        ->options(fn (?Buchung $record): array => Buchungsschlagwort::query()->orderBy('titel')->get()
-                            ->filter(fn (Buchungsschlagwort $s): bool => $s->aktuell || $s->id === $record?->buchungsschlagwort_id)
-                            ->pluck('titel', 'id')->all())
-                        ->disabled($gesperrt),
-                    TextInput::make('belegnummer')->label('Belegnummer')->maxLength(50)->disabled($gesperrt),
-                    Toggle::make('beleg_fehlt')->label('Beleg fehlt')->inline(false)->disabled($gesperrt),
-                    Textarea::make('zusatztext')->label('Zusatztext (interne Notiz)')->maxLength(255)->rows(2)->columnSpanFull(),
-                ]),
-            Section::make('Weitere Zuordnung')->columns(2)->columnSpanFull()->collapsible()
-                ->collapsed(fn (?Buchung $record): bool => $record === null
-                    || ($record->gemeinde_id ?? $record->verband_id ?? $record->jugendring_id ?? $record->organisation_id ?? $record->ressource_id) === null)
-                ->schema([
-                    self::stammdatenauswahl('gemeinde_id', 'Gemeinde', 'gemeinde', Gemeinde::class)->disabled($gesperrt),
-                    self::stammdatenauswahl('verband_id', 'Verband', 'verband', Verband::class)->disabled($gesperrt),
-                    self::stammdatenauswahl('jugendring_id', 'Jugendring', 'jugendring', Jugendring::class)->disabled($gesperrt),
-                    self::stammdatenauswahl('organisation_id', 'Organisation', 'organisation', Organisation::class)->disabled($gesperrt),
-                    Select::make('ressource_id')->label('Gruppe oder Auswahlmöglichkeit')->searchable()
-                        ->options(fn (Get $get): array => ($id = $freizeitId($get)) === null ? [] : Freizeit::query()->find($id)
-                            ?->ressourcen()->orderBy('titel')->pluck('titel', 'id')->all() ?? [])
-                        ->visible(fn (Get $get): bool => $freizeitId($get) !== null)
-                        ->disabled($gesperrt),
-                ]),
+            Grid::make(['default' => 1, 'lg' => 5])->columnSpanFull()->schema([
+                Section::make()->inlineLabel()->columnSpan(['default' => 1, 'lg' => 3])
+                    ->description(fn (?Buchung $record): ?string => ($grund = $record?->sperrgrund())
+                        ? "Nur der Zusatz lässt sich ändern, weil {$grund}. Korrekturen gehen über „Stornieren“." : null)
+                    ->schema($links),
+                Group::make([
+                    Auswahlliste::make()->default('buchungsart_id'),
+                    Hidden::make(Auswahlliste::FILTER)->dehydrated(false),
+                ])->extraAttributes(['class' => 'munus-auswahlspalte'])->columnSpan(['default' => 1, 'lg' => 2]),
+            ]),
         ];
     }
 
-    /** @param  class-string<Model>  $modell */
-    private static function stammdatenauswahl(string $feld, string $bezeichnung, string $beziehung, string $modell): Select
+    /** Name, Rolle und Stand, z. B. „Beispiel, Anna (Mitarbeiter, angemeldet)“: Davon hängen die Buchungsarten ab. */
+    private static function anmeldungstext(Anmeldung $anmeldung): string
     {
-        $spalte = $modell === Jugendring::class ? 'ort' : 'name';
-        $suche = match ($modell) {
+        $rolle = match (true) {
+            $anmeldung->status >= Anmeldung::STATUS_MITARBEITER => 'Mitarbeiter',
+            $anmeldung->status >= Anmeldung::STATUS_BEGLEITPERSON => 'Begleitperson',
+            default => 'Teilnehmer',
+        };
+
+        return $anmeldung->person->name().' ('.$rolle.', '.$anmeldung->stand().')';
+    }
+
+    /**
+     * Einträge, die den Suchtext enthalten (ohne Unterschied von Groß- und Kleinschreibung),
+     * höchstens Auswahlfeld::HOECHSTENS.
+     *
+     * @param  array<int|string, string>  $eintraege
+     * @return array<int|string, string>
+     */
+    private static function suchen(array $eintraege, string $suche): array
+    {
+        if ($suche !== '') {
+            $eintraege = array_filter($eintraege, fn (string $text): bool => mb_stripos($text, $suche) !== false);
+        }
+
+        return array_slice($eintraege, 0, Auswahlfeld::HOECHSTENS, true);
+    }
+
+    /** @param  class-string<Model>  $modell */
+    private static function stammdatenfeld(string $feld, string $bezeichnung, string $farbe, string $modell): Auswahlfeld
+    {
+        $spalten = match ($modell) {
             Jugendring::class => ['ort'],
             Gemeinde::class => ['name', 'ort'],
             default => ['name'],
         };
-        $auswahl = Select::make($feld)->label($bezeichnung)->searchable($suche)
-            ->relationship($beziehung, $spalte, fn (Builder $query) => $query->withoutTrashed()->orderBy($spalte));
+        $text = fn (Model $m): string => method_exists($m, 'bezeichnung') ? $m->bezeichnung() : (string) $m->getAttribute('name');
 
-        return in_array($modell, [Jugendring::class, Gemeinde::class], true)
-            ? $auswahl->getOptionLabelFromRecordUsing(fn (Jugendring|Gemeinde $record): string => $record->bezeichnung())
-            : $auswahl;
+        return Auswahlfeld::make($feld)->label($bezeichnung)->farbe($farbe)->columnSpanFull()
+            ->optionen(fn (string $suche): array => $modell::query()->withoutTrashed()
+                ->when($suche !== '', fn (Builder $q) => $q->where(function (Builder $q) use ($spalten, $suche): void {
+                    foreach ($spalten as $spalte) {
+                        $q->orWhere($spalte, 'like', '%'.$suche.'%');
+                    }
+                }))
+                ->orderBy($spalten[0])->limit(Auswahlfeld::HOECHSTENS)->get()
+                ->mapWithKeys(fn (Model $m): array => [$m->getKey() => $text($m)])->all())
+            ->text(fn ($wert): ?string => ($m = $modell::withTrashed()->find($wert)) ? $text($m) : null);
     }
 
     public static function table(Table $table): Table
@@ -296,12 +406,19 @@ class BuchungResource extends Resource
         ]));
     }
 
-    /** @return list<Action> */
-    public static function zeilenaktionen(): array
+    /**
+     * Aktionen je Buchung. $formular liefert die Felder, wo keine Seite oder kein Reiter sie
+     * vorgibt (z. B. im Teilnehmerkonto).
+     *
+     * @param  (Closure(): array<mixed>)|null  $formular
+     * @return list<Action>
+     */
+    public static function zeilenaktionen(?Closure $formular = null): array
     {
         return [
             Vorlagenaktionen::belegaufkleber(),
-            EditAction::make()->iconButton()
+            EditAction::make()->iconButton()->modalWidth(Width::SixExtraLarge)
+                ->when($formular !== null, fn (EditAction $aktion): EditAction => $aktion->schema($formular))
                 ->using(fn (Buchung $record, array $data, EditAction $action): Buchung => self::sicher($action, fn (): Buchung => tap($record)->update($data))),
             Action::make('stornieren')->label('Stornieren')->icon(Heroicon::OutlinedArrowUturnLeft)->color('warning')->iconButton()
                 ->tooltip('Stornieren')
@@ -327,8 +444,8 @@ class BuchungResource extends Resource
     /** Anlegen mit Meldung statt Fehlerseite, wenn das Modell die Buchung abweist. */
     public static function anlegenAktion(?Closure $anlegen = null): CreateAction
     {
-        return CreateAction::make()->label('Buchung erfassen')->createAnother(false)
-            ->using(fn (array $data, CreateAction $action, \Filament\Resources\Pages\ManageRecords|RelationManager $livewire): Model => self::sicher($action,
+        return CreateAction::make()->label('Buchung erfassen')->createAnother(false)->modalWidth(Width::SixExtraLarge)
+            ->using(fn (array $data, CreateAction $action, mixed $livewire): Model => self::sicher($action,
                 fn (): Model => $anlegen !== null ? $anlegen($data, $livewire) : Buchung::query()->create($data)));
     }
 

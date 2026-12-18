@@ -243,8 +243,9 @@ class Serienmail
     {
         self::pruefen($betreff, $text, $dateien);
         [$name, $adresse] = self::absender();
+        // Der Abmeldelink gilt für den Benutzer selbst: Ein Klick zum Ausprobieren sperrt so nicht den ersten Empfänger.
         [$b, $html, $klartext] = self::inhalt($betreff, $text, $benutzer->signatur, $beispiel?->platzhalter() ?? [],
-            $newsletter ? ($beispiel?->email ?? $benutzer->emailadresse) : null);
+            $newsletter ? $benutzer->emailadresse : null);
         self::senden($benutzer->emailadresse, new SerienmailNachricht('[Testmail] '.$b, $html, $klartext, $name, $adresse, $benutzer->emailadresse, $dateien));
     }
 

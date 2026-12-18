@@ -6,7 +6,11 @@ fehlt, zeigt die Übersicht den Kasten „Einrichtung der Buchhaltung“ mit den
 1. **Kontenrahmen anlegen:** am einfachsten auf der Seite „Buchungskategorien“ mit „Vorlage
    übernehmen“ und danach anpassen; sonst die Kategorien dort und die Buchungskonten unter
    „Kontenrahmen“ selbst anlegen. Konten außerhalb der EÜR (z. B. ein externes Buchungskonto)
-   tragen das gleichnamige Merkmal. Die Buchungsarten sind schon angelegt.
+   tragen das gleichnamige Merkmal. Die Buchungsarten sind schon angelegt. Jede Freizeit hängt
+   in einer Kategorie für Einnahmen und einer für Ausgaben (Merkmal „Freizeiten wirken als
+   Unterkonten“, in der Vorlage 80 und 30) und wird dort mit ihrer ID geführt, z. B.
+   „80 00-17“. Die Kategorien stehen im Formular der Freizeit unter „Buchungskonten“; eine neue
+   Freizeit übernimmt die der zuletzt angelegten.
 2. **Finanzkonten anlegen:** Bankkonten und Barkassen, über die Geld fließt, z. B. beim
    eigenen Verband im Bereich „Konten“. Ein Bankkonto braucht die IBAN und das Merkmal
    „Onlinebanking“, eine Kasse das Merkmal „Barkonto“.

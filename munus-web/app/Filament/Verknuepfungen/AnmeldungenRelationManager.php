@@ -4,6 +4,7 @@ namespace App\Filament\Verknuepfungen;
 
 use App\Buchhaltung\Teilnehmerkonto;
 use App\Filament\Aktionen\Vorlagenaktionen;
+use App\Filament\Buchhaltung\Anmeldungsbuchhaltung;
 use App\Filament\Buchhaltung\Loeschsperre;
 use App\Filament\Resources\Personen\Beziehungen\QualifikationenRelationManager;
 use App\Filament\Stammdaten\Bausteine;
@@ -32,16 +33,13 @@ use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
-use Filament\Infolists\Components\RepeatableEntry;
-use Filament\Infolists\Components\RepeatableEntry\TableColumn;
-use Filament\Infolists\Components\TextEntry;
 use Filament\Notifications\Notification;
 use Filament\Schemas\Components\Fieldset;
 use Filament\Schemas\Components\Grid;
-use Filament\Schemas\Components\Section;
+use Filament\Schemas\Components\Livewire;
 use Filament\Schemas\Components\Tabs\Tab;
 use Filament\Schemas\Components\Utilities\Get;
-use Filament\Support\Enums\Alignment;
+use Filament\Support\Enums\Width;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\Filter;
@@ -455,45 +453,19 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
         return $anmeldung->zuordnungen()->where('inaktuell', false)->pluck('ressource_id')->map(fn ($id): int => (int) $id)->all();
     }
 
-    /** Teilnehmerkonto: Stand und alle Buchungen der Anmeldung (wie der Reiter Buchhaltung in Munus 1). */
+    /**
+     * Teilnehmerkonto wie der Reiter „Buchhaltung“ im Anmeldemenü von Munus 1: Stand und Buchungen
+     * der Anmeldung, dort auch neue Buchungen auf die Anmeldung (Anmeldungsbuchhaltung).
+     */
     private static function teilnehmerkontoAktion(): Action
     {
-        $euro = fn (?float $betrag): ?string => $betrag === null ? null : Buchung::euro($betrag);
-
         return Action::make('teilnehmerkonto')->label('Teilnehmerkonto')->icon(Heroicon::OutlinedBanknotes)
             ->visible(fn (): bool => self::siehtBuchhaltung())
             ->modalHeading(fn (Anmeldung $record): string => 'Teilnehmerkonto: '.$record->person->name().', '.$record->freizeit->titel)
+            ->modalWidth(Width::SevenExtraLarge)
             ->modalSubmitAction(false)->modalCancelActionLabel('Schließen')
             ->schema(fn (Anmeldung $record): array => [
-                Section::make('Stand')->columns(4)->schema(function () use ($record, $euro): array {
-                    $stand = Teilnehmerkonto::stand($record);
-
-                    return [
-                        TextEntry::make('gebuehren')->label('Gebühren')->state($euro($stand['gebuehren'])),
-                        TextEntry::make('rabatte')->label('Rabatte')->state($euro($stand['rabatte'])),
-                        TextEntry::make('stornogebuehren')->label('Stornogebühren')->state($euro($stand['stornogebuehren']))
-                            ->visible($stand['stornogebuehren'] !== 0.0 || $stand['storno_bezahlt'] !== 0.0),
-                        TextEntry::make('bezahlt')->label('Bezahlt')->state($euro($stand['bezahlt'] + $stand['storno_bezahlt'])),
-                        TextEntry::make('offen')->label($stand['offen'] < 0 ? 'Guthaben' : 'Offen')->weight('bold')
-                            ->state($euro(abs($stand['offen'])))->color($stand['offen'] > 0 ? 'danger' : ($stand['offen'] < 0 ? 'warning' : 'success')),
-                        TextEntry::make('anzahlung')->label('Anzahlung offen')->state($euro($stand['anzahlung_offen']))
-                            ->visible($stand['anzahlung_offen'] !== null),
-                    ];
-                }),
-                RepeatableEntry::make('buchungsliste')->hiddenLabel()->placeholder('Keine Buchungen')
-                    ->state(fn (): array => Buchung::query()->where('anmeldung_id', $record->id)->with('buchungsart')
-                        ->orderBy('datum')->orderBy('id')->get()
-                        ->map(fn (Buchung $b): array => ['datum' => $b->datum->format('d.m.Y'), 'art' => $b->buchungsart ? $b->buchungsart->id.' '.$b->buchungsart->titel : null,
-                            'text' => $b->text, 'betrag' => Buchung::euro($b->betrag), 'stand' => $b->istStorniert() ? 'storniert' : ($b->storno_von_id ? 'Storno' : null)])
-                        ->all())
-                    ->table([
-                        TableColumn::make('Datum'), TableColumn::make('Buchungsart'), TableColumn::make('Text'),
-                        TableColumn::make('Betrag')->alignment(Alignment::End), TableColumn::make('Hinweis'),
-                    ])
-                    ->schema([
-                        TextEntry::make('datum'), TextEntry::make('art'), TextEntry::make('text'),
-                        TextEntry::make('betrag')->alignEnd(), TextEntry::make('stand')->badge()->color('gray'),
-                    ]),
+                Livewire::make(Anmeldungsbuchhaltung::class, ['anmeldungId' => $record->id])->key('anmeldungsbuchhaltung-'.$record->id),
             ]);
     }
 

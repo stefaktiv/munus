@@ -5,6 +5,7 @@ namespace Tests\Feature;
 use App\Filament\Pages\Onlinekomponente;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitBearbeiten;
 use App\Models\Benutzer;
+use App\Models\Emailadresse;
 use App\Models\Freizeit;
 use App\Models\Freizeitdokument;
 use App\Models\OnlineAbgleich;
@@ -15,10 +16,12 @@ use App\Models\Verband;
 use App\Online\Abholen;
 use App\Online\Bestaetigungslink;
 use App\Online\Hochladen;
+use App\Online\Newsletterabgleich;
 use App\Online\OnlineFehler;
 use App\Online\Signatur;
 use App\Online\Uebernehmen;
 use App\Online\Verbindung;
+use App\Versand\Abmeldung;
 use Database\Seeders\MusterStammdatenSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Client\Request;
@@ -285,6 +288,25 @@ class OnlinekomponenteTest extends TestCase
             $this->assertNotNull($anmeldung->fresh()->empfang_bestaetigt_am);
             $this->assertSame(0, (int) $online->query('SELECT COUNT(*) FROM Anmeldebestaetigung')->fetchColumn());
             $this->assertStringContainsString('nicht (mehr) gültig', Http::get($link)->body());
+
+            // Abmeldung vom Newsletter mit einem Klick (RFC 8058)
+            $mail = Emailadresse::query()->create(['adresse' => 'leser@example.org']);
+            $zaehlen = fn (): int => (int) $online->query("SELECT COUNT(*) FROM Newslettersperre WHERE NLS_Email_Adresse = 'leser@example.org'")->fetchColumn();
+            $online->exec("DELETE FROM Newslettersperre WHERE NLS_Email_Adresse = 'leser@example.org'");
+            $link = Abmeldung::link('leser@example.org');
+            $seite = Http::get($link);
+            $this->assertStringContainsString("value='Abmelden'", $seite->body());
+            $this->assertSame(0, $zaehlen(), 'Der Aufruf des Links allein sperrt nichts.');
+            $falsch = Http::asForm()->post(preg_replace('/s=[0-9a-f]{64}/', 's='.str_repeat('0', 64), $link), ['List-Unsubscribe' => 'One-Click']);
+            $this->assertSame(400, $falsch->status());
+            $this->assertSame(0, $zaehlen());
+            $abmelden = Http::asForm()->post($link, ['List-Unsubscribe' => 'One-Click']);
+            $this->assertTrue($abmelden->successful());
+            $this->assertStringContainsString('Sie sind abgemeldet', $abmelden->body());
+            Http::asForm()->post($link, ['List-Unsubscribe' => 'One-Click']);
+            $this->assertSame(1, $zaehlen(), 'Ein zweiter Klick legt keine zweite Sperre an.');
+            $this->assertGreaterThanOrEqual(1, app(Newsletterabgleich::class)->sperren()['anzahl']);
+            $this->assertTrue($mail->fresh()->newslettersperre);
         }
 
         $hochladen->freizeitEntfernen($this->freizeit);

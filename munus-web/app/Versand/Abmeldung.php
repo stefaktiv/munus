@@ -5,19 +5,30 @@ namespace App\Versand;
 use App\Online\Verbindung;
 
 /**
- * Abmeldung von Newslettern: Jede Mail, die als Newsletter verschickt wird, erhält am Ende einen
- * Hinweis mit Abmeldelink und den Kopf „List-Unsubscribe“, damit Mailprogramme eine
- * Abmeldeschaltfläche zeigen. Der Link führt zur Newslettersperre der Onlinekomponente, mit der
- * Mailadresse vorbelegt; die Sperre kommt beim nächsten Abholen nach Munus. Ohne
- * Onlinekomponente bittet der Hinweis um eine Antwort auf die Mail.
+ * Abmeldung von Newslettern mit einem Klick (RFC 8058): Jede Mail, die als Newsletter verschickt
+ * wird, erhält am Ende einen Hinweis mit Abmeldelink und die Köpfe „List-Unsubscribe“ und
+ * „List-Unsubscribe-Post“, damit Mailprogramme eine Abmeldeschaltfläche zeigen. Der Link führt auf
+ * newsletterabmeldung.php der Onlinekomponente und ist je Mailadresse mit dem gemeinsamen
+ * Schlüssel signiert; dort genügt ein Klick ohne weitere Eingabe. Die Sperre kommt beim nächsten
+ * Abholen nach Munus. Ohne Onlinekomponente bittet der Hinweis um eine Antwort auf die Mail.
  */
 class Abmeldung
 {
     public static function link(string $adresse): ?string
     {
         return Verbindung::eingerichtet()
-            ? Verbindung::adresse().'/newslettersperre.php?'.http_build_query(['ea' => $adresse], '', '&', PHP_QUERY_RFC3986)
+            ? Verbindung::adresse().'/newsletterabmeldung.php?'.http_build_query(['ea' => $adresse, 's' => self::signatur($adresse)], '', '&', PHP_QUERY_RFC3986)
             : null;
+    }
+
+    /**
+     * Signatur des Abmeldelinks; die Onlinekomponente prüft sie mit Newsletterabmeldung_Signatur().
+     * Die Vorsilbe trennt sie von den Signaturen der Schnittstelle. Sie läuft nicht ab, damit der
+     * Link auch in älteren Mails gilt.
+     */
+    public static function signatur(string $adresse): string
+    {
+        return hash_hmac('sha256', 'newsletterabmeldung|'.mb_strtolower(trim($adresse)), (string) config('munus.online.schluessel'));
     }
 
     /** Seite der Onlinekomponente, auf der man Newsletter auswählt oder abbestellt */

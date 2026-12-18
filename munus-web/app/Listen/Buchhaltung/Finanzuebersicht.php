@@ -88,6 +88,25 @@ class Finanzuebersicht extends Freizeitliste
         ];
     }
 
+    /**
+     * Eckdaten wie in Munus 1 (Prod_Aufruf_Freizeit_Finanzen_Eckdaten): Teilnehmerbeiträge und
+     * Stornogebühren, sonstige Einnahmen und Ausgaben der Freizeit, Differenz; jeweils Soll und Ist.
+     *
+     * @return array{teilnehmer_soll: float, teilnehmer_ist: float, sonstige_soll: float, sonstige_ist: float, differenz_soll: float, differenz_ist: float}
+     */
+    public function eckdaten(): array
+    {
+        $k = $this->konten();
+        $plan = round(KalkulationRelationManager::summen($this->freizeit)['plan'], 2);
+        $ist = round(array_sum(array_map(fn (Buchung $b): float => (float) $b->betrag, $this->buchungen()['ist'])), 2);
+        $teilnehmerSoll = round($k['gebuehren'] + $k['storno'], 2);
+        $teilnehmerIst = round($k['bezahlt'] + $k['storno_bezahlt'], 2);
+
+        return ['teilnehmer_soll' => $teilnehmerSoll, 'teilnehmer_ist' => $teilnehmerIst,
+            'sonstige_soll' => $plan, 'sonstige_ist' => $ist,
+            'differenz_soll' => round($teilnehmerSoll + $plan, 2), 'differenz_ist' => round($teilnehmerIst + $ist, 2)];
+    }
+
     public function vortabellen(): array
     {
         $k = $this->konten();

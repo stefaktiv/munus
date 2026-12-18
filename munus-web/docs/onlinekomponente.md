@@ -160,6 +160,24 @@ Platzhalter samt ihrer Zeile.
 Entfallen sind `anmeldung_update.php`, `anmeldung_res_select.php`, `anmeldung_res_update.php`
 und `anmeldebestaetigung_update.php`.
 
+## Abmeldung vom Newsletter mit einem Klick
+
+Jeder Newsletter enthält am Ende einen Abmeldelink und die Kopfzeilen `List-Unsubscribe` und
+`List-Unsubscribe-Post: List-Unsubscribe=One-Click` (RFC 8058). Große Mailanbieter zeigen dann
+eine eigene Schaltfläche zum Abmelden und verlangen das bei Massenmails.
+
+Der Link führt auf `newsletterabmeldung.php?ea=<Adresse>&s=<Signatur>`. Die Signatur bildet Munus
+je Mailadresse mit dem gemeinsamen Schlüssel (`MUNUS_ONLINE_SCHLUESSEL` bzw.
+`$VER_HMAC_Schluessel`); sie läuft nicht ab. Der Aufruf des Links zeigt nur die Schaltfläche
+„Abmelden“ und ändert nichts, denn Virenscanner und Vorschauen rufen Links in Mails von selbst
+auf. Erst die Schaltfläche oder der Mailanbieter (POST) trägt die Sperre ein, ohne weitere Eingabe
+und ohne Bestätigungsmail. Gespeichert werden Adresse, Datum und Uhrzeit, keine IP-Adresse.
+**Anmeldungen abholen** übernimmt die Sperre wie eine Sperre aus dem Formular
+`newslettersperre.php`, das für Abmeldungen ohne Mail bleibt.
+
+Damit die Mailanbieter die Schaltfläche anzeigen, muss der Mailserver die Newsletter mit DKIM
+signieren (bei den meisten Anbietern von Webspace und Mailpostfächern voreingestellt).
+
 ## Auf einem Webspace einrichten
 
 Die Onlinekomponente braucht PHP ab 8.1, eine MySQL- oder MariaDB-Datenbank und https. Am

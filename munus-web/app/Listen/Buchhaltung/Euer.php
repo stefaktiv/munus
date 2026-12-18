@@ -12,7 +12,8 @@ use Illuminate\Support\Facades\DB;
 
 /**
  * Munus 1: „Einnahmen-Überschuss-Rechnung EÜR“: Einnahmen, Ausgaben und Saldo eines Jahres je
- * Buchungskonto, nach Kategorien, und je Freizeit (Freizeiten wirken wie Unterkonten).
+ * Buchungskonto, nach Kategorien; Freizeiten erscheinen als Unterkonten ihrer Kategorien für
+ * Einnahmen und Ausgaben (z. B. „80 00-17“).
  * Berücksichtigt werden Buchungsarten mit dem Merkmal EÜR; Konten und Kategorien außerhalb der
  * EÜR fehlen (sie zeigt die Liste „Buchungen außerhalb der EÜR“). Die Fassung mit Kostenrahmen stellt jedem Konto seinen Kostenrahmen gegenüber.
  */
@@ -105,6 +106,11 @@ class Euer extends Buchhaltungsliste
         ];
     }
 
+    private static function freizeittext(Freizeit $freizeit): string
+    {
+        return trim($freizeit->bezeichnung().($freizeit->ort ? ' in '.$freizeit->ort : '').($freizeit->beginn ? ' '.$freizeit->beginn->format('Y') : ''));
+    }
+
     public function datensaetze(): array
     {
         $konten = $this->summen('buchungskonto_id');
@@ -114,6 +120,8 @@ class Euer extends Buchhaltungsliste
         $gesamt = [0.0, 0.0];
         $gesamtRahmen = 0.0;
 
+        $liste = Freizeit::withTrashed()->whereKey(array_keys($freizeiten))->orderBy('beginn')
+            ->with(['kategorieEinnahmen', 'kategorieAusgaben'])->get();
         $kategorien = Buchungskategorie::query()->orderBy('nummer')
             ->with(['konten' => fn ($q) => $q->orderBy('nummer')])->get();
         foreach ($kategorien as $kategorie) {
@@ -135,6 +143,19 @@ class Euer extends Buchhaltungsliste
                 $summe = [$summe[0] + $werte[0], $summe[1] + $werte[1]];
                 $summeRahmen = $kr !== null ? ($summeRahmen ?? 0.0) + $kr : $summeRahmen;
             }
+            // Freizeiten als Unterkonten ihrer Kategorie: Einnahmen und Ausgaben getrennt (Munus 1: „80 00-17“)
+            foreach ($liste as $freizeit) {
+                foreach ([true, false] as $einnahmen) {
+                    $id = $einnahmen ? $freizeit->buchungskategorie_einnahmen_id : $freizeit->buchungskategorie_ausgaben_id;
+                    $wert = $freizeiten[(string) $freizeit->id][$einnahmen ? 0 : 1];
+                    if ($id !== $kategorie->id || $wert == 0) {
+                        continue;
+                    }
+                    $werte = $einnahmen ? [$wert, 0.0] : [0.0, $wert];
+                    $zeilen[] = $this->zeile($kategorie->bezeichnung(), $freizeit->kontonummer($einnahmen), self::freizeittext($freizeit), $werte, null);
+                    $summe = [$summe[0] + $werte[0], $summe[1] + $werte[1]];
+                }
+            }
             if ($summe !== [0.0, 0.0] || $summeRahmen !== null) {
                 $zeilen[] = $this->zeile($kategorie->bezeichnung(), null, 'Summe '.$kategorie->titel, $summe, $summeRahmen, true);
                 $gesamt = [$gesamt[0] + $summe[0], $gesamt[1] + $summe[1]];
@@ -142,16 +163,21 @@ class Euer extends Buchhaltungsliste
             }
         }
 
-        if ($freizeiten !== []) {
-            $summe = [0.0, 0.0];
-            $liste = Freizeit::withTrashed()->whereKey(array_keys($freizeiten))->orderBy('beginn')->get();
-            foreach ($liste as $freizeit) {
-                $werte = $freizeiten[(string) $freizeit->id];
-                $zeilen[] = $this->zeile('Freizeiten', $freizeit->beginn?->format('Y'),
-                    trim($freizeit->bezeichnung().($freizeit->ort ? ' in '.$freizeit->ort : '')), $werte, null);
-                $summe = [$summe[0] + $werte[0], $summe[1] + $werte[1]];
+        // Ohne Kategorie bleiben Einnahmen oder Ausgaben einer Freizeit in einem eigenen Abschnitt.
+        $ohne = 'Freizeiten ohne Buchungskategorie';
+        $summe = [0.0, 0.0];
+        foreach ($liste as $freizeit) {
+            $werte = $freizeiten[(string) $freizeit->id];
+            $werte = [$freizeit->buchungskategorie_einnahmen_id === null ? $werte[0] : 0.0,
+                $freizeit->buchungskategorie_ausgaben_id === null ? $werte[1] : 0.0];
+            if ($werte === [0.0, 0.0]) {
+                continue;
             }
-            $zeilen[] = $this->zeile('Freizeiten', null, 'Summe Freizeiten', $summe, null, true);
+            $zeilen[] = $this->zeile($ohne, $freizeit->beginn?->format('Y'), self::freizeittext($freizeit), $werte, null);
+            $summe = [$summe[0] + $werte[0], $summe[1] + $werte[1]];
+        }
+        if ($summe !== [0.0, 0.0]) {
+            $zeilen[] = $this->zeile($ohne, null, 'Summe '.$ohne, $summe, null, true);
             $gesamt = [$gesamt[0] + $summe[0], $gesamt[1] + $summe[1]];
         }
 
