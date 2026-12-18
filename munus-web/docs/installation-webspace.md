@@ -87,8 +87,8 @@ muss bei der ersten Anmeldung geändert werden.
 
 ## 5. Cronjob
 
-Munus löscht Daten nach Ablauf ihrer Fristen und gleicht nachts die Zentraldatei ab. Dafür
-jede Minute:
+Munus löscht Daten nach Ablauf ihrer Fristen, gleicht nachts die Zentraldatei ab und holt
+Anmeldungen aus der Onlinekomponente im eingestellten Abstand ab. Dafür jede Minute:
 
 ```
 * * * * * cd ~/munus && php artisan schedule:run > /dev/null 2>&1
@@ -99,6 +99,16 @@ Erlaubt der Anbieter nur seltenere Cronjobs, stattdessen einmal am Tag:
 ```
 17 3 * * * cd ~/munus && php artisan munus:loeschfristen > /dev/null 2>&1
 ```
+
+und, wenn die Onlinekomponente genutzt wird, zusätzlich so oft wie möglich (z. B. alle
+15 Minuten):
+
+```
+*/15 * * * * cd ~/munus && php artisan munus:abholen > /dev/null 2>&1
+```
+
+Ganz ohne Cronjob erledigt Munus beides nach Seitenaufrufen angemeldeter Benutzer: die
+Löschfristen beim ersten Aufruf des Tages, das Abholen nach Ablauf des eingestellten Abstands.
 
 Bei manchen Anbietern heißt das PHP der Kommandozeile anders, z. B. `php8.4`; dann diesen
 Namen verwenden.

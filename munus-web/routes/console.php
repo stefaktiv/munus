@@ -14,3 +14,7 @@ Schedule::command('munus:loeschfristen')->dailyAt('03:17');
 
 // Zentraldatei täglich abgleichen (nur, wenn sie eingerichtet ist).
 Schedule::command('munus:zentraldatei')->dailyAt('03:41');
+
+// Anmeldungen aus der Onlinekomponente im eingestellten Abstand abholen (Einstellungen); ohne
+// Cron-Eintrag geschieht das nach Seitenaufrufen angemeldeter Benutzer.
+Schedule::command('munus:abholen')->everyFiveMinutes()->withoutOverlapping();

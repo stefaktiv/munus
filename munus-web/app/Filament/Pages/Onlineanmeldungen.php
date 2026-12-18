@@ -5,17 +5,15 @@ namespace App\Filament\Pages;
 use App\Briefe\Schreiben;
 use App\Briefe\Versand;
 use App\Filament\Resources\Freizeiten\FreizeitResource;
-use App\Models\Anmeldung;
 use App\Models\Benutzer;
 use App\Models\Onlineanmeldung;
-use App\Models\Person;
 use App\Online\Abholen;
+use App\Online\AutomatischesAbholen;
 use App\Online\OnlineFehler;
 use App\Online\Uebernehmen;
 use App\Online\Verbindung;
 use BackedEnum;
 use Filament\Actions\Action;
-use Filament\Forms\Components\Radio;
 use Filament\Forms\Components\Toggle;
 use Filament\Notifications\Notification;
 use Filament\Pages\Page;
@@ -66,9 +64,28 @@ class Onlineanmeldungen extends Page implements HasTable
     {
         return $schema->components([
             Text::make('Abgeholte Anmeldungen liegen hier, bis sie übernommen oder verworfen sind; in der Onlinekomponente werden sie beim Abholen gelöscht. '
-                .'Munus schlägt eine vorhandene Person vor, wenn Nachname, Vorname, Geburtsdatum und Geschlecht übereinstimmen.'),
+                .'„Prüfen und übernehmen“ zeigt die Prüfschritte wie im Importmenü: Eindeutiges erledigt Munus selbst, bei mehreren oder ähnlichen Treffern entscheidet man selbst.'),
+            Text::make(fn (): HtmlString => new HtmlString(self::abholstand()))->visible(fn (): bool => Verbindung::eingerichtet()),
             EmbeddedTable::make(),
         ]);
+    }
+
+    /** Wann zuletzt abgeholt wurde, wie es weitergeht und ob der letzte Versuch scheiterte */
+    public static function abholstand(): string
+    {
+        $erfolg = AutomatischesAbholen::letzterErfolg();
+        $versuch = AutomatischesAbholen::letzterVersuch();
+        $intervall = AutomatischesAbholen::intervall();
+        $teile = [$erfolg === null ? 'Noch nicht abgeholt.'
+            : 'Zuletzt abgeholt: '.$erfolg->angelegt_am->format('d.m.Y, H:i').' Uhr ('.($erfolg->meldung === 'Automatisch' ? 'automatisch' : 'von Hand').').'];
+        $teile[] = $intervall === 0 ? 'Automatisches Abholen ist ausgeschaltet (Einstellungen).'
+            : 'Automatisch '.mb_strtolower(AutomatischesAbholen::INTERVALLE[$intervall]).' (Einstellungen).';
+        $html = e(implode(' ', $teile));
+        if ($versuch !== null && ! $versuch->erfolgreich) {
+            $html .= '<br><span class="munus-abholfehler">Letzter Versuch am '.e($versuch->angelegt_am->format('d.m.Y, H:i')).' Uhr fehlgeschlagen: '.e((string) $versuch->meldung).'</span>';
+        }
+
+        return $html;
     }
 
     /** @return list<Action> */
@@ -110,7 +127,7 @@ class Onlineanmeldungen extends Page implements HasTable
             Action::make('eindeutige')->label('Eindeutige übernehmen')->icon(Heroicon::OutlinedCheckBadge)->color('gray')
                 ->visible(fn (): bool => Onlineanmeldung::query()->exists())
                 ->modalHeading('Eindeutige Anmeldungen übernehmen')
-                ->modalDescription(fn (): string => 'Übernommen werden alle Anmeldungen mit genau einer gleichen Person oder sicher neuer Person und ohne Warnung (z. B. Freizeit voll, Alter, Freizeitsperre). '
+                ->modalDescription(fn (): string => 'Übernommen werden alle Anmeldungen, bei denen jeder Prüfschritt ohne Entscheidung durchläuft (Person, Adresse, Mailadresse, Rufnummern) und keine Warnung besteht (z. B. Alter, Freizeitsperre). '
                     .'Zurzeit sind das '.$this->eindeutige()->count().'.')
                 ->schema([self::bestaetigungsfeld()])
                 ->fillForm(['bestaetigung' => true])
@@ -163,25 +180,10 @@ class Onlineanmeldungen extends Page implements HasTable
                     ->formatStateUsing(fn (string $state): HtmlString => new HtmlString(nl2br(e($state))))
                     ->placeholder('–'),
             ])
+            ->recordUrl(fn (Onlineanmeldung $record): string => OnlineanmeldungPruefen::getUrl(['eingang' => $record->id]))
             ->recordActions([
-                Action::make('uebernehmen')->label('Übernehmen')->icon(Heroicon::OutlinedCheck)->button()
-                    ->modalHeading(fn (Onlineanmeldung $record): string => 'Anmeldung von '.$record->name().' übernehmen')
-                    ->modalSubmitActionLabel('Übernehmen')->modalWidth('2xl')
-                    ->fillForm(fn (Onlineanmeldung $record): array => [
-                        'person' => (string) ($record->vorgeschlagenePerson()?->id ?? 'neu'),
-                        'bestaetigung' => filled($record->emailadresse),
-                    ])
-                    ->schema(fn (Onlineanmeldung $record): array => [
-                        Text::make(new HtmlString(self::angaben($record))),
-                        Radio::make('person')->label('Person')->required()->options(self::personenauswahl($record))
-                            ->helperText('Bei einer vorhandenen Person werden nur fehlende Angaben ergänzt; Adresse, Mailadresse und Rufnummern werden zugeordnet oder hinzugefügt.'),
-                        self::bestaetigungsfeld()->visible(filled($record->emailadresse)),
-                    ])
-                    ->action(function (Onlineanmeldung $record, array $data): void {
-                        $personId = $data['person'] === 'neu' ? null : (int) $data['person'];
-                        $this->uebernehmenUndBestaetigen($record, $personId, (bool) ($data['bestaetigung'] ?? false), true);
-                        $this->resetTable();
-                    }),
+                Action::make('uebernehmen')->label('Prüfen und übernehmen')->icon(Heroicon::OutlinedCheck)->button()
+                    ->url(fn (Onlineanmeldung $record): string => OnlineanmeldungPruefen::getUrl(['eingang' => $record->id])),
                 Action::make('verwerfen')->label('Verwerfen')->icon(Heroicon::OutlinedTrash)->color('danger')->iconButton()
                     ->requiresConfirmation()->modalHeading('Onlineanmeldung verwerfen')
                     ->modalDescription(fn (Onlineanmeldung $record): string => 'Die Anmeldung von '.$record->name().' wird gelöscht und nicht übernommen (z. B. bei einer Testanmeldung oder doppelten Anmeldung).')
@@ -236,58 +238,5 @@ class Onlineanmeldungen extends Page implements HasTable
                 ->actions([Action::make('oeffnen')->label('Zur Freizeit')->url(FreizeitResource::getUrl('edit', ['record' => $anmeldung->freizeit_id]))])
                 ->send();
         }
-    }
-
-    /** Angaben der Anmeldung als kleine Übersicht mit den Hinweisen */
-    private static function angaben(Onlineanmeldung $e): string
-    {
-        $zeilen = [
-            'Freizeit' => $e->freizeit?->bezeichnung() ?? 'unbekannt (Nummer '.$e->online_freizeit_id.')',
-            'Als' => $e->gruppenleiter ? 'Gruppenleiter' : ($e->istMitarbeiter() ? 'Mitarbeiter' : 'Teilnehmer'),
-            'Geburtsdatum' => $e->geburtsdatum?->format('d.m.Y'),
-            'Adresse' => trim(implode(' ', array_filter([$e->strasse, $e->hausnummer_von.($e->hausnummer_bis ? '–'.$e->hausnummer_bis : '').$e->hausnummer_zusatz])))
-                .(filled($e->plz) ? ', '.$e->plz.' '.$e->ort : ''),
-            'Mail' => $e->emailadresse,
-            'Telefon' => implode(', ', array_filter([
-                self::rufnummer($e, 'telefon'), ($h = self::rufnummer($e, 'handy')) ? 'mobil '.$h : null, ($f = self::rufnummer($e, 'fax')) ? 'Fax '.$f : null,
-            ])),
-            'Optionen' => collect($e->optionen ?? [])->map(fn (array $o): string => $o['option'].': '.$o['ressource'])->implode('; '),
-        ];
-        $html = '<dl class="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-sm">';
-        foreach (array_filter($zeilen, fn ($w) => filled($w)) as $name => $wert) {
-            $html .= '<dt class="font-medium">'.e($name).'</dt><dd>'.e($wert).'</dd>';
-        }
-        $html .= '</dl>';
-        $hinweise = $e->hinweise($e->vorgeschlagenePerson());
-        if ($hinweise !== []) {
-            $html .= '<ul class="mt-3 list-disc ps-5 text-sm">';
-            foreach ($hinweise as [$text, $stufe]) {
-                $html .= '<li'.($stufe === 'warnung' ? ' class="text-danger-600 font-medium"' : '').'>'.e($text).'</li>';
-            }
-            $html .= '</ul>';
-        }
-
-        return $html;
-    }
-
-    private static function rufnummer(Onlineanmeldung $e, string $art): ?string
-    {
-        $nummer = trim(implode(' ', array_filter([$e->{$art.'_vorwahl'}, $e->{$art.'_rufnummer'}])));
-
-        return $nummer === '' ? null : $nummer;
-    }
-
-    /** @return array<string, string> */
-    private static function personenauswahl(Onlineanmeldung $e): array
-    {
-        $optionen = [];
-        foreach ($e->gleichePersonen()->concat($e->aehnlichePersonen()) as $p) {
-            /** @var Person $p */
-            $optionen[(string) $p->id] = $p->name().($p->geburtsdatum ? ', geb. '.$p->geburtsdatum->format('d.m.Y') : '')
-                .' (Nr. '.$p->id.')'.($p->freizeitsperre ? ' – Freizeitsperre' : '');
-        }
-        $optionen['neu'] = 'Neue Person anlegen';
-
-        return $optionen;
     }
 }

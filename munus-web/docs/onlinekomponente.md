@@ -136,19 +136,57 @@ Unter **Freizeiten → Onlineanmeldungen** (Recht „Onlineanmeldungen übernehm
 Die Religion steht im Eingangskorb verschlüsselt. Ein Eintrag bleibt nur, bis er übernommen
 oder verworfen ist; er hat kein Änderungsprotokoll, damit keine Personendaten zurückbleiben.
 
+**Automatisch abholen:** Unter **Verwaltung → Einstellungen → Onlinekomponente** steht der
+Abstand (aus, alle 15 oder 30 Minuten, jede Stunde; vorgegeben 30 Minuten). Mit Cronjob holt
+der Zeitplan ab (`php artisan munus:abholen`, alle fünf Minuten aufgerufen, holt nur nach Ablauf
+des Abstands; `--immer` holt sofort). Ohne Cronjob holt Munus nach der Antwort auf einen
+Seitenaufruf eines angemeldeten Benutzers ab, sobald der Abstand erreicht ist. Angeforderte
+Teilnehmerlisten gehen dabei im Namen dieses Benutzers hinaus (nur mit dem Recht
+„Onlineanmeldungen übernehmen“); beim Abholen über den Zeitplan bleiben sie für das Abholen von
+Hand liegen. Die Seite „Onlineanmeldungen“ zeigt, wann zuletzt abgeholt wurde (automatisch oder
+von Hand) und ob der letzte Versuch fehlschlug. Automatische Läufe ohne Ergebnis schreiben nur
+den Zeitpunkt im Protokoll fort. **Anmeldungen abholen** holt weiterhin jederzeit sofort ab.
+
 **Vorschlag zur Person** wie in Munus 1 (`Prod_Insert_Anmeldung_IDs_ergänzen`): genau eine
 Person mit gleichem Nachnamen, Vornamen, Geburtsdatum und Geschlecht → „Person vorhanden“;
 mehrere → „mehrere Treffer“; sonst „ähnliche Personen“ (gleiches Geburtsdatum und gleicher Vor-
 oder Nachname, oder gleicher Name) oder „neue Person“.
 
-**Übernehmen** (je Anmeldung) zeigt die Angaben und Hinweise und fragt nach der Person:
+**Prüfen und übernehmen** öffnet je Anmeldung eine eigene Seite (wie das Importmenü von
+Munus 1): oben die Angaben der Anmeldung, die sich vor der Übernahme korrigieren lassen (die
+Prüfung läuft dann neu), daneben Freizeit, Rolle, Optionen und der Hinweis des Anmelders,
+darunter die Prüfschritte mit ihrem Ergebnis:
+
+| Zeichen | Bedeutung |
+|---|---|
+| ✓ | gleicher Eintrag gefunden und zugeordnet, oder bei der Person schon gespeichert |
+| + | nichts Gleiches oder Ähnliches gefunden: wird neu angelegt |
+| ? | Entscheidung nötig: mehrere gleiche oder nur ähnliche Treffer; übernehmen oder neu anlegen |
+| – | keine Angabe |
+
+- **Person:** genau eine gleiche Person ohne ähnliche → zugeordnet; keine → neu; sonst Auswahl
+  (mit Verweis auf die Person).
+- **Adresse, Mailadresse, Telefon, Handy, Fax:** zuerst die gleichen Einträge (Straßennamen mit
+  „str.“ oder „pl.“ werden ausgeschrieben), dann wie in Munus 1 die Alternativsuche: bei
+  Adressen gleiche Straße im selben Ort mit anderer Hausnummer, Straße und Ort vertauscht,
+  gleiche Straße und Nummer mit anderer PLZ oder anderem Ort, andere Schreibweise der Straße
+  (Wortstamm ohne „straße“, „weg“ usw.); bei Mailadressen und Rufnummern Einträge, die die
+  Angabe enthalten. Jeder Treffer nennt, bei wem er gespeichert ist.
+- **Umzug:** Hat eine vorhandene Person andere aktuelle Adressen, kennzeichnet „Umzug“
+  (vorausgewählt) sie als nicht mehr aktuell; ausgeschaltet bleiben sie zusätzlich aktuell.
+- **Hindernisse** verhindern die Übernahme: Freizeit unbekannt, Freizeitsperre, schon
+  angemeldet. Die Anmeldung lässt sich dann nur verwerfen.
+- **Warnungen** sind zu bestätigen: Alter passt nicht, Geburtsdatum fehlt, Führungszeugnis mit
+  relevantem Eintrag (nur für Benutzer, die Führungszeugnisse sehen).
+- **Hinweise:** Warteliste, Führungszeugnis nötig, Gruppe wird zugeordnet oder angelegt,
+  Auswahlmöglichkeiten, die es nicht mehr gibt.
+
+Bei der Übernahme:
 
 - Bei einer vorhandenen Person werden nur fehlende Angaben ergänzt (Geburtsdatum, Geschlecht,
-  Religion). Adresse, Mailadresse und Rufnummern werden zugeordnet, wenn es genau ein gleiches
-  Kontaktdatum gibt (z. B. die Adresse der Geschwister), sonst neu angelegt.
-- Geprüft wird wie bei „Anmelden“: Freizeitsperre, schon angemeldet (dann keine Übernahme),
-  Alter, freie Plätze je Geschlecht (sonst Warteliste), Führungszeugnis bei Mitarbeitern
-  (nur für Benutzer, die Führungszeugnisse sehen).
+  Religion). Zugeordnete Kontaktdaten erhalten die Quelle „Onlineanmeldung“.
+- Freie Plätze je Geschlecht entscheiden über die Warteliste; der Frühbucherrabatt kommt wie bei
+  jeder Anmeldung ins Teilnehmerkonto.
 - Hinweis, Optionsfelder und Geschwisterrabatt kommen in den Hinweis der Anmeldung, die Quelle
   wird „Onlineanmeldung (…)“. Gewählte Auswahlmöglichkeiten werden zugeordnet, soweit es sie
   noch gibt.
@@ -158,10 +196,14 @@ oder Nachname, oder gleicher Name) oder „neue Person“.
   Hochladen der Freizeit ersetzt die Gruppe aus Munus sie.
 - Auf Wunsch (vorausgewählt, wenn eine Mailadresse angegeben ist) geht gleich die passende
   Bestätigung per Mail hinaus (Anmeldebestätigung, Warteliste, Mitarbeiter usw.) mit Vermerk.
+- Danach fasst eine Meldung zusammen, was geschehen ist (Person neu oder zugeordnet, Kontaktdaten,
+  Warteliste, Mail), mit Verweisen auf Freizeit und Person. **Übernehmen und nächste** öffnet
+  gleich die nächste Anmeldung.
 
-**Eindeutige übernehmen** übernimmt alle Anmeldungen mit „Person vorhanden“ oder „neue
-Person“ ohne Warnung in einem Schritt. **Verwerfen** löscht eine Anmeldung (z. B. Test oder
-doppelt). Liegen Anmeldungen im Eingangskorb, weist die Übersicht darauf hin.
+**Eindeutige übernehmen** übernimmt in einem Schritt alle Anmeldungen, bei denen jeder
+Prüfschritt ohne Entscheidung durchläuft und weder Hindernis noch Warnung besteht.
+**Verwerfen** löscht eine Anmeldung (z. B. Test oder doppelt). Liegen Anmeldungen im
+Eingangskorb, weist die Übersicht darauf hin.
 
 ## Bestätigungslink (A4)
 

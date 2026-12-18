@@ -8,6 +8,7 @@ use App\Models\Einstellung;
 use App\Models\Konto;
 use App\Models\Person;
 use App\Models\Verband;
+use App\Online\AutomatischesAbholen;
 use App\Versand\Druck;
 use BackedEnum;
 use Filament\Actions\Action;
@@ -55,7 +56,8 @@ class Einstellungen extends Page
     {
         $this->form->fill(['standardreiter' => Person::standardreiter(), 'absender' => Einstellung::wert(Druck::EINSTELLUNG_ABSENDER),
             'standardkonto' => Einstellung::wert(Konto::EINSTELLUNG_STANDARDKONTO),
-            'aussonderung_jahre' => Aussonderung::jahre(), 'aufbewahrung_jahre' => Loeschung::aufbewahrungJahre()]);
+            'aussonderung_jahre' => Aussonderung::jahre(), 'aufbewahrung_jahre' => Loeschung::aufbewahrungJahre(),
+            'abholintervall' => AutomatischesAbholen::intervall()]);
     }
 
     public function form(Schema $schema): Schema
@@ -79,6 +81,14 @@ class Einstellungen extends Page
                     Select::make('standardkonto')->label('Standardkonto')->native(false)->searchable()
                         ->placeholder('Erstes Konto des Absenders')
                         ->options(fn (): array => Konto::zahlungskontenAuswahl()),
+                ]),
+            Section::make('Onlinekomponente')
+                ->description('Neue Anmeldungen, Bestätigungslinks, Newsletterabos und Rückmeldungen holt Munus in diesem Abstand selbst ab: mit Cron-Eintrag über den Zeitplan, '
+                    .'sonst beim nächsten Seitenaufruf nach Ablauf des Abstands. Angeforderte Listen gehen dabei im Namen des angemeldeten Benutzers hinaus. '
+                    .'„Anmeldungen abholen“ unter Onlineanmeldungen holt jederzeit sofort ab.')
+                ->schema([
+                    Select::make('abholintervall')->label('Automatisch abholen')->required()->selectablePlaceholder(false)
+                        ->options(AutomatischesAbholen::INTERVALLE),
                 ]),
             Section::make('Datenschutz')
                 ->description('Personen, die so lange nicht geändert wurden und auch sonst keine Aktivität haben, erscheinen unter „Datenschutz“ zur Aussonderung. '
@@ -114,6 +124,7 @@ class Einstellungen extends Page
         Einstellung::setzen(Konto::EINSTELLUNG_STANDARDKONTO, filled($daten['standardkonto'] ?? null) ? (int) $daten['standardkonto'] : null);
         Einstellung::setzen(Aussonderung::EINSTELLUNG_JAHRE, (int) $daten['aussonderung_jahre']);
         Einstellung::setzen(Loeschung::EINSTELLUNG_AUFBEWAHRUNG, (int) $daten['aufbewahrung_jahre']);
+        Einstellung::setzen(AutomatischesAbholen::EINSTELLUNG, (int) $daten['abholintervall']);
 
         Notification::make()->title('Gespeichert')->success()->send();
     }

@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use App\Models\Concerns\MitBearbeiter;
+use App\Online\Uebernahmepruefung;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
 use Illuminate\Database\Eloquent\Model;
@@ -184,14 +185,12 @@ class Onlineanmeldung extends Model
         return $h;
     }
 
-    /** Ohne Rückfrage übernehmbar: genau eine gleiche Person oder sicher neu, und keine Warnung. */
+    /**
+     * Ohne Rückfrage übernehmbar: Alle Prüfschritte laufen still durch (genau ein gleicher oder
+     * gar kein Treffer), ohne Hindernis und ohne Warnung.
+     */
     public function eindeutig(): bool
     {
-        $vorschlag = $this->vorschlag();
-        if (! in_array($vorschlag, ['vorhanden', 'neu'], true)) {
-            return false;
-        }
-
-        return collect($this->hinweise($this->vorgeschlagenePerson()))->every(fn (array $h): bool => $h[1] !== 'warnung');
+        return (new Uebernahmepruefung($this))->eindeutig();
     }
 }

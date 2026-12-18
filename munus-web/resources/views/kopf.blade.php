@@ -95,4 +95,32 @@
     /* Personen: der Filterbereich ist die Suchmaske */
     .fi-resource-personen.fi-resource-list-records-page .fi-ta-filters-heading { font-size: 0; }
     .fi-resource-personen.fi-resource-list-records-page .fi-ta-filters-heading::before { content: "Personensuche"; font-size: 1rem; }
+    /* Übernahme einer Onlineanmeldung: Angaben und Prüfschritte */
+    .munus-anmeldedaten { display: grid; grid-template-columns: auto 1fr; gap: .25rem 1rem; font-size: .875rem; }
+    .munus-anmeldedaten dt { color: rgb(107 114 128); }
+    .munus-anmeldehinweis { margin-top: .75rem; padding: .5rem .75rem; border: 1px solid #e5c400; background: #fff9c4; color: #7a3e00; border-radius: .375rem; font-size: .875rem; }
+    .munus-verweis { color: var(--primary-700); text-decoration: underline; }
+    .munus-pruefschritte { display: flex; flex-direction: column; gap: .5rem; }
+    .munus-schritt { display: grid; grid-template-columns: 1.75rem 7.5rem minmax(10rem, 22rem) 1fr; gap: .25rem .75rem; align-items: baseline; font-size: .875rem; padding: .375rem .5rem; border-radius: .375rem; }
+    .munus-schritt-hindernis, .munus-schritt-warnung, .munus-schritt-info { grid-template-columns: 1.75rem 1fr; }
+    .munus-schritt-zeichen { display: inline-flex; justify-content: center; align-items: center; width: 1.5rem; height: 1.5rem; border-radius: 9999px; font-weight: 700; font-size: .8rem; }
+    .munus-schritt-name { font-weight: 600; }
+    .munus-schritt-angabe { color: rgb(55 65 81); }
+    .munus-schritt-text { color: rgb(75 85 99); }
+    .munus-schritt-ok .munus-schritt-zeichen { background: #dcfce7; color: #166534; }
+    .munus-schritt-neu .munus-schritt-zeichen { background: #dbeafe; color: #1e40af; }
+    .munus-schritt-leer { opacity: .6; }
+    .munus-schritt-leer .munus-schritt-zeichen { background: rgb(243 244 246); color: rgb(107 114 128); }
+    .munus-schritt-wahl { background: #fffbeb; }
+    .munus-schritt-wahl .munus-schritt-zeichen { background: #fde68a; color: #92400e; }
+    .munus-schritt-wahl .munus-schritt-text { color: #92400e; font-weight: 500; }
+    div.munus-schritt-wahl { margin: -.25rem 0 .25rem 2.5rem; padding: .5rem .75rem; border-radius: .375rem; }
+    .munus-schritt-hindernis { background: #fef2f2; color: #991b1b; font-weight: 500; }
+    .munus-schritt-hindernis .munus-schritt-zeichen { background: #fecaca; color: #991b1b; }
+    .munus-schritt-warnung { background: #fffbeb; color: #92400e; font-weight: 500; }
+    .munus-schritt-warnung .munus-schritt-zeichen { background: #fde68a; color: #92400e; }
+    .munus-schritt-info .munus-schritt-zeichen { background: rgb(243 244 246); color: rgb(75 85 99); font-style: italic; }
+    @media (max-width: 767px) { .munus-schritt { grid-template-columns: 1.75rem 1fr; } .munus-schritt-angabe, .munus-schritt-text { grid-column: 2; } }
+.munus-abholfehler { color: rgb(185 28 28); }
+.dark .munus-abholfehler { color: rgb(252 165 165); }
 </style>

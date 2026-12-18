@@ -19,6 +19,7 @@ class Einstellung extends Modell
         self::STANDARDREITER => ['adressen', 'rufnummern', 'emailadressen', 'gemeinden', 'beziehungen'],
         'datenschutz.aussonderung_jahre' => 10,
         'datenschutz.aufbewahrung_jahre' => 10,
+        'online.abholintervall' => 30,
     ];
 
     protected $table = 'einstellungen';

@@ -2,15 +2,11 @@
 
 namespace App\Online;
 
-use App\Models\Adresse;
 use App\Models\Anmeldung;
 use App\Models\AnmeldungRessource;
-use App\Models\Emailadresse;
 use App\Models\Onlineanmeldung;
 use App\Models\Person;
 use App\Models\Ressource;
-use App\Models\Rufnummer;
-use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Relations\MorphToMany;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
@@ -34,8 +30,10 @@ class Uebernehmen
 
     /**
      * @param  int|null  $personId  vorhandene Person; null legt eine neue an
+     * @param  array<string, mixed>  $entscheidungen  je Kontaktdatum (Schlüssel aus Uebernahmepruefung::KONTAKTE) die
+     *                                                gewählte ID oder „neu“, dazu „umzug“: bisherige Adressen nicht mehr aktuell
      */
-    public function uebernehmen(Onlineanmeldung $eingang, ?int $personId): Anmeldung
+    public function uebernehmen(Onlineanmeldung $eingang, ?int $personId, array $entscheidungen = []): Anmeldung
     {
         $this->meldungen = [];
         $freizeit = $eingang->freizeit;
@@ -50,9 +48,25 @@ class Uebernehmen
             throw ValidationException::withMessages(['person_id' => $person->name().' ist bei dieser Freizeit schon angemeldet. Die Onlineanmeldung lässt sich verwerfen.']);
         }
 
-        [$anmeldung, $gruppe] = DB::transaction(function () use ($eingang, $freizeit, $person): array {
+        $pruefung = new Uebernahmepruefung($eingang);
+        if ($person?->freizeitsperre) {
+            throw ValidationException::withMessages(['person_id' => 'Für '.$person->name().' ist eine Freizeitsperre eingetragen.']);
+        }
+        $schritte = [];
+        foreach (array_keys(Uebernahmepruefung::KONTAKTE) as $art) {
+            $schritt = $pruefung->kontakt($art, $person);
+            $wahl = $entscheidungen[$art] ?? null;
+            if ($schritt['ergebnis'] === Uebernahmepruefung::WAHL && ! (filled($wahl) && ($wahl === 'neu' || array_key_exists((string) $wahl, $schritt['treffer'])))) {
+                throw ValidationException::withMessages([$art => 'Bitte bei „'.Uebernahmepruefung::KONTAKTE[$art].'“ wählen, ob ein Treffer übernommen oder neu angelegt wird.']);
+            }
+            $schritte[$art] = [$schritt, $wahl];
+        }
+
+        [$anmeldung, $gruppe] = DB::transaction(function () use ($eingang, $freizeit, $person, $pruefung, $schritte, $entscheidungen): array {
+            $neuePerson = $person === null;
             $person = $this->person($eingang, $person);
-            $this->kontaktdaten($eingang, $person);
+            $this->meldungen[] = $neuePerson ? 'Person neu angelegt.' : 'Person zugeordnet: '.$person->name().'.';
+            $this->kontaktdaten($pruefung, $person, $schritte, (bool) ($entscheidungen['umzug'] ?? false));
 
             $teilnehmer = $eingang->status < Anmeldung::STATUS_MITARBEITER;
             $warteliste = $teilnehmer && ! $freizeit->hatPlatzFuer($person->geschlecht);
@@ -117,47 +131,58 @@ class Uebernehmen
         return $person;
     }
 
-    /** Adresse, Mailadresse und Rufnummern: vorhandene gleiche zuordnen, sonst neu anlegen (Munus 1: IDs_ergänzen). */
-    private function kontaktdaten(Onlineanmeldung $e, Person $person): void
+    /**
+     * Adresse, Mailadresse und Rufnummern nach den Prüfschritten: schon vorhanden, zuordnen, neu
+     * anlegen oder nach Wahl (Munus 1: Reiter 3 bis 6 des Importmenüs).
+     *
+     * @param  array<string, array{0: array<string, mixed>, 1: mixed}>  $schritte
+     */
+    private function kontaktdaten(Uebernahmepruefung $pruefung, Person $person, array $schritte, bool $umzug): void
     {
-        if (filled($e->strasse) && filled($e->plz) && filled($e->ort)) {
-            $werte = ['strasse' => $e->strasse, 'hausnummer_von' => $e->hausnummer_von, 'hausnummer_bis' => $e->hausnummer_bis,
-                'hausnummer_zusatz' => $e->hausnummer_zusatz, 'plz' => $e->plz, 'ort' => $e->ort];
-            $suche = Adresse::query()->where('aktuell', true);
-            foreach ($werte as $feld => $wert) {
-                $wert === null ? $suche->where(fn (Builder $q) => $q->whereNull($feld)->orWhere($feld, in_array($feld, ['hausnummer_von', 'hausnummer_bis'], true) ? 0 : ''))
-                    : $suche->where($feld, $wert);
-            }
-            $this->zuordnen($person->adressen(), $suche, fn () => Adresse::query()->create([...$werte, 'zusatz' => $e->adresszusatz, 'quelle' => self::QUELLE]));
-        }
-        if (filled($e->emailadresse)) {
-            $suche = Emailadresse::query()->where('aktuell', true)->where('adresse', $e->emailadresse);
-            $this->zuordnen($person->emailadressen(), $suche, fn () => Emailadresse::query()->create(['adresse' => $e->emailadresse, 'privat' => true]));
-        }
-        foreach (['telefon' => ['privat' => true], 'handy' => ['mobil' => true, 'privat' => true], 'fax' => ['fax' => true, 'privat' => true]] as $art => $merkmale) {
-            if (blank($e->{$art.'_rufnummer'})) {
+        $beziehungen = ['adresse' => 'adressen', 'emailadresse' => 'emailadressen', 'telefon' => 'rufnummern', 'handy' => 'rufnummern', 'fax' => 'rufnummern'];
+        $neueAdresse = null;
+        foreach ($schritte as $art => [$schritt, $wahl]) {
+            $name = Uebernahmepruefung::KONTAKTE[$art];
+            $klasse = Uebernahmepruefung::klasse($art);
+            $ziel = match ($schritt['ergebnis']) {
+                Uebernahmepruefung::ZUORDNEN => $schritt['vorschlag'],
+                Uebernahmepruefung::NEU => 'neu',
+                Uebernahmepruefung::WAHL => (string) $wahl,
+                default => null,
+            };
+            if ($ziel === null) {
+                if ($schritt['ergebnis'] === Uebernahmepruefung::VORHANDEN) {
+                    $this->meldungen[] = $name.' war schon gespeichert.';
+                }
+
                 continue;
             }
-            $werte = ['landesvorwahl' => $e->{$art.'_landesvorwahl'}, 'vorwahl' => $e->{$art.'_vorwahl'}, 'rufnummer' => $e->{$art.'_rufnummer'}];
-            $suche = Rufnummer::query()->where('aktuell', true)->where('rufnummer', $werte['rufnummer'])
-                ->where(fn (Builder $q) => $werte['vorwahl'] === null ? $q->whereNull('vorwahl')->orWhere('vorwahl', '') : $q->where('vorwahl', $werte['vorwahl']));
-            $this->zuordnen($person->rufnummern(), $suche, fn () => Rufnummer::query()->create([...$werte, ...$merkmale]));
+            if ($ziel === 'neu') {
+                $kontakt = $klasse::query()->create([...$pruefung->werte($art), ...($art === 'adresse' ? ['quelle' => self::QUELLE] : [])]);
+                $this->meldungen[] = $name.' neu angelegt.';
+            } else {
+                $kontakt = $klasse::query()->findOrFail((int) $ziel);
+                $this->meldungen[] = $name.' zugeordnet: '.$kontakt->bezeichnung().'.';
+            }
+            /** @var MorphToMany $beziehung */
+            $beziehung = $person->{$beziehungen[$art]}();
+            if (! $beziehung->whereKey($kontakt->getKey())->exists()) {
+                $person->{$beziehungen[$art]}()->attach($kontakt, ['zuordnung_quelle' => self::QUELLE]);
+            } else {
+                $person->{$beziehungen[$art]}()->updateExistingPivot($kontakt->getKey(), ['inaktuell' => false, 'inaktuell_seit' => null]);
+            }
+            if ($art === 'adresse') {
+                $neueAdresse = $kontakt;
+            }
         }
-    }
-
-    /**
-     * Hat die Person das Kontaktdatum schon, bleibt alles; gibt es genau ein gleiches bei anderen,
-     * wird es zugeordnet (z. B. Adresse der Geschwister); sonst wird es neu angelegt.
-     */
-    private function zuordnen(MorphToMany $beziehung, Builder $suche, callable $anlegen): void
-    {
-        $tabelle = $suche->getModel()->getTable();
-        if ((clone $suche)->whereIn($tabelle.'.id', $beziehung->pluck($tabelle.'.id')->all())->exists()) {
-            return;
+        if ($umzug && $neueAdresse !== null) {
+            foreach ($person->adressen()->wherePivot('inaktuell', false)->get() as $alt) {
+                if ($alt->getKey() !== $neueAdresse->getKey()) {
+                    $person->adressen()->updateExistingPivot($alt->getKey(), ['inaktuell' => true, 'inaktuell_seit' => now()]);
+                    $this->meldungen[] = 'Bisherige Adresse nicht mehr aktuell: '.$alt->bezeichnung().'.';
+                }
+            }
         }
-        $treffer = (clone $suche)->limit(2)->get();
-        $kontakt = $treffer->count() === 1 ? $treffer->first() : $anlegen();
-        $beziehung->attach($kontakt, ['zuordnung_quelle' => self::QUELLE]);
     }
 
     private function hinweistext(Onlineanmeldung $e): ?string

@@ -25,6 +25,9 @@ class Abholen
     /** Höchstens so viele Aufrufe nacheinander */
     private const AUFRUFE_MAX = 100;
 
+    /** Vermerk im Protokoll, dass das Abholen automatisch lief */
+    public bool $automatisch = false;
+
     public function __construct(private Verbindung $verbindung = new Verbindung) {}
 
     /**
@@ -35,9 +38,9 @@ class Abholen
      *     abos: array{anzahl: int, hinweise: list<string>}, sperren: array{anzahl: int, unbekannt: int, hinweise: list<string>},
      *     mitarbeiter: array{anzahl: int, aktuell: int, geaendert: int, inaktuell: int, ohne: int, unbekannt: int}}
      */
-    public function alles(?Benutzer $benutzer = null): array
+    public function alles(?Benutzer $benutzer = null, bool $ohneBenutzer = false): array
     {
-        $benutzer ??= auth()->user();
+        $benutzer = $ohneBenutzer ? null : ($benutzer ?? auth()->user());
 
         return ['anmeldungen' => $this->anmeldungen(), 'rueckmeldungen' => $this->rueckmeldungen(),
             'listen' => $benutzer instanceof Benutzer ? $this->listenanforderungen($benutzer) : null,
@@ -255,11 +258,24 @@ class Abholen
             $anzahl = $aufgabe();
         } catch (Throwable $e) {
             OnlineAbgleich::query()->create(['art' => $art, 'erfolgreich' => false, 'anzahl' => 0,
-                'meldung' => Str::limit($e instanceof OnlineFehler ? $e->getMessage() : 'Interner Fehler: '.$e->getMessage(), 2000),
+                'meldung' => Str::limit(($this->automatisch ? 'Automatisch: ' : '').($e instanceof OnlineFehler ? $e->getMessage() : 'Interner Fehler: '.$e->getMessage()), 2000),
                 'angelegt_von' => auth()->id()]);
             throw $e instanceof OnlineFehler ? $e : new OnlineFehler('Beim Abholen ist ein Fehler aufgetreten: '.$e->getMessage(), previous: $e);
         }
-        OnlineAbgleich::query()->create(['art' => $art, 'erfolgreich' => true, 'anzahl' => $anzahl, 'angelegt_von' => auth()->id()]);
+        if ($this->automatisch && $anzahl === 0) {
+            // Automatische Läufe ohne Ergebnis füllen das Protokoll nicht: nur der Zeitpunkt des
+            // letzten Abholens der Anmeldungen wird fortgeschrieben.
+            if ($art === 'anmeldungen') {
+                $letzter = OnlineAbgleich::query()->where('art', $art)->latest('id')->first();
+                $letzter !== null && $letzter->erfolgreich && $letzter->anzahl === 0 && $letzter->meldung === 'Automatisch'
+                    ? $letzter->forceFill(['angelegt_am' => now(), 'geaendert_am' => now()])->save()
+                    : OnlineAbgleich::query()->create(['art' => $art, 'erfolgreich' => true, 'anzahl' => 0, 'meldung' => 'Automatisch', 'angelegt_von' => auth()->id()]);
+            }
+
+            return $anzahl;
+        }
+        OnlineAbgleich::query()->create(['art' => $art, 'erfolgreich' => true, 'anzahl' => $anzahl,
+            'meldung' => $this->automatisch ? 'Automatisch' : null, 'angelegt_von' => auth()->id()]);
 
         return $anzahl;
     }
