@@ -40,7 +40,7 @@ class Recherche extends Page implements HasTable
 
     protected static string|UnitEnum|null $navigationGroup = 'Stammdaten';
 
-    protected static ?int $navigationSort = 90;
+    protected static ?int $navigationSort = 80;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedMagnifyingGlass;
 

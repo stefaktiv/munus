@@ -83,31 +83,66 @@ class Hochladen
         });
     }
 
-    /** Ersetzt alle Katalogwerte der Onlinekomponente. Liefert die Anzahl. */
+    /**
+     * Ersetzt alle Katalogwerte der Onlinekomponente in einem Aufruf. Liefert die Anzahl.
+     * Kennt eine ältere Onlinekomponente die Schnittstelle noch nicht, geht es wie früher Wert
+     * für Wert (viele Aufrufe, bei manchen Webservern zu viele).
+     */
     public function kataloge(): int
     {
         return $this->protokollieren('kataloge', null, function (): array {
-            $this->verbindung->sendenOderFehler('katalogwerte_delete.php', [], 'Alte Katalogwerte löschen');
-            $anzahl = 0;
-            $werte = Katalogwert::query()->whereNotIn('katalog', self::NUR_INTERN)->orderBy('katalog')->orderBy('wert')->get();
-            foreach ($werte as $wert) {
-                $this->verbindung->sendenOderFehler('katalogwerte_insert.php', [
-                    'VER_ID' => self::verbandId(),
+            $werte = Katalogwert::query()->whereNotIn('katalog', self::NUR_INTERN)->orderBy('katalog')->orderBy('wert')->get()
+                ->map(fn (Katalogwert $wert): array => [
                     'Kat_ID' => $wert->id,
                     'Kat_Schluessel' => $wert->katalog,
                     'Kat_Wert' => $wert->wert,
                     'Kat_Kuerzel' => Str::limit((string) $wert->kuerzel, 20, ''),
-                    'Kat_Klartext' => $wert->klartext,
+                    'Kat_Klartext' => (string) $wert->klartext,
                     'Kat_Beschreibung' => Str::limit((string) $wert->beschreibung, 255, ''),
-                    'Kat_nicht_loeschbar' => (bool) $wert->nicht_loeschbar,
-                    'Kat_inaktuell' => (bool) $wert->inaktuell,
+                    // Wahrheitswerte wie in Access als -1 und 0
+                    'Kat_nicht_loeschbar' => $wert->nicht_loeschbar ? -1 : 0,
+                    'Kat_inaktuell' => $wert->inaktuell ? -1 : 0,
+                ])->all();
+            $anzahl = count($werte);
+
+            try {
+                $antwort = $this->verbindung->sendenOderFehler('katalogwerte_liste_insert.php', [
                     'Benutzer_ID' => (int) auth()->id(),
-                ], "Katalogwert {$wert->katalog}/{$wert->wert}");
-                $anzahl++;
+                    'VER_ID' => self::verbandId(),
+                    'Anzahl' => $anzahl,
+                    'Katalogwerte' => json_encode($werte, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR),
+                ], 'Katalogwerte hochladen');
+            } catch (SchnittstelleFehlt) {
+                return $this->katalogeEinzeln($werte);
+            }
+            if ($antwort->rueckmeldung !== $anzahl) {
+                throw new OnlineFehler("Katalogwerte hochladen: Die Onlinekomponente hat {$antwort->rueckmeldung} statt $anzahl Werte übernommen.");
             }
 
             return [$anzahl, $anzahl];
         });
+    }
+
+    /**
+     * Für ältere Onlinekomponenten ohne katalogwerte_liste_insert.php.
+     *
+     * @param  list<array<string, int|string>>  $werte
+     * @return array{int, int}
+     */
+    private function katalogeEinzeln(array $werte): array
+    {
+        $this->verbindung->sendenOderFehler('katalogwerte_delete.php', [], 'Alte Katalogwerte löschen');
+        $anzahl = 0;
+        foreach ($werte as $wert) {
+            $this->verbindung->sendenOderFehler('katalogwerte_insert.php', [
+                'VER_ID' => self::verbandId(),
+                ...$wert,
+                'Benutzer_ID' => (int) auth()->id(),
+            ], "Katalogwert {$wert['Kat_Schluessel']}/{$wert['Kat_Wert']}");
+            $anzahl++;
+        }
+
+        return [$anzahl, $anzahl];
     }
 
     /**

@@ -67,6 +67,11 @@ Die `.env` enthält Kennwörter und den Anwendungsschlüssel (`APP_KEY`): Rechte
 (`chmod 600 .env`) und eine Kopie sicher aufbewahren. Ohne den Schlüssel sind die
 verschlüsselten Angaben (z. B. Religion, Krankheiten, Führungszeugnisse) nicht mehr lesbar.
 
+**Wichtig:** Nach `php artisan config:cache` (Schritt 4) liest Munus die `.env` nicht mehr bei
+jedem Aufruf. Nach jeder Änderung der `.env` deshalb erneut `php artisan config:cache`
+ausführen. Ohne Kommandozeile stattdessen `bootstrap/cache/config.php` löschen; Munus liest die
+`.env` dann wieder bei jedem Aufruf (etwas langsamer).
+
 ## 4. Datenbank und erster Benutzer
 
 ```bash
@@ -109,6 +114,8 @@ Namen verwenden.
 
 1. Datensicherung erstellen.
 2. Die neuen Dateien über die alten kopieren; `.env` und `storage/` bleiben, wie sie sind.
+   Das Paket enthält beide nicht. Beim Hochladen nie „Dateien löschen, die nicht im Paket
+   sind“ (Abgleich, Spiegeln) verwenden, sonst gehen `.env` und `storage/` verloren.
    Mit Git: `git pull` im Ordner der Quelle, dann `munus-web` wieder nach `~/munus` kopieren
    und `composer install --no-dev --optimize-autoloader` ausführen.
 3. Im Ordner `~/munus`:

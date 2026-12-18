@@ -22,9 +22,11 @@ class Kennzahlen extends StatsOverviewWidget
     /** Wenige, schnelle Abfragen: gleich mit der Seite laden. */
     protected static bool $isLazy = false;
 
-    protected static ?int $sort = 1;
+    protected static ?int $sort = 4;
 
     protected ?string $pollingInterval = null;
+
+    protected ?string $heading = 'Schnellzugriff';
 
     protected int|array|null $columns = 5;
 

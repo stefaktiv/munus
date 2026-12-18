@@ -42,9 +42,9 @@ class Dubletten extends Page implements HasTable
 
     protected static ?string $slug = 'dubletten';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Verwaltung';
+    protected static string|UnitEnum|null $navigationGroup = 'Sonderfunktionen';
 
-    protected static ?int $navigationSort = 65;
+    protected static ?int $navigationSort = 30;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedDocumentDuplicate;
 

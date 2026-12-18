@@ -5,7 +5,7 @@ namespace Tests\Feature;
 use App\Briefe\Schreiben;
 use App\Briefe\Versand;
 use App\Filament\Pages\Onlineanmeldungen;
-use App\Filament\Widgets\OffeneOnlineanmeldungen;
+use App\Filament\Widgets\OffeneVorgaenge as OffeneVorgaengeWidget;
 use App\Models\Adresse;
 use App\Models\Anmeldung;
 use App\Models\Benutzer;
@@ -241,7 +241,7 @@ class OnlineanmeldungenTest extends TestCase
     {
         $this->abholen($this->anmeldung(20), $this->anmeldung(21, ['Pers_Vorname' => 'Lotta', 'Pers_Geburtsdatum' => '2012-03-03', 'Email_Adresse' => '']),
             $this->anmeldung(22, ['Pers_Vorname' => 'Tom', 'Pers_Geburtsdatum' => '1990-01-01']));
-        $this->assertTrue(OffeneOnlineanmeldungen::canView());
+        $this->assertTrue(OffeneVorgaengeWidget::onlineanmeldungenOffen());
         $mia = Onlineanmeldung::query()->where('online_id', 20)->sole();
         $tom = Onlineanmeldung::query()->where('online_id', 22)->sole();
 
@@ -257,7 +257,7 @@ class OnlineanmeldungenTest extends TestCase
         $this->assertSame(0, Onlineanmeldung::query()->count());
         $this->assertSame(['Lotta', 'Mia'], Anmeldung::query()->with('person')->get()->pluck('person.vorname')->sort()->values()->all());
         $this->assertFalse(Person::query()->where('vorname', 'Tom')->exists());
-        $this->assertFalse(OffeneOnlineanmeldungen::canView());
+        $this->assertFalse(OffeneVorgaengeWidget::onlineanmeldungenOffen());
 
         // Nur Mia hat eine Mailadresse: Anmeldebestätigung mit Bestätigungslink
         $versand = Mailversand::query()->sole();

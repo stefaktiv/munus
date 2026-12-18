@@ -58,7 +58,15 @@ class Verbindung
      */
     public function sendenOderFehler(string $skript, array $felder, string $was): Antwort
     {
-        return $this->pruefen($this->senden($skript, $felder), $was);
+        try {
+            $antwort = $this->senden($skript, $felder);
+        } catch (OnlineFehler $e) {
+            // Den Schritt nennen, damit klar ist, bei welchem Aufruf es hakt
+            $klasse = $e::class;
+            throw new $klasse("$was: ".$e->getMessage(), previous: $e);
+        }
+
+        return $this->pruefen($antwort, $was);
     }
 
     public function pruefen(Antwort $antwort, string $was): Antwort
@@ -109,7 +117,7 @@ class Verbindung
         return match (true) {
             $antwort->status() === 401 => throw new OnlineFehler('Die Onlinekomponente verlangt einen Testzugang (Benutzer und Kennwort), der fehlt oder nicht stimmt.'),
             $antwort->status() === 403 => throw new OnlineFehler('Die Onlinekomponente hat den Zugang abgelehnt. Mögliche Ursachen: Der Schlüssel stimmt nicht mit dem der Onlinekomponente überein, die Uhrzeit des Servers weicht um mehr als 5 Minuten ab, oder die Verbindung läuft nicht über HTTPS.'),
-            $antwort->status() === 404 => throw new OnlineFehler("Die Onlinekomponente kennt die Schnittstelle $skript nicht. Ist die Adresse richtig und die Onlinekomponente vollständig?"),
+            $antwort->status() === 404 => throw new SchnittstelleFehlt("Die Onlinekomponente kennt die Schnittstelle $skript nicht. Ist die Adresse richtig und die Onlinekomponente vollständig?"),
             $antwort->status() >= 400 => throw new OnlineFehler('Die Onlinekomponente meldet einen Fehler (HTTP '.$antwort->status().'). Die Ursache steht im Fehlerprotokoll des Webservers.'),
             default => Antwort::ausXml($antwort->status(), $antwort->body()),
         };

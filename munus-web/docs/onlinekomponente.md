@@ -46,6 +46,16 @@ Danach unter **Verwaltung → Onlinekomponente** den Verbindungstest starten. Er
 Uhrzeit des Servers und die Abweichung; Aufrufe sind nur 300 Sekunden gültig, die Uhren
 müssen also ungefähr stimmen. Das Recht dafür ist „Onlinekomponente verwalten“.
 
+Zeigt die Seite **„Nicht eingerichtet“**, ist `MUNUS_ONLINE_ADRESSE` leer oder
+`MUNUS_ONLINE_SCHLUESSEL` kürzer als 32 Zeichen. Häufigste Ursache: Die `.env` wurde nach
+`php artisan config:cache` geändert. Dann liest Munus noch die alten Werte; nach jeder Änderung
+der `.env` also erneut `php artisan config:cache` ausführen (ohne Kommandozeile:
+`bootstrap/cache/config.php` löschen).
+
+Die Meldung zur Verbandsliste („Diese Onlinekomponente führt keine Verbandsliste“) ist kein
+Fehler der Verbindung: Nur die zentrale Onlinekomponente mit
+`$VER_Verbandsliste_zentral = true` in `config/verbandinfo.php` nimmt die Verbandsliste an.
+
 ## Signatur der Aufrufe
 
 Jeder Aufruf trägt die Kopfzeilen `X-Munus-Zeit`, `X-Munus-Nonce` und `X-Munus-Signatur`
@@ -77,7 +87,14 @@ Bei der Freizeit im Abschnitt „Onlineanmeldung“ einstellen, dann **Online st
 5. Dokumente (Titelbild, weitere Bilder, Flyer) als Datei-Upload.
 6. Zuletzt die Freizeit selbst.
 
-Jeder Abgleich steht im Protokoll auf der Seite Onlinekomponente.
+Jeder Abgleich steht im Protokoll auf der Seite Onlinekomponente. Schlägt ein Aufruf fehl,
+nennt die Meldung den Schritt (z. B. „Katalogwerte hochladen: …“).
+
+Die Katalogwerte gehen in einem einzigen Aufruf an `katalogwerte_liste_insert.php` (Liste als
+JSON, ersetzt alle Werte in einer Transaktion). Kennt eine ältere Onlinekomponente diese
+Schnittstelle noch nicht, lädt Munus die Werte wie früher einzeln hoch. Das sind mehrere
+hundert Aufrufe; manche Webserver brechen dabei mit HTTP 504 ab. Abhilfe: die Dateien der
+Onlinekomponente aktualisieren.
 
 Prüfungen vor dem Hochladen: Beginn vorhanden; mindestens eine Anmeldeart (Teilnehmer,
 Gruppenleiter oder Mitarbeitercode); Gruppenanmeldung nur mit Feld „Gruppe“ und mindestens
@@ -196,6 +213,11 @@ besten bekommt sie eine eigene Subdomain, z. B. `anmeldung.example.org`.
 
 Die Ordner `config/` und `lib/` sind mit `.htaccess` gesperrt; auf Servern ohne Apache diese
 Sperre im Webserver nachbilden.
+
+**Aktualisieren:** Die neuen Dateien aus `onlinekomponente/web/` über die alten laden.
+`config/DBConnect.inc.php` und `config/verbandinfo.php` sind nicht im Paket (nur die
+`*_muster.php`) und bleiben deshalb erhalten. Beim Hochladen nie „Dateien löschen, die nicht im
+Paket sind“ (Abgleich, Spiegeln) verwenden, sonst gehen sie verloren.
 
 ## Lokal ausprobieren
 

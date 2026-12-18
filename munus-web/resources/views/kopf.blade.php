@@ -73,4 +73,26 @@
     .munus-auswahlliste-filter input { flex: 1; padding: .3rem .5rem; border-radius: .375rem; border: 1px solid var(--munus-rand);
         background: rgba(255, 255, 255, .7); font-size: .875rem; }
     .dark .munus-auswahlliste-filter input { background: rgba(0, 0, 0, .25); }
+    /* Übersicht: Liste „Demnächst“ */
+    .munus-demnaechst { width: 100%; font-size: .875rem; border-collapse: collapse; }
+    .munus-demnaechst td { padding: .35rem .75rem .35rem 0; vertical-align: top; border-top: 1px solid rgb(0 0 0 / .05); }
+    .munus-demnaechst tr:first-child td { border-top: 0; }
+    .munus-demnaechst a { color: var(--primary-700); }
+    .munus-demnaechst a:hover { text-decoration: underline; }
+    .munus-demnaechst-datum { white-space: nowrap; font-weight: 500; width: 9rem; }
+    .munus-demnaechst-zeit { white-space: nowrap; color: rgb(107 114 128); width: 5rem; }
+    .munus-demnaechst-ort, .munus-demnaechst-leer { color: rgb(107 114 128); }
+    .munus-demnaechst-art { display: inline-block; white-space: nowrap; font-size: .75rem; padding: 0 .5rem; border-radius: .375rem; background: rgb(243 244 246); color: rgb(55 65 81); }
+    .munus-demnaechst-geburtstag { background: #fce7f3; color: #9d174d; }
+    .munus-demnaechst-freizeit { background: var(--primary-100); color: var(--primary-800); }
+    .munus-demnaechst-art { width: 6.5rem; text-align: center; }
+    /* Obere Navigation: kompakt, bricht nur bei Platzmangel um */
+    .fi-topbar-nav-groups { flex-wrap: wrap; column-gap: .125rem; }
+    .fi-topbar-nav-groups .fi-topbar-item-btn { padding-inline: .5rem; column-gap: .25rem; white-space: nowrap; }
+    .fi-topbar-nav-groups .fi-topbar-item-icon { display: none; }
+    .fi-topbar-start, .fi-topbar-end { flex-shrink: 0; }
+    .fi-topbar .fi-global-search-field { max-width: 12rem; }
+    /* Personen: der Filterbereich ist die Suchmaske */
+    .fi-resource-personen.fi-resource-list-records-page .fi-ta-filters-heading { font-size: 0; }
+    .fi-resource-personen.fi-resource-list-records-page .fi-ta-filters-heading::before { content: "Personensuche"; font-size: 1rem; }
 </style>

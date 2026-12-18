@@ -174,7 +174,7 @@ class SerienmailTest extends TestCase
     public function test_oberflaeche(): void
     {
         [$auswahl, $personen] = $this->auswahl();
-        Livewire::test(PersonenListe::class)->callTableBulkAction('serienmail', $personen)
+        Livewire::test(PersonenListe::class)->filterTable('suche', ['nachname' => '*'])->callTableBulkAction('serienmail', $personen)
             ->assertRedirect(SerienmailSeite::getUrl(['auswahl' => 1]));
         Livewire::withQueryParams(['auswahl' => 1])->test(SerienmailSeite::class)->assertSet('data.kreis', 'personen');
 

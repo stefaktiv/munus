@@ -96,6 +96,9 @@ class PersonenTest extends TestCase
         $this->anmelden('nur_lesen');
 
         Livewire::test(PersonenListe::class)
+            ->assertCanNotSeeTableRecords(Person::query()->get())
+            ->assertSee('Bitte Suchkriterien eingeben')
+            ->filterTable('suche', ['nachname' => '*'])
             ->assertCanSeeTableRecords(Person::query()->where('anonymisiert', false)->get())
             ->assertCanNotSeeTableRecords([$anonym])
             ->assertSee('77777 Musterstadt')

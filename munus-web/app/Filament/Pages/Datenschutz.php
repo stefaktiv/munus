@@ -54,9 +54,9 @@ class Datenschutz extends Page implements HasTable
 
     protected static ?string $slug = 'datenschutz';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Verwaltung';
+    protected static string|UnitEnum|null $navigationGroup = 'Sonderfunktionen';
 
-    protected static ?int $navigationSort = 60;
+    protected static ?int $navigationSort = 20;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedShieldCheck;
 

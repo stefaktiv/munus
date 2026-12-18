@@ -92,7 +92,7 @@ class OnlinekomponenteTest extends TestCase
     {
         Http::fake([
             'anmeldung.example.org/verbindungstest.php' => Http::response(self::xml('Verbindungstest', 1, 'OK', ['Serverzeit' => time(), 'Freizeiten' => 3, 'Katalogwerte' => 9])),
-            'anmeldung.example.org/katalogwerte_delete.php' => Http::response(self::xml('Katalogwerte', -1, 'Falscher Zugangscode!'), 403),
+            'anmeldung.example.org/katalogwerte_liste_insert.php' => Http::response(self::xml('Katalogwerte', -1, 'Falscher Zugangscode!'), 403),
         ]);
 
         $ergebnis = app(Hochladen::class)->verbindungstest();
@@ -110,6 +110,7 @@ class OnlinekomponenteTest extends TestCase
             $this->fail('Ablehnung erwartet');
         } catch (OnlineFehler $e) {
             $this->assertStringContainsString('Zugang abgelehnt', $e->getMessage());
+            $this->assertStringStartsWith('Katalogwerte hochladen:', $e->getMessage(), 'Die Meldung nennt den Schritt');
         }
         $this->assertDatabaseHas('online_abgleiche', ['art' => 'kataloge', 'erfolgreich' => false]);
         $this->assertDatabaseHas('online_abgleiche', ['art' => 'verbindungstest', 'erfolgreich' => true]);
@@ -196,7 +197,11 @@ class OnlinekomponenteTest extends TestCase
     {
         Http::fake([
             '*/verbandsliste_insert.php' => Http::response(self::xml('Verbandsliste', 1)),
-            '*' => Http::response(self::xml('Katalogwerte', 1)),
+            '*/katalogwerte_liste_insert.php' => function (Request $anfrage) {
+                parse_str($anfrage->body(), $felder);
+
+                return Http::response(self::xml('Katalogwerte', count(json_decode($felder['Katalogwerte'], true))));
+            },
         ]);
         Verband::query()->create(['name' => 'Musterjugendverband e.V.', 'online_adresse' => 'anmeldung.example.org/', 'in_app_anzeigen' => true]);
         Verband::query()->create(['name' => 'Ohne App', 'online_adresse' => 'https://x.example.org']);
@@ -210,11 +215,43 @@ class OnlinekomponenteTest extends TestCase
 
         $anzahl = app(Hochladen::class)->kataloge();
         $this->assertGreaterThan(0, $anzahl);
+        Http::assertSent(function (Request $anfrage) use ($anzahl): bool {
+            if (! str_ends_with($anfrage->url(), '/katalogwerte_liste_insert.php')) {
+                return false;
+            }
+            parse_str($anfrage->body(), $felder);
+            $schluessel = array_column(json_decode($felder['Katalogwerte'], true), 'Kat_Schluessel');
+
+            return (int) $felder['Anzahl'] === $anzahl && count($schluessel) === $anzahl
+                && array_intersect($schluessel, [47, 48]) === [];
+        });
+        Http::assertNotSent(fn (Request $anfrage): bool => str_ends_with($anfrage->url(), '/katalogwerte_insert.php'));
+    }
+
+    public function test_kataloge_einzeln_bei_aelterer_onlinekomponente(): void
+    {
+        Http::fake([
+            '*/katalogwerte_liste_insert.php' => Http::response('Nicht gefunden', 404),
+            '*' => Http::response(self::xml('Katalogwerte', 1)),
+        ]);
+
+        $anzahl = app(Hochladen::class)->kataloge();
+        $this->assertGreaterThan(0, $anzahl);
+        Http::assertSent(fn (Request $anfrage): bool => str_ends_with($anfrage->url(), '/katalogwerte_delete.php'));
         Http::assertNotSent(function (Request $anfrage): bool {
             parse_str($anfrage->body(), $felder);
 
             return in_array($felder['Kat_Schluessel'] ?? null, ['47', '48'], true);
         });
+    }
+
+    public function test_fehlermeldung_nennt_den_schritt(): void
+    {
+        Http::fake(['*' => Http::response('Gateway Timeout', 504)]);
+
+        $this->expectException(OnlineFehler::class);
+        $this->expectExceptionMessage('Katalogwerte hochladen: Die Onlinekomponente meldet einen Fehler (HTTP 504)');
+        app(Hochladen::class)->kataloge();
     }
 
     public function test_oberflaeche(): void

@@ -3,10 +3,12 @@
 namespace Tests\Feature;
 
 use App\Filament\Resources\Personen\Seiten\PersonenListe;
-use App\Filament\Widgets\Geburtstage;
+use App\Filament\Widgets\Demnaechst;
 use App\Filament\Widgets\Kennzahlen;
 use App\Models\Benutzer;
+use App\Models\Freizeit;
 use App\Models\Gemeinde;
+use App\Models\Kalendereintrag;
 use App\Models\Person;
 use App\Models\PersonGemeinde;
 use App\Models\Rolle;
@@ -34,6 +36,12 @@ class UebersichtTest extends TestCase
         return $person;
     }
 
+    /** @return list<string> */
+    private function titel(): array
+    {
+        return array_column(Demnaechst::termine(), 'titel');
+    }
+
     public function test_geburtstage_ueber_den_jahreswechsel(): void
     {
         Carbon::setTestNow('2026-12-28');
@@ -44,31 +52,62 @@ class UebersichtTest extends TestCase
         $this->person('Ohne Kalender', '1980-12-29', kalender: false);
         $this->person('Anonym', '1980-12-29', anonymisiert: true);
 
-        $this->assertSame(['Heute', 'Silvester', 'Neujahr'], Geburtstage::abfrage()->pluck('vorname')->all());
-        $neujahr = Person::query()->where('vorname', 'Neujahr')->firstOrFail();
-        $this->assertSame('2027-01-01', Geburtstage::naechsterGeburtstag($neujahr)->toDateString());
+        $this->assertSame(['Geburtstag Heute Muster (46)', 'Geburtstag Silvester Muster (36)', 'Geburtstag Neujahr Muster (27)'], $this->titel());
     }
 
     public function test_am_29_februar_geborene_feiern_sonst_am_28(): void
     {
         Carbon::setTestNow('2027-02-20');
-        $person = $this->person('Schalttag', '2004-02-29');
+        $this->person('Schalttag', '2004-02-29');
 
-        $this->assertSame(['Schalttag'], Geburtstage::abfrage()->pluck('vorname')->all());
-        $this->assertSame('2027-02-28', Geburtstage::naechsterGeburtstag($person)->toDateString());
+        $termine = Demnaechst::termine();
+        $this->assertSame('2027-02-28', $termine[0]['beginn']->toDateString());
     }
 
-    public function test_uebersicht_zeigt_kennzahlen_und_geburtstage(): void
+    public function test_demnaechst_mit_terminen_und_freizeiten(): void
+    {
+        Carbon::setTestNow('2026-12-08');
+        Kalendereintrag::query()->create(['titel' => 'Vorstandssitzung', 'beginn_datum' => '2026-12-09', 'ende_datum' => '2026-12-09', 'beginn_zeit' => '19:00']);
+        Kalendereintrag::query()->create(['titel' => 'Zu spät', 'beginn_datum' => '2027-01-20', 'ende_datum' => '2027-01-20']);
+        Freizeit::query()->create(['titel' => 'Winterfreizeit', 'beginn' => '2026-12-12', 'ende' => '2026-12-15']);
+        $this->person('Max', '1978-12-10');
+
+        $this->assertSame(['Vorstandssitzung', 'Geburtstag Max Muster (48)', 'Winterfreizeit'], $this->titel());
+        $this->assertSame('morgen', Demnaechst::datum(Demnaechst::termine()[0]));
+        $this->assertSame('Sa, 12.12. – 15.12.', Demnaechst::datum(Demnaechst::termine()[2]));
+    }
+
+    public function test_uebersicht_zeigt_offene_vorgaenge_kennzahlen_und_termine(): void
     {
         Carbon::setTestNow('2026-12-08');
         $this->person('Max', '1978-12-10');
         $this->person('Weg', '1978-12-10', anonymisiert: true);
         $this->anmelden();
 
-        $this->get('/')->assertOk()->assertSeeLivewire(Kennzahlen::class)->assertSeeLivewire(Geburtstage::class);
+        $this->get('/')->assertOk()->assertSeeLivewire(Kennzahlen::class)->assertSeeLivewire(Demnaechst::class)
+            ->assertSee('Schnellzugriff')->assertDontSee('Willkommen');
         $kennzahlen = Livewire::test(Kennzahlen::class)->assertSee('Personen')->instance();
         $this->assertSame(1, invade($kennzahlen)->getStats()[0]->getValue());
-        Livewire::test(Geburtstage::class)->assertSee('Muster, Max')->assertSee('48 Jahre')->assertDontSee('Weg');
+        Livewire::test(Demnaechst::class)->assertSee('Geburtstag Max Muster (48)')->assertSee('Do, 10.12.')->assertDontSee('Weg');
+    }
+
+    public function test_personensuche_zeigt_erst_nach_eingabe_treffer(): void
+    {
+        $max = $this->person('Max', '1978-12-10');
+        $erika = $this->person('Erika', '1980-09-23');
+        $erika->update(['nachname' => 'Beispiel', 'geburtsname' => 'Muster']);
+        $paul = $this->person('Paul', '2011-02-01');
+        $paul->update(['nachname' => 'Anders']);
+        $this->anmelden();
+
+        Livewire::test(PersonenListe::class)
+            ->assertCanNotSeeTableRecords([$max, $erika, $paul])->assertSee('Bitte Suchkriterien eingeben')
+            ->filterTable('suche', ['nachname' => 'mus'])->assertCanSeeTableRecords([$max, $erika])->assertCanNotSeeTableRecords([$paul])
+            ->filterTable('suche', ['geburtsdatum' => '1978'])->assertCanSeeTableRecords([$max])->assertCanNotSeeTableRecords([$erika, $paul])
+            ->filterTable('suche', ['geburtsdatum' => '23.09.'])->assertCanSeeTableRecords([$erika])->assertCanNotSeeTableRecords([$max])
+            ->filterTable('suche', ['geburtsdatum' => '01.02.2011'])->assertCanSeeTableRecords([$paul])->assertCanNotSeeTableRecords([$max])
+            ->filterTable('suche', ['id' => $paul->id])->assertCanSeeTableRecords([$paul])->assertCanNotSeeTableRecords([$max])
+            ->filterTable('suche', ['geburtsdatum' => 'kein Datum'])->assertCanNotSeeTableRecords([$max, $erika, $paul])->assertSee('Keine Person gefunden');
     }
 
     public function test_personen_nach_gemeinde_filtern(): void

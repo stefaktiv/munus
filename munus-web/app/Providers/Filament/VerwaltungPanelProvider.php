@@ -13,8 +13,8 @@ use Filament\Http\Middleware\DisableBladeIconComponents;
 use Filament\Http\Middleware\DispatchServingFilamentEvent;
 use Filament\Panel;
 use Filament\PanelProvider;
+use Filament\Support\Enums\Width;
 use Filament\View\PanelsRenderHook;
-use Filament\Widgets\AccountWidget;
 use Illuminate\Contracts\Support\Htmlable;
 use Illuminate\Contracts\View\View;
 use Illuminate\Cookie\Middleware\AddQueuedCookiesToResponse;
@@ -45,7 +45,9 @@ class VerwaltungPanelProvider extends PanelProvider
             ->path('')
             ->brandName('Munus')
             ->login(Anmeldung::class)
-            ->navigationGroups(['Freizeiten', 'Kalender', 'Buchhaltung', 'Versand', 'Stammdaten', 'Verwaltung'])
+            ->navigationGroups(['Freizeiten', 'Stammdaten', 'Buchhaltung', 'Versand', 'Kalender', 'Sonderfunktionen', 'Verwaltung'])
+            ->topNavigation()
+            ->maxContentWidth(Width::Full)
             ->profile(Profil::class, isSimple: false)
             ->colors(['primary' => self::GOLD])
             // Kopfzeile: Geschenk und Schriftzug; Anmeldeseite: das vollständige Logo.
@@ -60,7 +62,7 @@ class VerwaltungPanelProvider extends PanelProvider
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\Filament\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\Filament\Pages')
             ->discoverWidgets(in: app_path('Filament/Widgets'), for: 'App\Filament\Widgets')
-            ->widgets([AccountWidget::class])
+            ->widgets([])
             ->renderHook(PanelsRenderHook::FOOTER, fn (): View => view('fuss'))
             ->middleware([
                 DisableBladeIconComponents::class,
