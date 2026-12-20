@@ -2,9 +2,11 @@
 
 namespace Tests\Feature;
 
+use App\Filament\Pages\Einstellungen;
 use App\Filament\Pages\Onlinekomponente;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitBearbeiten;
 use App\Models\Benutzer;
+use App\Models\Einstellung;
 use App\Models\Emailadresse;
 use App\Models\Freizeit;
 use App\Models\Freizeitdokument;
@@ -14,6 +16,7 @@ use App\Models\Ressource;
 use App\Models\Rolle;
 use App\Models\Verband;
 use App\Online\Abholen;
+use App\Online\Aufraeumen;
 use App\Online\Bestaetigungslink;
 use App\Online\Hochladen;
 use App\Online\Newsletterabgleich;
@@ -25,6 +28,7 @@ use App\Versand\Abmeldung;
 use Database\Seeders\MusterStammdatenSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\Client\Request;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Storage;
 use Livewire\Livewire;
@@ -347,5 +351,29 @@ class OnlinekomponenteTest extends TestCase
         }
 
         $hochladen->freizeitEntfernen($this->freizeit);
+    }
+
+    public function test_vergangene_freizeiten_werden_automatisch_entfernt(): void
+    {
+        Http::fake(fn (Request $anfrage) => Http::response(self::xml('Antwort', 1)));
+        Carbon::setTestNow('2027-09-01 10:00:00');
+        $herbst = Freizeit::query()->create(['titel' => 'Herbstfreizeit', 'beginn' => '2027-08-20 10:00:00', 'ende' => '2027-08-25 16:00:00']);
+        $this->freizeit->forceFill(['online' => true])->saveQuietly();   // Ende 14.08.: mehr als 14 Tage her
+        $herbst->forceFill(['online' => true])->saveQuietly();           // Ende 25.08.: noch nicht fällig
+
+        $this->assertSame(14, Aufraeumen::tage());
+        $this->artisan('munus:online-aufraeumen', ['--nur-pruefen' => true])->expectsOutputToContain('Sommerfreizeit')->assertSuccessful();
+        $this->artisan('munus:online-aufraeumen')->expectsOutput('Entfernt: 1 Freizeiten, Fehler: 0.')->assertSuccessful();
+        $this->assertFalse($this->freizeit->refresh()->online);
+        $this->assertTrue($herbst->refresh()->online);
+        Http::assertSent(fn (Request $anfrage): bool => str_ends_with($anfrage->url(), '/freizeiten_delete.php') && $anfrage['FZ_ID'] == $this->freizeit->id);
+
+        // Frist 7 Tage über die Einstellungen; „Nie“ schaltet ab
+        Livewire::test(Einstellungen::class)->set('data.entfernen_tage', 7)->call('speichern');
+        $this->assertSame(['entfernt' => 1, 'fehler' => 0], Aufraeumen::ausfuehren());
+        $herbst->forceFill(['online' => true])->saveQuietly();
+        Einstellung::setzen(Aufraeumen::EINSTELLUNG, 0);
+        $this->assertSame(['entfernt' => 0, 'fehler' => 0], Aufraeumen::ausfuehren());
+        Carbon::setTestNow();
     }
 }

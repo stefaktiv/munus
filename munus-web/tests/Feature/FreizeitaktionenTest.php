@@ -112,13 +112,15 @@ class FreizeitaktionenTest extends TestCase
         $max = $this->anmelden('Max', ['status' => Anmeldung::STATUS_MITARBEITER]);
 
         $geaendert = Freizeitaktionen::preisAendern($this->freizeit, 'teilnehmer', 320, true);
-        $this->assertEqualsCanonicalizing([$lena->id, $paul->id], $geaendert->pluck('id')->all());
+        // Nur angemeldete Teilnehmer; wer auf der Warteliste steht, zahlt beim Nachrücken den neuen Preis.
+        $this->assertSame([$lena->id], $geaendert->pluck('id')->all());
         $this->assertSame('320.00', $this->freizeit->fresh()->preis);
         $nachtrag = Buchung::query()->where('anmeldung_id', $lena->id)->where('buchungsart_id', Buchungsart::TEILNEHMERGEBUEHREN)->latest('id')->first();
         $this->assertSame(30.0, (float) $nachtrag->betrag);
         $this->assertSame('Änderung der Teilnehmergebühren von 290,00 € auf 320,00 €', $nachtrag->text);
         $this->assertSame(290.0, Teilnehmerkonto::offen($lena->fresh())); // 320 − 30 Frühbucher
-        $this->assertSame(260.0, Teilnehmerkonto::offen($erika->fresh()));
+        $this->assertSame(0.0, Teilnehmerkonto::offen($paul->fresh()));
+        $this->assertSame(0.0, Teilnehmerkonto::offen($erika->fresh()));
 
         // Nochmals derselbe Preis: nichts nachzubuchen
         $this->assertCount(0, Freizeitaktionen::preisAendern($this->freizeit->fresh(), 'teilnehmer', 320, true));
@@ -166,7 +168,8 @@ class FreizeitaktionenTest extends TestCase
         $lena = $this->freizeit->anmeldungen()->whereHas('person', fn ($q) => $q->where('vorname', 'Lena'))->sole();
         $this->assertTrue($lena->warteliste);
         $this->assertSame('Übernahme aus Freizeit '.$quelle->id, $lena->quelle);
-        $this->assertSame(260.0, Teilnehmerkonto::offen($lena));
+        // Auf der Warteliste fallen noch keine Gebühren an.
+        $this->assertSame(0.0, Teilnehmerkonto::offen($lena));
 
         $this->assertSame(['uebernommen' => 1, 'warteliste' => 0], Freizeitaktionen::uebernehmen($quelle, $this->freizeit, 'mitarbeiter', 'mitarbeiter'));
         $max = $this->freizeit->anmeldungen()->mitarbeiter()->sole();

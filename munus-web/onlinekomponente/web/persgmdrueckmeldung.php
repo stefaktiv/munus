@@ -178,7 +178,6 @@ echo Zeile("Adresszusatz", "Adr_Zusatz", $gm["Adr_Zusatz"], 150);
 echo Zeile("E-Mail-Adresse", "Email_Adresse", $gm["Email_Adresse"], 255);
 echo Rufnummer_Zeile("Telefon", "Tel", $gm, $landesvorwahlen);
 echo Rufnummer_Zeile("Handy", "Handy", $gm, $landesvorwahlen);
-echo Rufnummer_Zeile("Fax", "Fax", $gm, $landesvorwahlen);
 echo "<tr><td class='gm_beschriftung'></td><td class='gm_feld gm_hinweis'>jeweils: Landesvorwahl (Ortsvorwahl) Rufnummer, Deutschland = 0049</td></tr>\n";
 echo "</table>\n";
 

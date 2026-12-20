@@ -23,18 +23,42 @@ final class Vorgaben
         'sie' => "{Anrede},\n\nim Anhang finden Sie {Schreiben}.\n\nMit freundlichen Grüßen\n{Benutzer}",
     ];
 
+    /** Eigener Mailtext einzelner Schreiben: Schlüssel => [Du-Form, Sie-Form] */
+    public const EIGENER_MAILTEXT = [
+        Schreiben::LINK_MAHNEN => [
+            "{Anrede},\n\nam {Bestätigungsdatum} haben wir Dir die Anmeldebestätigung {zur Freizeit} geschickt (Anmeldung {Anmeldenummer}). Leider wissen wir noch nicht, ob sie bei Dir angekommen ist.\n\n{Empfangsbestätigung}\n\nIm Anhang findest Du {Schreiben}. Falls Du den Empfang inzwischen bestätigt hast, betrachte diese Mail bitte als gegenstandslos.\n\nViele Grüße\n{Benutzer}",
+            "{Anrede},\n\nam {Bestätigungsdatum} haben wir Ihnen die Anmeldebestätigung {zur Freizeit} geschickt (Anmeldung {Anmeldenummer}). Leider wissen wir noch nicht, ob sie bei Ihnen angekommen ist.\n\n{Empfangsbestätigung}\n\nIm Anhang finden Sie {Schreiben}. Falls Sie den Empfang inzwischen bestätigt haben, betrachten Sie diese Mail bitte als gegenstandslos.\n\nMit freundlichen Grüßen\n{Benutzer}",
+        ],
+    ];
+
     /** @return array{betreff: string, text: string, mailtext: string} */
     public static function fuer(string $schluessel, string $anrede): array
     {
         $anrede = $anrede === 'sie' ? 'sie' : 'du';
         [$betreff, $du, $sie] = self::TEXTE[$schluessel] ?? self::TEXTE[Schreiben::ANMELDUNG];
-        $mailtext = isset(Schreiben::PERSONENSCHREIBEN[$schluessel]) ? self::MAILTEXT_PERSON[$anrede] : self::MAILTEXT[$anrede];
+        $mailtext = isset(self::EIGENER_MAILTEXT[$schluessel]) ? self::EIGENER_MAILTEXT[$schluessel][$anrede === 'sie' ? 1 : 0]
+            : (isset(Schreiben::PERSONENSCHREIBEN[$schluessel]) ? self::MAILTEXT_PERSON[$anrede] : self::MAILTEXT[$anrede]);
 
         return ['betreff' => $betreff, 'text' => $anrede === 'sie' ? $sie : $du, 'mailtext' => $mailtext];
     }
 
     /** Schlüssel => [Betreff, Text in Du-Form, Text in Sie-Form] */
     private const TEXTE = [
+        Schreiben::SCHRIFTLICH => [
+            'Schriftliche Anmeldung {zur Freizeit} in {Ort} (Anmeldung {Anmeldenummer})',
+            "für Deine Anmeldung {zur Freizeit} vom {Beginn} bis {Ende} in {Ort} brauchen wir noch Deine Unterschrift. Das Formular liegt diesem Schreiben bei.\n\nBitte füll es aus, unterschreib es und schick es uns bis zum {Frist} zurück. Es reicht auch ein Foto oder ein Scan per Mail. Danach erhältst Du von uns die Anmeldebestätigung.\n\nViele Grüße",
+            "für Ihre Anmeldung {zur Freizeit} vom {Beginn} bis {Ende} in {Ort} brauchen wir noch Ihre Unterschrift. Das Formular liegt diesem Schreiben bei.\n\nBitte füllen Sie es aus, unterschreiben Sie es und schicken Sie es uns bis zum {Frist} zurück. Es reicht auch ein Foto oder ein Scan per Mail. Danach erhalten Sie von uns die Anmeldebestätigung.\n\nMit freundlichen Grüßen",
+        ],
+        Schreiben::LINK_MAHNEN => [
+            'Erinnerung: Empfang der Anmeldebestätigung {zur Freizeit} (Anmeldung {Anmeldenummer})',
+            "am {Bestätigungsdatum} haben wir Dir die Anmeldebestätigung {zur Freizeit} vom {Beginn} bis {Ende} in {Ort} per Mail geschickt. Leider hast Du den Empfang bisher nicht über den Link in der Mail bestätigt.\n\nBitte bestätige kurz den Empfang. Den Link findest Du in der Mail zu diesem Schreiben. Wenn Du keine Mail von uns bekommen hast, schau bitte auch im Spamordner nach oder melde Dich bei uns.\n\nViele Grüße",
+            "am {Bestätigungsdatum} haben wir Ihnen die Anmeldebestätigung {zur Freizeit} vom {Beginn} bis {Ende} in {Ort} per Mail geschickt. Leider haben Sie den Empfang bisher nicht über den Link in der Mail bestätigt.\n\nBitte bestätigen Sie kurz den Empfang. Den Link finden Sie in der Mail zu diesem Schreiben. Wenn Sie keine Mail von uns bekommen haben, schauen Sie bitte auch im Spamordner nach oder melden Sie sich bei uns.\n\nMit freundlichen Grüßen",
+        ],
+        Schreiben::UEBERSICHT => [
+            'Übersicht der Anmeldung {Anmeldenummer} {zur Freizeit}',
+            "hier sind alle Angaben zu Deiner Anmeldung {zur Freizeit} vom {Beginn} bis {Ende} in {Ort}:\n\n{Anmeldeübersicht}\n\nBitte prüfe die Angaben. Wenn etwas nicht stimmt, melde Dich gerne bei uns.\n\nViele Grüße",
+            "hier sind alle Angaben zu Ihrer Anmeldung {zur Freizeit} vom {Beginn} bis {Ende} in {Ort}:\n\n{Anmeldeübersicht}\n\nBitte prüfen Sie die Angaben. Wenn etwas nicht stimmt, melden Sie sich gerne bei uns.\n\nMit freundlichen Grüßen",
+        ],
         Schreiben::ANMELDUNG => [
             'Anmeldebestätigung {zur Freizeit} in {Ort} (Anmeldung {Anmeldenummer})',
             "wir haben am {Anmeldedatum}{durch Gruppenleiter} Deine Anmeldung {zur Freizeit} vom {Beginn} bis {Ende} in {Ort} erhalten. Schön, dass Du dabei bist! Mit dieser Bestätigung ist Deine Anmeldung gültig.\n\n{Elternbestätigung}\n\n{Zahlungstext}\n\nWir freuen uns auf Dich!\n\nViele Grüße",

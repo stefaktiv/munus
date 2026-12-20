@@ -71,7 +71,9 @@
                         <tr><td class="feld">{{ $zeile[0] }}</td><td>{{ $zeile[1] }}</td></tr>
                     @endforeach
                 </table></td>
-                <td class="qr"><img src="{{ $absatz['qr'] }}" alt="QR-Code"><br>Anmeldung {{ $brief->werte['Anmeldenummer'] }}</td>
+                @if ($absatz['qr'])
+                    <td class="qr"><img src="{{ $absatz['qr'] }}" alt="QR-Code"><br>Anmeldung {{ $brief->werte['Anmeldenummer'] }}</td>
+                @endif
             </tr></table>
             @foreach ($absatz['hinweise'] as $hinweis)<p class="tickethinweis">{{ $hinweis }}</p>@endforeach
         @elseif (is_array($absatz))

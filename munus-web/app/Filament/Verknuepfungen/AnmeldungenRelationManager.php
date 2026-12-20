@@ -4,13 +4,13 @@ namespace App\Filament\Verknuepfungen;
 
 use App\Buchhaltung\Teilnehmerkonto;
 use App\Filament\Aktionen\Vorlagenaktionen;
-use App\Filament\Buchhaltung\Anmeldungsbuchhaltung;
+use App\Filament\Anmeldungen\Anmeldungsaktionen;
 use App\Filament\Buchhaltung\Loeschsperre;
+use App\Filament\Resources\Anmeldungen\AnmeldungResource;
 use App\Filament\Resources\Personen\Beziehungen\QualifikationenRelationManager;
 use App\Filament\Stammdaten\Bausteine;
 use App\Filament\Versand\Bestaetigungsaktion;
 use App\Models\Anmeldung;
-use App\Models\AnmeldungRessource;
 use App\Models\Buchung;
 use App\Models\Freizeit;
 use App\Models\Fuehrungszeugnis;
@@ -25,21 +25,16 @@ use Filament\Actions\ActionGroup;
 use Filament\Actions\BulkAction;
 use Filament\Actions\CreateAction;
 use Filament\Actions\DeleteAction;
-use Filament\Actions\EditAction;
-use Filament\Actions\ViewAction;
 use Filament\Forms\Components\CheckboxList;
 use Filament\Forms\Components\DateTimePicker;
-use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Notifications\Notification;
 use Filament\Schemas\Components\Fieldset;
 use Filament\Schemas\Components\Grid;
-use Filament\Schemas\Components\Livewire;
 use Filament\Schemas\Components\Tabs\Tab;
 use Filament\Schemas\Components\Utilities\Get;
-use Filament\Support\Enums\Width;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\Filter;
@@ -110,25 +105,6 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
                     ->rule($zeitraum)->helperText('Eine Anreise zum Beginn der Freizeit wird nicht gespeichert.'),
                 DateTimePicker::make('fruehere_abreise')->label('Frühere Abreise')->seconds(false)
                     ->rule($zeitraum)->afterOrEqual('spaetere_anreise'),
-            ]),
-            Fieldset::make('Absage und Stornierung')->columns(3)->columnSpanFull()->schema([
-                Toggle::make('absage')->label('Absage durch den Veranstalter')->live()->inline(false),
-                self::datum('absage_am', 'am')->visible(fn (Get $get): bool => (bool) $get('absage')),
-                TextInput::make('absage_grund')->label('Grund')->maxLength(255)->visible(fn (Get $get): bool => (bool) $get('absage')),
-                Toggle::make('stornierung')->label('Storniert')->live()->inline(false),
-                self::datum('stornierung_am', 'am')->visible(fn (Get $get): bool => (bool) $get('stornierung')),
-                self::datum('stornierung_bestaetigt_am', 'Bestätigt am')->visible(fn (Get $get): bool => (bool) $get('stornierung')),
-            ]),
-            Fieldset::make('Schriftverkehr')->columns(3)->columnSpanFull()->schema([
-                ...self::mitDatum('teilnahmebestaetigung', 'Teilnahmebestätigung', 'teilnahmebestaetigung_am', 'am'),
-                Toggle::make('teilnahmebestaetigung_per_post')->label('per Post')->inline(false)
-                    ->visible(fn (Get $get): bool => (bool) $get('teilnahmebestaetigung')),
-                ...self::mitDatum('freizeitbrief', 'Freizeitbrief verschickt', 'freizeitbrief_am', 'am'),
-                Toggle::make('elternbestaetigung')->label('Elternbestätigung liegt vor')->inline(false),
-                self::datum('elternbestaetigung_angefordert_am', 'Elternbestätigung angefordert am'),
-                DateTimePicker::make('empfang_bestaetigt_am')->label('Empfang per Link bestätigt am')->native(false)
-                    ->displayFormat('d.m.Y H:i')->seconds(false)->disabled()->dehydrated(false)
-                    ->visible(fn (?Anmeldung $record): bool => $record?->empfang_bestaetigt_am !== null),
             ]),
             Fieldset::make('Weitere Angaben')->columns(2)->columnSpanFull()->schema([
                 Toggle::make('gruppenanmeldung')->label('Gruppenanmeldung')->live()->inline(false),
@@ -271,6 +247,11 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
             ]);
         }
 
+        // Ein Klick auf die Zeile öffnet die Seite der Anmeldung (Munus 1: Anmeldemenü).
+        $zurAnmeldung = fn (Anmeldung $record): string => AnmeldungResource::getUrl('bearbeiten', ['record' => $record]);
+        $table->getColumn('gegenseite')?->url($zurAnmeldung);
+        $table->recordUrl($zurAnmeldung);
+
         return $table->modifyQueryUsing(fn (Builder $query) => $query->with(['person', 'freizeit', 'ressourcen'])
             ->when(self::siehtBuchhaltung(), fn (Builder $q) => $q->when($q->getQuery()->columns === null, fn (Builder $s) => $s->select('anmeldungen.*'))
                 ->selectRaw(Teilnehmerkonto::offenSql().' as offen_betrag'))
@@ -312,16 +293,7 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
             ->modalHeading($this->beiFreizeit() ? 'Person anmelden' : 'Bei einer Freizeit anmelden')
             ->after(function (Anmeldung $record): void {
                 $this->belegungAktualisieren();
-                $stand = $record->fuehrungszeugnisStand();
-                if (self::siehtFuehrungszeugnisse() && in_array($stand, ['fehlt', 'abgelaufen', 'laeuft_ab', 'gesperrt'], true)) {
-                    Notification::make()->warning()->persistent()->title('Führungszeugnis: '.Fuehrungszeugnis::STAENDE[$stand][0])
-                        ->body(match ($stand) {
-                            'fehlt' => $record->person->name().' muss für diese Freizeit noch ein Führungszeugnis vorlegen.',
-                            'abgelaufen' => 'Das Führungszeugnis von '.$record->person->name().' ist zu Beginn der Freizeit älter als fünf Jahre.',
-                            'laeuft_ab' => 'Das Führungszeugnis von '.$record->person->name().' ist älter als vier Jahre und läuft bald ab.',
-                            'gesperrt' => 'Im Führungszeugnis von '.$record->person->name().' ist eine Verurteilung nach § 72a Abs. 1 SGB VIII eingetragen.',
-                        })->send();
-                }
+                Anmeldungsaktionen::fuehrungszeugnisHinweis($record);
             })
             ->mutateDataUsing(function (array $data): array {
                 $daten = [...$data, $this->eigeneSpalte() => $this->getOwnerRecord()->getKey()];
@@ -355,87 +327,16 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
     protected function zeilenaktionen(): array
     {
         return [
-            ViewAction::make()->iconButton()->hidden(fn (Model $record): bool => ! $this->isReadOnly() && (bool) auth()->user()?->can('update', $record)),
-            EditAction::make()->iconButton()->after(fn () => $this->belegungAktualisieren()),
+            Action::make('oeffnen')->label('Öffnen')->iconButton()->icon(Heroicon::OutlinedArrowTopRightOnSquare)
+                ->url(fn (Anmeldung $record): string => AnmeldungResource::getUrl('bearbeiten', ['record' => $record])),
             ActionGroup::make([
                 Bestaetigungsaktion::einzeln(),
-                self::teilnehmerkontoAktion(),
-                Action::make('auswahl')->label('Gruppe und Optionen')->icon(Heroicon::OutlinedSquares2x2)
-                    ->visible(fn (Anmeldung $record): bool => $record->freizeit->ressourcen()->where('aktuell', true)->exists() || $record->zuordnungen()->exists())
-                    ->authorize(fn (Anmeldung $record): bool => (bool) auth()->user()?->can('update', $record))
-                    ->modalHeading(fn (Anmeldung $record): string => 'Gruppe und Optionen: '.$record->person->name())
-                    ->modalSubmitActionLabel('Speichern')
-                    ->fillForm(fn (Anmeldung $record): array => self::auswahlStand($record))
-                    ->schema(fn (Anmeldung $record): array => self::auswahlfelder($record))
-                    ->action(function (Anmeldung $record, array $data): void {
-                        self::auswahlSpeichern($record, $data);
-                        Notification::make()->success()->title('Gespeichert')->send();
-                    }),
-                Action::make('befreien')->label('Vom Führungszeugnis befreien')->icon(Heroicon::OutlinedShieldExclamation)
-                    ->visible(fn (Anmeldung $record): bool => in_array($record->fuehrungszeugnisStand(), ['fehlt', 'abgelaufen', 'laeuft_ab'], true))
-                    ->authorize(fn (): bool => (bool) auth()->user()?->darf('fuehrungszeugnisse.schreiben'))
-                    ->requiresConfirmation()->modalHeading('Vom Führungszeugnis befreien')
-                    ->modalDescription(fn (Anmeldung $record): string => $record->person->name().' muss für diese Freizeit kein Führungszeugnis vorlegen.')
-                    ->action(function (Anmeldung $record): void {
-                        $record->update(['fuehrungszeugnis_befreit' => true]);
-                        Notification::make()->success()->title('Befreit')->send();
-                    }),
-                Action::make('befreiungAufheben')->label('Befreiung vom Führungszeugnis aufheben')->icon(Heroicon::OutlinedShieldCheck)
-                    ->visible(fn (Anmeldung $record): bool => $record->fuehrungszeugnis_befreit)
-                    ->authorize(fn (): bool => (bool) auth()->user()?->darf('fuehrungszeugnisse.schreiben'))
-                    ->requiresConfirmation()->modalHeading('Befreiung aufheben')
-                    ->action(function (Anmeldung $record): void {
-                        $record->update(['fuehrungszeugnis_befreit' => false]);
-                        Notification::make()->success()->title('Befreiung aufgehoben')->send();
-                    }),
-                Action::make('nachruecken')->label('Von der Warteliste nachrücken')->icon(Heroicon::OutlinedArrowUpCircle)
-                    ->visible(fn (Anmeldung $record): bool => $record->stand() === 'warteliste')
-                    ->authorize(fn (Anmeldung $record): bool => (bool) auth()->user()?->can('update', $record))
-                    ->requiresConfirmation()->modalHeading('Von der Warteliste nachrücken')
-                    ->modalDescription(fn (Anmeldung $record): string => $record->freizeit->hatPlatzFuer($record->person->geschlecht)
-                        ? $record->person->name().' bekommt einen festen Platz.'
-                        : 'Es ist kein Platz mehr frei. '.$record->person->name().' trotzdem nachrücken lassen?')
-                    ->action(function (Anmeldung $record): void {
-                        $record->update(['warteliste' => false]);
-                        Notification::make()->success()->title('Nachgerückt')->send();
-                        $this->belegungAktualisieren();
-                    }),
-                Action::make('absagen')->label('Absagen')->icon(Heroicon::OutlinedXCircle)->color('danger')
-                    ->visible(fn (Anmeldung $record): bool => in_array($record->stand(), ['angemeldet', 'warteliste'], true))
-                    ->authorize(fn (Anmeldung $record): bool => (bool) auth()->user()?->can('update', $record))
-                    ->modalHeading('Absage durch den Veranstalter')->modalSubmitActionLabel('Absagen')
-                    ->schema([
-                        self::datum('absage_am', 'Abgesagt am')->default(today())->required(),
-                        TextInput::make('absage_grund')->label('Grund')->maxLength(255),
-                    ])
-                    ->action(function (Anmeldung $record, array $data): void {
-                        $belegte = $record->belegtPlatz();
-                        $record->update(['absage' => true, ...$data]);
-                        $this->platzFreiHinweis($record, $belegte);
-                        $this->belegungAktualisieren();
-                    }),
-                Action::make('stornieren')->label('Stornieren')->icon(Heroicon::OutlinedArrowUturnLeft)->color('danger')
-                    ->visible(fn (Anmeldung $record): bool => in_array($record->stand(), ['angemeldet', 'warteliste'], true))
-                    ->authorize(fn (Anmeldung $record): bool => (bool) auth()->user()?->can('update', $record))
-                    ->modalHeading('Stornierung durch die Person')->modalSubmitActionLabel('Stornieren')
-                    ->schema([self::datum('stornierung_am', 'Storniert am')->default(today())->required()])
-                    ->action(function (Anmeldung $record, array $data): void {
-                        $belegte = $record->belegtPlatz();
-                        $record->update(['stornierung' => true, ...$data]);
-                        $this->platzFreiHinweis($record, $belegte);
-                        $this->belegungAktualisieren();
-                    }),
-                Action::make('wiederaufnehmen')->label('Wieder aufnehmen')->icon(Heroicon::OutlinedArrowPath)
-                    ->visible(fn (Anmeldung $record): bool => $record->absage || $record->stornierung)
-                    ->authorize(fn (Anmeldung $record): bool => (bool) auth()->user()?->can('update', $record))
-                    ->requiresConfirmation()->modalHeading('Wieder aufnehmen')
-                    ->modalDescription('Absage und Stornierung werden aufgehoben. Ist kein Platz frei, kommt die Person auf die Warteliste.')
-                    ->action(function (Anmeldung $record): void {
-                        $warteliste = ! $record->istMitarbeiter() && ! $record->freizeit->hatPlatzFuer($record->person->geschlecht);
-                        $record->update(['absage' => false, 'stornierung' => false, 'warteliste' => $warteliste || $record->warteliste]);
-                        Notification::make()->success()->title($record->warteliste ? 'Wieder aufgenommen, auf der Warteliste' : 'Wieder aufgenommen')->send();
-                        $this->belegungAktualisieren();
-                    }),
+                Anmeldungsaktionen::teilnehmerkonto(),
+                Anmeldungsaktionen::gruppe(),
+                Anmeldungsaktionen::optionen(),
+                ...Anmeldungsaktionen::statusaktionen(),
+                Anmeldungsaktionen::befreien(),
+                Anmeldungsaktionen::befreiungAufheben(),
                 DeleteAction::make()->label('Entfernen')->icon(Heroicon::OutlinedTrash)
                     ->modalHeading('Anmeldung entfernen')
                     ->modalDescription('Die Anmeldung wird gelöscht. Wer nicht mitfährt, wird besser abgesagt oder storniert; dann bleibt es nachvollziehbar.')
@@ -445,128 +346,9 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
         ];
     }
 
-    // ------------------------------------------------------------ Gruppe und Optionen
-
-    /** Ressourcen, die einer Anmeldung gerade zugeordnet sind. @return list<int> */
-    private static function zugeordnet(Anmeldung $anmeldung): array
-    {
-        return $anmeldung->zuordnungen()->where('inaktuell', false)->pluck('ressource_id')->map(fn ($id): int => (int) $id)->all();
-    }
-
-    /**
-     * Teilnehmerkonto wie der Reiter „Buchhaltung“ im Anmeldemenü von Munus 1: Stand und Buchungen
-     * der Anmeldung, dort auch neue Buchungen auf die Anmeldung (Anmeldungsbuchhaltung).
-     */
-    private static function teilnehmerkontoAktion(): Action
-    {
-        return Action::make('teilnehmerkonto')->label('Teilnehmerkonto')->icon(Heroicon::OutlinedBanknotes)
-            ->visible(fn (): bool => self::siehtBuchhaltung())
-            ->modalHeading(fn (Anmeldung $record): string => 'Teilnehmerkonto: '.$record->person->name().', '.$record->freizeit->titel)
-            ->modalWidth(Width::SevenExtraLarge)
-            ->modalSubmitAction(false)->modalCancelActionLabel('Schließen')
-            ->schema(fn (Anmeldung $record): array => [
-                Livewire::make(Anmeldungsbuchhaltung::class, ['anmeldungId' => $record->id])->key('anmeldungsbuchhaltung-'.$record->id),
-            ]);
-    }
-
-    /** Formularstand: 'gruppe' => id, 'option_<id>' => id oder [ids]. @return array<string, mixed> */
-    private static function auswahlStand(Anmeldung $anmeldung): array
-    {
-        $ids = self::zugeordnet($anmeldung);
-        $ressourcen = Ressource::query()->whereKey($ids)->get();
-        $stand = ['gruppe' => $ressourcen->firstWhere('kategorie', Ressource::KATEGORIE_GRUPPE)?->id];
-        foreach ($anmeldung->freizeit->optionen as $option) {
-            $gewaehlt = $ressourcen->where('freizeitoption_id', $option->id)->pluck('id')->values()->all();
-            $stand['option_'.$option->id] = $option->anzahl_pro_person > 1 ? $gewaehlt : ($gewaehlt[0] ?? null);
-        }
-
-        return $stand;
-    }
-
-    /**
-     * Auswahl für eine Anmeldung: aktuelle Ressourcen, die zur Person passen, und die schon
-     * zugeordneten. Beschriftung mit Belegung und Aufpreis.
-     *
-     * @param  iterable<Ressource>  $ressourcen
-     * @return array<int, string>
-     */
-    private static function auswahloptionen(Anmeldung $anmeldung, iterable $ressourcen): array
-    {
-        $ids = self::zugeordnet($anmeldung);
-        $optionen = [];
-        foreach ($ressourcen as $r) {
-            if (in_array($r->id, $ids, true) || ($r->aktuell && $r->passtZu($anmeldung))) {
-                $optionen[$r->id] = $r->titel.' ('.$r->belegungstext().')'
-                    .((float) $r->aufpreis > 0 ? ' + '.number_format((float) $r->aufpreis, 2, ',', '.').' €' : '');
-            }
-        }
-
-        return $optionen;
-    }
-
-    /** @return array<int, mixed> */
-    private static function auswahlfelder(Anmeldung $anmeldung): array
-    {
-        $ids = self::zugeordnet($anmeldung);
-        $platzregel = fn () => function (string $attribute, mixed $wert, Closure $fail) use ($anmeldung, $ids): void {
-            foreach ((array) $wert as $id) {
-                $r = Ressource::query()->find($id);
-                if ($r && ! in_array($r->id, $ids, true) && ! $r->hatPlatzFuer($anmeldung->person?->geschlecht)) {
-                    $fail('„'.$r->titel.'“ ist schon voll.');
-                }
-            }
-        };
-        $felder = [];
-        $gruppen = $anmeldung->freizeit->gruppenliste()->get();
-        if ($gruppen->isNotEmpty()) {
-            $felder[] = Select::make('gruppe')->label('Gruppe')->options(self::auswahloptionen($anmeldung, $gruppen))->rule($platzregel);
-        }
-        foreach ($anmeldung->freizeit->optionen()->with('ressourcen')->get() as $option) {
-            $gewaehlt = array_intersect($ids, $option->ressourcen->pluck('id')->all());
-            if (! $option->aktuell && $gewaehlt === []) {
-                continue;
-            }
-            $auswahl = self::auswahloptionen($anmeldung, $option->ressourcen);
-            $felder[] = $option->anzahl_pro_person > 1
-                ? CheckboxList::make('option_'.$option->id)->label($option->titel)->helperText($option->beschreibung)
-                    ->options($auswahl)->maxItems($option->anzahl_pro_person)->rule($platzregel)
-                    ->validationMessages(['max' => 'Höchstens '.$option->anzahl_pro_person.' auswählen.'])
-                : Select::make('option_'.$option->id)->label($option->titel)->helperText($option->beschreibung)
-                    ->options($auswahl)->rule($platzregel);
-        }
-
-        return $felder;
-    }
-
-    /** @param  array<string, mixed>  $data */
-    private static function auswahlSpeichern(Anmeldung $anmeldung, array $data): void
-    {
-        $gewuenscht = collect($data)->flatten()->filter()->map(fn ($id): int => (int) $id)->unique()->values();
-        // Nur Ressourcen dieser Freizeit
-        $gewuenscht = Ressource::query()->where('freizeit_id', $anmeldung->freizeit_id)->whereKey($gewuenscht)->pluck('id')->map(fn ($id): int => (int) $id);
-
-        $anmeldung->zuordnungen()->whereNotIn('ressource_id', $gewuenscht)->get()->each->delete();
-        foreach ($gewuenscht as $id) {
-            $zuordnung = AnmeldungRessource::query()->firstOrNew(['anmeldung_id' => $anmeldung->id, 'ressource_id' => $id]);
-            $zuordnung->fill(['inaktuell' => false, 'inaktuell_seit' => null]);
-            if (! $zuordnung->exists || $zuordnung->isDirty()) {
-                $zuordnung->save();
-            }
-        }
-    }
-
     /** Belegung oben auf der Freizeitseite neu berechnen. */
     private function belegungAktualisieren(): void
     {
         $this->dispatch('belegung-aktualisieren');
-    }
-
-    /** Nach Absage oder Stornierung: auf die Warteliste hinweisen, wenn ein Platz frei wurde. */
-    private function platzFreiHinweis(Anmeldung $anmeldung, bool $belegteVorher): void
-    {
-        $warteliste = $anmeldung->freizeit->anmeldungen()->teilnehmer()->aufWarteliste()->count();
-        Notification::make()->success()->title('Gespeichert')
-            ->body($belegteVorher && $warteliste > 0 ? "Ein Platz ist frei geworden. Personen auf der Warteliste: {$warteliste}." : null)
-            ->persistent($belegteVorher && $warteliste > 0)->send();
     }
 }

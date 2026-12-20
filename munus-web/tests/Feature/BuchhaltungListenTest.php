@@ -2,7 +2,12 @@
 
 namespace Tests\Feature;
 
+use App\Buchhaltung\Kostenrahmen;
+use App\Filament\Buchhaltung\BuchungenRelationManager;
 use App\Filament\Pages\BuchhaltungListen;
+use App\Filament\Resources\Buchungskonten\Seiten\BuchungskontenVerwalten;
+use App\Filament\Resources\Gemeinden\Seiten\GemeindeBearbeiten;
+use App\Filament\Resources\Organisationen\Seiten\OrganisationBearbeiten;
 use App\Listen\Ausgabe;
 use App\Listen\Buchhaltung\Buchhaltungsliste;
 use App\Listen\Buchhaltung\BuchungskontoBuchungen;
@@ -25,19 +30,24 @@ use App\Models\Anmeldung;
 use App\Models\Benutzer;
 use App\Models\Buchung;
 use App\Models\Buchungsart;
+use App\Models\Buchungsjahr;
 use App\Models\Buchungskategorie;
 use App\Models\Buchungskonto;
 use App\Models\Buchungsschlagwort;
 use App\Models\Freizeit;
+use App\Models\Gemeinde;
 use App\Models\Konto;
+use App\Models\Organisation;
 use App\Models\Person;
 use App\Models\Rolle;
 use App\Models\Umsatz;
 use Database\Seeders\MusterBuchhaltungSeeder;
 use Database\Seeders\MusterPersonenSeeder;
 use Database\Seeders\MusterStammdatenSeeder;
+use Filament\Actions\Testing\TestAction;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Carbon;
+use Illuminate\Validation\ValidationException;
 use Livewire\Livewire;
 use Tests\TestCase;
 
@@ -240,5 +250,46 @@ class BuchhaltungListenTest extends TestCase
 
         $this->anmelden('mitarbeiter');
         $this->get(BuchhaltungListen::getUrl())->assertForbidden();
+    }
+
+    public function test_kostenrahmen_uebernehmen(): void
+    {
+        $kostenrahmen = fn (int $jahr): array => Buchung::query()->where('buchungsart_id', Buchungsart::KOSTENRAHMEN)
+            ->whereYear('datum', $jahr)->get()->map(fn (Buchung $b): array => [$b->buchungskonto_id, (float) $b->betrag])->all();
+
+        // Soll 2026 → 2027 über die Seite der Buchungskonten
+        Livewire::test(BuchungskontenVerwalten::class)
+            ->callAction('kostenrahmen', ['quelljahr' => 2026, 'zieljahr' => 2027, 'basis' => Kostenrahmen::SOLL])
+            ->assertHasNoActionErrors()->assertNotified('Kostenrahmen 2027 für 1 Buchungskonten übernommen');
+        $this->assertSame([[$this->porto, -200.0]], $kostenrahmen(2027));
+
+        // Ist 2027 überschreibt den Kostenrahmen 2026 desselben Kontos
+        $this->assertSame(1, Kostenrahmen::uebernehmen(2027, 2026, Kostenrahmen::IST));
+        $this->assertSame([[$this->porto, -12.5]], $kostenrahmen(2026));
+
+        // Ohne Werte im Quelljahr oder in ein abgeschlossenes Jahr: nichts
+        Livewire::test(BuchungskontenVerwalten::class)
+            ->callAction('kostenrahmen', ['quelljahr' => 2020, 'zieljahr' => 2027, 'basis' => Kostenrahmen::IST])
+            ->assertNotified('Im Jahr 2020 gibt es keine Buchungen auf Buchungskonten, die sich übernehmen lassen.');
+        Buchungsjahr::sperren(2025);
+        $this->expectException(ValidationException::class);
+        Kostenrahmen::uebernehmen(2026, 2025, Kostenrahmen::SOLL);
+    }
+
+    public function test_buchungen_an_gemeinde_und_organisation(): void
+    {
+        $gemeinde = Gemeinde::query()->create(['name' => 'Musterkirchengemeinde', 'ort' => 'Musterstadt']);
+        $organisation = Organisation::query()->create(['name' => 'Musterstiftung']);
+        $spende = Buchung::query()->create(['datum' => '2026-03-01', 'betrag' => -50, 'buchungsart_id' => Buchungsart::AUSGABE,
+            'buchungskonto_id' => $this->porto, 'text' => 'Zuschuss', 'beleg_fehlt' => true, 'gemeinde_id' => $gemeinde->id]);
+
+        Livewire::test(BuchungenRelationManager::class, ['ownerRecord' => $gemeinde, 'pageClass' => GemeindeBearbeiten::class])
+            ->assertCanSeeTableRecords([$spende]);
+        Livewire::test(BuchungenRelationManager::class, ['ownerRecord' => $organisation, 'pageClass' => OrganisationBearbeiten::class])
+            ->assertCanNotSeeTableRecords([$spende])
+            ->callAction(TestAction::make('create')->table(), ['zuordnung' => 'konto', 'datum' => '2026-04-01', 'betrag' => -20,
+                'buchungsart_id' => Buchungsart::AUSGABE, 'buchungskonto_id' => $this->porto, 'text' => 'Porto', 'beleg_fehlt' => true])
+            ->assertHasNoFormErrors();
+        $this->assertSame([$organisation->id], Buchung::query()->where('text', 'Porto')->pluck('organisation_id')->all());
     }
 }

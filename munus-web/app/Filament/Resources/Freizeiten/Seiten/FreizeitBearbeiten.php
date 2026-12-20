@@ -7,9 +7,10 @@ use App\Filament\Kontaktdaten\MitKontaktdatenReitern;
 use App\Filament\Resources\Freizeiten\Aktionen;
 use App\Filament\Resources\Freizeiten\FreizeitResource;
 use App\Filament\Resources\Freizeiten\Widgets\Belegung;
-use App\Filament\Resources\Mailversaende\MailversandResource;
+use App\Filament\Versand\Sofortversand;
 use App\Listen\Ausgabe;
 use App\Listen\Freizeitliste;
+use App\Listen\TeilnehmerlisteGruppenanmeldung;
 use App\Models\Freizeit;
 use App\Online\Hochladen;
 use App\Online\OnlineFehler;
@@ -47,7 +48,7 @@ class FreizeitBearbeiten extends EditRecord
 
     protected function getHeaderActions(): array
     {
-        return [self::listenAktion(), self::mailAktion(), Aktionen::gruppe(), self::onlineAktion(), self::offlineAktion(), self::qrAktion(),
+        return [self::listenAktion(), self::mailAktion(), self::gruppenmailAktion(), Aktionen::gruppe(), self::onlineAktion(), self::offlineAktion(), self::qrAktion(),
             DeleteAction::make()->before(fn (DeleteAction $action, Freizeit $record) => Loeschsperre::pruefen($action, $record)),
             RestoreAction::make()];
     }
@@ -215,7 +216,46 @@ class FreizeitBearbeiten extends EditRecord
                     Notification::make()->warning()->title('Nicht angehängt, weil leer: '.implode(', ', $leer))->persistent()->send();
                 }
 
-                return redirect(MailversandResource::getUrl('ansehen', ['record' => $versand, 'senden' => 1]));
+                return Sofortversand::abschliessen($versand);
+            });
+    }
+
+    /** Munus 1, Bericht 10: Jeder Gruppenleiter erhält die Teilnehmerliste seiner Gruppe per Mail. */
+    public static function gruppenmailAktion(): Action
+    {
+        return Action::make('mailGruppenleiter')->label('Gruppenlisten an die Gruppenleiter')->icon(Heroicon::OutlinedUserGroup)->color('gray')
+            ->visible(fn (EditRecord $livewire): bool => TeilnehmerlisteGruppenanmeldung::erlaubt(auth()->user())
+                && Freizeitmail::gruppenMitLeiter($livewire->getRecord()) !== [])
+            ->modalHeading('Teilnehmerliste je Gruppe an den Gruppenleiter')->modalSubmitActionLabel('Senden')->modalWidth('3xl')
+            ->fillForm(fn (EditRecord $livewire): array => [
+                'gruppen' => array_keys(array_filter(Freizeitmail::gruppenMitLeiter($livewire->getRecord()),
+                    fn (string $label): bool => ! str_ends_with($label, '(keine Mailadresse)'))),
+                'betreff' => mb_substr('Teilnehmerliste Deiner Gruppe für '.Freizeitmail::bezeichnung($livewire->getRecord()), 0, 200),
+                'text' => Freizeitmail::gruppentext($livewire->getRecord()),
+            ])
+            ->schema(fn (EditRecord $livewire): array => [
+                CheckboxList::make('gruppen')->label('Gruppen')->required()
+                    ->options(Freizeitmail::gruppenMitLeiter($livewire->getRecord()))
+                    ->disableOptionWhen(fn (string $label): bool => str_ends_with($label, '(keine Mailadresse)'))
+                    ->helperText('Jeder Gruppenleiter erhält die Liste seiner Gruppe als PDF; Gruppen ohne Mitglieder entfallen.')
+                    ->validationMessages(['required' => 'Bitte mindestens eine Gruppe auswählen.']),
+                TextInput::make('betreff')->label('Betreff')->required()->maxLength(200),
+                MarkdownEditor::make('text')->label('Text')->required()
+                    ->toolbarButtons([['bold', 'italic', 'link'], ['bulletList', 'orderedList'], ['undo', 'redo']])
+                    ->helperText('{Anrede} wird je Empfänger ersetzt (z. B. „Lieber Max“). Die Signatur aus Ihrem Profil wird angehängt.'),
+            ])
+            ->action(function (array $data, EditRecord $livewire, Action $action) {
+                try {
+                    $versand = Freizeitmail::gruppenlisten($livewire->getRecord(), array_map('intval', (array) $data['gruppen']),
+                        (string) $data['betreff'], (string) $data['text'], auth()->user());
+                } catch (ValidationException $fehler) {
+                    Notification::make()->danger()->title(implode(' ', $fehler->validator->errors()->all()))->send();
+                    $action->halt();
+
+                    return null;
+                }
+
+                return Sofortversand::abschliessen($versand);
             });
     }
 

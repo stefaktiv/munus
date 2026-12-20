@@ -8,7 +8,8 @@ use Illuminate\Support\Collection;
 
 /**
  * Munus 1: Bericht 9 „Teilnehmerliste Gruppenanmeldung“: alle Personen, die einer Gruppe der
- * Freizeit zugeordnet sind, mit Kennzeichen für Gruppenleiter und Begleitpersonen.
+ * Freizeit zugeordnet sind, mit Kennzeichen für Gruppenleiter und Begleitpersonen. Mit der Id
+ * einer Gruppe als Wert nur deren Personen (Munus 1: Bericht 10, Versand an den Gruppenleiter).
  */
 class TeilnehmerlisteGruppenanmeldung extends Freizeitliste
 {
@@ -22,11 +23,19 @@ class TeilnehmerlisteGruppenanmeldung extends Freizeitliste
         return 'Teilnehmerliste Gruppenanmeldung';
     }
 
-    /** Alle gültigen Anmeldungen mit Gruppe, gleich welcher Status. */
+    public function ueberschrift(): string
+    {
+        $gruppe = $this->wert !== null ? $this->freizeit->gruppenliste()->whereKey((int) $this->wert)->value('titel') : null;
+
+        return $gruppe !== null ? 'Teilnehmerliste der Gruppe „'.$gruppe.'“' : parent::ueberschrift();
+    }
+
+    /** Alle gültigen Anmeldungen mit Gruppe (bzw. der gewählten Gruppe), gleich welcher Status. */
     protected function anmeldungen(): Collection
     {
         return $this->freizeit->anmeldungen()->angemeldet()->with(['person', 'ressourcen'])->get()
-            ->filter(fn (Anmeldung $a): bool => $a->person !== null && $this->personendaten($a)['Gruppen-ID'] !== null)->values();
+            ->filter(fn (Anmeldung $a): bool => $a->person !== null && ($id = $this->personendaten($a)['Gruppen-ID']) !== null
+                && ($this->wert === null || (int) $id === (int) $this->wert))->values();
     }
 
     public function datensaetze(): array

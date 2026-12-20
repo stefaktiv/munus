@@ -8,6 +8,7 @@ use App\Listen\Freizeitliste;
 use App\Listen\Freizeitstatistik;
 use App\Listen\MitarbeiterlisteErweitert;
 use App\Listen\TeilnehmerlisteEmail;
+use App\Listen\TeilnehmerlisteGruppenanmeldung;
 use App\Listen\Teilnehmerlistenanforderung;
 use App\Models\Anmeldung;
 use App\Models\Benutzer;
@@ -178,5 +179,100 @@ class Freizeitmail
             'Freizeitleitung: '.$freizeit->bezeichnung(), Mailversand::FREIZEIT, $freizeit->id);
 
         return [$versand, $leer];
+    }
+
+    /** Vorschlag für den Text an die Gruppenleiter (Munus 1: Bericht 10 per Mail an jeden Gruppenleiter). */
+    public static function gruppentext(Freizeit $freizeit): string
+    {
+        return "{Anrede},\n\nim Anhang erhältst Du die aktuelle Teilnehmerliste Deiner Gruppe für die Freizeit „"
+            .self::bezeichnung($freizeit)."“.\n\nViele Grüße";
+    }
+
+    /** Gruppen mit Gruppenleiter: Gruppe => Name des Gruppenleiters @return array<int, string> */
+    public static function gruppenMitLeiter(Freizeit $freizeit): array
+    {
+        return $freizeit->gruppenliste()->whereNotNull('person_id')->with('person')->get()
+            ->filter(fn ($g): bool => $g->person !== null)
+            ->mapWithKeys(fn ($g): array => [$g->id => $g->titel.' – '.$g->person->name()
+                .(Empfaengerauswahl::person($g->person)->email === null ? ' (keine Mailadresse)' : '')])->all();
+    }
+
+    /**
+     * Jeder Gruppenleiter erhält die Teilnehmerliste seiner Gruppe (bzw. seiner Gruppen) als PDF.
+     * Gruppen ohne Mitglieder entfallen.
+     *
+     * @param  list<int>  $gruppen
+     */
+    public static function gruppenlisten(Freizeit $freizeit, array $gruppen, string $betreff, string $text, Benutzer $benutzer): Mailversand
+    {
+        Serienmail::pruefen($betreff, $text, []);
+        $empfaenger = collect();
+        $dateien = [];
+        foreach ($freizeit->gruppenliste()->whereKey($gruppen)->whereNotNull('person_id')->with('person')->get() as $gruppe) {
+            $liste = new TeilnehmerlisteGruppenanmeldung($freizeit, (string) $gruppe->id);
+            if ($gruppe->person === null || $liste->datensaetze() === []) {
+                continue;
+            }
+            $e = Empfaengerauswahl::person($gruppe->person, false, $freizeit->bezeichnung());
+            [$inhalt, $name, $mime] = Ausgabe::erzeugen($liste, 'pdf');
+            $dateien[$e->schluessel()][] = ['name' => $name, 'mime' => $mime, 'daten' => $inhalt];
+            $empfaenger->put($e->schluessel(), $e);
+        }
+        if ($empfaenger->isEmpty()) {
+            throw ValidationException::withMessages(['gruppen' => 'Keine der Gruppen hat einen Gruppenleiter und Mitglieder.']);
+        }
+
+        return Serienmail::versandAnlegen($empfaenger->values(), $betreff, $text, [], $benutzer,
+            'Gruppenleiter: '.$freizeit->bezeichnung(), Mailversand::FREIZEIT, $freizeit->id, [], $dateien);
+    }
+
+    /** Vorschlag für den Sammelversand an die Freizeitleitungen; {Freizeit} wird je Empfänger ersetzt. */
+    public static function sammeltext(): string
+    {
+        return "{Anrede},\n\nim Anhang erhältst Du die aktuellen Listen für die Freizeit „{Freizeit}“.\n\nViele Grüße";
+    }
+
+    /**
+     * Munus 1: „Versand TN-Listen an Freizeiten von … bis …“ (Druckmenü). Die Freizeitleiter jeder
+     * ausgewählten Freizeit erhalten deren Listen als PDF, alles in einem Versand. Liefert den
+     * Versand und die Freizeiten, die übersprungen wurden (ohne Freizeitleiter oder nur leere Listen).
+     *
+     * @param  iterable<Freizeit>  $freizeiten
+     * @param  list<string>  $listen
+     * @return array{0: Mailversand, 1: list<string>}
+     */
+    public static function sammelversand(iterable $freizeiten, array $listen, string $betreff, string $text, Benutzer $benutzer): array
+    {
+        Serienmail::pruefen($betreff, $text, []);
+        if ($listen === []) {
+            throw ValidationException::withMessages(['listen' => 'Bitte mindestens eine Liste auswählen.']);
+        }
+        $empfaenger = collect();
+        $dateien = [];
+        $zusatz = [];
+        $uebersprungen = [];
+        foreach ($freizeiten as $freizeit) {
+            $leiter = self::mitarbeiter($freizeit)->whereIn('id', self::freizeitleiter($freizeit));
+            [$anhaenge] = $leiter->isEmpty() ? [[]] : self::anhaenge($freizeit, $listen, $benutzer);
+            if ($leiter->isEmpty() || $anhaenge === []) {
+                $uebersprungen[] = $freizeit->bezeichnung();
+
+                continue;
+            }
+            foreach ($leiter as $anmeldung) {
+                $e = Empfaengerauswahl::person($anmeldung->person, false, self::bezeichnung($freizeit));
+                $schluessel = $e->schluessel();
+                $dateien[$schluessel] = [...($dateien[$schluessel] ?? []), ...$anhaenge];
+                $zusatz[$schluessel]['Freizeit'] = isset($zusatz[$schluessel]) ? $zusatz[$schluessel]['Freizeit'].' und '.self::bezeichnung($freizeit) : self::bezeichnung($freizeit);
+                $empfaenger->put($schluessel, $e);
+            }
+        }
+        if ($empfaenger->isEmpty()) {
+            throw ValidationException::withMessages(['listen' => 'Keine der Freizeiten hat einen Freizeitleiter und eine nicht leere Liste.']);
+        }
+        $versand = Serienmail::versandAnlegen($empfaenger->values(), $betreff, $text, [], $benutzer,
+            'Freizeitleitungen: '.count($empfaenger).' Empfänger', Mailversand::SERIENMAIL, null, $zusatz, $dateien);
+
+        return [$versand, $uebersprungen];
     }
 }

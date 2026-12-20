@@ -33,6 +33,9 @@ class Protokolleintrag extends Model
     /** Vertrauliche Liste erstellt (z. B. Krankheiten). */
     public const AUSGEGEBEN = 'ausgegeben';
 
+    /** Anmeldung mit Passkey */
+    public const ANGEMELDET = 'angemeldet';
+
     public $timestamps = false;
 
     protected $table = 'protokoll';

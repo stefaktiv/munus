@@ -224,6 +224,20 @@ class Serienmail
         return count($ids);
     }
 
+    /**
+     * Sendet einen kleinen Versand sofort ganz (z. B. eine Bestätigung). Liefert null, wenn alles
+     * hinausging, sonst die erste Fehlermeldung.
+     */
+    public static function sofortSenden(Mailversand $versand): ?string
+    {
+        while (self::paket($versand) > 0) {
+            // weiter, bis alle Empfänger bearbeitet sind
+        }
+        $fehler = $versand->empfaenger()->where('stand', MailversandEmpfaenger::FEHLER)->orderBy('id')->first();
+
+        return $fehler === null ? null : ($fehler->fehler ?: 'Unbekannter Fehler');
+    }
+
     /** Fehlgeschlagene Empfänger wieder auf „wartet“ setzen. */
     public static function erneut(Mailversand $versand): int
     {

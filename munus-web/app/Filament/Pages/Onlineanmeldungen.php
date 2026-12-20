@@ -2,7 +2,6 @@
 
 namespace App\Filament\Pages;
 
-use App\Briefe\Schreiben;
 use App\Briefe\Versand;
 use App\Filament\Resources\Freizeiten\FreizeitResource;
 use App\Models\Benutzer;
@@ -224,13 +223,7 @@ class Onlineanmeldungen extends Page implements HasTable
         }
         $meldungen = $uebernahme->meldungen;
         if ($bestaetigen && auth()->user() instanceof Benutzer) {
-            try {
-                $anmeldung->load(['person', 'freizeit']);
-                Versand::mailAnlegen(collect([$anmeldung]), Schreiben::vorschlag($anmeldung), auth()->user(), true);
-                $meldungen[] = Schreiben::bezeichnung(Schreiben::vorschlag($anmeldung)).' per Mail verschickt.';
-            } catch (ValidationException $v) {
-                $meldungen[] = 'Keine Mail verschickt: '.collect($v->errors())->flatten()->first();
-            }
+            $meldungen[] = Versand::bestaetigungSenden($anmeldung, auth()->user());
         }
         if ($melden) {
             Notification::make()->success()->title('Übernommen: '.$anmeldung->person->name())

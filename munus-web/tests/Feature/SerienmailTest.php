@@ -157,7 +157,7 @@ class SerienmailTest extends TestCase
         $neu = Serienmail::anlegen($auswahl, 'Neu', 'Neuer Text', [], $this->benutzer);
 
         Cache::forget(Tagesaufgaben::schluessel());
-        $this->assertSame(['fuehrungszeugnisse' => 0, 'krankheiten' => 0, 'papierkorb' => ['geloescht' => 0, 'anonymisiert' => 0, 'reduziert' => 0], 'mailversaende' => 1], Tagesaufgaben::ausfuehren());
+        $this->assertSame(['fuehrungszeugnisse' => 0, 'krankheiten' => 0, 'papierkorb' => ['geloescht' => 0, 'anonymisiert' => 0, 'reduziert' => 0], 'mailversaende' => 1, 'online' => 0], Tagesaufgaben::ausfuehren());
         $this->assertNull(Tagesaufgaben::ausfuehren());
 
         $alt->refresh();

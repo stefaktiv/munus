@@ -84,14 +84,10 @@ $rufnummer = trim((string)($_POST['rufnummer'] ?? ""));
 $handy_landesvorwahl = $_POST['handy_landesvorwahl'] ?? "";
 $handy_vorwahl = trim((string)($_POST['handy_vorwahl'] ?? ""));
 $handy_rufnummer = trim((string)($_POST['handy_rufnummer'] ?? ""));
-$fax_landesvorwahl = $_POST['fax_landesvorwahl'] ?? "";
-$fax_vorwahl = trim((string)($_POST['fax_vorwahl'] ?? ""));
-$fax_rufnummer = trim((string)($_POST['fax_rufnummer'] ?? ""));
 
 //Ohne Rufnummer auch keine Landesvorwahl übernehmen. Muss vor der Prüfsumme geschehen,
 //damit alle Formularschritte mit denselben Werten rechnen.
 if (trim($handy_vorwahl . $handy_rufnummer) === "") { $handy_landesvorwahl = ""; }
-if (trim($fax_vorwahl . $fax_rufnummer) === "") { $fax_landesvorwahl = ""; }
 $hinweis = trim((string)($_POST['hinweis'] ?? ""));
 $aufmerksam = (int)Eingabe_Zahl($_POST['aufmerksam'] ?? 0);   // Katalog 44 "Aufmerksam geworden durch"
 $aufmerksam = ($aufmerksam > 0) ? (string)$aufmerksam : "";
@@ -150,9 +146,6 @@ $Alle_Variablen =  $FZ_ID .
                    $handy_landesvorwahl .
                    $handy_vorwahl .
                    $handy_rufnummer .
-                   $fax_landesvorwahl .
-                   $fax_vorwahl .
-                   $fax_rufnummer .
                    $hinweis .
                    $aufmerksam .
                    $Anmeldung_Quellinfo .
@@ -458,7 +451,6 @@ If ($Res_Zugangscode=="")
    
 Funktion_Rufnummer_prüfen($vorwahl,$rufnummer);   
 Funktion_Handy_prüfen($handy_vorwahl,$handy_rufnummer);
-Funktion_Fax_prüfen($fax_vorwahl,$fax_rufnummer);
  
 
 //Sonderprüfung bei Freizeitoptionen
@@ -545,7 +537,6 @@ If ($ort<>"")             {$strAusgabe = $strAusgabe . ("<tr><td>PLZ, Ort:</td><
 If ($email<>"")           {$strAusgabe = $strAusgabe . ("<tr><td>Emailadresse:</td><td>" . h($email) . "</td></tr>") . $zu;}
 IF ($rufnummer<>"")       {$strAusgabe = $strAusgabe . ("<tr><td>Telefon:</td><td>" . h($landesvorwahl) . " (" . h($vorwahl) . ") " . h($rufnummer) . "</td></tr>") . $zu;}
 IF ($handy_rufnummer<>"") {$strAusgabe = $strAusgabe . ("<tr><td>Handy:</td><td>" . h($handy_landesvorwahl) . " (" . h($handy_vorwahl) . ") " . h($handy_rufnummer) . "</td></tr>") . $zu;}
-IF ($fax_rufnummer<>"")   {$strAusgabe = $strAusgabe . ("<tr><td>Fax:</td><td>" . h($fax_landesvorwahl) . " (" . h($fax_vorwahl) . ") " . h($fax_rufnummer) . "</td></tr>") . $zu;}
 IF ($hinweis<>"")         {$strAusgabe = $strAusgabe . ("<tr><td>Hinweis:</td><td>" . h($hinweis) . "</td></tr>") . $zu;}
 IF ($aufmerksam<>"")      {$strAusgabe = $strAusgabe . ("<tr><td>Aufmerksam geworden durch:</td><td>" . h(Funktion_Kat_Klartext(null, 44, $aufmerksam)) . "</td></tr>") . $zu;}
    
@@ -785,9 +776,6 @@ $strAusgabe = $strAusgabe . ("<input type='Hidden' name='rufnummer' value='" . h
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='handy_landesvorwahl' value='" . h($handy_landesvorwahl) . "'>") . $zu;
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='handy_vorwahl' value='" . h($handy_vorwahl) . "'>") . $zu;
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='handy_rufnummer' value='" . h($handy_rufnummer) . "'>") . $zu;
-$strAusgabe = $strAusgabe . ("<input type='Hidden' name='fax_landesvorwahl' value='" . h($fax_landesvorwahl) . "'>") . $zu;
-$strAusgabe = $strAusgabe . ("<input type='Hidden' name='fax_vorwahl' value='" . h($fax_vorwahl) . "'>") . $zu;
-$strAusgabe = $strAusgabe . ("<input type='Hidden' name='fax_rufnummer' value='" . h($fax_rufnummer) . "'>") . $zu;
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='hinweis' value='" . h($hinweis) . "'>") . $zu;
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='aufmerksam' value='" . h($aufmerksam) . "'>") . $zu;
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='FZ_online_Geschwisterrabatt' value='" . h($FZ_online_Geschwisterrabatt) . "'>") . $zu;

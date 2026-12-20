@@ -73,6 +73,26 @@ final class Versand
      *
      * @param  Collection<int, Anmeldung>  $anmeldungen
      */
+    /**
+     * Passende Bestätigung zu einer übernommenen Onlineanmeldung anlegen und gleich senden.
+     * Liefert die Meldung für die Zusammenfassung.
+     */
+    public static function bestaetigungSenden(Anmeldung $anmeldung, Benutzer $benutzer): string
+    {
+        $anmeldung->load(['person', 'freizeit']);
+        $schluessel = Schreiben::vorschlag($anmeldung);
+        try {
+            $versand = self::mailAnlegen(collect([$anmeldung]), $schluessel, $benutzer, true);
+        } catch (ValidationException $v) {
+            return 'Keine Mail verschickt: '.collect($v->errors())->flatten()->first();
+        }
+        $fehler = Serienmail::sofortSenden($versand);
+
+        return $fehler === null
+            ? Schreiben::bezeichnung($schluessel).' per Mail verschickt.'
+            : Schreiben::bezeichnung($schluessel).' nicht verschickt: '.$fehler.' Im Versandprotokoll lässt sich die Mail erneut senden.';
+    }
+
     public static function mailAnlegen(Collection $anmeldungen, string $schluessel, Benutzer $benutzer, bool $vermerken, bool $kopieGruppenleiter = false): Mailversand
     {
         $anmeldungen = self::nachMailadresse($anmeldungen)['mit'];

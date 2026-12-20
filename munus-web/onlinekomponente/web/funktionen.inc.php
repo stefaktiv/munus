@@ -367,7 +367,6 @@ function Pruefung_Rufnummer($vorwahl, $rufnummer, string $art, string $landesvor
 
 function Funktion_Rufnummer_prüfen($vorwahl, $rufnummer)         { Pruefung_Rufnummer($vorwahl, $rufnummer, "Telefonnummer", "landesvorwahl"); }
 function Funktion_Handy_prüfen($handy_vorwahl, $handy_rufnummer) { Pruefung_Rufnummer($handy_vorwahl, $handy_rufnummer, "Handynummer", "handy_landesvorwahl"); }
-function Funktion_Fax_prüfen($fax_vorwahl, $fax_rufnummer)       { Pruefung_Rufnummer($fax_vorwahl, $fax_rufnummer, "Faxnummer", "fax_landesvorwahl"); }
 
 
 

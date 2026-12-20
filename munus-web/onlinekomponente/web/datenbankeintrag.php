@@ -93,14 +93,10 @@ $rufnummer = $_POST['rufnummer'] ?? "";
 $handy_landesvorwahl = $_POST['handy_landesvorwahl'] ?? "";
 $handy_vorwahl = $_POST['handy_vorwahl'] ?? "";
 $handy_rufnummer = $_POST['handy_rufnummer'] ?? "";
-$fax_landesvorwahl = $_POST['fax_landesvorwahl'] ?? "";
-$fax_vorwahl = $_POST['fax_vorwahl'] ?? "";
-$fax_rufnummer = $_POST['fax_rufnummer'] ?? "";
 
 //Ohne Rufnummer auch keine Landesvorwahl übernehmen. Muss vor der Prüfsumme geschehen,
 //damit alle Formularschritte mit denselben Werten rechnen.
 if (trim($handy_vorwahl . $handy_rufnummer) === "") { $handy_landesvorwahl = ""; }
-if (trim($fax_vorwahl . $fax_rufnummer) === "") { $fax_landesvorwahl = ""; }
 $hinweis = $_POST['hinweis'] ?? "";
 $aufmerksam = (int)Eingabe_Zahl($_POST['aufmerksam'] ?? 0);   // Katalog 44 "Aufmerksam geworden durch"
 $aufmerksam = ($aufmerksam > 0) ? (string)$aufmerksam : "";
@@ -142,9 +138,6 @@ $Alle_Variablen =  $FZ_ID .
                    $handy_landesvorwahl .
                    $handy_vorwahl .
                    $handy_rufnummer .
-                   $fax_landesvorwahl .
-                   $fax_vorwahl .
-                   $fax_rufnummer .
                    $hinweis .
                    $aufmerksam .
                    $Anmeldung_Quellinfo .
@@ -488,7 +481,7 @@ if ($FZ_GA <> "1" && $Res_Zugangscode == "") {
     echo ("<li>Wenn Du <b>volljährig</b> bist, erhältst Du in den nächsten 1-7 Tagen per E-Mail eine Anmeldebestätigung.<br><br></li>");
     echo ("<li>Wenn Du <b>minderjährig</b> bist, erhältst Du in den nächsten 1-7 Tagen per E-Mail eine Elternerklärung.<br><br>");
     echo ("Bei Events bringst Du die unterschriebene Elternerklärung einfach mit.<br><br>");
-    echo ("Bei Freizeiten musst Du die unterschriebene Elternerklärung per Fax, Post oder eingescant als E-Mail an " . h($VER_kurz) . " zurücksenden. ");
+    echo ("Bei Freizeiten musst Du die unterschriebene Elternerklärung per Post oder eingescannt per Mail an " . h($VER_kurz) . " zurücksenden. ");
     echo ("Einige Tage danach erhältst Du dann per E-Mail die Anmeldebestätigung.<br><br></li>");
     echo ("<li>Informationen zur Anzahlung findest Du in der Anmeldebestätigung.<br><br></li>");
     echo ("<li>Ca. 1 Woche vor Events bzw. 3-4 Wochen vor Freizeiten erhältst Du einen Teilnehmerbrief mit Informationen zur Anreise, Packliste etc.<br><br></li>");
@@ -509,7 +502,7 @@ if ($FZ_GA <> "1" && $Res_Zugangscode == "") {
     $stmt = $Conn->prepare("INSERT INTO Anmeldung (Anmeldung_ZC, FZ_ID, Anmeldung_Status_Person, Pers_Nachname, Pers_Vorname, Pers_Geburtsdatum, Pers_Geschlecht, Pers_Religion, " . 
             "Adr_Strasse, Adr_Nr_von, Adr_Nr_bis, Adr_Buchstabe, Adr_Zusatz, Adr_PLZ, Adr_Ort, Email_Adresse, " .
             "Tel_Landesvorwahl, Tel_Vorwahl, Tel_Rufnummer, Handy_Landesvorwahl, Handy_Vorwahl, Handy_Rufnummer, " .
-            "Fax_Landesvorwahl, Fax_Vorwahl, Fax_Rufnummer, Anmeldung_Zusatz, Anmeldung_Info_von, Anmeldung_Quellinfo, ".
+            "Anmeldung_Zusatz, Anmeldung_Info_von, Anmeldung_Quellinfo, ".
             "FZO_Anzahl, Anmeldung_Datum, Anmeldung_Zeit, Anmeldung_IP, XML_Gruppe, " .
             "XML_Geschwisterrabatt, XML_Optionsfeld_1, XML_Optionsfeld_1_Beschr, XML_Optionsfeld_2, XML_Optionsfeld_2_Beschr, " .
             "XML_Optionsfeld_3, XML_Optionsfeld_3_Beschr, Anmeldung_Browser) " .
@@ -519,7 +512,6 @@ if ($FZ_GA <> "1" && $Res_Zugangscode == "") {
                 :zusatz, :plz, :ort,  
                 :email, :landesvorwahl, :vorwahl, :rufnummer,  
                 :handy_landesvorwahl,  :handy_vorwahl,  :handy_rufnummer, 
-                :fax_landesvorwahl, :fax_vorwahl, :fax_rufnummer, 
                 :hinweis, :aufmerksam, :Anmeldung_Quellinfo, :FZO_Anzahl,  
                 :tagesdatum, :uhrzeit, :ipadresse, 
                 :GL_Res_Titel,  
@@ -549,9 +541,6 @@ if ($FZ_GA <> "1" && $Res_Zugangscode == "") {
         ':handy_landesvorwahl' => $handy_landesvorwahl,
         ':handy_vorwahl' => $handy_vorwahl,
         ':handy_rufnummer' => $handy_rufnummer,
-        ':fax_landesvorwahl' => $fax_landesvorwahl,
-        ':fax_vorwahl' => $fax_vorwahl,
-        ':fax_rufnummer' => $fax_rufnummer,
         ':hinweis' => $hinweis,
         ':aufmerksam' => $aufmerksam,
         ':Anmeldung_Quellinfo' => $Anmeldung_Quellinfo,
@@ -577,7 +566,7 @@ if ($Res_Zugangscode<>"") {
     ECHO ("<li>Wenn Du <b>volljährig</b> bist, erhält Dein Gruppenleiter in den nächsten 1-7 Tagen per E-Mail eine Anmeldebestätigung.<br><br></li>");
     ECHO ("<li>Wenn Du <b>minderjährig</b> bist, erhält Dein Gruppenleiter in den nächsten 1-7 Tagen per E-Mail eine Elternerklärung.<br><br>");
     ECHO ("Bei Events gibst Du die unterschriebene Elternbestätigung schon vor der Anreise bei Deinem Gruppenleiter ab.<br><br>");
-    ECHO ("Bei Freizeiten muss Dein Gruppenleiter die unterschriebene Elternerklärung per Fax, Post oder eingescant als E-Mail an " . h($VER_kurz) . " zurücksenden. ");
+    ECHO ("Bei Freizeiten muss Dein Gruppenleiter die unterschriebene Elternerklärung per Post oder eingescannt per Mail an " . h($VER_kurz) . " zurücksenden. ");
     ECHO ("Einige Tage danach erhältst Dein Gruppenleiter dann per E-Mail die Anmeldebestätigung.<br><br></li>");
     ECHO ("<li>Informationen zur Anzahlung stehen in der Anmeldebestätigung. Dein Gruppenleiter informiert Dich über alles Weitere.<br><br></li>");
     ECHO ("<li>Alle weiteren Informationen zur Freizeit, dem Event oder der Schulung erhält der Gruppenleiter von uns vor Beginn per E-Mail zugesandt.<br><br></li></ul>");
@@ -594,7 +583,7 @@ if ($Res_Zugangscode<>"") {
     $stmt = $Conn->prepare("INSERT INTO Anmeldung (Anmeldung_ZC, FZ_ID, Anmeldung_Status_Person, Pers_Nachname, Pers_Vorname, Pers_Geburtsdatum, Pers_Geschlecht, Pers_Religion, " . 
             "Adr_Strasse, Adr_Nr_von, Adr_Nr_bis, Adr_Buchstabe, Adr_Zusatz, Adr_PLZ, Adr_Ort, Email_Adresse, " .
             "Tel_Landesvorwahl, Tel_Vorwahl, Tel_Rufnummer, Handy_Landesvorwahl, Handy_Vorwahl, Handy_Rufnummer, " .
-            "Fax_Landesvorwahl, Fax_Vorwahl, Fax_Rufnummer, Anmeldung_Zusatz, Anmeldung_Info_von, Anmeldung_Quellinfo, FZO_Anzahl, ".
+            "Anmeldung_Zusatz, Anmeldung_Info_von, Anmeldung_Quellinfo, FZO_Anzahl, ".
             "Anmeldung_Datum, Anmeldung_Zeit, Anmeldung_IP, XML_Gruppe, ".
             "XML_Geschwisterrabatt, XML_Optionsfeld_1, XML_Optionsfeld_1_Beschr, XML_Optionsfeld_2, XML_Optionsfeld_2_Beschr, " .
             "XML_Optionsfeld_3, XML_Optionsfeld_3_Beschr, XML_Gruppe_ID, " .
@@ -605,7 +594,6 @@ if ($Res_Zugangscode<>"") {
                 :zusatz, :plz, :ort,  
                 :email, :landesvorwahl,  :vorwahl,  :rufnummer,  
                 :handy_landesvorwahl,  :handy_vorwahl,  :handy_rufnummer, 
-                :fax_landesvorwahl,  :fax_vorwahl, :fax_rufnummer, 
                 :hinweis, :aufmerksam, :Anmeldung_Quellinfo, :FZO_Anzahl, 
                 :tagesdatum, :uhrzeit, :ipadresse, 
                 :GL_Res_Titel,  
@@ -635,9 +623,6 @@ if ($Res_Zugangscode<>"") {
         ':handy_landesvorwahl' => $handy_landesvorwahl,
         ':handy_vorwahl' => $handy_vorwahl,
         ':handy_rufnummer' => $handy_rufnummer,
-        ':fax_landesvorwahl' => $fax_landesvorwahl,
-        ':fax_vorwahl' => $fax_vorwahl,
-        ':fax_rufnummer' => $fax_rufnummer,
         ':hinweis' => $hinweis,
         ':aufmerksam' => $aufmerksam,
         ':Anmeldung_Quellinfo' => $Anmeldung_Quellinfo,
@@ -682,7 +667,7 @@ if ($FZ_GA == "1") {
     $stmt = $Conn->prepare("INSERT INTO Anmeldung (Anmeldung_ZC, FZ_ID, Anmeldung_Status_Person, Pers_Nachname, Pers_Vorname, Pers_Geburtsdatum, Pers_Geschlecht, Pers_Religion, " . 
             "Adr_Strasse, Adr_Nr_von, Adr_Nr_bis, Adr_Buchstabe, Adr_Zusatz, Adr_PLZ, Adr_Ort, Email_Adresse, " .
             "Tel_Landesvorwahl, Tel_Vorwahl, Tel_Rufnummer, Handy_Landesvorwahl, Handy_Vorwahl, Handy_Rufnummer, " .
-            "Fax_Landesvorwahl, Fax_Vorwahl, Fax_Rufnummer, Anmeldung_Zusatz, Anmeldung_Info_von, Anmeldung_Quellinfo, FZO_Anzahl, ".
+            "Anmeldung_Zusatz, Anmeldung_Info_von, Anmeldung_Quellinfo, FZO_Anzahl, ".
             "Anmeldung_Datum, Anmeldung_Zeit, Anmeldung_IP, XML_Gruppe, ".
             "XML_Geschwisterrabatt, XML_Optionsfeld_1, XML_Optionsfeld_1_Beschr, XML_Optionsfeld_2, XML_Optionsfeld_2_Beschr, " .
             "XML_Optionsfeld_3, XML_Optionsfeld_3_Beschr, " .
@@ -693,7 +678,6 @@ if ($FZ_GA == "1") {
                 :zusatz, :plz, :ort,  
                 :email, :landesvorwahl,  :vorwahl,  :rufnummer,  
                 :handy_landesvorwahl,  :handy_vorwahl,  :handy_rufnummer, 
-                :fax_landesvorwahl,  :fax_vorwahl, :fax_rufnummer, 
                 :hinweis, :aufmerksam, :Anmeldung_Quellinfo, :FZO_Anzahl,  
                 :tagesdatum, :uhrzeit, :ipadresse, 
                 :GL_Res_Titel,  
@@ -723,9 +707,6 @@ if ($FZ_GA == "1") {
         ':handy_landesvorwahl' => $handy_landesvorwahl,
         ':handy_vorwahl' => $handy_vorwahl,
         ':handy_rufnummer' => $handy_rufnummer,
-        ':fax_landesvorwahl' => $fax_landesvorwahl,
-        ':fax_vorwahl' => $fax_vorwahl,
-        ':fax_rufnummer' => $fax_rufnummer,
         ':hinweis' => $hinweis,
         ':aufmerksam' => $aufmerksam,
         ':Anmeldung_Quellinfo' => $Anmeldung_Quellinfo,
@@ -951,10 +932,6 @@ If ($handy_rufnummer<>"")
    $text .= ("<tr><td>Handynummer:</td><td>" . h($handy_landesvorwahl) . " (" . h($handy_vorwahl) . ") " . h($handy_rufnummer) . "</td></tr>");
    }
 
-If ($fax_rufnummer<>"")
-   {
-   $text .= ("<tr><td>Faxnummer:</td><td>" . h($fax_landesvorwahl) . " (" . h($fax_vorwahl) . ") " . h($fax_rufnummer) . "</td></tr>");
-   }
 
 If ($hinweis<>"")
    {
@@ -1009,8 +986,7 @@ $text .= ("<tr><td>Anmeldedatum:</td><td>" . h($tagesdatum_formatiert) . "</td><
 <p><b><FONT COLOR='#7FBA00'>" . h($VER_Bezeichnung) . "</font></b><br>
 " . h($VER_Strasse) . "<br>
 " . h($VER_PLZ_Ort) . "<br><br>
-<b>T</b> " . h($VER_Telefon) . "<br>
-<b>F</b> " . h($VER_Fax) . "<br><br>
+<b>T</b> " . h($VER_Telefon) . "<br><br>
 <b>E</b> <a href='mailto:" . h($VER_Email) . "'>" . h($VER_Email) . "</a><br>
 <a href='" . h($VER_Webseite) . "'>" . h($VER_Webseite) . "</a></p></body>
 ");
@@ -1146,10 +1122,6 @@ If ($handy_rufnummer<>"" AND $VER_Format_Bestätigungsmails==1)
    $text .= ("<tr><td>Handynummer:</td><td>" . h($handy_landesvorwahl) . " (" . h($handy_vorwahl) . ") " . h($handy_rufnummer) . "</td></tr>");
    }
 
-If ($fax_rufnummer<>"" AND $VER_Format_Bestätigungsmails==1)
-   {
-   $text .= ("<tr><td>Faxnummer:</td><td>" . h($fax_landesvorwahl) . " (" . h($fax_vorwahl) . ") " . h($fax_rufnummer) . "</td></tr>");
-   }
 
 If ($hinweis<>"" AND $VER_Format_Bestätigungsmails==1)
    {
@@ -1245,8 +1217,7 @@ $text .=  ("<p>Liebe Grüße</p>
 <p><b><FONT COLOR='#7FBA00'>" . h($VER_Bezeichnung) . "</font></b><br>
 " . h($VER_Strasse) . "<br>
 " . h($VER_PLZ_Ort) . "<br><br>
-<b>T</b> " . h($VER_Telefon) . "<br>
-<b>F</b> " . h($VER_Fax) . "<br><br>
+<b>T</b> " . h($VER_Telefon) . "<br><br>
 <b>E</b> <a href='mailto:" . h($VER_Email) . "'>" . h($VER_Email) . "</a><br>
 <a href='" . h($VER_Webseite) . "'>" . h($VER_Webseite) . "</a></p></body>");
 

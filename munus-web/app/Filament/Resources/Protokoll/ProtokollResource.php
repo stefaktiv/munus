@@ -86,7 +86,7 @@ class ProtokollResource extends Resource
                 SelectFilter::make('aktion')->label('Aktion')->options([
                     Protokolleintrag::ANGELEGT => 'angelegt', Protokolleintrag::GEAENDERT => 'geändert',
                     Protokolleintrag::GELOESCHT => 'gelöscht', Protokolleintrag::ZUGEORDNET => 'zugeordnet',
-                    Protokolleintrag::ENTFERNT => 'entfernt', Protokolleintrag::AUSGEGEBEN => 'Liste ausgegeben',
+                    Protokolleintrag::ENTFERNT => 'entfernt', Protokolleintrag::AUSGEGEBEN => 'Liste ausgegeben', Protokolleintrag::ANGEMELDET => 'angemeldet',
                 ]),
             ])
             ->recordActions([ViewAction::make()]);

@@ -29,7 +29,7 @@ use Illuminate\Support\Carbon;
 final class Bestaetigung
 {
     /** Absätze, die aus der Anmeldung entstehen; stehen allein in einer Zeile des Brieftexts */
-    public const ABSATZPLATZHALTER = ['Zahlungstext', 'Elternbestätigung', 'Stornotext', 'Zahlungsübersicht', 'Freizeitticket'];
+    public const ABSATZPLATZHALTER = ['Zahlungstext', 'Elternbestätigung', 'Stornotext', 'Zahlungsübersicht', 'Freizeitticket', 'Anmeldeübersicht'];
 
     public const ZAHLWEISE_BAR = 209;
 
@@ -74,6 +74,11 @@ final class Bestaetigung
             }
             if ($absatz === '{Freizeitticket}') {
                 $absaetze[] = $this->freizeitticket();
+
+                continue;
+            }
+            if ($absatz === '{Anmeldeübersicht}') {
+                $absaetze[] = $this->anmeldeuebersicht();
 
                 continue;
             }
@@ -123,6 +128,7 @@ final class Bestaetigung
             'Ort' => (string) $f->ort,
             'Anmeldenummer' => (string) $this->anmeldung->id,
             'Anmeldedatum' => $datum($this->anmeldung->angemeldet_am),
+            'Bestätigungsdatum' => $datum($this->anmeldung->teilnahmebestaetigung_am),
             'Stornodatum' => $datum($this->anmeldung->stornierung_am ?? $this->heute),
             'angefordert am' => $this->anmeldung->elternbestaetigung_angefordert_am
                 ? ' (angefordert am '.$this->anmeldung->elternbestaetigung_angefordert_am->format('d.m.Y').')' : '',
@@ -337,7 +343,63 @@ final class Bestaetigung
             'qr' => QrCode::datenUrl('Anmeldung '.$a->id)];
     }
 
-    /** Angaben für das Formular der Einverständniserklärung (Munus 1: Bericht 204 „Verbindliche Anmeldung“). @return array<string, string|null> */
+    /**
+     * Munus 1: Bericht 201 „Übersicht der Freizeitanmeldung“: alle Angaben der Anmeldung mit Stand
+     * der Unterlagen und der Zahlungen; aufgebaut wie das Freizeitticket, ohne QR-Code.
+     *
+     * @return array{ticket: list<array{0: string, 1: string}>, hinweise: list<string>, qr: null}
+     */
+    private function anmeldeuebersicht(): array
+    {
+        $a = $this->anmeldung;
+        $f = $this->freizeit;
+        $p = $this->person;
+        $empfaenger = Empfaengerauswahl::person($p);
+        $alter = $f->alterBeiBeginn($p);
+        $datum = fn (?Carbon $d): string => $d?->format('d.m.Y') ?? '';
+        $stand = match (true) {
+            (bool) $a->stornierung => 'storniert'.($a->stornierung_am ? ' am '.$datum($a->stornierung_am) : ''),
+            (bool) $a->absage => 'abgesagt',
+            (bool) $a->warteliste => 'auf der Warteliste',
+            (bool) $a->teilnahmebestaetigung => 'bestätigt'.($a->teilnahmebestaetigung_am ? ' am '.$datum($a->teilnahmebestaetigung_am) : ''),
+            default => 'angemeldet, noch nicht bestätigt',
+        };
+        $leiter = $a->gruppenanmeldung ? $this->gruppenleiter() : null;
+        $zeilen = [
+            ['Name', trim(($p->vorname ?? '').' '.$p->nachname)],
+            ['Geburtsdatum', $datum($p->geburtsdatum).($alter !== null ? ' ('.$alter.' Jahre bei Beginn)' : '')],
+            ['Anschrift', implode(', ', $empfaenger->anschrift ?? [])],
+            ['Mailadresse', (string) $empfaenger->email],
+            ['Freizeit', $f->bezeichnung().($f->ort ? ' in '.$f->ort : '').' (Nr. '.$f->id.')'],
+            ['Zeitraum', (string) $f->zeitraum()],
+            ['Anmeldung', 'Nr. '.$a->id.($a->angemeldet_am ? ' vom '.$a->angemeldet_am->format('d.m.Y') : '').($leiter ? ', über '.$leiter : '')],
+            ['Teilnahme als', (string) (Katalogwert::klartext(Anmeldung::KATALOG_STATUS, $a->status) ?? '')],
+            ['Stand', $stand],
+            ['Gruppe', (string) $this->gruppe()?->titel],
+            ['Auswahl', $a->ressourcen->where('kategorie', '!=', Ressource::KATEGORIE_GRUPPE)->pluck('titel')->implode(', ')],
+            ['Einverständniserklärung', $alter === null || $alter >= 18 ? '' : ($a->elternbestaetigung ? 'liegt vor' : 'fehlt noch')],
+            ['Gebühren', Buchung::euro($this->stand['gebuehren'] + $this->stand['stornogebuehren'])],
+            ['Rabatte', abs($this->stand['rabatte']) >= 0.01 ? Buchung::euro($this->stand['rabatte']) : ''],
+            ['Bezahlt', Buchung::euro($this->stand['bezahlt'] + $this->stand['storno_bezahlt'])],
+            [$this->stand['offen'] < 0 ? 'Guthaben' : 'Noch offen', Buchung::euro(abs($this->stand['offen']))],
+        ];
+        $hinweise = [];
+        $zeugnis = $a->fuehrungszeugnisStand();
+        if ($zeugnis !== null) {
+            $hinweise[] = in_array($zeugnis, ['gueltig', 'laeuft_ab', 'befreit'], true)
+                ? 'Das erweiterte Führungszeugnis für die Mitarbeit liegt vor.'
+                : 'Für die Mitarbeit fehlt noch ein gültiges erweitertes Führungszeugnis.';
+        }
+
+        return ['ticket' => array_values(array_filter($zeilen, fn (array $z): bool => $z[1] !== '')), 'hinweise' => $hinweise, 'qr' => null];
+    }
+
+    /**
+     * Angaben für das Formular (Munus 1: Bericht 204 „Verbindliche Anmeldung“): unter 18 die
+     * Einverständniserklärung der Erziehungsberechtigten, sonst die eigene verbindliche Anmeldung.
+     *
+     * @return array<string, string|null>
+     */
     private function formular(): array
     {
         $p = $this->person;
@@ -354,6 +416,7 @@ final class Bestaetigung
             'zeitraum' => (string) $f->zeitraum(),
             'ort' => (string) $f->ort,
             'als' => $this->anmeldung->istMitarbeiter() ? 'als Mitarbeiter ' : '',
+            'volljaehrig' => ($alter = $f->alterBeiBeginn($p)) !== null && $alter >= 18 ? '1' : null,
             'kind' => match ($p->geschlecht) {
                 Person::GESCHLECHT_MAENNLICH => 'meinen Sohn', Person::GESCHLECHT_WEIBLICH => 'meine Tochter', default => 'mein Kind',
             },

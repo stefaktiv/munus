@@ -57,7 +57,7 @@ class Mitarbeiteraktualisierung
 
     /** Bereiche einer Änderung => Bezeichnung */
     public const BEREICHE = ['person' => 'Persönliche Angaben', 'adresse' => 'Anschrift', 'email' => 'Mailadresse',
-        'telefon' => 'Telefon', 'handy' => 'Handy', 'fax' => 'Fax', 'aufgaben' => 'Aufgaben'];
+        'telefon' => 'Telefon', 'handy' => 'Handy', 'aufgaben' => 'Aufgaben'];
 
     private const PERSONENFELDER = ['geburtsname' => 'Geburtsname', 'weitere_vornamen' => 'Weitere Vornamen',
         'geburtsdatum' => 'Geburtsdatum', 'geburtsort' => 'Geburtsort'];
@@ -180,7 +180,7 @@ class Mitarbeiteraktualisierung
             'Adr_Buchstabe' => (string) $adresse?->hausnummer_zusatz, 'Adr_PLZ' => (string) $adresse?->plz, 'Adr_Ort' => (string) $adresse?->ort,
             'Adr_Zusatz' => (string) $adresse?->zusatz,
             'Email_ID' => (int) $mail?->id, 'Email_Adresse' => (string) $mail?->adresse,
-            ...collect(['Tel' => 'telefon', 'Handy' => 'handy', 'Fax' => 'fax'])->flatMap(fn (string $art, string $kurz): array => [
+            ...collect(['Tel' => 'telefon', 'Handy' => 'handy'])->flatMap(fn (string $art, string $kurz): array => [
                 $kurz.'_ID' => (int) ($nummern[$art]?->id), $kurz.'_Landesvorwahl' => $nummer($art, 'landesvorwahl'),
                 $kurz.'_Vorwahl' => $nummer($art, 'vorwahl'),
                 $kurz.'_Rufnummer' => $nummer($art, 'rufnummer').(filled($nummern[$art]?->durchwahl) ? '-'.$nummern[$art]->durchwahl : ''),
@@ -314,7 +314,7 @@ class Mitarbeiteraktualisierung
             'adresse' => ['id' => (int) $k->Adr_ID, 'strasse' => $t('Adr_Strasse'), 'hausnummer_von' => (int) $k->Adr_Nr_von ?: null,
                 'hausnummer_zusatz' => $t('Adr_Buchstabe'), 'plz' => $t('Adr_PLZ'), 'ort' => $t('Adr_Ort'), 'zusatz' => $t('Adr_Zusatz')],
             'email' => ['id' => (int) $k->Email_ID, 'adresse' => $t('Email_Adresse')],
-            ...collect(['telefon' => 'Tel', 'handy' => 'Handy', 'fax' => 'Fax'])->map(fn (string $kurz): array => [
+            ...collect(['telefon' => 'Tel', 'handy' => 'Handy'])->map(fn (string $kurz): array => [
                 'id' => (int) $k->{$kurz.'_ID'}, 'landesvorwahl' => $t($kurz.'_Landesvorwahl'), 'vorwahl' => $t($kurz.'_Vorwahl'),
                 'rufnummer' => $t($kurz.'_Rufnummer')])->all(),
             'aufgaben' => $aufgaben,
@@ -359,7 +359,7 @@ class Mitarbeiteraktualisierung
             $bereiche['email'][] = ['feld' => 'Mailadresse', 'alt' => $alt, 'neu' => $neu];
         }
         $nummern = self::rufnummern($person);
-        foreach (['telefon' => 'Telefon', 'handy' => 'Handy', 'fax' => 'Fax'] as $art => $bezeichnung) {
+        foreach (['telefon' => 'Telefon', 'handy' => 'Handy'] as $art => $bezeichnung) {
             $alt = $nummern[$art] ? self::nummerntext($nummern[$art]->only(['landesvorwahl', 'vorwahl', 'rufnummer', 'durchwahl'])) : '';
             $neu = self::nummerntext($d[$art] ?? []);
             if ($alt !== $neu && ($neu !== '' || ($d[$art]['id'] ?? 0) > 0)) {
@@ -466,7 +466,7 @@ class Mitarbeiteraktualisierung
             return;
         }
         $werte = ['landesvorwahl' => $neu['landesvorwahl'] ?: null, 'vorwahl' => $neu['vorwahl'] ?: null, 'rufnummer' => $neu['rufnummer']];
-        $merkmale = ['telefon' => ['privat' => true], 'handy' => ['mobil' => true, 'privat' => true], 'fax' => ['fax' => true, 'privat' => true]][$art];
+        $merkmale = ['telefon' => ['privat' => true], 'handy' => ['mobil' => true, 'privat' => true]][$art];
         $suche = Rufnummer::query()->where('aktuell', true)->where('rufnummer', $werte['rufnummer'])
             ->where(fn (Builder $q) => $werte['vorwahl'] === null ? $q->whereNull('vorwahl')->orWhere('vorwahl', '') : $q->where('vorwahl', $werte['vorwahl']));
         self::kontaktErsetzen($person->rufnummern(), $alt, $suche, fn () => Rufnummer::query()->create([...$werte, ...$merkmale]));
@@ -524,7 +524,7 @@ class Mitarbeiteraktualisierung
             ->reorder()->orderByDesc($zuordnung.'.geaendert_am')->orderByDesc($zuordnung.'.id')->first();
     }
 
-    /** @return array{telefon: Rufnummer|null, handy: Rufnummer|null, fax: Rufnummer|null} */
+    /** Aktuelle Telefon- und Handynummer (Faxnummern zählen nicht) @return array{telefon: Rufnummer|null, handy: Rufnummer|null} */
     private static function rufnummern(Person $person): array
     {
         $zuordnung = $person->rufnummern()->getTable();
@@ -532,7 +532,7 @@ class Mitarbeiteraktualisierung
             ->reorder()->orderByDesc($zuordnung.'.geaendert_am')->orderByDesc($zuordnung.'.id')->get();
 
         return ['telefon' => $alle->first(fn (Rufnummer $r) => ! $r->mobil && ! $r->fax),
-            'handy' => $alle->first(fn (Rufnummer $r) => $r->mobil && ! $r->fax), 'fax' => $alle->first(fn (Rufnummer $r) => $r->fax)];
+            'handy' => $alle->first(fn (Rufnummer $r) => $r->mobil && ! $r->fax)];
     }
 
     /** z. B. „Jugendarbeit (ehrenamtlich), Musik (ehrenamtlich)“ */

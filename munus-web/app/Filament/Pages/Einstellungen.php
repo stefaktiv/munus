@@ -4,15 +4,21 @@ namespace App\Filament\Pages;
 
 use App\Datenschutz\Aussonderung;
 use App\Datenschutz\Loeschung;
+use App\Freizeiten\Statuswechsel;
 use App\Models\Einstellung;
+use App\Models\Katalogwert;
 use App\Models\Konto;
 use App\Models\Person;
+use App\Models\Qualifikation;
 use App\Models\Verband;
+use App\Online\Aufraeumen;
 use App\Online\AutomatischesAbholen;
+use App\Qualifikationen\Kinderschutz;
 use App\Versand\Druck;
 use BackedEnum;
 use Filament\Actions\Action;
 use Filament\Forms\Components\CheckboxList;
+use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Notifications\Notification;
@@ -28,7 +34,7 @@ use UnitEnum;
 /**
  * Grundeinstellungen der Anwendung, die die Verwaltung ändern darf (Recht
  * „kataloge.verwalten“): die Standardreiter einer Person, der Absender für den Versand und das
- * Standardkonto für Zahlungen sowie die Fristen für den Datenschutz.
+ * Standardkonto für Zahlungen, die Stornostaffel sowie die Fristen für den Datenschutz.
  *
  * @property-read Schema $form
  */
@@ -57,7 +63,9 @@ class Einstellungen extends Page
         $this->form->fill(['standardreiter' => Person::standardreiter(), 'absender' => Einstellung::wert(Druck::EINSTELLUNG_ABSENDER),
             'standardkonto' => Einstellung::wert(Konto::EINSTELLUNG_STANDARDKONTO),
             'aussonderung_jahre' => Aussonderung::jahre(), 'aufbewahrung_jahre' => Loeschung::aufbewahrungJahre(),
-            'abholintervall' => AutomatischesAbholen::intervall()]);
+            'abholintervall' => AutomatischesAbholen::intervall(), 'entfernen_tage' => Aufraeumen::tage(), 'stornostaffel' => Statuswechsel::staffel(),
+            'kinderschutz_leitung' => Kinderschutz::arten(Kinderschutz::EINSTELLUNG_LEITUNG),
+            'kinderschutz_mitarbeiter' => Kinderschutz::arten(Kinderschutz::EINSTELLUNG_MITARBEITER)]);
     }
 
     public function form(Schema $schema): Schema
@@ -82,6 +90,28 @@ class Einstellungen extends Page
                         ->placeholder('Erstes Konto des Absenders')
                         ->options(fn (): array => Konto::zahlungskontenAuswahl()),
                 ]),
+            Section::make('Stornostaffel')
+                ->description('Beim Stornieren schlägt Munus diese Stornogebühr vor: ab so vielen Tagen vor Beginn so viel Prozent des Preises '
+                    .'(bei Mitarbeitern des Mitarbeiterpreises). Die niedrigste Stufe gilt bis zum Beginn und danach. Im Einzelfall lässt sich '
+                    .'der Betrag beim Stornieren ändern, z. B. aus Kulanz.')
+                ->schema([
+                    Repeater::make('stornostaffel')->hiddenLabel()->required()->minItems(1)->maxItems(10)->columns(2)
+                        ->addActionLabel('Stufe hinzufügen')->reorderable(false)
+                        ->schema([
+                            TextInput::make('tage')->label('Ab Tagen vor Beginn')->integer()->required()->minValue(0)->maxValue(730),
+                            TextInput::make('prozent')->label('Prozent des Preises')->numeric()->required()->minValue(0)->maxValue(100)->suffix('%'),
+                        ]),
+                ]),
+            Section::make('Kinderschutzschulung')
+                ->description('Unter „Qualifikationen“ prüft Munus, ob die Mitarbeiter kommender Freizeiten eine dieser Qualifikationen haben, '
+                    .'gültig zu Beginn der Freizeit. Bleibt eine Auswahl leer, entfällt die Prüfung für diesen Personenkreis.')
+                ->columns(2)
+                ->schema([
+                    Select::make('kinderschutz_leitung')->label('Freizeitleiter')->multiple()->native(false)
+                        ->options(fn (): array => Katalogwert::auswahl(Qualifikation::KATALOG_ART)),
+                    Select::make('kinderschutz_mitarbeiter')->label('Übrige Mitarbeiter')->multiple()->native(false)
+                        ->options(fn (): array => Katalogwert::auswahl(Qualifikation::KATALOG_ART)),
+                ]),
             Section::make('Onlinekomponente')
                 ->description('Neue Anmeldungen, Bestätigungslinks, Newsletterabos und Rückmeldungen holt Munus in diesem Abstand selbst ab: mit Cron-Eintrag über den Zeitplan, '
                     .'sonst beim nächsten Seitenaufruf nach Ablauf des Abstands. Angeforderte Listen gehen dabei im Namen des angemeldeten Benutzers hinaus. '
@@ -89,6 +119,9 @@ class Einstellungen extends Page
                 ->schema([
                     Select::make('abholintervall')->label('Automatisch abholen')->required()->selectablePlaceholder(false)
                         ->options(AutomatischesAbholen::INTERVALLE),
+                    Select::make('entfernen_tage')->label('Vergangene Freizeiten entfernen')->required()->selectablePlaceholder(false)
+                        ->options(Aufraeumen::FRISTEN)
+                        ->helperText('Munus nimmt Freizeiten so lange nach ihrem Ende automatisch aus der Onlinekomponente (täglich).'),
                 ]),
             Section::make('Datenschutz')
                 ->description('Personen, die so lange nicht geändert wurden und auch sonst keine Aktivität haben, erscheinen unter „Datenschutz“ zur Aussonderung. '
@@ -125,6 +158,12 @@ class Einstellungen extends Page
         Einstellung::setzen(Aussonderung::EINSTELLUNG_JAHRE, (int) $daten['aussonderung_jahre']);
         Einstellung::setzen(Loeschung::EINSTELLUNG_AUFBEWAHRUNG, (int) $daten['aufbewahrung_jahre']);
         Einstellung::setzen(AutomatischesAbholen::EINSTELLUNG, (int) $daten['abholintervall']);
+        Einstellung::setzen(Aufraeumen::EINSTELLUNG, (int) $daten['entfernen_tage']);
+        $staffel = collect($daten['stornostaffel'] ?? [])->map(fn (array $s): array => ['tage' => (int) $s['tage'], 'prozent' => (float) $s['prozent']])
+            ->unique('tage')->sortByDesc('tage')->values()->all();
+        Einstellung::setzen(Statuswechsel::EINSTELLUNG_STAFFEL, $staffel);
+        Einstellung::setzen(Kinderschutz::EINSTELLUNG_LEITUNG, array_values(array_map('intval', (array) ($daten['kinderschutz_leitung'] ?? []))));
+        Einstellung::setzen(Kinderschutz::EINSTELLUNG_MITARBEITER, array_values(array_map('intval', (array) ($daten['kinderschutz_mitarbeiter'] ?? []))));
 
         Notification::make()->title('Gespeichert')->success()->send();
     }

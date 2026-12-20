@@ -43,9 +43,6 @@ $Tel_Rufnummer        = $feld("Tel_Rufnummer");
 $Handy_Landesvorwahl  = $feld("Handy_Landesvorwahl");
 $Handy_Vorwahl        = $feld("Handy_Vorwahl");
 $Handy_Rufnummer      = $feld("Handy_Rufnummer");
-$Fax_Landesvorwahl    = $feld("Fax_Landesvorwahl");
-$Fax_Vorwahl          = $feld("Fax_Vorwahl");
-$Fax_Rufnummer        = $feld("Fax_Rufnummer");
 
 // Das Geburtsdatum kann nur ergänzt werden, wenn noch keines gespeichert ist
 $Pers_Geburtsdatum = $gm["Pers_Geburtsdatum"];
@@ -101,7 +98,6 @@ Pruefung_Text($Adr_Zusatz, false, "Adresszusatz");
 Pruefung_Emailadresse($Email_Adresse, true);
 Pruefung_Rufnummer($Tel_Vorwahl, $Tel_Rufnummer, "Telefonnummer", "Tel_Landesvorwahl");
 Pruefung_Rufnummer($Handy_Vorwahl, $Handy_Rufnummer, "Handynummer", "Handy_Landesvorwahl");
-Pruefung_Rufnummer($Fax_Vorwahl, $Fax_Rufnummer, "Faxnummer", "Fax_Landesvorwahl");
 if (empty($Pers_Geburtsdatum) && ($tag . $monat . $jahr) !== "") {
     $Pers_Geburtsdatum = Eingabe_Datum($tag . "." . $monat . "." . $jahr);
     if ($Pers_Geburtsdatum === null || (int)$jahr < (int)date("Y") - 120 || $Pers_Geburtsdatum > $heute) {
@@ -125,7 +121,6 @@ db_abfrage("UPDATE Gemeindemitarbeiter SET Pers_Geburtsname = ?, Pers_Vorname_We
                    Adr_PLZ = ?, Adr_Ort = ?, Adr_Zusatz = ?, Email_Adresse = ?,
                    Tel_Landesvorwahl = ?, Tel_Vorwahl = ?, Tel_Rufnummer = ?,
                    Handy_Landesvorwahl = ?, Handy_Vorwahl = ?, Handy_Rufnummer = ?,
-                   Fax_Landesvorwahl = ?, Fax_Vorwahl = ?, Fax_Rufnummer = ?,
                    GM_Status = 2, GM_Link_bestaetigt_am = ?, GM_Link_bestaetigt_IP = ?
             WHERE GM_ID = ? AND GM_importiert = 0",
            array($Pers_Geburtsname, $Pers_Vorname_Weitere, $Pers_Geburtsdatum ?: null,
@@ -133,7 +128,6 @@ db_abfrage("UPDATE Gemeindemitarbeiter SET Pers_Geburtsname = ?, Pers_Vorname_We
                  $Adr_PLZ, $Adr_Ort, $Adr_Zusatz, $Email_Adresse,
                  $Tel_Landesvorwahl, $Tel_Vorwahl, $Tel_Rufnummer,
                  $Handy_Landesvorwahl, $Handy_Vorwahl, $Handy_Rufnummer,
-                 $Fax_Landesvorwahl, $Fax_Vorwahl, $Fax_Rufnummer,
                  $heute, (string)($_SERVER["REMOTE_ADDR"] ?? ""), $gm["GM_ID"]));
 
 foreach ($aufgaben as $aufgabe) {
@@ -183,7 +177,6 @@ $angaben = array(
     "E-Mail-Adresse"        => $Email_Adresse,
     "Telefon"               => $telefon($Tel_Landesvorwahl, $Tel_Vorwahl, $Tel_Rufnummer),
     "Handy"                 => $telefon($Handy_Landesvorwahl, $Handy_Vorwahl, $Handy_Rufnummer),
-    "Fax"                   => $telefon($Fax_Landesvorwahl, $Fax_Vorwahl, $Fax_Rufnummer),
     "Gemeinde"              => trim($gm["Gmd_Name"] . ", " . $gm["Gmd_Ort"], " ,"),
     "Konfession"            => $gm["Gmd_Konfession"],
 );

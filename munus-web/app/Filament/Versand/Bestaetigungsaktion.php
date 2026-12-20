@@ -4,7 +4,6 @@ namespace App\Filament\Versand;
 
 use App\Briefe\Schreiben;
 use App\Briefe\Versand;
-use App\Filament\Resources\Mailversaende\MailversandResource;
 use App\Models\Anmeldung;
 use App\Models\Benutzer;
 use Filament\Actions\Action;
@@ -83,7 +82,7 @@ class Bestaetigungsaktion
     }
 
     /** @param  Collection<int, Anmeldung>  $anmeldungen */
-    private static function ausfuehren(Collection $anmeldungen, array $data): mixed
+    public static function ausfuehren(Collection $anmeldungen, array $data): mixed
     {
         $schluessel = (string) $data['schreiben'];
         abort_unless(isset(Schreiben::ALLE[$schluessel]) && self::darf(), 403);
@@ -99,7 +98,7 @@ class Bestaetigungsaktion
                 return null;
             }
 
-            return redirect(MailversandResource::getUrl('ansehen', ['record' => $versand, 'senden' => 1]));
+            return Sofortversand::abschliessen($versand);
         }
 
         $inhalt = Versand::pdf($anmeldungen, $schluessel, self::benutzer());

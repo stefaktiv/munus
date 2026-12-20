@@ -7,6 +7,7 @@ use App\Models\AnmeldungRessource;
 use App\Models\Buchung;
 use App\Models\Buchungsart;
 use Closure;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Validation\ValidationException;
 
 /**
@@ -113,7 +114,8 @@ class Teilnehmerkonto
     public static function anmeldungAngelegt(Anmeldung $anmeldung): void
     {
         $freizeit = $anmeldung->freizeit;
-        if (! self::$automatik || $freizeit === null) {
+        // Wie in Munus 1: Auf der Warteliste, abgesagt oder storniert fallen keine Gebühren an.
+        if (! self::$automatik || $freizeit === null || $anmeldung->warteliste || $anmeldung->absage || $anmeldung->stornierung) {
             return;
         }
 
@@ -172,15 +174,30 @@ class Teilnehmerkonto
     /**
      * Gebühren und Rabatte einer Anmeldung zurücknehmen, z. B. wenn die ganze Freizeit abgesagt
      * wird (Munus 1: Prod_Update_PersFZ_Statusänderung). Gelöscht wird, was sich noch ändern
-     * lässt, sonst storniert. Geldeingänge bleiben; ein Guthaben wird zurückgezahlt.
+     * lässt, sonst storniert. Geldeingänge bleiben; ein Guthaben wird zurückgezahlt. Mit
+     * $mitStorno fallen auch Stornogebühren weg (Absage, Warteliste, Wiederaufnahme).
      *
      * @return int Anzahl der zurückgenommenen Buchungen
      */
-    public static function forderungenEntfernen(Anmeldung $anmeldung, string $hinweis): int
+    public static function forderungenEntfernen(Anmeldung $anmeldung, string $hinweis, bool $mitStorno = false): int
     {
-        $buchungen = Buchung::query()->where('anmeldung_id', $anmeldung->id)->whereNull('storno_von_id')->whereDoesntHave('storno')
-            ->where(fn ($q) => $q->whereIn('buchungsart_id', self::GEBUEHREN)->orWhere('buchungsart_id', '>=', self::RABATTE_AB))
-            ->get();
+        $arten = $mitStorno ? [...self::GEBUEHREN, ...self::STORNOGEBUEHREN] : self::GEBUEHREN;
+
+        return self::zuruecknehmen(Buchung::query()->where('anmeldung_id', $anmeldung->id)
+            ->where(fn ($q) => $q->whereIn('buchungsart_id', $arten)->orWhere('buchungsart_id', '>=', self::RABATTE_AB)), $hinweis);
+    }
+
+    /** Stornogebühren zurücknehmen, z. B. wenn sich das Stornodatum ändert. */
+    public static function stornogebuehrenEntfernen(Anmeldung $anmeldung, string $hinweis): int
+    {
+        return self::zuruecknehmen(Buchung::query()->where('anmeldung_id', $anmeldung->id)
+            ->whereIn('buchungsart_id', self::STORNOGEBUEHREN), $hinweis);
+    }
+
+    /** @param  Builder<Buchung>  $abfrage */
+    private static function zuruecknehmen($abfrage, string $hinweis): int
+    {
+        $buchungen = $abfrage->whereNull('storno_von_id')->whereDoesntHave('storno')->get();
         foreach ($buchungen as $buchung) {
             if ($buchung->sperrgrund() === null) {
                 $buchung->delete();

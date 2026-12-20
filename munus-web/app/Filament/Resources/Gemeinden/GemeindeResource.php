@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Gemeinden;
 
+use App\Filament\Buchhaltung\BuchungenRelationManager;
 use App\Filament\Resources\Gemeinden\Seiten\GemeindeAnlegen;
 use App\Filament\Resources\Gemeinden\Seiten\GemeindeAnsehen;
 use App\Filament\Resources\Gemeinden\Seiten\GemeindeBearbeiten;
@@ -101,7 +102,7 @@ class GemeindeResource extends Resource
 
     public static function getRelations(): array
     {
-        return [...Bausteine::kontaktdaten(), PersonGemeindeRelationManager::class, GemeindeJugendringRelationManager::class];
+        return [...Bausteine::kontaktdaten(), PersonGemeindeRelationManager::class, GemeindeJugendringRelationManager::class, BuchungenRelationManager::class];
     }
 
     public static function getPages(): array

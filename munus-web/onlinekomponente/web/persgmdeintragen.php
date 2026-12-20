@@ -53,10 +53,6 @@ $Handy_ID = $_POST["Handy_ID"] ?? "";
 $Handy_Landesvorwahl = $_POST["Handy_Landesvorwahl"] ?? "";
 $Handy_Vorwahl = $_POST["Handy_Vorwahl"] ?? "";
 $Handy_Rufnummer = $_POST["Handy_Rufnummer"] ?? "";
-$Fax_ID = $_POST["Fax_ID"] ?? "";
-$Fax_Landesvorwahl = $_POST["Fax_Landesvorwahl"] ?? "";
-$Fax_Vorwahl = $_POST["Fax_Vorwahl"] ?? "";
-$Fax_Rufnummer = $_POST["Fax_Rufnummer"] ?? "";
 $Gmd_ID = $_POST["Gmd_ID"] ?? "";
 $Gmd_Name = $_POST["Gmd_Name"] ?? "";
 $Gmd_Ort = $_POST["Gmd_Ort"] ?? "";
@@ -109,10 +105,6 @@ $stmt = $Conn->prepare('INSERT INTO Gemeindemitarbeiter (' .
     'Handy_Landesvorwahl, ' .
     'Handy_Vorwahl, ' .
     'Handy_Rufnummer, ' .
-    'Fax_ID, ' .
-    'Fax_Landesvorwahl, ' .
-    'Fax_Vorwahl, ' .
-    'Fax_Rufnummer, ' .
     'Gmd_ID, ' .
     'Gmd_Name, ' .
     'Gmd_Ort, ' .
@@ -148,10 +140,6 @@ $stmt = $Conn->prepare('INSERT INTO Gemeindemitarbeiter (' .
         ':Handy_Landesvorwahl,'.
         ':Handy_Vorwahl,'.
         ':Handy_Rufnummer,'.
-        ':Fax_ID,'.
-        ':Fax_Landesvorwahl,'.
-        ':Fax_Vorwahl,'.
-        ':Fax_Rufnummer,'.
         ':Gmd_ID,'.
         ':Gmd_Name,'.
         ':Gmd_Ort,'.
@@ -190,10 +178,6 @@ $Erg = $stmt->execute(array(
     ':Handy_Landesvorwahl' => $Handy_Landesvorwahl,
     ':Handy_Vorwahl' => $Handy_Vorwahl,
     ':Handy_Rufnummer' => $Handy_Rufnummer,
-    ':Fax_ID' => $Fax_ID,
-    ':Fax_Landesvorwahl' => $Fax_Landesvorwahl,
-    ':Fax_Vorwahl' => $Fax_Vorwahl,
-    ':Fax_Rufnummer' => $Fax_Rufnummer,
     ':Gmd_ID' => $Gmd_ID,
     ':Gmd_Name' => $Gmd_Name,
     ':Gmd_Ort' => $Gmd_Ort,

@@ -186,7 +186,7 @@ class Abholen
             'geschwisterrabatt' => $ja('XML_Geschwisterrabatt'),
             'angemeldet_am' => self::zeitpunkt((string) $a->Anmeldung_Datum, (string) $a->Anmeldung_Zeit),
         ];
-        foreach (['telefon' => 'Tel', 'handy' => 'Handy', 'fax' => 'Fax'] as $art => $feld) {
+        foreach (['telefon' => 'Tel', 'handy' => 'Handy'] as $art => $feld) {
             $rufnummer = $text($feld.'_Rufnummer', 20);
             $daten[$art.'_rufnummer'] = $rufnummer;
             $daten[$art.'_vorwahl'] = $rufnummer === null ? null : $text($feld.'_Vorwahl', 10);

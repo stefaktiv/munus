@@ -43,14 +43,15 @@ class BrieftextResource extends Resource
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedDocumentText;
 
     public const HILFE = 'Platzhalter: {Anrede}, {Vorname}, {Nachname}, {Name}, {Freizeit}, {zur Freizeit} (z. B. „zur Sommerfreizeit“), '
-        .'{Freizeitnummer}, {Beginn}, {Ende}, {Ort}, {Anmeldenummer}, {Anmeldedatum}, {Stornodatum}, {angefordert am}, {Verband}, '
+        .'{Freizeitnummer}, {Beginn}, {Ende}, {Ort}, {Anmeldenummer}, {Anmeldedatum}, {Bestätigungsdatum} (Datum der Anmeldebestätigung), {Stornodatum}, {angefordert am}, {Verband}, '
         .'{Benutzer}, {Schreiben}, {Betrag} (offen), {Anzahlung} (offen), {Stornokosten}, {Frist} (in 14 Tagen, bei der Anzahlung in 7), '
         .'{Zahlungsziel} (20 Tage vor Beginn), {Verwendungszweck}, {Wartelistenplatz}, {erinnert am} (Datum der Zahlungserinnerung), '
         .'{Gruppe}, {Gruppenleiter}, {durch Gruppenleiter} (nur bei Gruppenanmeldungen, z. B. „ über Deinen Gruppenleiter Max Mustermann“), '
         .'{Rückgabe} (Satz, wohin die Einverständniserklärung geht: an den Verband oder an den Gruppenleiter). '
         .'Ganze Absätze, die Munus selbst zusammenstellt, stehen allein in einer Zeile: {Zahlungstext}, {Elternbestätigung}, '
-        .'{Stornotext}, {Zahlungsübersicht}, {Freizeitticket}; sind sie leer, entfallen sie. Absätze durch eine Leerzeile trennen. '
-        .'Fehlt die Einverständniserklärung der Eltern, liegt das Formular dafür bei. '
+        .'{Stornotext}, {Zahlungsübersicht}, {Freizeitticket}, {Anmeldeübersicht}; sind sie leer, entfallen sie. Absätze durch eine Leerzeile trennen. '
+        .'Fehlt die Einverständniserklärung der Eltern, liegt das Formular dafür bei; der schriftlichen Anmeldung liegt es immer bei '
+        .'(ab 18 als verbindliche Anmeldung zum Unterschreiben). '
         .'Infoschreiben vor der Aussonderung und Datenauskunft kennen nur {Anrede}, {Vorname}, {Nachname}, {Name}, {Verband}, '
         .'{Benutzer}, {Schreiben}, {Frist} (in zwei Monaten) und {Datum}.';
 

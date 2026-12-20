@@ -78,6 +78,10 @@ MUNUS_NUR_HTTPS=true
 
 und das Projekt neu starten (`docker compose up -d`).
 
+Erst mit https lassen sich **Passkeys** nutzen (Anmeldung ohne Kennwort über Windows Hello,
+Fingerabdruck oder Handy; einzurichten im Profil). Ein Passkey gilt nur für die Domain, unter der
+er angelegt wurde; zieht Munus auf eine andere Domain um, legt jeder Benutzer seinen Passkey neu an.
+
 ## Daten und Datensicherung
 
 Alle Daten liegen im Ordner aus Schritt 1:

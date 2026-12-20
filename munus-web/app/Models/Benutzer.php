@@ -13,6 +13,7 @@ use Filament\Panel;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 use Illuminate\Support\Collection;
@@ -91,6 +92,12 @@ class Benutzer extends Authenticatable implements FilamentUser, HasName
     public function canAccessPanel(Panel $panel): bool
     {
         return $this->aktiv;
+    }
+
+    /** Passkeys zur Anmeldung ohne Kennwort */
+    public function zugangsschluessel(): HasMany
+    {
+        return $this->hasMany(Zugangsschluessel::class)->orderBy('bezeichnung');
     }
 
     public function rollen(): BelongsToMany

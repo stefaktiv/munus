@@ -7,8 +7,9 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 /**
  * Option einer Freizeit (Munus 1: Freizeitoptionen), z. B. „Zimmerwunsch“ oder „T-Shirt-Größe“.
- * Die Auswahlmöglichkeiten sind Ressourcen der Kategorie 200. Wie viele davon eine Person
- * wählen darf, steht in anzahl_pro_person. Eine Vorlage lässt sich in andere Freizeiten
+ * Die Auswahlmöglichkeiten sind Ressourcen der Kategorie 200; jede Person wählt je Option genau
+ * eine davon (wie in Munus 1, anzahl_pro_person ist immer 1). Plätze, Geschlecht, Zielgruppe und
+ * Aufpreis stehen an der Auswahlmöglichkeit. Eine Vorlage lässt sich in andere Freizeiten
  * übernehmen.
  *
  * @property int $id
@@ -43,10 +44,16 @@ class Freizeitoption extends Modell
         return $this->hasMany(Ressource::class)->orderBy('sortierung')->orderBy('titel');
     }
 
+    /** Anmeldungen der Freizeit, zu der die Option gehört (Reiter „Personen“ der Option). */
+    public function anmeldungen(): HasMany
+    {
+        return $this->hasMany(Anmeldung::class, 'freizeit_id', 'freizeit_id');
+    }
+
     /** Übernimmt die Option mit ihren Auswahlmöglichkeiten in eine andere Freizeit. */
     public function kopierenNach(Freizeit $freizeit): self
     {
-        $kopie = $freizeit->optionen()->create([...$this->only(['titel', 'beschreibung', 'anzahl_pro_person', 'online', 'oberste_auswahl_standard']), 'vorlage' => false]);
+        $kopie = $freizeit->optionen()->create([...$this->only(['titel', 'beschreibung', 'online', 'oberste_auswahl_standard']), 'vorlage' => false]);
         foreach ($this->ressourcen as $ressource) {
             $kopie->ressourcen()->create([
                 ...$ressource->only(['kategorie', 'titel', 'beschreibung', 'sortierung', 'zielgruppe', 'max_gesamt',
@@ -56,6 +63,13 @@ class Freizeitoption extends Modell
         }
 
         return $kopie;
+    }
+
+    /** Die gewählte Auswahlmöglichkeit einer Anmeldung (aktuelle Zuordnung) */
+    public function auswahlVon(Anmeldung $anmeldung): ?Ressource
+    {
+        return $this->ressourcen->first(fn (Ressource $r): bool => $anmeldung->zuordnungen
+            ->where('inaktuell', false)->contains('ressource_id', $r->id));
     }
 
     public function protokollhinweis(): string

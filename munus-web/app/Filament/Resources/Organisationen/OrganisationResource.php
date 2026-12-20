@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Organisationen;
 
+use App\Filament\Buchhaltung\BuchungenRelationManager;
 use App\Filament\Resources\Organisationen\Seiten\OrganisationAnlegen;
 use App\Filament\Resources\Organisationen\Seiten\OrganisationAnsehen;
 use App\Filament\Resources\Organisationen\Seiten\OrganisationBearbeiten;
@@ -86,7 +87,7 @@ class OrganisationResource extends Resource
 
     public static function getRelations(): array
     {
-        return [...Bausteine::kontaktdaten(), PersonOrganisationRelationManager::class];
+        return [...Bausteine::kontaktdaten(), PersonOrganisationRelationManager::class, BuchungenRelationManager::class];
     }
 
     public static function getPages(): array

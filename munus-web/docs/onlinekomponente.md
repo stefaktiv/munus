@@ -147,6 +147,13 @@ Hand liegen. Die Seite „Onlineanmeldungen“ zeigt, wann zuletzt abgeholt wurd
 von Hand) und ob der letzte Versuch fehlschlug. Automatische Läufe ohne Ergebnis schreiben nur
 den Zeitpunkt im Protokoll fort. **Anmeldungen abholen** holt weiterhin jederzeit sofort ab.
 
+**Vergangene Freizeiten entfernen:** Unter **Verwaltung → Einstellungen → Onlinekomponente**
+steht auch, wie lange nach ihrem Ende eine Freizeit online bleibt (nie automatisch entfernen,
+7, 14, 30 oder 90 Tage; vorgegeben 14 Tage). Einmal am Tag nimmt Munus fällige Freizeiten aus
+der Onlinekomponente: mit Cronjob über den Zeitplan (`php artisan munus:online-aufraeumen`,
+`--nur-pruefen` zeigt nur an), sonst beim ersten Seitenaufruf des Tages. Von Hand geht das
+weiterhin an der Freizeit mit **Online entfernen**.
+
 **Vorschlag zur Person** wie in Munus 1 (`Prod_Insert_Anmeldung_IDs_ergänzen`): genau eine
 Person mit gleichem Nachnamen, Vornamen, Geburtsdatum und Geschlecht → „Person vorhanden“;
 mehrere → „mehrere Treffer“; sonst „ähnliche Personen“ (gleiches Geburtsdatum und gleicher Vor-
@@ -162,11 +169,11 @@ darunter die Prüfschritte mit ihrem Ergebnis:
 | ✓ | gleicher Eintrag gefunden und zugeordnet, oder bei der Person schon gespeichert |
 | + | nichts Gleiches oder Ähnliches gefunden: wird neu angelegt |
 | ? | Entscheidung nötig: mehrere gleiche oder nur ähnliche Treffer; übernehmen oder neu anlegen |
-| – | keine Angabe |
 
+- Schritte ohne Angabe erscheinen nicht.
 - **Person:** genau eine gleiche Person ohne ähnliche → zugeordnet; keine → neu; sonst Auswahl
   (mit Verweis auf die Person).
-- **Adresse, Mailadresse, Telefon, Handy, Fax:** zuerst die gleichen Einträge (Straßennamen mit
+- **Adresse, Mailadresse, Telefon, Handy:** zuerst die gleichen Einträge (Straßennamen mit
   „str.“ oder „pl.“ werden ausgeschrieben), dann wie in Munus 1 die Alternativsuche: bei
   Adressen gleiche Straße im selben Ort mit anderer Hausnummer, Straße und Ort vertauscht,
   gleiche Straße und Nummer mit anderer PLZ oder anderem Ort, andere Schreibweise der Straße

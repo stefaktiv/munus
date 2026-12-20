@@ -98,8 +98,9 @@ class Freizeitaktionen
 
     /**
      * Teilnehmer- oder Mitarbeiterpreis ändern. Mit $nachtragen wird der Unterschied bei allen
-     * Anmeldungen dieser Art nachgebucht, die weder abgesagt noch storniert sind (auch auf der
-     * Warteliste); sonst gilt der neue Preis nur für neue Anmeldungen.
+     * angemeldeten Anmeldungen dieser Art nachgebucht; sonst gilt der neue Preis nur für neue
+     * Anmeldungen. Auf der Warteliste fallen noch keine Gebühren an; beim Nachrücken gilt der
+     * neue Preis.
      *
      * @param  'teilnehmer'|'mitarbeiter'  $art
      * @return Collection<int, Anmeldung> Anmeldungen, bei denen nachgebucht wurde
@@ -124,7 +125,7 @@ class Freizeitaktionen
             $text = ($art === 'mitarbeiter' ? 'Änderung des Mitarbeiterpreises' : 'Änderung der Teilnehmergebühren')
                 .' von '.Buchung::euro($alt).' auf '.Buchung::euro($neu);
             $geaendert = new Collection;
-            $anmeldungen = $freizeit->anmeldungen()->gueltig()->with('person')
+            $anmeldungen = $freizeit->anmeldungen()->angemeldet()->with('person')
                 ->when($art === 'mitarbeiter', fn ($q) => $q->mitarbeiter(), fn ($q) => $q->teilnehmer())->get();
             foreach ($anmeldungen as $anmeldung) {
                 if (Teilnehmerkonto::preisNachtragen($anmeldung, $neu, $text) !== null) {

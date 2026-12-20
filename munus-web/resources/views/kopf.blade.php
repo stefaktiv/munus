@@ -124,3 +124,5 @@
 .munus-abholfehler { color: rgb(185 28 28); }
 .dark .munus-abholfehler { color: rgb(252 165 165); }
 </style>
+
+@include('filament.passkeys.skript')

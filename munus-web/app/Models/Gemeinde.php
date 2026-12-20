@@ -66,4 +66,10 @@ class Gemeinde extends Modell
     {
         return $this->bezeichnung();
     }
+
+    /** Buchungen, die mit diesem Datensatz verknüpft sind (Reiter „Buchungen“) */
+    public function buchungen(): HasMany
+    {
+        return $this->hasMany(Buchung::class);
+    }
 }

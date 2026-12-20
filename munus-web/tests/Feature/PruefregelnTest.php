@@ -2,12 +2,13 @@
 
 namespace Tests\Feature;
 
+use App\Filament\Resources\Anmeldungen\Seiten\AnmeldungBearbeiten;
 use App\Filament\Resources\Freizeiten\Beziehungen\GruppenRelationManager;
-use App\Filament\Resources\Freizeiten\Beziehungen\OptionenRelationManager;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitAnlegen;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitBearbeiten;
+use App\Filament\Resources\Freizeitoptionen\Beziehungen\AuswahlmoeglichkeitenRelationManager;
+use App\Filament\Resources\Freizeitoptionen\Seiten\FreizeitoptionBearbeiten;
 use App\Filament\Resources\Personen\Seiten\PersonAnlegen;
-use App\Filament\Verknuepfungen\AnmeldungenRelationManager;
 use App\Models\Anmeldung;
 use App\Models\Benutzer;
 use App\Models\Buchungsjahr;
@@ -20,9 +21,7 @@ use App\Rules\Mailadresse;
 use Database\Seeders\MusterPersonenSeeder;
 use Database\Seeders\MusterStammdatenSeeder;
 use Filament\Actions\CreateAction;
-use Filament\Actions\EditAction;
 use Filament\Actions\Testing\TestAction;
-use Filament\Forms\Components\Repeater;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Validation\ValidationException;
 use Livewire\Livewire;
@@ -119,17 +118,10 @@ class PruefregelnTest extends TestCase
 
     public function test_negativer_aufpreis_ist_ein_rabatt(): void
     {
-        $undo = Repeater::fake();
-        Livewire::test(OptionenRelationManager::class, $this->parameter())
-            ->callAction(TestAction::make(CreateAction::class)->table(), [
-                'titel' => 'Geschwister', 'anzahl_pro_person' => 1,
-                'ressourcen' => [
-                    ['titel' => 'Ohne', 'aufpreis' => 0, 'zielgruppe' => 7, 'aktuell' => true],
-                    ['titel' => 'Geschwisterkind', 'aufpreis' => -30, 'zielgruppe' => 7, 'aktuell' => true],
-                ],
-            ])
+        $option = $this->freizeit->optionen()->create(['titel' => 'Geschwister']);
+        Livewire::test(AuswahlmoeglichkeitenRelationManager::class, ['ownerRecord' => $option, 'pageClass' => FreizeitoptionBearbeiten::class])
+            ->callAction(TestAction::make(CreateAction::class)->table(), ['titel' => 'Geschwisterkind', 'aufpreis' => -30, 'zielgruppe' => 7])
             ->assertHasNoFormErrors();
-        $undo();
 
         $this->assertSame('-30.00', $this->freizeit->ressourcen()->where('titel', 'Geschwisterkind')->value('aufpreis'));
     }
@@ -153,16 +145,14 @@ class PruefregelnTest extends TestCase
             'freizeit_id' => $this->freizeit->id, 'person_id' => Person::query()->where('vorname', 'Max')->value('id'),
         ]);
 
-        Livewire::test(AnmeldungenRelationManager::class, $this->parameter())
-            ->callAction(TestAction::make(EditAction::class)->table($anmeldung), [
-                'spaetere_anreise' => '2027-06-30 10:00', 'fruehere_abreise' => '2027-07-11 10:00',
-            ])
+        Livewire::test(AnmeldungBearbeiten::class, ['record' => $anmeldung->id])
+            ->fillForm(['spaetere_anreise' => '2027-06-30 10:00', 'fruehere_abreise' => '2027-07-11 10:00'])
+            ->call('save')
             ->assertHasFormErrors(['spaetere_anreise', 'fruehere_abreise']);
 
-        Livewire::test(AnmeldungenRelationManager::class, $this->parameter())
-            ->callAction(TestAction::make(EditAction::class)->table($anmeldung), [
-                'spaetere_anreise' => '2027-07-03 10:00', 'fruehere_abreise' => '2027-07-02 10:00',
-            ])
+        Livewire::test(AnmeldungBearbeiten::class, ['record' => $anmeldung->id])
+            ->fillForm(['spaetere_anreise' => '2027-07-03 10:00', 'fruehere_abreise' => '2027-07-02 10:00'])
+            ->call('save')
             ->assertHasFormErrors(['fruehere_abreise']);
 
         // Eine Anreise zum Beginn ist keine spätere Anreise.

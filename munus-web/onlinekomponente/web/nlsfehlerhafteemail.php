@@ -82,7 +82,6 @@ $text .= "$VER_lang<br>";
 $text .= "$VER_Strasse<br>";
 $text .= "$VER_PLZ_Ort<br>";
 $text .= "Tel.: $VER_Telefon<br>";
-$text .= "Fax.: $VER_Fax<br>";
 $text .= "Email: <a href='mailto:$VER_Email'>$VER_Email</a><br>";
 $text .= "Webseite: $VER_Webseite</p><br>";
 $text .= "</body>";

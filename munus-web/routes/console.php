@@ -18,3 +18,7 @@ Schedule::command('munus:zentraldatei')->dailyAt('03:41');
 // Anmeldungen aus der Onlinekomponente im eingestellten Abstand abholen (Einstellungen); ohne
 // Cron-Eintrag geschieht das nach Seitenaufrufen angemeldeter Benutzer.
 Schedule::command('munus:abholen')->everyFiveMinutes()->withoutOverlapping();
+
+// Vergangene Freizeiten nach der eingestellten Frist aus der Onlinekomponente nehmen; ohne
+// Cron-Eintrag erledigen das die Tagesaufgaben.
+Schedule::command('munus:online-aufraeumen')->dailyAt('04:13');

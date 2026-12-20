@@ -44,4 +44,10 @@ class Organisation extends Modell
     {
         return $this->name;
     }
+
+    /** Buchungen, die mit diesem Datensatz verknüpft sind (Reiter „Buchungen“) */
+    public function buchungen(): HasMany
+    {
+        return $this->hasMany(Buchung::class);
+    }
 }

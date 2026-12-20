@@ -13,6 +13,7 @@ use App\Models\Anmeldung;
 use App\Models\Benutzer;
 use App\Models\Freizeit;
 use App\Models\Mailversand;
+use App\Models\MailversandEmpfaenger;
 use App\Models\OnlineAbgleich;
 use App\Models\Onlineanmeldung;
 use App\Models\Person;
@@ -283,6 +284,7 @@ class OnlineanmeldungenTest extends TestCase
         // Nur Mia hat eine Mailadresse: Anmeldebestätigung mit Bestätigungslink
         $versand = Mailversand::query()->sole();
         $empfaenger = $versand->empfaenger()->sole();
+        $this->assertSame(MailversandEmpfaenger::GESENDET, $empfaenger->stand, 'Die Bestätigung geht sofort hinaus');
         $anmeldung = Anmeldung::query()->whereHas('person', fn ($q) => $q->where('vorname', 'Mia'))->sole();
         $this->assertSame(20, strlen($anmeldung->bestaetigungscode));
         $link = 'https://anmeldung.example.org/persfzbest.php?PersFZ_ID='.$anmeldung->id.'&ZC='.$anmeldung->bestaetigungscode;
@@ -314,7 +316,6 @@ class OnlineanmeldungenTest extends TestCase
         foreach (['adresse', 'emailadresse', 'telefon', 'handy'] as $art) {
             $this->assertSame(Uebernahmepruefung::VORHANDEN, $pruefung->kontakt($art, $erika)['ergebnis'], $art);
         }
-        $this->assertSame(Uebernahmepruefung::LEER, $pruefung->kontakt('fax', $erika)['ergebnis']);
         $this->assertTrue($pruefung->eindeutig());
 
         // Neue Person: gleiche Adresse und Rufnummer der Familie werden still zugeordnet
@@ -352,6 +353,40 @@ class OnlineanmeldungenTest extends TestCase
         $this->assertSame(Uebernehmen::QUELLE, $tim->adressen()->sole()->pivot->zuordnung_quelle);
         $this->assertContains('Person neu angelegt.', $uebernahme->meldungen);
         $this->assertContains('Mailadresse neu angelegt.', $uebernahme->meldungen);
+    }
+
+    public function test_vorhandenen_treffer_auf_der_pruefseite_waehlen(): void
+    {
+        $familie = Adresse::query()->where('strasse', 'Musterstraße')->sole();
+        $eingang = $this->abholen($this->anmeldung(36, $this->erika(['Pers_Vorname' => 'Tim', 'Pers_Geburtsdatum' => '2014-01-01',
+            'Anmeldung_Status_Person' => 100, 'Adr_Nr_von' => 3, 'Email_Adresse' => 'mustermann@example.org', 'Tel_Rufnummer' => '', 'Handy_Rufnummer' => ''])));
+        $mail = Person::query()->where('vorname', 'Erika')->sole()->emailadressen()->sole();
+
+        Livewire::withQueryParams(['eingang' => $eingang->id])->test(OnlineanmeldungPruefen::class)
+            ->assertDontSeeHtml('munus-schritt-leer')
+            ->assertDontSee('Keine Angabe.')
+            ->callAction('uebernehmen')
+            ->assertHasFormErrors(['k_adresse' => 'required', 'k_emailadresse' => 'required'])
+            ->fillForm(['k_adresse' => (string) $familie->id, 'k_emailadresse' => (string) $mail->id, 'bestaetigung' => false])
+            ->callAction('uebernehmen')
+            ->assertHasNoFormErrors()
+            ->assertRedirect(Onlineanmeldungen::getUrl());
+
+        $tim = Person::query()->where('vorname', 'Tim')->sole();
+        $this->assertTrue($tim->adressen()->sole()->is($familie));
+        $this->assertTrue($tim->emailadressen()->sole()->is($mail));
+        $this->assertSame(0, Onlineanmeldung::query()->count());
+    }
+
+    public function test_fehler_beim_senden_der_bestaetigung_wird_gemeldet(): void
+    {
+        config(['mail.default' => 'smtp', 'mail.mailers.smtp.host' => '127.0.0.1', 'mail.mailers.smtp.port' => 1, 'mail.mailers.smtp.timeout' => 2]);
+        $anmeldung = app(Uebernehmen::class)->uebernehmen($this->abholen($this->anmeldung(37, $this->erika())), Person::query()->where('vorname', 'Erika')->value('id'));
+
+        $meldung = Versand::bestaetigungSenden($anmeldung, auth()->user());
+        $this->assertStringContainsString('nicht verschickt', $meldung);
+        $this->assertStringContainsString('Versandprotokoll', $meldung);
+        $this->assertSame(MailversandEmpfaenger::FEHLER, Mailversand::query()->sole()->empfaenger()->sole()->stand);
     }
 
     public function test_umzug_kennzeichnet_die_bisherige_adresse(): void

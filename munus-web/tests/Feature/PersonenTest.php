@@ -10,8 +10,10 @@ use App\Filament\Resources\Personen\Seiten\PersonAnsehen;
 use App\Filament\Resources\Personen\Seiten\PersonBearbeiten;
 use App\Filament\Resources\Personen\Seiten\PersonenListe;
 use App\Models\Adresse;
+use App\Models\Anmeldung;
 use App\Models\Benutzer;
 use App\Models\Emailadresse;
+use App\Models\Freizeit;
 use App\Models\Gemeinde;
 use App\Models\Katalogwert;
 use App\Models\Konto;
@@ -28,6 +30,7 @@ use Filament\Actions\DetachAction;
 use Filament\Actions\EditAction;
 use Filament\Actions\Testing\TestAction;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\DB;
 use Livewire\Livewire;
 use Tests\TestCase;
@@ -243,5 +246,40 @@ class PersonenTest extends TestCase
 
         $this->assertTrue($erster->adressen()->first()->pivot->inaktuell);
         $this->assertTrue($zweiter->adressen()->first()->pivot->inaktuell);
+    }
+
+    public function test_zielgruppe_nach_alter_region_und_teilnahme(): void
+    {
+        $this->anmelden();
+        Carbon::setTestNow('2026-12-11 10:00:00');
+        $neun = Person::query()->create(['vorname' => 'Neun', 'nachname' => 'Ziel', 'geburtsdatum' => '2017-12-11']);   // am Stichtag 9
+        $zwoelf = Person::query()->create(['vorname' => 'Zwoelf', 'nachname' => 'Ziel', 'geburtsdatum' => '2013-12-12']); // morgen 13
+        $dreizehn = Person::query()->create(['vorname' => 'Dreizehn', 'nachname' => 'Ziel', 'geburtsdatum' => '2013-12-11']);
+        $acht = Person::query()->create(['vorname' => 'Acht', 'nachname' => 'Ziel', 'geburtsdatum' => '2017-12-12']);
+        $nord = Adresse::query()->create(['strasse' => 'Musterstraße', 'plz' => '77777', 'ort' => 'Musterstadt']);
+        $nord->forceFill(['bundesland' => 'Musterland', 'regierungsbezirk' => 'Nord', 'kreis' => 'Musterkreis'])->save();
+        $neun->adressen()->attach($nord);
+        $zwoelf->adressen()->attach($nord, ['inaktuell' => true]);
+        $alt = Freizeit::query()->create(['titel' => 'Alt', 'beginn' => '2025-08-01', 'ende' => '2025-08-10']);
+        $neu = Freizeit::query()->create(['titel' => 'Neu', 'beginn' => '2026-08-01', 'ende' => '2026-08-10']);
+        Anmeldung::query()->create(['freizeit_id' => $alt->id, 'person_id' => $neun->id, 'status' => 100]);
+        Anmeldung::query()->create(['freizeit_id' => $neu->id, 'person_id' => $zwoelf->id, 'status' => 300]);
+
+        $liste = Livewire::test(PersonenListe::class)
+            ->filterTable('zielgruppe', ['alter_von' => 9, 'alter_bis' => 12])
+            ->assertCanSeeTableRecords([$neun, $zwoelf])->assertCanNotSeeTableRecords([$dreizehn, $acht]);
+        $liste->filterTable('zielgruppe', ['alter_von' => 9, 'alter_bis' => 12, 'stichtag' => '2026-12-12'])
+            ->assertCanSeeTableRecords([$neun, $acht])->assertCanNotSeeTableRecords([$zwoelf, $dreizehn]);
+        $liste->filterTable('zielgruppe', ['regierungsbezirk' => 'Nord'])
+            ->assertCanSeeTableRecords([$neun])->assertCanNotSeeTableRecords([$zwoelf, $acht]);
+        $liste->filterTable('zielgruppe', ['teilnahme' => 'ja', 'teilnahme_als' => 'alle'])
+            ->assertCanSeeTableRecords([$neun, $zwoelf])->assertCanNotSeeTableRecords([$acht]);
+        $liste->filterTable('zielgruppe', ['teilnahme' => 'ja', 'teilnahme_als' => 'mitarbeiter'])
+            ->assertCanSeeTableRecords([$zwoelf])->assertCanNotSeeTableRecords([$neun]);
+        $liste->filterTable('zielgruppe', ['teilnahme' => 'ja', 'teilnahme_als' => 'alle', 'teilnahme_von' => '2026-01-01'])
+            ->assertCanSeeTableRecords([$zwoelf])->assertCanNotSeeTableRecords([$neun]);
+        $liste->filterTable('zielgruppe', ['teilnahme' => 'nein', 'teilnahme_als' => 'alle', 'teilnahme_freizeit' => $alt->id, 'alter_bis' => 13])
+            ->assertCanSeeTableRecords([$zwoelf, $dreizehn, $acht])->assertCanNotSeeTableRecords([$neun]);
+        Carbon::setTestNow();
     }
 }

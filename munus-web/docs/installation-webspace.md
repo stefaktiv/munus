@@ -63,6 +63,10 @@ In der `.env` eintragen:
 | `MAIL_MAILER`, `MAIL_HOST`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `MAIL_FROM_ADDRESS` | SMTP für den Mailversand (`MAIL_MAILER=smtp`) |
 | `MUNUS_ONLINE_ADRESSE`, `MUNUS_ONLINE_SCHLUESSEL` | Onlinekomponente (optional, [`onlinekomponente.md`](onlinekomponente.md)) |
 
+Passkeys (Anmeldung ohne Kennwort über Windows Hello, Fingerabdruck oder Handy; einzurichten im
+Profil) gehen nur über https und gelten nur für die Domain, unter der sie angelegt wurden. Zieht
+Munus auf eine andere Domain um, legt jeder Benutzer seinen Passkey neu an.
+
 Die `.env` enthält Kennwörter und den Anwendungsschlüssel (`APP_KEY`): Rechte auf 600 setzen
 (`chmod 600 .env`) und eine Kopie sicher aufbewahren. Ohne den Schlüssel sind die
 verschlüsselten Angaben (z. B. Religion, Krankheiten, Führungszeugnisse) nicht mehr lesbar.

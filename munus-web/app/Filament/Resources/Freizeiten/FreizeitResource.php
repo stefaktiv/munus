@@ -14,19 +14,24 @@ use App\Filament\Resources\Freizeiten\Seiten\FreizeitBearbeiten;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitenListe;
 use App\Filament\Stammdaten\Bausteine;
 use App\Filament\Verknuepfungen\AnmeldungenRelationManager;
+use App\Filament\Versand\Sofortversand;
 use App\Models\Buchungskategorie;
 use App\Models\Freizeit;
 use App\Models\Konto;
 use App\Models\Verband;
 use App\Online\Hochladen;
+use App\Versand\Freizeitmail;
 use BackedEnum;
 use Closure;
+use Filament\Actions\BulkAction;
 use Filament\Forms\Components\DatePicker;
 use Filament\Forms\Components\DateTimePicker;
+use Filament\Forms\Components\MarkdownEditor;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
+use Filament\Notifications\Notification;
 use Filament\Resources\Resource;
 use Filament\Schemas\Components\Section;
 use Filament\Schemas\Components\Utilities\Get;
@@ -38,6 +43,8 @@ use Filament\Tables\Filters\SelectFilter;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Collection;
+use Illuminate\Validation\ValidationException;
 use UnitEnum;
 
 /**
@@ -289,7 +296,7 @@ class FreizeitResource extends Resource
                 Bausteine::geloeschtfilter(),
             ])
             ->recordActions(Bausteine::zeilenaktionen())
-            ->toolbarActions(Bausteine::sammelaktionen());
+            ->toolbarActions([self::sammelmailAktion(), ...Bausteine::sammelaktionen()]);
     }
 
     public static function darfUeberFuehrungszeugnisEntscheiden(): bool
@@ -330,5 +337,45 @@ class FreizeitResource extends Resource
     {
         return $freizeit?->exists === true && $freizeit->anmeldungen()->gueltig()
             ->when($mitarbeiter, fn ($q) => $q->mitarbeiter(), fn ($q) => $q->teilnehmer())->exists();
+    }
+
+    /**
+     * Munus 1: Versand der Listen an die Freizeiten eines Zeitraums. Die Freizeitleiter jeder
+     * ausgewählten Freizeit erhalten deren Listen, alles in einem Versand.
+     */
+    public static function sammelmailAktion(): BulkAction
+    {
+        return BulkAction::make('mailFreizeitleitungen')->label('Mail an die Freizeitleitungen')->icon(Heroicon::OutlinedEnvelope)->color('gray')
+            ->modalHeading('Listen per Mail an die Freizeitleitungen der ausgewählten Freizeiten')->modalSubmitActionLabel('Senden')->modalWidth('3xl')
+            ->deselectRecordsAfterCompletion()
+            ->fillForm(fn (): array => ['listen' => Freizeitmail::infopaket(auth()->user()),
+                'betreff' => 'Aktuelle Listen für {Freizeit}', 'text' => Freizeitmail::sammeltext()])
+            ->schema([
+                Select::make('listen')->label('Listen (als PDF)')->multiple()->required()->native(false)
+                    ->options(fn (): array => Freizeitmail::listenOptionen(auth()->user()))
+                    ->helperText('Jeder Freizeitleiter erhält die Listen seiner Freizeit. Leere Listen werden nicht angehängt; '
+                        .'Freizeiten ohne Freizeitleiter entfallen.')
+                    ->validationMessages(['required' => 'Bitte mindestens eine Liste auswählen.']),
+                TextInput::make('betreff')->label('Betreff')->required()->maxLength(200),
+                MarkdownEditor::make('text')->label('Text')->required()
+                    ->toolbarButtons([['bold', 'italic', 'link'], ['bulletList', 'orderedList'], ['undo', 'redo']])
+                    ->helperText('{Anrede} und {Freizeit} werden je Empfänger ersetzt. Die Signatur aus Ihrem Profil wird angehängt.'),
+            ])
+            ->action(function (array $data, Collection $records, BulkAction $action) {
+                try {
+                    [$versand, $uebersprungen] = Freizeitmail::sammelversand($records, array_values((array) $data['listen']),
+                        (string) $data['betreff'], (string) $data['text'], auth()->user());
+                } catch (ValidationException $fehler) {
+                    Notification::make()->danger()->title(implode(' ', $fehler->validator->errors()->all()))->send();
+                    $action->halt();
+
+                    return null;
+                }
+                if ($uebersprungen !== []) {
+                    Notification::make()->warning()->title('Ohne Freizeitleiter oder nur leere Listen: '.implode(', ', $uebersprungen))->persistent()->send();
+                }
+
+                return Sofortversand::abschliessen($versand);
+            });
     }
 }

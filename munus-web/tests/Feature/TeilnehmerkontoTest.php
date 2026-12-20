@@ -93,7 +93,7 @@ class TeilnehmerkontoTest extends TestCase
 
     public function test_aufpreise_der_auswahlmoeglichkeiten(): void
     {
-        $option = $this->freizeit->optionen()->create(['titel' => 'Zusatzangebote', 'anzahl_pro_person' => 2]);
+        $option = $this->freizeit->optionen()->create(['titel' => 'Zusatzangebote']);
         $kanu = $option->ressourcen()->create(['titel' => 'Kanutour', 'aufpreis' => 25]);
         $lena = $this->anmeldung('Lena');
 
@@ -251,8 +251,8 @@ class TeilnehmerkontoTest extends TestCase
         $summen = KalkulationRelationManager::summen($this->freizeit);
         // −90 − 30 − 350 + 300
         $this->assertSame(-170.0, $summen['plan']);
-        // 3 × 290 − 3 × 30 Frühbucherrabatt + 60 Mitarbeitergebühr
-        $this->assertSame(840.0, $summen['gebuehren']);
+        // 2 × 290 − 2 × 30 Frühbucherrabatt + 60 Mitarbeitergebühr; die abgesagte Anmeldung zahlt nichts
+        $this->assertSame(580.0, $summen['gebuehren']);
 
         Livewire::test(KalkulationRelationManager::class, ['ownerRecord' => $this->freizeit, 'pageClass' => FreizeitBearbeiten::class])
             ->assertCanSeeTableRecords([$proTeilnehmer])

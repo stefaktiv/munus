@@ -26,17 +26,23 @@ class MusterOptionenSeeder extends Seeder
             foreach (['S', 'M', 'L', 'XL'] as $i => $groesse) {
                 $tshirt->ressourcen()->create(['titel' => $groesse, 'sortierung' => $i]);
             }
-            $zusatz = $sommer->optionen()->create(['titel' => 'Zusatzangebote', 'anzahl_pro_person' => 2, 'vorlage' => true,
-                'beschreibung' => 'Bis zu zwei Angebote wählbar.']);
-            $zusatz->ressourcen()->create(['titel' => 'Kanutour', 'aufpreis' => 25, 'max_gesamt' => 20, 'zielgruppe' => 1, 'sortierung' => 1]);
-            $zusatz->ressourcen()->create(['titel' => 'Kletterpark', 'aufpreis' => 30, 'max_gesamt' => 10, 'zielgruppe' => 1, 'sortierung' => 2]);
+            // Je Option genau eine Wahl; Zusatzangebote mit Aufpreis daher als eigene Option mit „Ja“ und „Nein“
+            $kanu = $sommer->optionen()->create(['titel' => 'Kanutour', 'vorlage' => true, 'oberste_auswahl_standard' => true,
+                'beschreibung' => 'Ganztägige Kanutour auf dem See.']);
+            $kanu->ressourcen()->create(['titel' => 'Nein', 'zielgruppe' => 1, 'sortierung' => 1]);
+            $kanu->ressourcen()->create(['titel' => 'Ja', 'aufpreis' => 25, 'max_gesamt' => 20, 'zielgruppe' => 1, 'sortierung' => 2]);
+            $zimmer = $sommer->optionen()->create(['titel' => 'Unterkunft', 'beschreibung' => 'Mädchen und Jungen schlafen getrennt.']);
+            $zimmer->ressourcen()->create(['titel' => 'Zelt', 'zielgruppe' => 7, 'sortierung' => 1]);
+            $zimmer->ressourcen()->create(['titel' => 'Hütte', 'aufpreis' => 30, 'max_gesamt' => 8, 'geschlecht_egal' => false,
+                'max_maennlich' => 4, 'max_weiblich' => 4, 'zielgruppe' => 7, 'sortierung' => 2]);
 
             $zelt1 = $sommer->ressourcen()->create(['kategorie' => Ressource::KATEGORIE_GRUPPE, 'titel' => 'Zelt 1', 'max_gesamt' => 8,
                 'nur_weiblich' => true, 'zielgruppe' => 1, 'person_id' => $this->personId('Anna')]);
             $zelt2 = $sommer->ressourcen()->create(['kategorie' => Ressource::KATEGORIE_GRUPPE, 'titel' => 'Zelt 2', 'max_gesamt' => 8,
                 'nur_maennlich' => true, 'zielgruppe' => 1, 'person_id' => $this->personId('Max')]);
 
-            $this->zuordnen($sommer, 'Lena', [$zelt1->id, $tshirt->ressourcen()->where('titel', 'M')->value('id'), $zusatz->ressourcen()->where('titel', 'Kanutour')->value('id')]);
+            $this->zuordnen($sommer, 'Lena', [$zelt1->id, $tshirt->ressourcen()->where('titel', 'M')->value('id'), $kanu->ressourcen()->where('titel', 'Ja')->value('id'),
+                $zimmer->ressourcen()->where('titel', 'Zelt')->value('id')]);
             $this->zuordnen($sommer, 'Paul', [$zelt2->id, $tshirt->ressourcen()->where('titel', 'L')->value('id')]);
         }
 

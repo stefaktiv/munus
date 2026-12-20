@@ -85,14 +85,10 @@ $rufnummer = $_POST['rufnummer'] ?? "";
 $handy_landesvorwahl = $_POST['handy_landesvorwahl'] ?? "";
 $handy_vorwahl = $_POST['handy_vorwahl'] ?? "";
 $handy_rufnummer = $_POST['handy_rufnummer'] ?? "";
-$fax_landesvorwahl = $_POST['fax_landesvorwahl'] ?? "";
-$fax_vorwahl = $_POST['fax_vorwahl'] ?? "";
-$fax_rufnummer = $_POST['fax_rufnummer'] ?? "";
 
 //Ohne Rufnummer auch keine Landesvorwahl übernehmen. Muss vor der Prüfsumme geschehen,
 //damit alle Formularschritte mit denselben Werten rechnen.
 if (trim($handy_vorwahl . $handy_rufnummer) === "") { $handy_landesvorwahl = ""; }
-if (trim($fax_vorwahl . $fax_rufnummer) === "") { $fax_landesvorwahl = ""; }
 $hinweis = $_POST['hinweis'] ?? "";
 $aufmerksam = (int)Eingabe_Zahl($_POST['aufmerksam'] ?? 0);   // Katalog 44 "Aufmerksam geworden durch"
 $aufmerksam = ($aufmerksam > 0) ? (string)$aufmerksam : "";
@@ -158,9 +154,6 @@ $Alle_Variablen =  $FZ_ID .
                    $handy_landesvorwahl .
                    $handy_vorwahl .
                    $handy_rufnummer .
-                   $fax_landesvorwahl .
-                   $fax_vorwahl .
-                   $fax_rufnummer .
                    $hinweis .
                    $aufmerksam .
                    $Anmeldung_Quellinfo .
@@ -260,7 +253,6 @@ If ($Res_Zugangscode=="")
    
 Funktion_Rufnummer_prüfen($vorwahl,$rufnummer);   
 Funktion_Handy_prüfen($handy_vorwahl,$handy_rufnummer);
-Funktion_Fax_prüfen($fax_vorwahl,$fax_rufnummer); 
 
 
 
@@ -396,9 +388,6 @@ $strAusgabe = $strAusgabe . ("<input type='Hidden' name='rufnummer' value='" . h
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='handy_landesvorwahl' value='" . h($handy_landesvorwahl) . "'>"). $zu;
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='handy_vorwahl' value='" . h($handy_vorwahl) . "'>"). $zu;
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='handy_rufnummer' value='" . h($handy_rufnummer) . "'>"). $zu;
-$strAusgabe = $strAusgabe . ("<input type='Hidden' name='fax_landesvorwahl' value='" . h($fax_landesvorwahl) . "'>"). $zu;
-$strAusgabe = $strAusgabe . ("<input type='Hidden' name='fax_vorwahl' value='" . h($fax_vorwahl) . "'>"). $zu;
-$strAusgabe = $strAusgabe . ("<input type='Hidden' name='fax_rufnummer' value='" . h($fax_rufnummer) . "'>"). $zu;
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='hinweis' value='" . h($hinweis) . "'>"). $zu;
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='aufmerksam' value='" . h($aufmerksam) . "'>"). $zu;
 $strAusgabe = $strAusgabe . ("<input type='Hidden' name='FZ_online_Geschwisterrabatt_aktiv' value=" . h($FZ_online_Geschwisterrabatt_aktiv) . ">") . $zu;

@@ -2,6 +2,8 @@
 
 namespace Tests\Feature;
 
+use App\Filament\Resources\Anmeldungen\AnmeldungResource;
+use App\Filament\Resources\Anmeldungen\Seiten\AnmeldungenListe;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitBearbeiten;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitenListe;
 use App\Filament\Resources\Freizeiten\Widgets\Belegung;
@@ -81,6 +83,32 @@ class AnmeldungenTest extends TestCase
         $this->assertSame(['teilnehmer' => 1, 'maennlich' => 0, 'weiblich' => 1, 'warteliste' => 1, 'mitarbeiter' => 1, 'frei' => 0], $belegung);
     }
 
+    public function test_seite_aller_anmeldungen_mit_suche_und_filtern(): void
+    {
+        $sommer = Freizeit::query()->create(['titel' => 'Sommerlager', 'beginn' => '2028-08-01 10:00', 'ende' => '2028-08-10 16:00', 'preis' => 50]);
+        $lena = Anmeldung::query()->create(['freizeit_id' => $this->freizeit->id, 'person_id' => $this->person('Lena')->id]);
+        $paul = Anmeldung::query()->create(['freizeit_id' => $sommer->id, 'person_id' => $this->person('Paul')->id, 'warteliste' => true]);
+        $max = Anmeldung::query()->create(['freizeit_id' => $sommer->id, 'person_id' => $this->person('Max')->id, 'status' => Anmeldung::STATUS_MITARBEITER]);
+
+        $this->get(AnmeldungResource::getUrl('index'))->assertOk()->assertSee('Lena');
+        Livewire::test(AnmeldungenListe::class)
+            ->assertCanSeeTableRecords([$lena, $paul, $max])
+            ->searchTable((string) $paul->id)->assertCanSeeTableRecords([$paul])->assertCanNotSeeTableRecords([$lena, $max])
+            ->searchTable('Lena')->assertCanSeeTableRecords([$lena])->assertCanNotSeeTableRecords([$paul])
+            ->searchTable('')
+            ->filterTable('jahr', 2028)->assertCanSeeTableRecords([$paul, $max])->assertCanNotSeeTableRecords([$lena])
+            ->filterTable('kreis', 'mitarbeiter')->assertCanSeeTableRecords([$max])->assertCanNotSeeTableRecords([$paul])
+            ->resetTableFilters()
+            ->filterTable('stand', 'warteliste')->assertCanSeeTableRecords([$paul])->assertCanNotSeeTableRecords([$lena, $max]);
+
+        // Offene Beträge nur mit Einblick in die Buchhaltung
+        $verwaltung = Benutzer::factory()->create();
+        $verwaltung->rollen()->attach(Rolle::query()->where('kuerzel', 'verwaltung')->firstOrFail());
+        $this->actingAs($verwaltung);
+        Livewire::test(AnmeldungenListe::class)
+            ->filterTable('offen', true)->assertCanSeeTableRecords([$lena])->assertCanNotSeeTableRecords([$max]);
+    }
+
     public function test_doppelte_anmeldung_wird_abgelehnt(): void
     {
         Anmeldung::query()->create(['freizeit_id' => $this->freizeit->id, 'person_id' => $this->person('Lena')->id]);
@@ -122,7 +150,7 @@ class AnmeldungenTest extends TestCase
 
         $this->beiFreizeit()->set('activeTab', 'alle')
             ->callAction(TestAction::make('absagen')->table($lena), ['absage_grund' => 'Zu alt'])
-            ->assertNotified('Gespeichert');
+            ->assertNotified('Abgesagt');
         $lena->refresh();
         $this->assertTrue($lena->absage);
         $this->assertSame(today()->toDateString(), $lena->absage_am->toDateString());

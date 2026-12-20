@@ -2,7 +2,7 @@
 
 namespace App\Filament\Resources\Freizeiten;
 
-use App\Filament\Resources\Mailversaende\MailversandResource;
+use App\Filament\Versand\Sofortversand;
 use App\Freizeiten\Freizeitaktionen;
 use App\Models\Anmeldung;
 use App\Models\Buchung;
@@ -242,7 +242,7 @@ class Aktionen
     }
 
     /**
-     * Nach der Aktion: Mail anlegen und zum Versandprotokoll wechseln, oder die Seite neu laden.
+     * Nach der Aktion: Mail anlegen und senden (bei vielen Empfängern über die Fortschrittsanzeige), dann die Seite neu laden.
      *
      * @param  Collection<int, Anmeldung>  $betroffen
      * @param  array<string, mixed>  $data
@@ -261,7 +261,7 @@ class Aktionen
                 Notification::make()->warning()->title('Ohne Mailadresse, bitte anders benachrichtigen')->body(implode(', ', $ohne))->persistent()->send();
             }
 
-            return redirect(MailversandResource::getUrl('ansehen', ['record' => $versand, 'senden' => 1]));
+            return Sofortversand::abschliessen($versand) ?? $livewire->redirect(FreizeitResource::getUrl('edit', ['record' => $record]));
         }
 
         return $livewire->redirect(FreizeitResource::getUrl('edit', ['record' => $record]));

@@ -115,6 +115,8 @@ class BenutzerResource extends Resource
                 TextColumn::make('vorname')->label('Vorname')->searchable()->sortable(),
                 TextColumn::make('emailadresse')->label('Mailadresse')->searchable(),
                 TextColumn::make('rollen.klartext')->label('Rollen')->badge(),
+                TextColumn::make('zugangsschluessel_count')->label('Passkeys')->counts('zugangsschluessel')
+                    ->formatStateUsing(fn (int $state): ?string => $state > 0 ? (string) $state : null)->placeholder('–'),
                 IconColumn::make('aktiv')->label('Aktiv')->boolean(),
             ])
             ->filters([

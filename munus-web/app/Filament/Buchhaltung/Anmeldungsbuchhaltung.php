@@ -6,6 +6,7 @@ use App\Buchhaltung\Teilnehmerkonto;
 use App\Filament\Resources\Buchungen\BuchungResource;
 use App\Models\Anmeldung;
 use App\Models\Buchung;
+use Filament\Actions\Action;
 use Filament\Actions\Concerns\InteractsWithActions;
 use Filament\Actions\Contracts\HasActions;
 use Filament\Schemas\Concerns\InteractsWithSchemas;
@@ -15,6 +16,7 @@ use Filament\Tables\Contracts\HasTable;
 use Filament\Tables\Table;
 use Illuminate\Contracts\View\View;
 use Illuminate\Database\Eloquent\Builder;
+use Livewire\Attributes\On;
 use Livewire\Component;
 
 /**
@@ -22,6 +24,9 @@ use Livewire\Component;
  * Teilnehmerkontos und die Buchungen der Anmeldung; neue Buchungen auf die Anmeldung, Bearbeiten,
  * Stornieren und Löschen wie in der Buchungsliste. Freizeit, Anmeldung und Person stehen fest;
  * die Buchungsarten richten sich nach Vorzeichen, Rolle und Storno.
+ *
+ * Lädt neu, wenn sich die Anmeldung ändert (Statuswechsel, Optionen mit Betrag), und meldet
+ * eigene Buchungen an die Seite, damit der offene Betrag im Überblick stimmt.
  */
 class Anmeldungsbuchhaltung extends Component implements HasActions, HasSchemas, HasTable
 {
@@ -42,6 +47,13 @@ class Anmeldungsbuchhaltung extends Component implements HasActions, HasSchemas,
         return Teilnehmerkonto::stand($this->anmeldung());
     }
 
+    /** Nach Statuswechsel oder geänderter Auswahl: Buchungen und Stand neu laden. */
+    #[On('anmeldung-geaendert')]
+    public function neuLaden(): void
+    {
+        $this->resetTable();
+    }
+
     public function table(Table $table): Table
     {
         $formular = fn (): array => BuchungResource::felder(anmeldungFest: $this->anmeldung());
@@ -55,9 +67,11 @@ class Anmeldungsbuchhaltung extends Component implements HasActions, HasSchemas,
             ->headerActions([
                 BuchungResource::anlegenAktion(fn (array $data): Buchung => Buchung::query()->create([...$data, 'anmeldung_id' => $this->anmeldungId]))
                     ->schema($formular)
-                    ->authorize(fn (): bool => (bool) auth()->user()?->can('create', Buchung::class)),
+                    ->authorize(fn (): bool => (bool) auth()->user()?->can('create', Buchung::class))
+                    ->after(fn () => $this->dispatch('teilnehmerkonto-geaendert')),
             ])
-            ->recordActions(BuchungResource::zeilenaktionen($formular))
+            ->recordActions(array_map(fn (Action $aktion): Action => $aktion->after(fn () => $this->dispatch('teilnehmerkonto-geaendert')),
+                BuchungResource::zeilenaktionen($formular)))
             ->paginated(false)
             ->emptyStateHeading('Noch keine Buchungen');
     }

@@ -129,6 +129,42 @@ class Ressource extends Modell
         return $this->belegung()['gesamt'].($this->max_gesamt ? ' / '.$this->max_gesamt : '');
     }
 
+    /**
+     * Freie Plätze wie in Munus 1 (frei_gesamt, frei_männlich, frei_weiblich); null = unbegrenzt.
+     * Nach Geschlecht nur, wenn die Plätze nicht unabhängig vom Geschlecht sind.
+     *
+     * @param  array{gesamt: int, maennlich: int, weiblich: int}|null  $belegung
+     * @return array{gesamt: int|null, maennlich: int|null, weiblich: int|null}
+     */
+    public function frei(?array $belegung = null): array
+    {
+        $b = $belegung ?? $this->belegung();
+        $gesamt = $this->max_gesamt ? max(0, $this->max_gesamt - $b['gesamt']) : null;
+        $teil = fn (?int $max, int $belegt): ?int => $this->geschlecht_egal || ! $max ? $gesamt : max(0, min($max - $belegt, $gesamt ?? PHP_INT_MAX));
+
+        return ['gesamt' => $gesamt, 'maennlich' => $teil($this->max_maennlich, $b['maennlich']), 'weiblich' => $teil($this->max_weiblich, $b['weiblich'])];
+    }
+
+    /** „1 Mitglied“, „3 Mitglieder“ */
+    public static function mitglieder(self $gruppe): string
+    {
+        $n = $gruppe->belegung()['gesamt'];
+
+        return $n.($n === 1 ? ' Mitglied' : ' Mitglieder');
+    }
+
+    /** z. B. „3 frei“ oder „3 frei (♂ 1, ♀ 2)“; leer bei unbegrenzten Plätzen */
+    public function freitext(): string
+    {
+        $f = $this->frei();
+        if ($f['gesamt'] === null && $this->geschlecht_egal) {
+            return '';
+        }
+        $text = $f['gesamt'] === null ? 'Plätze' : $f['gesamt'].' frei';
+
+        return $this->geschlecht_egal ? $text : $text.' (♂ '.($f['maennlich'] ?? '–').', ♀ '.($f['weiblich'] ?? '–').')';
+    }
+
     /** Darf diese Anmeldung die Ressource wählen (Zielgruppe und Geschlecht)? */
     public function passtZu(Anmeldung $anmeldung): bool
     {

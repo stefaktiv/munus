@@ -181,7 +181,6 @@ $text .= (h($VER_lang) . "<br>");
 $text .= (h($VER_Strasse) . "<br>");
 $text .= (h($VER_PLZ_Ort) . "<br>");
 $text .= ("Tel.: " . h($VER_Telefon) . "<br>");
-$text .= ("Fax.: " . h($VER_Fax) . "<br>");
 $text .= ("Email: <a href='mailto:" . h($VER_Email) . "'>" . h($VER_Email) . "</a><br>");
 $text .= ("Webseite: " . h($VER_Webseite) . "</p><br>");
 $text .= "</body>";

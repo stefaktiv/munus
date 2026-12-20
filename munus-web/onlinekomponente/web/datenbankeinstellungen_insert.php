@@ -23,8 +23,6 @@ $strAdr_PLZ = $_POST["Adr_PLZ"] ?? "";
 $strAdr_Ort = $_POST["Adr_Ort"] ?? "";
 $strTel_Vorwahl = $_POST["Tel_Vorwahl"] ?? "";
 $strTel_Rufnummer = $_POST["Tel_Rufnummer"] ?? "";
-$strFax_Vorwahl = $_POST["Fax_Vorwahl"] ?? "";
-$strFax_Rufnummer = $_POST["Fax_Rufnummer"] ?? "";
 $strEmail_Adresse = $_POST["Email_Adresse"] ?? "";
 $strEmail_Adresse_Kassierer = $_POST["Email_Adresse_Kassierer"] ?? "";
 $strDE_VER_URL = $_POST["DE_VER_URL"] ?? "";
@@ -85,8 +83,6 @@ IF  ($intAnzahl==0)
                            'Adr_Ort, ' . 
                            'Tel_Vorwahl, ' .
                            'Tel_Rufnummer, ' .
-                           'Fax_Vorwahl, ' . 
-                           'Fax_Rufnummer, ' . 
                            'Email_Adresse, ' . 
                            'Email_Adresse_Kassierer, ' . 
                            'DE_VER_URL, ' . 
@@ -108,8 +104,6 @@ IF  ($intAnzahl==0)
                            ':Adr_Ort, ' .
                            ':Tel_Vorwahl, ' .                           
                            ':Tel_Rufnummer, ' .                           
-                           ':Fax_Vorwahl, ' .                           
-                           ':Fax_Rufnummer, ' .                           
                            ':Email_Adresse, ' .                           
                            ':Email_Adresse_Kassierer, ' .                           
                            ':DE_VER_URL, ' .                           
@@ -135,8 +129,6 @@ IF  ($intAnzahl==0)
         ':Adr_Ort' => $strAdr_Ort,
         ':Tel_Vorwahl' => $strTel_Vorwahl,
         ':Tel_Rufnummer' => $strTel_Rufnummer,
-        ':Fax_Vorwahl' => $strFax_Vorwahl,
-        ':Fax_Rufnummer' => $strFax_Rufnummer,
         ':Email_Adresse' => $strEmail_Adresse,
         ':Email_Adresse_Kassierer' => $strEmail_Adresse_Kassierer,
         ':DE_VER_URL' => $strDE_VER_URL,
@@ -187,8 +179,6 @@ IF  ($intAnzahl==1)
                            'Adr_Ort=:Adr_Ort, ' .
                            'Tel_Vorwahl=:Tel_Vorwahl, ' .
                            'Tel_Rufnummer=:Tel_Rufnummer, ' .
-                           'Fax_Vorwahl=:Fax_Vorwahl, ' .
-                           'Fax_Rufnummer=:Fax_Rufnummer, ' .
                            'Email_Adresse=:Email_Adresse, ' .
                            'Email_Adresse_Kassierer=:Email_Adresse_Kassierer, ' .
                            'DE_VER_URL=:DE_VER_URL, ' .
@@ -216,8 +206,6 @@ IF  ($intAnzahl==1)
         ':Adr_Ort' => $strAdr_Ort,
         ':Tel_Vorwahl' => $strTel_Vorwahl,
         ':Tel_Rufnummer' => $strTel_Rufnummer,
-        ':Fax_Vorwahl' => $strFax_Vorwahl,
-        ':Fax_Rufnummer' => $strFax_Rufnummer,
         ':Email_Adresse' => $strEmail_Adresse,
         ':Email_Adresse_Kassierer' => $strEmail_Adresse_Kassierer,
         ':DE_VER_URL' => $strDE_VER_URL,

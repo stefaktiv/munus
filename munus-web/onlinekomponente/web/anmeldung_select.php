@@ -24,7 +24,7 @@ $felder = array('Anmeldung_ID', 'Anmeldung_ZC', 'Anmeldung_Datum', 'Anmeldung_Ze
                 'Pers_Nachname', 'Pers_Vorname', 'Pers_Geburtsdatum', 'Pers_Geschlecht', 'Pers_Religion',
                 'Adr_Strasse', 'Adr_Nr_von', 'Adr_Nr_bis', 'Adr_Buchstabe', 'Adr_Zusatz', 'Adr_PLZ', 'Adr_Ort',
                 'Email_Adresse', 'Tel_Landesvorwahl', 'Tel_Vorwahl', 'Tel_Rufnummer',
-                'Handy_Landesvorwahl', 'Handy_Vorwahl', 'Handy_Rufnummer', 'Fax_Landesvorwahl', 'Fax_Vorwahl', 'Fax_Rufnummer',
+                'Handy_Landesvorwahl', 'Handy_Vorwahl', 'Handy_Rufnummer',
                 'Anmeldung_Zusatz', 'Anmeldung_Info_von', 'Anmeldung_Quellinfo',
                 'XML_Gruppe', 'XML_Gruppe_ID', 'XML_Gruppenleiter', 'XML_Gruppenleiter_Code', 'XML_Gruppenleiter_ID',
                 'XML_Geschwisterrabatt', 'XML_Optionsfeld_1', 'XML_Optionsfeld_1_Beschr', 'XML_Optionsfeld_2',

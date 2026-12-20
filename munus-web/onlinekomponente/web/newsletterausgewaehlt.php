@@ -266,7 +266,6 @@ $text .=  ("<p>Viele Grüße</p>
            " . h($VER_Strasse) . "<br>
            " . h($VER_PLZ_Ort) . "<br>
            Tel.: " . h($VER_Telefon) . "<br>
-           Fax.: " . h($VER_Fax) . "<br>
            Email: <a href='mailto:" . h($VER_Email) . "'>" . h($VER_Email) . "</a><br>
            Webseite: " . h($VER_Webseite) . "</p><br>
            </body>");

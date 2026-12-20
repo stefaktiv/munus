@@ -614,7 +614,6 @@ $strAusgabe = $strAusgabe . ("<input type='Hidden' name='GL_Email' value='" . h(
 //Variablen der Landesvorwahl versteckt übergeben
 $strAusgabe = $strAusgabe . "<input type='Hidden' name='landesvorwahl' value='0049'>" . $zu;
 $strAusgabe = $strAusgabe . "<input type='Hidden' name='handy_landesvorwahl' value='0049'>" . $zu;
-$strAusgabe = $strAusgabe . "<input type='Hidden' name='fax_landesvorwahl' value='0049'>" . $zu;
 
 
 //Hashwert der Anzahl der Freizeitoptionen übergeben

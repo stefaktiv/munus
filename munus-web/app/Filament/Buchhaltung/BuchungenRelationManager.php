@@ -23,7 +23,8 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 
 /**
- * Reiter „Buchungen“ bei einer Freizeit, einer Person oder einem Umsatz; nur mit einem
+ * Reiter „Buchungen“ bei einer Freizeit, einer Person, einer Gemeinde, einer Organisation oder
+ * einem Umsatz; nur mit einem
  * Buchhaltungsrecht. Beim Umsatz ist die neue Buchung mit dem Vorschlag vorbelegt.
  *
  * Bei einer Freizeit wie in Munus 1: Über der Liste stehen die Eckdaten (Buchungskonten, Soll und
@@ -127,6 +128,6 @@ class BuchungenRelationManager extends RelationManager
                 && ($livewire->getTableFilterState('herkunft')['value'] ?? 'freizeit') !== 'freizeit' ? 'anmeldung_id' : null)
             ->headerActions([$anlegen])
             ->recordActions(BuchungResource::zeilenaktionen())
-            ->emptyStateHeading('Noch keine Buchungen');
+            ->emptyStateHeading('Noch keine Buchungen')->emptyStateDescription(null);
     }
 }

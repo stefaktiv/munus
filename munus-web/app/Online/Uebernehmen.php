@@ -139,7 +139,7 @@ class Uebernehmen
      */
     private function kontaktdaten(Uebernahmepruefung $pruefung, Person $person, array $schritte, bool $umzug): void
     {
-        $beziehungen = ['adresse' => 'adressen', 'emailadresse' => 'emailadressen', 'telefon' => 'rufnummern', 'handy' => 'rufnummern', 'fax' => 'rufnummern'];
+        $beziehungen = ['adresse' => 'adressen', 'emailadresse' => 'emailadressen', 'telefon' => 'rufnummern', 'handy' => 'rufnummern'];
         $neueAdresse = null;
         foreach ($schritte as $art => [$schritt, $wahl]) {
             $name = Uebernahmepruefung::KONTAKTE[$art];

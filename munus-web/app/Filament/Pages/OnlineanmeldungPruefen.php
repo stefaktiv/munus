@@ -2,7 +2,6 @@
 
 namespace App\Filament\Pages;
 
-use App\Briefe\Schreiben;
 use App\Briefe\Versand;
 use App\Filament\Resources\Freizeiten\FreizeitResource;
 use App\Filament\Resources\Personen\PersonResource;
@@ -53,8 +52,7 @@ class OnlineanmeldungPruefen extends Page
     /** Felder der Anmeldung, die sich korrigieren lassen */
     public const FELDER = ['vorname', 'nachname', 'geburtsdatum', 'geschlecht', 'religion', 'strasse', 'hausnummer_von', 'hausnummer_bis',
         'hausnummer_zusatz', 'adresszusatz', 'plz', 'ort', 'emailadresse',
-        'telefon_landesvorwahl', 'telefon_vorwahl', 'telefon_rufnummer', 'handy_landesvorwahl', 'handy_vorwahl', 'handy_rufnummer',
-        'fax_landesvorwahl', 'fax_vorwahl', 'fax_rufnummer'];
+        'telefon_landesvorwahl', 'telefon_vorwahl', 'telefon_rufnummer', 'handy_landesvorwahl', 'handy_vorwahl', 'handy_rufnummer'];
 
     #[Url]
     public ?int $eingang = null;
@@ -150,7 +148,6 @@ class OnlineanmeldungPruefen extends Page
                         $live(TextInput::make('emailadresse')->label('Mailadresse')->email())->columnSpan(['sm' => 6]),
                         ...$this->rufnummernfelder('telefon', 'Telefon'),
                         ...$this->rufnummernfelder('handy', 'Handy'),
-                        ...$this->rufnummernfelder('fax', 'Fax'),
                     ]),
                 Section::make('Anmeldung')->compact()->columnSpan(1)->schema([
                     Text::make(fn (): HtmlString => new HtmlString($this->anmeldedaten())),
@@ -235,10 +232,13 @@ class OnlineanmeldungPruefen extends Page
         // Kontaktdaten
         foreach (Uebernahmepruefung::KONTAKTE as $art => $name) {
             $schritt = $pruefung->kontakt($art, $gewaehlt);
+            if ($schritt['ergebnis'] === Uebernahmepruefung::LEER) {
+                continue;
+            }
             $teile[] = $this->schritt($name, $schritt['angabe'], $schritt['ergebnis'], $schritt['text']);
             if ($schritt['ergebnis'] === Uebernahmepruefung::WAHL) {
                 $teile[] = Radio::make('k_'.$art)->hiddenLabel()->required()->live()
-                    ->options([...$schritt['treffer'], 'neu' => $name.' „'.$schritt['angabe'].'“ neu anlegen'])
+                    ->options($schritt['treffer'] + ['neu' => $name.' „'.$schritt['angabe'].'“ neu anlegen'])
                     ->validationMessages(['required' => 'Bitte wählen: Treffer übernehmen oder neu anlegen.'])
                     ->extraAttributes(['class' => 'munus-schritt-wahl']);
             }
@@ -353,13 +353,7 @@ class OnlineanmeldungPruefen extends Page
         }
         $meldungen = $uebernahme->meldungen;
         if (($daten['bestaetigung'] ?? false) && filled($eingang->emailadresse) && auth()->user() instanceof Benutzer) {
-            try {
-                $anmeldung->load(['person', 'freizeit']);
-                Versand::mailAnlegen(collect([$anmeldung]), Schreiben::vorschlag($anmeldung), auth()->user(), true);
-                $meldungen[] = Schreiben::bezeichnung(Schreiben::vorschlag($anmeldung)).' per Mail verschickt.';
-            } catch (ValidationException $v) {
-                $meldungen[] = 'Keine Mail verschickt: '.collect($v->errors())->flatten()->first();
-            }
+            $meldungen[] = Versand::bestaetigungSenden($anmeldung, auth()->user());
         }
         Notification::make()->success()->persistent()->title('Übernommen: '.$anmeldung->person->name())
             ->body(new HtmlString(implode('<br>', array_map(e(...), $meldungen))))

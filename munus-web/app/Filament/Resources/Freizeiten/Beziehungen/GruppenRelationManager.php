@@ -63,17 +63,7 @@ class GruppenRelationManager extends RelationManager
                 ->getOptionLabelFromRecordUsing(fn (Gemeinde $record): string => $record->protokollhinweis())
                 ->searchable(['name', 'ort'])->preload(),
             TextInput::make('beschreibung')->label('Beschreibung')->maxLength(255)->columnSpanFull(),
-            Fieldset::make('Plätze')->columns(3)->columnSpanFull()->schema([
-                TextInput::make('max_gesamt')->label('Höchstens')->integer()->minValue(1)->helperText('Leer = unbegrenzt'),
-                Toggle::make('geschlecht_egal')->label('Plätze unabhängig vom Geschlecht')->default(true)->live()->inline(false)->columnSpan(2),
-                TextInput::make('max_maennlich')->label('Höchstens männlich')->integer()->minValue(0)->required()
-                    ->hidden(fn (Get $get): bool => (bool) $get('geschlecht_egal')),
-                TextInput::make('max_weiblich')->label('Höchstens weiblich')->integer()->minValue(0)->required()
-                    ->hidden(fn (Get $get): bool => (bool) $get('geschlecht_egal'))
-                    ->rule(Bausteine::platzsumme('max_gesamt', 'max_maennlich')),
-                Toggle::make('nur_maennlich')->label('Nur männlich')->inline(false),
-                Toggle::make('nur_weiblich')->label('Nur weiblich')->inline(false),
-            ]),
+            self::platzfelder(),
             Toggle::make('aktuell')->label('Aktuell')->default(true)->inline(false),
             Fieldset::make('Onlineanmeldung')->columns(2)->columnSpanFull()->schema([
                 TextInput::make('zugangscode')->label('Zugangscode für Gruppenleiter')->maxLength(50)
@@ -82,6 +72,22 @@ class GruppenRelationManager extends RelationManager
                     ->helperText('Damit melden Gruppenleiter Teilnehmer ihrer Gruppe online an.'),
                 Toggle::make('online_gesperrt')->label('Nicht online anbieten')->inline(false),
             ]),
+        ]);
+    }
+
+    /** Plätze einer Gruppe oder Auswahlmöglichkeit (Munus 1: Res_max_*, Res_Geschlecht_egal, Res_nur_*). */
+    public static function platzfelder(): Fieldset
+    {
+        return Fieldset::make('Plätze')->columns(3)->columnSpanFull()->schema([
+            TextInput::make('max_gesamt')->label('Höchstens')->integer()->minValue(1)->helperText('Leer = unbegrenzt'),
+            Toggle::make('geschlecht_egal')->label('Plätze unabhängig vom Geschlecht')->default(true)->live()->inline(false)->columnSpan(2),
+            TextInput::make('max_maennlich')->label('Höchstens männlich')->integer()->minValue(0)->required()
+                ->hidden(fn (Get $get): bool => (bool) $get('geschlecht_egal')),
+            TextInput::make('max_weiblich')->label('Höchstens weiblich')->integer()->minValue(0)->required()
+                ->hidden(fn (Get $get): bool => (bool) $get('geschlecht_egal'))
+                ->rule(Bausteine::platzsumme('max_gesamt', 'max_maennlich')),
+            Toggle::make('nur_maennlich')->label('Nur männlich')->inline(false),
+            Toggle::make('nur_weiblich')->label('Nur weiblich')->inline(false),
         ]);
     }
 

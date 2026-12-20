@@ -3,12 +3,17 @@
 namespace Tests\Feature;
 
 use App\Filament\Pages\Auth\Profil;
+use App\Filament\Resources\Freizeiten\FreizeitResource;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitBearbeiten;
+use App\Filament\Resources\Freizeiten\Seiten\FreizeitenListe;
 use App\Filament\Resources\Fuehrungszeugnisse\Seiten\FuehrungszeugnisseVerwalten;
 use App\Filament\Resources\Fuehrungszeugnisse\Widgets\FehlendeFuehrungszeugnisse;
 use App\Filament\Resources\Mailversaende\MailversandResource;
+use App\Filament\Resources\Mailversaende\Seiten\MailversandAnsehen;
+use App\Filament\Versand\Sofortversand;
 use App\Listen\Buchhaltung\Finanzuebersicht;
 use App\Listen\MitarbeiterlisteFuehrungszeugnisse;
+use App\Listen\TeilnehmerlisteGruppenanmeldung;
 use App\Listen\Warteliste;
 use App\Mail\SerienmailNachricht;
 use App\Models\Anmeldung;
@@ -20,9 +25,11 @@ use App\Models\Fuehrungszeugnis;
 use App\Models\Mailversand;
 use App\Models\MailversandEmpfaenger;
 use App\Models\Person;
+use App\Models\Ressource;
 use App\Models\Rolle;
 use App\Models\Verband;
 use App\Versand\Druck;
+use App\Versand\Empfaenger;
 use App\Versand\Freizeitmail;
 use App\Versand\Fuehrungszeugnisanforderung;
 use App\Versand\Serienmail;
@@ -226,9 +233,22 @@ class MailsAusDerFreizeitTest extends TestCase
             ->assertSchemaStateSet(['empfaenger' => [$leiter->id], 'betreff' => Freizeitmail::betreff($this->freizeit)], 'mountedActionSchema0')
             ->callMountedAction()
             ->assertHasNoErrors()
-            ->assertRedirect();
+            ->assertNoRedirect()
+            ->assertNotified('Mail gesendet');
         $versand = Mailversand::query()->where('anlass', Mailversand::FREIZEIT)->sole();
         $this->assertSame(['max@example.org'], $versand->empfaenger()->pluck('adresse')->all());
+        $this->assertSame([MailversandEmpfaenger::GESENDET], $versand->empfaenger()->pluck('stand')->all(), 'Wenige Empfänger: sofort gesendet');
+
+        // Im Versandprotokoll führt ein Knopf zurück zur Freizeit
+        Livewire::test(MailversandAnsehen::class, ['record' => $versand->getRouteKey()])
+            ->assertActionVisible('zurueck')
+            ->assertActionHasUrl('zurueck', FreizeitResource::getUrl('edit', ['record' => $this->freizeit]));
+
+        // Mehr als zehn Empfänger: weiter zur Fortschrittsanzeige
+        $viele = Serienmail::versandAnlegen(collect(range(1, Sofortversand::GRENZE + 1))->map(fn (int $i) => new Empfaenger('person', $i, 'Person '.$i, null, email: 'p'.$i.'@example.org')),
+            'Test', 'Text', [], $this->benutzer, 'Test', Mailversand::FREIZEIT, $this->freizeit->id);
+        $this->assertNotNull(Sofortversand::abschliessen($viele));
+        $this->assertSame(Sofortversand::GRENZE + 1, $viele->offen());
 
         // Fehlende Führungszeugnisse: Max und Ohne; Max per Mail anfordern
         Livewire::test(FehlendeFuehrungszeugnisse::class)
@@ -259,5 +279,60 @@ class MailsAusDerFreizeitTest extends TestCase
 
         Livewire::test(Profil::class)->fillForm(['unterschrift_entfernen' => true])->call('save')->assertHasNoFormErrors();
         $this->assertNull($this->benutzer->fresh()->unterschrift);
+    }
+
+    public function test_gruppenlisten_an_die_gruppenleiter(): void
+    {
+        $max = $this->person('Max', 'max@example.org', 10);
+        $erika = $this->person('Erika', null, 20);
+        $fuechse = $this->freizeit->ressourcen()->create(['kategorie' => Ressource::KATEGORIE_GRUPPE, 'titel' => 'Füchse', 'person_id' => $max->id]);
+        $baeren = $this->freizeit->ressourcen()->create(['kategorie' => Ressource::KATEGORIE_GRUPPE, 'titel' => 'Bären', 'person_id' => $max->id]);
+        $leer = $this->freizeit->ressourcen()->create(['kategorie' => Ressource::KATEGORIE_GRUPPE, 'titel' => 'Leer', 'person_id' => $erika->id]);
+        $this->anmeldung($max, true)->ressourcen()->attach($fuechse->id);
+        $this->anmeldung($this->person('Tim', null), false)->ressourcen()->attach($fuechse->id);
+        $this->anmeldung($this->person('Tina', null), false)->ressourcen()->attach($baeren->id);
+
+        $liste = new TeilnehmerlisteGruppenanmeldung($this->freizeit, (string) $baeren->id);
+        $this->assertSame(['Tina'], array_column($liste->datensaetze(), 'Vorname'));
+        $this->assertSame('Teilnehmerliste der Gruppe „Bären“', $liste->ueberschrift());
+        $this->assertStringEndsWith('(keine Mailadresse)', Freizeitmail::gruppenMitLeiter($this->freizeit)[$leer->id]);
+
+        Livewire::test(FreizeitBearbeiten::class, ['record' => $this->freizeit->id])
+            ->mountAction('mailGruppenleiter')
+            ->assertActionDataSet(['gruppen' => [$baeren->id, $fuechse->id]])
+            ->setActionData(['gruppen' => [$fuechse->id, $baeren->id]])
+            ->callMountedAction()->assertHasNoActionErrors();
+
+        $versand = Mailversand::query()->latest('id')->firstOrFail();
+        $this->assertSame(Mailversand::FREIZEIT, $versand->anlass);
+        $this->assertSame(['max@example.org'], $versand->empfaenger()->pluck('adresse')->all());
+        $this->assertSame(2, $versand->anhaenge()->whereNotNull('mailversand_empfaenger_id')->count());
+        Mail::assertSent(SerienmailNachricht::class, 1);
+    }
+
+    public function test_sammelversand_an_die_freizeitleitungen(): void
+    {
+        $this->anmeldung($this->person('Max', 'max@example.org', 10), true, [Anmeldung::AUFGABE_FREIZEITLEITER]);
+        $this->anmeldung($this->person('Tim', null), false);
+        $winter = Freizeit::query()->create(['titel' => 'Winterfreizeit', 'beginn' => '2027-01-02 10:00:00', 'ende' => '2027-01-06 16:00:00']);
+        $ohne = Freizeit::query()->create(['titel' => 'Ohne Leitung', 'beginn' => '2027-03-02 10:00:00', 'ende' => '2027-03-06 16:00:00']);
+        $erika = $this->person('Erika', 'erika@example.org', 20);
+        Anmeldung::query()->create(['freizeit_id' => $winter->id, 'person_id' => $erika->id, 'status' => Anmeldung::STATUS_MITARBEITER,
+            'aufgaben' => [Anmeldung::AUFGABE_FREIZEITLEITER]]);
+        Anmeldung::query()->create(['freizeit_id' => $winter->id, 'person_id' => $this->person('Lena', null)->id, 'status' => 100]);
+
+        Livewire::test(FreizeitenListe::class)
+            ->callTableBulkAction('mailFreizeitleitungen', [$this->freizeit, $winter, $ohne], ['listen' => [Freizeitmail::infopaket($this->benutzer)[0]],
+                'betreff' => 'Aktuelle Listen für {Freizeit}', 'text' => Freizeitmail::sammeltext()])
+            ->assertHasNoTableBulkActionErrors()
+            ->assertNotified('Ohne Freizeitleiter oder nur leere Listen: Ohne Leitung');
+
+        $versand = Mailversand::query()->latest('id')->firstOrFail();
+        $zeilen = $versand->empfaenger()->orderBy('adresse')->get();
+        $this->assertSame(['erika@example.org', 'max@example.org'], $zeilen->pluck('adresse')->all());
+        $this->assertStringContainsString('Winterfreizeit', $zeilen[0]->platzhalter['Freizeit']);
+        $this->assertSame(1, $versand->anhaenge()->where('mailversand_empfaenger_id', $zeilen[0]->id)->count());
+        Mail::assertSent(SerienmailNachricht::class, fn (SerienmailNachricht $m): bool => $m->hasTo('max@example.org')
+            && str_contains($m->envelope()->subject, 'Sommerfreizeit in Musterstadt'));
     }
 }

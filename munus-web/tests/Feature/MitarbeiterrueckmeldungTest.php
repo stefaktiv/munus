@@ -150,7 +150,6 @@ class MitarbeiterrueckmeldungTest extends TestCase
                 'email' => ['id' => 0, 'adresse' => 'max@example.org'],
                 'telefon' => ['id' => 1, 'landesvorwahl' => '', 'vorwahl' => '', 'rufnummer' => ''],
                 'handy' => ['id' => 0, 'landesvorwahl' => '', 'vorwahl' => '0177', 'rufnummer' => '7777777'],
-                'fax' => ['id' => 0, 'landesvorwahl' => '', 'vorwahl' => '', 'rufnummer' => ''],
                 'aufgaben' => [['id' => $aufgabe->id, 'art' => 10, 'funktion' => 10100, 'freitext' => null, 'beginn' => null, 'ende' => '2026-12-10', 'beendet' => true],
                     ['id' => 0, 'art' => 10, 'funktion' => 0, 'freitext' => 'Technik', 'beginn' => '2026-12-10', 'ende' => null, 'beendet' => false]]]]);
 

@@ -69,7 +69,6 @@ $verband = <<<PHP
 \$VER_Ort         = "Musterstadt";
 \$VER_PLZ_Ort     = "77777 Musterstadt";
 \$VER_Telefon     = "(0777) 1234 5678";
-\$VER_Fax         = "";
 \$VER_Email           = "info@example.org";
 \$VER_Email_Kassierer = "kasse@example.org";
 
