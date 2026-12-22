@@ -5,6 +5,7 @@ namespace App\Filament\Resources\Umsaetze\Seiten;
 use App\Buchhaltung\Kontoauszug;
 use App\Filament\Resources\Buchungen\BuchungResource;
 use App\Filament\Resources\Umsaetze\UmsatzResource;
+use App\Filament\Stammdaten\OhnePfad;
 use App\Models\Konto;
 use App\Models\Umsatz;
 use Filament\Actions\Action;
@@ -24,6 +25,8 @@ use RuntimeException;
 
 class UmsaetzeListe extends ListRecords
 {
+    use OhnePfad;
+
     protected static string $resource = UmsatzResource::class;
 
     public function getTabs(): array

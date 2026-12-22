@@ -4,6 +4,7 @@ namespace App\Filament\Pages;
 
 use App\Datenschutz\Aussonderung;
 use App\Datenschutz\Loeschung;
+use App\Filament\Stammdaten\Sprung;
 use App\Freizeiten\Statuswechsel;
 use App\Models\Einstellung;
 use App\Models\Katalogwert;
@@ -27,6 +28,7 @@ use Filament\Schemas\Components\Actions;
 use Filament\Schemas\Components\EmbeddedSchema;
 use Filament\Schemas\Components\Form;
 use Filament\Schemas\Components\Section;
+use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use UnitEnum;
@@ -65,7 +67,8 @@ class Einstellungen extends Page
             'aussonderung_jahre' => Aussonderung::jahre(), 'aufbewahrung_jahre' => Loeschung::aufbewahrungJahre(),
             'abholintervall' => AutomatischesAbholen::intervall(), 'entfernen_tage' => Aufraeumen::tage(), 'stornostaffel' => Statuswechsel::staffel(),
             'kinderschutz_leitung' => Kinderschutz::arten(Kinderschutz::EINSTELLUNG_LEITUNG),
-            'kinderschutz_mitarbeiter' => Kinderschutz::arten(Kinderschutz::EINSTELLUNG_MITARBEITER)]);
+            'kinderschutz_mitarbeiter' => Kinderschutz::arten(Kinderschutz::EINSTELLUNG_MITARBEITER),
+            'kartendienst' => Einstellung::wert(Sprung::EINSTELLUNG_KARTE) ?? 'osm', 'kartenadresse' => Einstellung::wert(Sprung::EINSTELLUNG_KARTE_ADRESSE)]);
     }
 
     public function form(Schema $schema): Schema
@@ -111,6 +114,24 @@ class Einstellungen extends Page
                         ->options(fn (): array => Katalogwert::auswahl(Qualifikation::KATALOG_ART)),
                     Select::make('kinderschutz_mitarbeiter')->label('Übrige Mitarbeiter')->multiple()->native(false)
                         ->options(fn (): array => Katalogwert::auswahl(Qualifikation::KATALOG_ART)),
+                ]),
+            Section::make('Karte')
+                ->description('Das Kartensymbol bei einer Adresse öffnet sie in einem neuen Fenster bei diesem Dienst. Die Adresse geht erst beim Klick '
+                    .'und nur an den gewählten Dienst.')
+                ->columns(2)
+                ->schema([
+                    Select::make('kartendienst')->label('Kartendienst')->required()->selectablePlaceholder(false)->live()
+                        ->options(array_map(fn (array $d): string => $d[0], Sprung::KARTENDIENSTE)),
+                    TextInput::make('kartenadresse')->label('Eigene Adresse')->maxLength(500)
+                        ->placeholder('https://karte.example.org/?q={adresse}')
+                        ->helperText('Mit https:// und dem Platzhalter {adresse}.')
+                        ->visible(fn (Get $get): bool => $get('kartendienst') === 'eigene')
+                        ->required(fn (Get $get): bool => $get('kartendienst') === 'eigene')
+                        ->startsWith(['https://'])->rule(fn (): \Closure => function (string $attribute, mixed $wert, \Closure $fehler): void {
+                            if (filled($wert) && ! str_contains((string) $wert, '{adresse}')) {
+                                $fehler('Der Platzhalter {adresse} fehlt.');
+                            }
+                        }),
                 ]),
             Section::make('Onlinekomponente')
                 ->description('Neue Anmeldungen, Bestätigungslinks, Newsletterabos und Rückmeldungen holt Munus in diesem Abstand selbst ab: mit Cron-Eintrag über den Zeitplan, '
@@ -163,6 +184,8 @@ class Einstellungen extends Page
             ->unique('tage')->sortByDesc('tage')->values()->all();
         Einstellung::setzen(Statuswechsel::EINSTELLUNG_STAFFEL, $staffel);
         Einstellung::setzen(Kinderschutz::EINSTELLUNG_LEITUNG, array_values(array_map('intval', (array) ($daten['kinderschutz_leitung'] ?? []))));
+        Einstellung::setzen(Sprung::EINSTELLUNG_KARTE, array_key_exists((string) ($daten['kartendienst'] ?? ''), Sprung::KARTENDIENSTE) ? $daten['kartendienst'] : 'osm');
+        Einstellung::setzen(Sprung::EINSTELLUNG_KARTE_ADRESSE, ($daten['kartendienst'] ?? null) === 'eigene' ? trim((string) ($daten['kartenadresse'] ?? '')) : null);
         Einstellung::setzen(Kinderschutz::EINSTELLUNG_MITARBEITER, array_values(array_map('intval', (array) ($daten['kinderschutz_mitarbeiter'] ?? []))));
 
         Notification::make()->title('Gespeichert')->success()->send();

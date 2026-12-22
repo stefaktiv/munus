@@ -140,7 +140,7 @@ class UebernahmeTest extends TestCase
             ->expectsOutputToContain('PersAdr ID 4: gehört zu einer Freizeit')
             ->expectsOutputToContain('PersAdr ID 5: Pers_ID 999 nicht vorhanden')
             ->expectsOutputToContain('PersEmail ID 2: doppelte Zuordnung')
-            ->expectsOutputToContain('Emailadressen ID 61: keine Mailadresse')
+            ->expectsOutputToContain('Emailadressen ID 61: keine E-Mail-Adresse')
             ->expectsOutputToContain('Gemeinden ID 12: kein Name')
             ->assertSuccessful();
 

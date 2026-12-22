@@ -258,7 +258,7 @@ class Aktionen
                 return $livewire->redirect(FreizeitResource::getUrl('edit', ['record' => $record]));
             }
             if ($ohne !== []) {
-                Notification::make()->warning()->title('Ohne Mailadresse, bitte anders benachrichtigen')->body(implode(', ', $ohne))->persistent()->send();
+                Notification::make()->warning()->title('Ohne E-Mail-Adresse, bitte anders benachrichtigen')->body(implode(', ', $ohne))->persistent()->send();
             }
 
             return Sofortversand::abschliessen($versand) ?? $livewire->redirect(FreizeitResource::getUrl('edit', ['record' => $record]));

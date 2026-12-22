@@ -3,6 +3,7 @@
 namespace App\Filament\Resources\Fuehrungszeugnisse\Widgets;
 
 use App\Filament\Resources\Freizeiten\FreizeitResource;
+use App\Filament\Stammdaten\Sprung;
 use App\Filament\Versand\Fuehrungszeugnisaktion;
 use App\Models\Anmeldung;
 use App\Models\Fuehrungszeugnis;
@@ -56,6 +57,7 @@ class FehlendeFuehrungszeugnisse extends TableWidget
                     ->state(fn (Anmeldung $record): ?string => Fuehrungszeugnisanforderung::zuletztText($record->person_id)),
             ])
             ->recordActions([
+                Sprung::zurPerson(),
                 Fuehrungszeugnisaktion::einzeln(fn (Anmeldung $record) => $record->person)->iconButton()->tooltip('Per Mail anfordern'),
                 Fuehrungszeugnisaktion::pdf(fn (Anmeldung $record) => $record->person)->iconButton()->tooltip('Anschreiben als PDF'),
             ])

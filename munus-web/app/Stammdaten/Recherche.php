@@ -18,14 +18,14 @@ use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Recherche (Munus 1: Suche nach Adresse, Mailadresse, Konto und Rufnummer): Wem gehört eine
+ * Recherche (Munus 1: Suche nach Adresse, E-Mail-Adresse, Konto und Rufnummer): Wem gehört eine
  * Angabe? Gesucht wird in den Kontaktdaten; zu jedem Treffer erscheinen alle Inhaber.
  */
 class Recherche
 {
     public const ARTEN = [
         'rufnummer' => 'Rufnummer',
-        'emailadresse' => 'Mailadresse',
+        'emailadresse' => 'E-Mail-Adresse',
         'adresse' => 'Adresse',
         'konto' => 'Konto',
     ];

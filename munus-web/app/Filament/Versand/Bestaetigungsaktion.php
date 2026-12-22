@@ -63,7 +63,7 @@ class Bestaetigungsaktion
             ToggleButtons::make('ausgabe')->label('Ausgabe')->required()->inline()->live()
                 ->options(['pdf' => 'PDF (Drucken, Post)', 'mail' => 'Per Mail mit PDF'])
                 ->icons(['pdf' => Heroicon::OutlinedDocumentArrowDown, 'mail' => Heroicon::OutlinedEnvelope])
-                ->helperText($ohne->isEmpty() ? null : 'Ohne Mailadresse (bekommen keine Mail, bitte als PDF ausgeben): '
+                ->helperText($ohne->isEmpty() ? null : 'Ohne E-Mail-Adresse (bekommen keine Mail, bitte als PDF ausgeben): '
                     .$ohne->take(10)->map(fn (Anmeldung $a): string => $a->person->name())->implode(', ').($ohne->count() > 10 ? ' …' : '')),
             Toggle::make('vermerken')->label('An der Anmeldung vermerken')
                 ->helperText(fn (Get $get): ?string => match ($get('schreiben')) {

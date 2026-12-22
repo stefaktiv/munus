@@ -60,7 +60,7 @@ class BenutzerResource extends Resource
             Section::make('Benutzer')->columns(2)->schema([
                 TextInput::make('vorname')->label('Vorname')->required()->maxLength(50),
                 TextInput::make('nachname')->label('Nachname')->required()->maxLength(100),
-                TextInput::make('emailadresse')->label('Mailadresse (Anmeldename)')->rule(new Mailadresse)->required()
+                TextInput::make('emailadresse')->label('E-Mail-Adresse (Anmeldename)')->rule(new Mailadresse)->required()
                     ->maxLength(150)->unique(ignoreRecord: true),
                 Toggle::make('aktiv')->label('Aktiv (darf sich anmelden)')->default(true)->inline(false),
             ]),
@@ -113,7 +113,7 @@ class BenutzerResource extends Resource
             ->columns([
                 TextColumn::make('nachname')->label('Nachname')->searchable()->sortable(),
                 TextColumn::make('vorname')->label('Vorname')->searchable()->sortable(),
-                TextColumn::make('emailadresse')->label('Mailadresse')->searchable(),
+                TextColumn::make('emailadresse')->label('E-Mail-Adresse')->searchable(),
                 TextColumn::make('rollen.klartext')->label('Rollen')->badge(),
                 TextColumn::make('zugangsschluessel_count')->label('Passkeys')->counts('zugangsschluessel')
                     ->formatStateUsing(fn (int $state): ?string => $state > 0 ? (string) $state : null)->placeholder('–'),

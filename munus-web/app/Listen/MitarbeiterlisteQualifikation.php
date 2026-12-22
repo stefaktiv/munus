@@ -73,7 +73,7 @@ class MitarbeiterlisteQualifikation extends MitarbeiterlisteGrundlage
             new Spalte('Nachname', 1920, 'Nachname'),
             new Spalte('Vorname', 1830, 'Vorname'),
             new Spalte('Geb. Datum', 1440, 'Geburtsdatum'),
-            new Spalte('Mailadresse', 4080, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 4080, 'E-Mail'),
             new Spalte('Qualifikation vorhanden', 5295, 'Qualifikation vorhanden'),
         ];
     }

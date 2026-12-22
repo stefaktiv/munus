@@ -316,7 +316,7 @@ final class Bestaetigung
         $zeilen = [
             ['Name', trim(($p->vorname ?? '').' '.$p->nachname).($p->geburtsdatum ? ', geboren am '.$p->geburtsdatum->format('d.m.Y') : '')],
             ['Anschrift', implode(', ', $empfaenger->anschrift ?? [])],
-            ['Mailadresse', (string) $empfaenger->email],
+            ['E-Mail-Adresse', (string) $empfaenger->email],
             ['Freizeit', $f->bezeichnung().($f->ort ? ' in '.$f->ort : '').' (Nr. '.$f->id.')'],
             ['Zeitraum', (string) $f->zeitraum()],
             ['Anmeldung', 'Nr. '.$a->id.($a->angemeldet_am ? ' vom '.$a->angemeldet_am->format('d.m.Y') : '')],
@@ -369,7 +369,7 @@ final class Bestaetigung
             ['Name', trim(($p->vorname ?? '').' '.$p->nachname)],
             ['Geburtsdatum', $datum($p->geburtsdatum).($alter !== null ? ' ('.$alter.' Jahre bei Beginn)' : '')],
             ['Anschrift', implode(', ', $empfaenger->anschrift ?? [])],
-            ['Mailadresse', (string) $empfaenger->email],
+            ['E-Mail-Adresse', (string) $empfaenger->email],
             ['Freizeit', $f->bezeichnung().($f->ort ? ' in '.$f->ort : '').' (Nr. '.$f->id.')'],
             ['Zeitraum', (string) $f->zeitraum()],
             ['Anmeldung', 'Nr. '.$a->id.($a->angemeldet_am ? ' vom '.$a->angemeldet_am->format('d.m.Y') : '').($leiter ? ', über '.$leiter : '')],

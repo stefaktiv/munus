@@ -18,6 +18,8 @@ class KontenRelationManager extends KontaktdatenRelationManager
 
     protected static ?string $modelLabel = 'Konto';
 
+    protected static string $geschlecht = 'n';
+
     protected static ?string $pluralModelLabel = 'Konten';
 
     protected function felder(): array

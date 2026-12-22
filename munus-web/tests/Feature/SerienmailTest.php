@@ -90,7 +90,7 @@ class SerienmailTest extends TestCase
         $versand = Serienmail::anlegen([...$auswahl, 'newslettersperre' => true], 'Einladung für {Vorname}',
             "{Anrede},\n\nwir laden **Dich** ein. <script>x</script>", [['name' => 'einladung.pdf', 'mime' => 'application/pdf', 'daten' => '%PDF-test']], $this->benutzer);
 
-        // Ohne Mailadresse und mit Sperre fehlen; doppelte Adresse nur einmal
+        // Ohne E-Mail-Adresse und mit Sperre fehlen; doppelte Adresse nur einmal
         $this->assertSame(['erika@example.org', 'JONAS@example.org', 'max@example.org'], $versand->empfaenger()->orderBy('adresse')->pluck('adresse')->all());
         $this->assertSame('Auswahl aus der Personenliste: 6 Personen', $versand->empfaengerkreis);
         $this->assertSame([MailversandEmpfaenger::WARTEND => 3], $versand->staende());
@@ -141,9 +141,9 @@ class SerienmailTest extends TestCase
         [$auswahl] = $this->auswahl();
         try {
             Serienmail::anlegen(['kreis' => 'personen', 'personen' => [$this->person('Ohne', null)->id]], 'Betreff', 'Text', [], $this->benutzer);
-            $this->fail('Ohne Mailadressen darf nichts angelegt werden.');
+            $this->fail('Ohne E-Mail-Adressen darf nichts angelegt werden.');
         } catch (ValidationException $e) {
-            $this->assertStringContainsString('Mailadresse', implode(' ', $e->validator->errors()->all()));
+            $this->assertStringContainsString('E-Mail-Adresse', implode(' ', $e->validator->errors()->all()));
         }
         $this->expectException(ValidationException::class);
         Serienmail::anlegen($auswahl, 'Betreff', 'Text', [['name' => 'gross.bin', 'mime' => 'application/octet-stream', 'daten' => str_repeat('x', Serienmail::ANHAENGE_MAX + 1)]], $this->benutzer);
@@ -174,13 +174,13 @@ class SerienmailTest extends TestCase
     public function test_oberflaeche(): void
     {
         [$auswahl, $personen] = $this->auswahl();
-        Livewire::test(PersonenListe::class)->filterTable('suche', ['nachname' => '*'])->callTableBulkAction('serienmail', $personen)
+        Livewire::test(PersonenListe::class)->set('suchfelder', ['nachname' => '*'])->call('personenSuchen')->callTableBulkAction('serienmail', $personen)
             ->assertRedirect(SerienmailSeite::getUrl(['auswahl' => 1]));
         Livewire::withQueryParams(['auswahl' => 1])->test(SerienmailSeite::class)->assertSet('data.kreis', 'personen');
 
         Livewire::test(SerienmailSeite::class)
             ->fillForm([...$auswahl, 'betreff' => 'Rundbrief', 'text' => '{Anrede}, viele Grüße'])
-            ->assertSee('5 Empfänger mit Mailadresse (davon 1 mit schon vorkommender Mailadresse')
+            ->assertSee('5 Empfänger mit E-Mail-Adresse (davon 1 mit schon vorkommender E-Mail-Adresse')
             ->call('testmail')
             ->assertNotified('Testmail an '.$this->benutzer->emailadresse.' gesendet.');
         Mail::assertSent(SerienmailNachricht::class, fn (SerienmailNachricht $m) => $m->hasTo($this->benutzer->emailadresse)

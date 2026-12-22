@@ -9,6 +9,7 @@ use App\Filament\Resources\Freizeiten\Seiten\FreizeitenListe;
 use App\Filament\Resources\Freizeiten\Widgets\Belegung;
 use App\Filament\Resources\Personen\Seiten\PersonBearbeiten;
 use App\Filament\Verknuepfungen\AnmeldungenRelationManager;
+use App\Filament\Verknuepfungen\MitarbeiterRelationManager;
 use App\Models\Anmeldung;
 use App\Models\Benutzer;
 use App\Models\Freizeit;
@@ -66,8 +67,7 @@ class AnmeldungenTest extends TestCase
             ->callAction(TestAction::make(CreateAction::class)->table(), ['person_id' => $paul->id, 'status' => Anmeldung::STATUS_TEILNEHMER])
             ->assertHasNoFormErrors()
             ->assertNotified('Kein Platz mehr frei');
-        $this->beiFreizeit()
-            ->set('activeTab', 'mitarbeiter')
+        Livewire::test(MitarbeiterRelationManager::class, ['ownerRecord' => $this->freizeit, 'pageClass' => FreizeitBearbeiten::class])
             ->callAction(TestAction::make(CreateAction::class)->table(), ['person_id' => $this->person('Max')->id, 'aufgaben' => [Anmeldung::AUFGABE_FREIZEITLEITER]])
             ->assertHasNoFormErrors();
 

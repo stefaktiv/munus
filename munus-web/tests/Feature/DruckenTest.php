@@ -156,7 +156,7 @@ class DruckenTest extends TestCase
         $lena = $this->person('Lena', 'Muster');
         $ohne = $this->person('Ohne', 'Anschrift', false);
 
-        Livewire::test(PersonenListe::class)->filterTable('suche', ['nachname' => '*'])->callTableBulkAction('drucken', [$lena, $ohne])
+        Livewire::test(PersonenListe::class)->set('suchfelder', ['nachname' => '*'])->call('personenSuchen')->callTableBulkAction('drucken', [$lena, $ohne])
             ->assertRedirect(Drucken::getUrl(['auswahl' => 1]));
         $this->assertEqualsCanonicalizing([$lena->id, $ohne->id], session(Empfaengerauswahl::SITZUNG));
 

@@ -23,7 +23,7 @@ class BenutzerAnlegen extends Command
         $daten = [
             'vorname' => (string) $this->ask('Vorname'),
             'nachname' => (string) $this->ask('Nachname'),
-            'emailadresse' => (string) $this->ask('Mailadresse (Anmeldename)'),
+            'emailadresse' => (string) $this->ask('E-Mail-Adresse (Anmeldename)'),
             'kennwort' => (string) $this->secret('Startkennwort (mindestens 8 Zeichen)'),
         ];
 

@@ -95,7 +95,7 @@ class MailsAusDerFreizeitTest extends TestCase
             'status' => $mitarbeiter ? Anmeldung::STATUS_MITARBEITER : 100, 'aufgaben' => $aufgaben]);
     }
 
-    /** @return array{0: Anmeldung, 1: Anmeldung, 2: Anmeldung} Leiter, Mitarbeiter, Mitarbeiter ohne Mailadresse */
+    /** @return array{0: Anmeldung, 1: Anmeldung, 2: Anmeldung} Leiter, Mitarbeiter, Mitarbeiter ohne E-Mail-Adresse */
     private function besetzung(): array
     {
         $leiter = $this->anmeldung($this->person('Max', 'max@example.org', 10), true, [Anmeldung::AUFGABE_FREIZEITLEITER]);
@@ -115,7 +115,7 @@ class MailsAusDerFreizeitTest extends TestCase
         $this->assertSame([$leiter->id], Freizeitmail::freizeitleiter($this->freizeit));
         $optionen = Freizeitmail::empfaengerOptionen($this->freizeit);
         $this->assertSame('Max Muster (Freizeitleiter) – max@example.org', $optionen[$leiter->id]);
-        $this->assertStringEndsWith('– keine Mailadresse', $optionen[$ohne->id]);
+        $this->assertStringEndsWith('– keine E-Mail-Adresse', $optionen[$ohne->id]);
 
         $text = Freizeitmail::text($this->freizeit);
         $this->assertStringContainsString('Derzeit sind 2 Teilnehmer angemeldet und sind 3 Mitarbeiter eingetragen.', $text);
@@ -295,7 +295,7 @@ class MailsAusDerFreizeitTest extends TestCase
         $liste = new TeilnehmerlisteGruppenanmeldung($this->freizeit, (string) $baeren->id);
         $this->assertSame(['Tina'], array_column($liste->datensaetze(), 'Vorname'));
         $this->assertSame('Teilnehmerliste der Gruppe „Bären“', $liste->ueberschrift());
-        $this->assertStringEndsWith('(keine Mailadresse)', Freizeitmail::gruppenMitLeiter($this->freizeit)[$leer->id]);
+        $this->assertStringEndsWith('(keine E-Mail-Adresse)', Freizeitmail::gruppenMitLeiter($this->freizeit)[$leer->id]);
 
         Livewire::test(FreizeitBearbeiten::class, ['record' => $this->freizeit->id])
             ->mountAction('mailGruppenleiter')

@@ -32,7 +32,7 @@ use Throwable;
  *
  * 1. Anfragen: Munus lädt Person, Kontaktdaten und Aufgaben einer Gemeindezuordnung mit einem
  *    neuen Zugangscode hoch (persgmdeintragen, pgmaeintragen) und schickt der Person eine Mail
- *    mit drei Links: aktuell, ändern, arbeitet nicht mehr mit. Mailadressen mit der Sperre
+ *    mit drei Links: aktuell, ändern, arbeitet nicht mehr mit. E-Mail-Adressen mit der Sperre
  *    „Keine Mitarbeiteraktualisierung“ werden übergangen.
  * 2. Abholen (persgmdexport, persgmdimportiert): „aktuell“ vermerkt das Datum, „arbeitet nicht
  *    mehr mit“ beendet die Zuordnung und ihre Aufgaben (wie Munus 1), ohne Rückmeldung nach vier
@@ -56,7 +56,7 @@ class Mitarbeiteraktualisierung
         ."Ich arbeite in der Gemeinde nicht mehr mit:\n{Link_nicht_mehr_aktuell}\n\nVielen Dank für Deine Mithilfe!";
 
     /** Bereiche einer Änderung => Bezeichnung */
-    public const BEREICHE = ['person' => 'Persönliche Angaben', 'adresse' => 'Anschrift', 'email' => 'Mailadresse',
+    public const BEREICHE = ['person' => 'Persönliche Angaben', 'adresse' => 'Anschrift', 'email' => 'E-Mail-Adresse',
         'telefon' => 'Telefon', 'handy' => 'Handy', 'aufgaben' => 'Aufgaben'];
 
     private const PERSONENFELDER = ['geburtsname' => 'Geburtsname', 'weitere_vornamen' => 'Weitere Vornamen',
@@ -81,10 +81,10 @@ class Mitarbeiteraktualisierung
         }
         $mail = self::mailadresse($person);
         if ($mail === null) {
-            return 'Die Person hat keine aktuelle Mailadresse.';
+            return 'Die Person hat keine aktuelle E-Mail-Adresse.';
         }
         if ($mail->sperre_mitarbeiteraktualisierung) {
-            return 'Die Mailadresse ist für die Mitarbeiteraktualisierung gesperrt.';
+            return 'Die E-Mail-Adresse ist für die Mitarbeiteraktualisierung gesperrt.';
         }
 
         return null;
@@ -356,7 +356,7 @@ class Mitarbeiteraktualisierung
         $alt = (string) self::mailadresse($person)?->adresse;
         $neu = (string) ($d['email']['adresse'] ?? '');
         if ($neu !== '' && mb_strtolower($alt) !== mb_strtolower($neu)) {
-            $bereiche['email'][] = ['feld' => 'Mailadresse', 'alt' => $alt, 'neu' => $neu];
+            $bereiche['email'][] = ['feld' => 'E-Mail-Adresse', 'alt' => $alt, 'neu' => $neu];
         }
         $nummern = self::rufnummern($person);
         foreach (['telefon' => 'Telefon', 'handy' => 'Handy'] as $art => $bezeichnung) {
@@ -507,7 +507,7 @@ class Mitarbeiteraktualisierung
         }
     }
 
-    /** Aktuelle Mailadresse der Person (dieselbe, an die Serienmails gehen) */
+    /** Aktuelle E-Mail-Adresse der Person (dieselbe, an die Serienmails gehen) */
     public static function mailadresse(Person $person): ?Emailadresse
     {
         $kontakt = self::kontakt($person->emailadressen(), 'emailadressen');

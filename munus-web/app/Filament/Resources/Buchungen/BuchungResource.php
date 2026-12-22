@@ -6,6 +6,7 @@ use App\Filament\Aktionen\Vorlagenaktionen;
 use App\Filament\Formular\Auswahlfeld;
 use App\Filament\Formular\Auswahlliste;
 use App\Filament\Resources\Buchungen\Seiten\BuchungenVerwalten;
+use App\Filament\Stammdaten\Sprung;
 use App\Models\Anmeldung;
 use App\Models\Buchung;
 use App\Models\Buchungsart;
@@ -416,6 +417,7 @@ class BuchungResource extends Resource
     public static function zeilenaktionen(?Closure $formular = null): array
     {
         return [
+            Sprung::zurPerson(fn (Buchung $record): ?Person => $record->person ?? $record->anmeldung?->person),
             Vorlagenaktionen::belegaufkleber(),
             EditAction::make()->iconButton()->modalWidth(Width::SixExtraLarge)
                 ->when($formular !== null, fn (EditAction $aktion): EditAction => $aktion->schema($formular))

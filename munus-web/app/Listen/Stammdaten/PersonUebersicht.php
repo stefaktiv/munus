@@ -89,7 +89,7 @@ class PersonUebersicht extends Stammdatenliste
         }
         foreach ($p->emailadressen()->wherePivot('inaktuell', false)->where('emailadressen.aktuell', true)->get() as $m) {
             /** @var Emailadresse $m */
-            $zeile('Kontakt', 'Mailadresse', $m->adresse);
+            $zeile('Kontakt', 'E-Mail-Adresse', $m->adresse);
         }
 
         foreach (PersonGemeinde::query()->where('person_id', $p->id)->where('inaktuell', false)->with(['gemeinde', 'aufgaben'])->get() as $g) {

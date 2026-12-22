@@ -144,7 +144,7 @@ class Listenanforderungen
         $empfaenger = Freizeitmail::mitarbeiter($freizeit)->whereIn('id', Freizeitmail::freizeitleiter($freizeit))
             ->map(fn (Anmeldung $a) => Empfaengerauswahl::person($a->person, false, $freizeit->bezeichnung()))->values();
         if (Serienmail::mitMailadresse($empfaenger)->isEmpty()) {
-            return $stand(Listenanforderung::FEHLER, 'Die Freizeit hat keinen Freizeitleiter mit Mailadresse.');
+            return $stand(Listenanforderung::FEHLER, 'Die Freizeit hat keinen Freizeitleiter mit E-Mail-Adresse.');
         }
 
         try {

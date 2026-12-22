@@ -118,7 +118,7 @@ class DatensicherungTest extends TestCase
 
         $zeilen = explode("\n", trim(str_replace("\u{FEFF}", '', $inhalt)));
         $this->assertCount(2, $zeilen);
-        $this->assertSame('Mailadresse;Anrede;Vorname;Nachname;Name;Gemeinde', $zeilen[0]);
+        $this->assertSame('E-Mail-Adresse;Anrede;Vorname;Nachname;Name;Gemeinde', $zeilen[0]);
         $this->assertSame('max@example.org;"Lieber Max";Max;Muster;"Max Muster";Musterstadt', $zeilen[1]);
     }
 

@@ -2,7 +2,7 @@
 
 namespace App\Listen;
 
-/** Munus 1: Bericht 52 „Mitarbeiterliste mit E-Mailadressen“. */
+/** Munus 1: Bericht 52 „Mitarbeiterliste mit E-Mail-Adressen“. */
 class MitarbeiterlisteEmail extends MitarbeiterlisteGrundlage
 {
     public static function nummer(): ?int
@@ -12,7 +12,7 @@ class MitarbeiterlisteEmail extends MitarbeiterlisteGrundlage
 
     public static function titel(): string
     {
-        return 'Mitarbeiterliste mit Mailadressen';
+        return 'Mitarbeiterliste mit E-Mail-Adressen';
     }
 
     public function spalten(): array
@@ -25,7 +25,7 @@ class MitarbeiterlisteEmail extends MitarbeiterlisteGrundlage
             new Spalte('Straße, Nr.', 2625, 'Straße, Nr.'),
             new Spalte('PLZ, Ort', 2220, 'PLZ, Ort'),
             new Spalte('Rufnummer', 1815, 'Telefon'),
-            new Spalte('Mailadresse', 3495, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 3495, 'E-Mail'),
         ];
     }
 }

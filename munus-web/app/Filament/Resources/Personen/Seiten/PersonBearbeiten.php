@@ -39,7 +39,8 @@ class PersonBearbeiten extends EditRecord
 
                         return response()->streamDownload(fn () => print ($inhalt), Datenauskunft::zipDateiname($record), ['Content-Type' => 'application/zip']);
                     }),
-                Datenschutz::anonymisierenAktion()->after(fn () => $this->redirect(PersonResource::getUrl('edit', ['record' => $this->getRecord()]))),
+                Datenschutz::anonymisierenAktion()->after(fn () => $this->redirect(Person::query()->whereKey($this->getRecord()->getKey())->exists()
+                    ? PersonResource::getUrl('edit', ['record' => $this->getRecord()]) : PersonResource::getUrl('index'))),
             ])->label('Datenschutz')->icon(Heroicon::OutlinedShieldCheck)->button()->color('gray')
                 ->visible(fn (): bool => (bool) auth()->user()?->darf('datenschutz')),
             DeleteAction::make()->before(fn (DeleteAction $action, Person $record) => Loeschsperre::pruefen($action, $record)),

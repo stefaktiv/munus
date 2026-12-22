@@ -104,7 +104,7 @@ class Fuehrungszeugnisanforderung
     }
 
     /**
-     * Legt den Versand an: eine Mail je Person mit Mailadresse, mit persönlichem PDF.
+     * Legt den Versand an: eine Mail je Person mit E-Mail-Adresse, mit persönlichem PDF.
      *
      * @param  Collection<int, Person>  $personen
      */
@@ -112,7 +112,7 @@ class Fuehrungszeugnisanforderung
     {
         $empfaenger = Serienmail::mitMailadresse(self::empfaenger($personen));
         if ($empfaenger->isEmpty()) {
-            throw ValidationException::withMessages(['personen' => 'Keine der ausgewählten Personen hat eine Mailadresse.']);
+            throw ValidationException::withMessages(['personen' => 'Keine der ausgewählten Personen hat eine E-Mail-Adresse.']);
         }
         $nachId = $personen->keyBy('id');
         $werte = [];

@@ -183,7 +183,7 @@ final class Datenauskunft
         ], fn (array $z): bool => $z[1] !== ''))];
 
         $kontakte = [['Art', 'Angabe']];
-        foreach (['adressen' => 'Adresse', 'rufnummern' => 'Rufnummer', 'emailadressen' => 'Mailadresse', 'konten' => 'Konto'] as $beziehung => $art) {
+        foreach (['adressen' => 'Adresse', 'rufnummern' => 'Rufnummer', 'emailadressen' => 'E-Mail-Adresse', 'konten' => 'Konto'] as $beziehung => $art) {
             foreach ($p->{$beziehung}()->get() as $k) {
                 $kontakte[] = [$art, $k instanceof Konto ? trim(($k->inhaber ? $k->inhaber.', ' : '').'IBAN '.Konto::ibanFormatiert($k->iban)) : $k->bezeichnung()];
             }
@@ -246,7 +246,7 @@ final class Datenauskunft
         }
         $a['Termine im Kalender'] = $termine;
 
-        $abos = [['Newsletter', 'Mailadresse', 'Seit', 'Bis']];
+        $abos = [['Newsletter', 'E-Mail-Adresse', 'Seit', 'Bis']];
         foreach ($p->emailadressen()->get() as $mail) {
             foreach ($mail->newsletterabos()->with('newsletter')->orderBy('id')->get() as $abo) {
                 $abos[] = [(string) $abo->newsletter?->titel, $mail->adresse, $datum($abo->beginn), $datum($abo->ende)];

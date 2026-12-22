@@ -9,7 +9,7 @@ use Illuminate\Database\Eloquent\Relations\Relation;
 use Illuminate\Support\Facades\DB;
 
 /**
- * Gemeinsame Grundlage von Adresse, Rufnummer, Mailadresse und Konto. Jedes Kontaktdatum ist
+ * Gemeinsame Grundlage von Adresse, Rufnummer, E-Mail-Adresse und Konto. Jedes Kontaktdatum ist
  * ein eigener Datensatz und kann mehreren Inhabern zugeordnet sein (Tabelle <ART>_inhaber).
  */
 abstract class Kontaktdatum extends Modell
@@ -90,7 +90,17 @@ abstract class Kontaktdatum extends Modell
      */
     public function inhaberliste(?Modell $ausser = null): array
     {
-        $namen = [];
+        return array_map(fn (array $i): string => $i['art'].': '.$i['name'], $this->inhabereintraege($ausser));
+    }
+
+    /**
+     * Inhaber mit Art (Person, Gemeinde …) und Namen, ohne den angegebenen.
+     *
+     * @return list<array{typ: string, art: string, name: string}>
+     */
+    public function inhabereintraege(?Modell $ausser = null): array
+    {
+        $liste = [];
         $zeilen = DB::table(static::zuordnungstabelle())->where(static::ART.'_id', $this->getKey())
             ->orderBy('inhaber_typ')->orderBy('inhaber_id')->get(['inhaber_typ', 'inhaber_id']);
 
@@ -100,11 +110,11 @@ abstract class Kontaktdatum extends Modell
                 continue;
             }
             $inhaber = $klasse ? $klasse::query()->withoutGlobalScopes()->find($zeile->inhaber_id) : null;
-            $namen[] = config('munus.inhabertypen.'.$zeile->inhaber_typ, $zeile->inhaber_typ).': '
-                .($inhaber?->protokollhinweis() ?? '(nicht mehr vorhanden)');
+            $liste[] = ['typ' => $zeile->inhaber_typ, 'art' => config('munus.inhabertypen.'.$zeile->inhaber_typ, $zeile->inhaber_typ),
+                'name' => $inhaber?->protokollhinweis() ?? '(nicht mehr vorhanden)'];
         }
 
-        return $namen;
+        return $liste;
     }
 
     public function protokollhinweis(): string

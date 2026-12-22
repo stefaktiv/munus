@@ -18,7 +18,7 @@ use Illuminate\Validation\ValidationException;
 use SensitiveParameter;
 
 /**
- * Anmeldung mit Mailadresse und Kennwort oder mit Passkey (App\Sicherheit\Passkeys). Die Spalte
+ * Anmeldung mit E-Mail-Adresse und Kennwort oder mit Passkey (App\Sicherheit\Passkeys). Die Spalte
  * heißt „emailadresse“, nicht „email“.
  */
 class Anmeldung extends Login
@@ -71,7 +71,7 @@ class Anmeldung extends Login
         $feld = parent::getEmailFormComponent();
 
         // „webauthn“ lässt den Browser gespeicherte Passkeys im Feld vorschlagen
-        return $feld->label('Mailadresse')->validationAttribute('Mailadresse')
+        return $feld->label('E-Mail-Adresse')->validationAttribute('E-Mail-Adresse')
             ->extraInputAttributes(['autocomplete' => 'username webauthn']);
     }
 

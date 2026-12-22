@@ -309,7 +309,7 @@ class Personenimport extends Page
         return response()->streamDownload(function (): void {
             $handle = fopen('php://output', 'w');
             fwrite($handle, "\u{FEFF}");
-            fputcsv($handle, ['Nachname', 'Vorname', 'Geburtsdatum', 'Geschlecht', 'Straße', 'PLZ', 'Ort', 'Telefon', 'Mobil', 'Mailadresse', 'Hinweis'], ';', '"', '');
+            fputcsv($handle, ['Nachname', 'Vorname', 'Geburtsdatum', 'Geschlecht', 'Straße', 'PLZ', 'Ort', 'Telefon', 'Mobil', 'E-Mail-Adresse', 'Hinweis'], ';', '"', '');
             fputcsv($handle, ['Muster', 'Max', '01.02.2012', 'm', 'Musterstraße 1', '77777', 'Musterstadt', '07777 123456', '0170 1234567', 'max@example.org', ''], ';', '"', '');
             fclose($handle);
         }, 'vorlage-personenimport.csv', ['Content-Type' => 'text/csv; charset=UTF-8']);

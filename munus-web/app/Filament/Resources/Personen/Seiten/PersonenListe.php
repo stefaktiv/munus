@@ -3,71 +3,169 @@
 namespace App\Filament\Resources\Personen\Seiten;
 
 use App\Filament\Resources\Personen\PersonResource;
+use App\Filament\Stammdaten\Bausteine;
+use App\Filament\Stammdaten\OhnePfad;
 use App\Models\Adresse;
 use App\Models\Anmeldung;
 use App\Models\Freizeit;
+use App\Models\Person;
 use Filament\Actions\Action;
-use Filament\Actions\CreateAction;
 use Filament\Forms\Components\DatePicker;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Resources\Pages\ListRecords;
+use Filament\Schemas\Components\Actions;
+use Filament\Schemas\Components\EmbeddedSchema;
+use Filament\Schemas\Components\EmbeddedTable;
+use Filament\Schemas\Components\Flex;
+use Filament\Schemas\Components\Grid;
+use Filament\Schemas\Components\RenderHook;
 use Filament\Schemas\Components\Section;
+use Filament\Schemas\Schema;
+use Filament\Support\Enums\Width;
+use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Enums\FiltersLayout;
+use Filament\Tables\Filters\BaseFilter;
 use Filament\Tables\Filters\Filter;
 use Filament\Tables\Table;
+use Filament\View\PanelsRenderHook;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Carbon;
+use Livewire\Attributes\Session;
 
 /**
  * Personen beginnen mit einer Suchmaske: Die Trefferliste erscheint erst, wenn ein Suchfeld oder
- * ein Filter (Geschlecht, Gemeinde, Verband, Zielgruppe) ausgefüllt ist. So sieht man nur die gesuchten Personen.
+ * ein Filter (Ort, Gemeinde, Verband, Zielgruppe) ausgefüllt ist. So sieht man nur die gesuchten Personen.
  */
 class PersonenListe extends ListRecords
 {
+    use OhnePfad;
+
     protected static string $resource = PersonResource::class;
 
     /** Felder der Suchmaske; die Auswahlfilter darunter zählen ebenfalls als Suchkriterium. */
-    public const FILTER_MIT_WERT = ['geschlecht', 'gemeinde', 'verband'];
+    public const FILTER_MIT_WERT = ['gemeinde', 'verband'];
 
     /** Felder der Zielgruppe, die als Suchkriterium zählen (Stichtag und „als“ haben Vorgaben). */
     public const ZIELGRUPPE_FELDER = ['alter_von', 'alter_bis', 'bundesland', 'regierungsbezirk', 'kreis', 'teilnahme'];
 
+    /** Eingabetaste in einem Suchfeld startet die Suche */
+    private const MIT_ENTER_SUCHEN = ['x-on:keydown.enter.prevent' => '$wire.personenSuchen()'];
+
+    /** Felder der Suchmaske über der Liste */
+    public const SUCHFELDER = ['vorname', 'nachname', 'geburtsdatum', 'geschlecht'];
+
+    /** Weitere Filter hinter dem Filtersymbol (die Zielgruppe folgt darunter) */
+    private const WEITERE_FILTER = ['ort', 'gemeinde', 'verband', 'anonymisiert', 'trashed'];
+
+    /** Eingabe in der Suchmaske */
+    public array $suchfelder = [];
+
+    /** Zuletzt gesuchte Werte; gelten für die Trefferliste, bis erneut gesucht wird */
+    #[Session(key: 'personen.suche')]
+    public array $gesucht = [];
+
+    public function mount(): void
+    {
+        parent::mount();
+        $this->getSchema('suchmaske')->fill(array_intersect_key($this->gesucht, array_flip(self::SUCHFELDER)));
+    }
+
     protected function getHeaderActions(): array
     {
-        return [CreateAction::make()];
+        return [];
+    }
+
+    public function content(Schema $schema): Schema
+    {
+        return $schema->components([
+            EmbeddedSchema::make('suchmaske'),
+            $this->getTabsContentComponent(),
+            RenderHook::make(PanelsRenderHook::RESOURCE_PAGES_LIST_RECORDS_TABLE_BEFORE),
+            EmbeddedTable::make(),
+            RenderHook::make(PanelsRenderHook::RESOURCE_PAGES_LIST_RECORDS_TABLE_AFTER),
+        ]);
+    }
+
+    /**
+     * Oben nur die Eckdaten der Person wie in Munus 1, daneben Suchen, Person erstellen und
+     * Suchfelder leeren. Alles Weitere grenzt die Trefferliste über das Filtersymbol ein.
+     */
+    public function suchmaske(Schema $schema): Schema
+    {
+        return $schema->statePath('suchfelder')->components([
+            Section::make()->compact()->schema([
+                Flex::make([
+                    Grid::make(['default' => 1, 'sm' => 2, 'lg' => 4])->schema([
+                        TextInput::make('vorname')->label('Vorname')->extraInputAttributes(self::MIT_ENTER_SUCHEN),
+                        TextInput::make('nachname')->label('Nachname')->extraInputAttributes(self::MIT_ENTER_SUCHEN),
+                        TextInput::make('geburtsdatum')->label('Geburtsdatum')->placeholder('TT.MM.JJJJ')
+                            ->hintIcon(Heroicon::OutlinedInformationCircle, 'Auch nur Tag und Monat (TT.MM.) oder nur das Jahr (JJJJ)')
+                            ->extraInputAttributes(self::MIT_ENTER_SUCHEN),
+                        Bausteine::katalogfeld('geschlecht', 'Geschlecht', Person::KATALOG_GESCHLECHT)->placeholder('Alle'),
+                    ]),
+                    Actions::make([
+                        Action::make('suchen')->label('Suchen')->icon(Heroicon::OutlinedMagnifyingGlass)->action('personenSuchen'),
+                        Action::make('personErstellen')->label('Person erstellen')->icon(Heroicon::OutlinedUserPlus)->color('gray')
+                            ->visible(fn (): bool => PersonResource::canCreate())
+                            ->action(fn (PersonenListe $livewire) => $livewire->redirect(PersonResource::getUrl('create', self::vorbelegung(
+                                $livewire->suchfelder, $livewire->tableFilters['ort']['ort'] ?? null)))),
+                        Action::make('suchfelderLeeren')->label('Suchfelder leeren')->icon(Heroicon::OutlinedXMark)->color('gray')
+                            ->iconButton()->tooltip('Suchfelder leeren')->action('suchfelderLeeren'),
+                    ])->key('suchknoepfe')->grow(false)->verticallyAlignEnd(),
+                ])->from('lg'),
+            ]),
+        ]);
+    }
+
+    public function personenSuchen(): void
+    {
+        $this->gesucht = array_filter($this->getSchema('suchmaske')->getState(), fn (mixed $w): bool => filled($w));
+        $this->resetPage();
+        $this->flushCachedTableRecords();
+    }
+
+    public function suchfelderLeeren(): void
+    {
+        $this->getSchema('suchmaske')->fill();
+        $this->personenSuchen();
     }
 
     public function table(Table $table): Table
     {
+        $filter = array_filter($table->getFilters(), fn (BaseFilter $f): bool => $f->getName() !== 'geschlecht');
+
         return parent::table($table)
-            ->filters([self::suchfilter(), ...$table->getFilters(), self::zielgruppenfilter()])
-            ->filtersLayout(FiltersLayout::AboveContent)
-            ->filtersFormColumns(['default' => 1, 'sm' => 2, 'lg' => 5])
-            ->filtersFormSchema(null)
+            ->filters([...array_values($filter), self::ortfilter(), self::zielgruppenfilter()])
+            ->filtersLayout(FiltersLayout::Modal)
+            ->filtersFormWidth(Width::FourExtraLarge)
+            ->filtersFormColumns(['default' => 1, 'sm' => 2, 'lg' => 3])
+            ->filtersFormSchema(fn (array $filters): array => [
+                Grid::make(['default' => 1, 'sm' => 2, 'lg' => 3])->columnSpanFull()
+                    ->schema(array_values(array_filter(array_map(fn (string $n) => $filters[$n] ?? null, self::WEITERE_FILTER)))),
+                ...array_values(array_filter([$filters['zielgruppe'] ?? null])),
+            ])
             ->deferFilters()
-            ->filtersApplyAction(fn (Action $action): Action => $action->label('Suchen'))
-            ->filtersResetAction(fn (Action $action): Action => $action->label('Suchfelder leeren'))
             ->persistFiltersInSession()
             ->persistSearchInSession()
-            ->modifyQueryUsing(fn (Builder $query): Builder => $this->suchkriterienGesetzt() ? $query : $query->whereRaw('1 = 0'))
+            ->modifyQueryUsing(fn (Builder $query): Builder => ! $this->suchkriterienGesetzt() ? $query->whereRaw('1 = 0')
+                : self::suchen($query, $this->gesucht)->when(filled($this->gesucht['geschlecht'] ?? null),
+                    fn (Builder $q) => $q->where('geschlecht', $this->gesucht['geschlecht'])))
             ->emptyStateHeading(fn (): string => $this->suchkriterienGesetzt() ? 'Keine Person gefunden' : 'Bitte Suchkriterien eingeben')
             ->emptyStateDescription(fn (): ?string => $this->suchkriterienGesetzt() ? null
                 : 'Die Trefferliste erscheint, sobald ein Suchfeld ausgefüllt und „Suchen“ geklickt ist.')
             ->emptyStateIcon('heroicon-o-magnifying-glass');
     }
 
-    /** Ist mindestens ein Suchfeld, ein Auswahlfilter oder die Suche über der Liste ausgefüllt? */
+    /** Ist ein Suchfeld, ein Filter oder die Suche über der Liste ausgefüllt? */
     public function suchkriterienGesetzt(): bool
     {
-        if (filled($this->tableSearch ?? null)) {
+        if (filled($this->tableSearch ?? null) || $this->gesucht !== []) {
             return true;
         }
         $filter = $this->tableFilters ?? [];
-        foreach ($filter['suche'] ?? [] as $wert) {
-            if (filled($wert)) {
-                return true;
-            }
+        if (filled($filter['ort']['ort'] ?? null)) {
+            return true;
         }
         foreach (self::ZIELGRUPPE_FELDER as $feld) {
             if (filled($filter['zielgruppe'][$feld] ?? null)) {
@@ -83,25 +181,39 @@ class PersonenListe extends ListRecords
         return false;
     }
 
-    public static function suchfilter(): Filter
+    /**
+     * Suchfelder als Vorbelegung für „Person erstellen“: ohne Sternchen; das Geburtsdatum nur
+     * vollständig, Ort oder PLZ als Vorschlag für die erste Adresse.
+     *
+     * @param  array<string, mixed>  $felder
+     * @return array<string, string>
+     */
+    public static function vorbelegung(array $felder, ?string $ort = null): array
     {
-        return Filter::make('suche')
-            ->schema([
-                TextInput::make('id')->label('ID')->integer(),
-                TextInput::make('vorname')->label('Vorname'),
-                TextInput::make('nachname')->label('Nachname'),
-                TextInput::make('geburtsdatum')->label('Geburtsdatum')->placeholder('TT.MM.JJJJ, TT.MM. oder JJJJ'),
-                TextInput::make('ort')->label('Ort oder PLZ'),
-            ])
-            ->columns(['default' => 1, 'sm' => 2, 'lg' => 5])
-            ->columnSpanFull()
-            ->query(fn (Builder $query, array $data): Builder => self::suchen($query, $data))
-            ->indicateUsing(function (array $data): array {
-                $namen = ['id' => 'ID', 'vorname' => 'Vorname', 'nachname' => 'Nachname', 'geburtsdatum' => 'Geburtsdatum', 'ort' => 'Ort'];
+        $text = fn (mixed $wert): string => trim((string) preg_replace('/\s+/', ' ', str_replace('*', '', (string) $wert)));
+        $daten = [
+            'vorname' => $text($felder['vorname'] ?? ''),
+            'nachname' => $text($felder['nachname'] ?? ''),
+            'geschlecht' => (string) ($felder['geschlecht'] ?? ''),
+            'ort' => $text($ort ?? ''),
+        ];
+        $datum = trim((string) ($felder['geburtsdatum'] ?? ''));
+        if (preg_match('/^\d{1,2}\.\d{1,2}\.\d{4}$/', $datum)) {
+            try {
+                $daten['geburtsdatum'] = Carbon::createFromFormat('!d.m.Y', $datum)->toDateString();
+            } catch (\Throwable) {
+            }
+        }
 
-                return collect($namen)->filter(fn (string $n, string $feld): bool => filled($data[$feld] ?? null))
-                    ->map(fn (string $n, string $feld): string => $n.': '.$data[$feld])->values()->all();
-            });
+        return array_filter($daten, fn (string $w): bool => $w !== '');
+    }
+
+    public static function ortfilter(): Filter
+    {
+        return Filter::make('ort')
+            ->schema([TextInput::make('ort')->label('Ort oder PLZ')])
+            ->query(fn (Builder $query, array $data): Builder => self::suchen($query, ['ort' => $data['ort'] ?? null]))
+            ->indicateUsing(fn (array $data): array => filled($data['ort'] ?? null) ? ['Ort: '.$data['ort']] : []);
     }
 
     /** @param  array<string, mixed>  $data */
@@ -109,9 +221,6 @@ class PersonenListe extends ListRecords
     {
         $muster = fn (string $wert): string => str_replace(['%', '_', '*'], ['\%', '\_', '%'], trim($wert)).'%';
 
-        if (filled($data['id'] ?? null)) {
-            $query->whereKey((int) $data['id']);
-        }
         if (filled($data['vorname'] ?? null)) {
             $m = $muster($data['vorname']);
             $query->where(fn (Builder $q) => $q->where('vorname', 'like', $m)->orWhere('rufname', 'like', $m));
@@ -157,21 +266,20 @@ class PersonenListe extends ListRecords
         return Filter::make('zielgruppe')
             ->schema([
                 Section::make('Zielgruppe')->description('Alter, Region und frühere Teilnahme, z. B. für Werbung per Serienmail oder Etiketten')
-                    ->collapsible()->collapsed()
-                    ->columns(['default' => 1, 'sm' => 2, 'lg' => 6])
+                    ->compact()->columns(['default' => 1, 'sm' => 2, 'lg' => 3])
                     ->schema([
                         TextInput::make('alter_von')->label('Alter von')->integer()->minValue(0)->maxValue(120),
                         TextInput::make('alter_bis')->label('Alter bis')->integer()->minValue(0)->maxValue(120),
                         DatePicker::make('stichtag')->label('Alter am')->native(false)->displayFormat('d.m.Y')
                             ->placeholder('heute'),
-                        Select::make('bundesland')->label('Bundesland')->options(fn (): array => $region('bundesland')),
-                        Select::make('regierungsbezirk')->label('Bezirk')->options(fn (): array => $region('regierungsbezirk')),
-                        Select::make('kreis')->label('Kreis')->searchable()->options(fn (): array => $region('kreis')),
-                        Select::make('teilnahme')->label('Frühere Teilnahme')
+                        Select::make('bundesland')->label('Bundesland')->placeholder('Alle')->options(fn (): array => $region('bundesland')),
+                        Select::make('regierungsbezirk')->label('Bezirk')->placeholder('Alle')->options(fn (): array => $region('regierungsbezirk')),
+                        Select::make('kreis')->label('Kreis')->placeholder('Alle')->searchable()->options(fn (): array => $region('kreis')),
+                        Select::make('teilnahme')->label('Frühere Teilnahme')->placeholder('Egal')
                             ->options(['ja' => 'War dabei', 'nein' => 'War nicht dabei']),
                         Select::make('teilnahme_als')->label('als')->selectablePlaceholder(false)->default('alle')
                             ->options(['alle' => 'Teilnehmer oder Mitarbeiter', 'teilnehmer' => 'Teilnehmer', 'mitarbeiter' => 'Mitarbeiter']),
-                        Select::make('teilnahme_freizeit')->label('an der Freizeit')->searchable()
+                        Select::make('teilnahme_freizeit')->label('an der Freizeit')->placeholder('Alle')->searchable()
                             ->options(fn (): array => Freizeit::query()->orderByDesc('beginn')->get()
                                 ->mapWithKeys(fn (Freizeit $f): array => [$f->id => $f->titel.($f->beginn ? ' ('.$f->beginn->format('d.m.Y').')' : '')])->all()),
                         DatePicker::make('teilnahme_von')->label('Beginn ab')->native(false)->displayFormat('d.m.Y'),

@@ -62,7 +62,7 @@ class GemeindenAdressen extends Uebersichtsliste
             new Spalte('PLZ', 700, 'PLZ'),
             new Spalte('Ort', 1800, 'Ort'),
             new Spalte('Telefon', 1800, 'Telefon'),
-            new Spalte('Mailadresse', 2600, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 2600, 'E-Mail'),
             new Spalte('Verband', 2000, 'Verband'),
             new Spalte('Konfession', 1500, 'Konfession'),
         ];

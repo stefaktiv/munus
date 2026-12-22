@@ -2,7 +2,7 @@
 
 namespace App\Listen;
 
-/** Munus 1: Bericht 51 „Mitarbeiterliste“ (Standard ohne Mailadressen). */
+/** Munus 1: Bericht 51 „Mitarbeiterliste“ (Standard ohne E-Mail-Adressen). */
 class Mitarbeiterliste extends MitarbeiterlisteGrundlage
 {
     public static function nummer(): ?int

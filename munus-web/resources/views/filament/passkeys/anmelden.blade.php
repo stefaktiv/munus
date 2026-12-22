@@ -3,7 +3,7 @@
         async init() {
             if (! this.unterstuetzt) return;
             await this.laden();
-            // Passkey schon beim Klick in das Feld „Mailadresse“ anbieten, wo der Browser das kann
+            // Passkey schon beim Klick in das Feld „E-Mail-Adresse“ anbieten, wo der Browser das kann
             if (PublicKeyCredential.isConditionalMediationAvailable && await PublicKeyCredential.isConditionalMediationAvailable()) {
                 this.bedingt = new AbortController();
                 this.fragen('conditional', this.bedingt.signal);

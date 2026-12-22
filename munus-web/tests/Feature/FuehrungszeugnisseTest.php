@@ -5,7 +5,7 @@ namespace Tests\Feature;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitBearbeiten;
 use App\Filament\Resources\Fuehrungszeugnisse\FuehrungszeugnisResource;
 use App\Filament\Resources\Fuehrungszeugnisse\Seiten\FuehrungszeugnisseVerwalten;
-use App\Filament\Verknuepfungen\AnmeldungenRelationManager;
+use App\Filament\Verknuepfungen\MitarbeiterRelationManager;
 use App\Filament\Widgets\OffeneFuehrungszeugnisEntscheidungen;
 use App\Models\Anmeldung;
 use App\Models\Benutzer;
@@ -147,14 +147,14 @@ class FuehrungszeugnisseTest extends TestCase
     public function test_befreien_nur_mit_recht(): void
     {
         $max = $this->mitarbeiter('Max');
-        Livewire::test(AnmeldungenRelationManager::class, $this->parameter())->set('activeTab', 'mitarbeiter')
+        Livewire::test(MitarbeiterRelationManager::class, $this->parameter())
             ->assertActionVisible(TestAction::make('befreien')->table($max))
             ->callAction(TestAction::make('befreien')->table($max))
             ->assertNotified('Befreit');
         $this->assertTrue($max->fresh()->fuehrungszeugnis_befreit);
 
         $this->anmelden('mitarbeiter');
-        Livewire::test(AnmeldungenRelationManager::class, $this->parameter())->set('activeTab', 'mitarbeiter')
+        Livewire::test(MitarbeiterRelationManager::class, $this->parameter())
             ->assertActionHidden(TestAction::make('befreiungAufheben')->table($max));
     }
 
@@ -196,7 +196,7 @@ class FuehrungszeugnisseTest extends TestCase
         $max = $this->mitarbeiter('Max');
         $anna = $this->mitarbeiter('Anna');
 
-        Livewire::test(AnmeldungenRelationManager::class, $this->parameter())->set('activeTab', 'mitarbeiter')
+        Livewire::test(MitarbeiterRelationManager::class, $this->parameter())
             ->selectTableRecords([$max->id, $anna->id])
             ->callAction(TestAction::make('qualifikation')->table()->bulk(), ['art' => 1100])
             ->assertHasNoFormErrors()

@@ -117,7 +117,7 @@ final class Personenbrief
     }
 
     /**
-     * Je Person mit Mailadresse eine Mail mit dem Schreiben als PDF.
+     * Je Person mit E-Mail-Adresse eine Mail mit dem Schreiben als PDF.
      *
      * @param  Collection<int, Person>  $personen
      */
@@ -138,7 +138,7 @@ final class Personenbrief
                 'daten' => self::pdf(collect([$person]), $schluessel, $benutzer, false)]];
         }
         if ($empfaenger->isEmpty()) {
-            throw ValidationException::withMessages(['personen' => 'Keine der ausgewählten Personen hat eine Mailadresse.']);
+            throw ValidationException::withMessages(['personen' => 'Keine der ausgewählten Personen hat eine E-Mail-Adresse.']);
         }
         $kreis = Schreiben::bezeichnung($schluessel).': '.($empfaenger->count() === 1 ? $empfaenger->first()->name : $empfaenger->count().' Personen');
         $versand = Serienmail::versandAnlegen($empfaenger, $vorlage->betreff, $vorlage->mailtext, [], $benutzer, $kreis,

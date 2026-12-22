@@ -58,7 +58,7 @@ docker compose exec munus gosu application php artisan munus:benutzer-anlegen
 
 Auf einer Synology ohne SSH: Container Manager → Container → `munus-munus-1` → Terminal →
 Erstellen, dann `gosu application php artisan munus:benutzer-anlegen` eingeben. Abgefragt
-werden Vorname, Nachname, Mailadresse (Anmeldename) und ein Startkennwort, das bei der ersten
+werden Vorname, Nachname, E-Mail-Adresse (Anmeldename) und ein Startkennwort, das bei der ersten
 Anmeldung geändert werden muss. Danach `MUNUS_ADRESSE` im Browser aufrufen und anmelden.
 
 ## 5. Verschlüsselt mit https (empfohlen)

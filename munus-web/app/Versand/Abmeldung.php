@@ -8,7 +8,7 @@ use App\Online\Verbindung;
  * Abmeldung von Newslettern mit einem Klick (RFC 8058): Jede Mail, die als Newsletter verschickt
  * wird, erhält am Ende einen Hinweis mit Abmeldelink und die Köpfe „List-Unsubscribe“ und
  * „List-Unsubscribe-Post“, damit Mailprogramme eine Abmeldeschaltfläche zeigen. Der Link führt auf
- * newsletterabmeldung.php der Onlinekomponente und ist je Mailadresse mit dem gemeinsamen
+ * newsletterabmeldung.php der Onlinekomponente und ist je E-Mail-Adresse mit dem gemeinsamen
  * Schlüssel signiert; dort genügt ein Klick ohne weitere Eingabe. Die Sperre kommt beim nächsten
  * Abholen nach Munus. Ohne Onlinekomponente bittet der Hinweis um eine Antwort auf die Mail.
  */

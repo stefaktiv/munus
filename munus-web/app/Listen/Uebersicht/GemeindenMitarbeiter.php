@@ -90,7 +90,7 @@ class GemeindenMitarbeiter extends Uebersichtsliste
             new Spalte('Name', 2600, 'Name'),
             new Spalte('Anschrift', 3000, 'Anschrift'),
             new Spalte('Telefon', 1900, 'Telefon'),
-            new Spalte('Mailadresse', 3000, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 3000, 'E-Mail'),
             new Spalte('Gemeinde', 3200, 'Gemeinde'),
         ];
     }

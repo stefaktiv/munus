@@ -4,10 +4,10 @@
 
 1. Freizeit öffnen (Bearbeiten), oben **Mail an die Freizeitleitung**.
 2. **Empfänger:** Vorausgewählt sind die Mitarbeiter mit der Aufgabe „Freizeitleiter“. Weitere
-   Mitarbeiter (z. B. Kassierer) lassen sich dazunehmen. Mitarbeiter ohne Mailadresse sind
+   Mitarbeiter (z. B. Kassierer) lassen sich dazunehmen. Mitarbeiter ohne E-Mail-Adresse sind
    ausgegraut.
 3. **Listen:** Vorausgewählt ist das Infopaket wie in Munus 1: Teilnehmerliste mit
-   Mailadressen, Mitarbeiterliste mit erweiterten Informationen, Finanzübersicht und
+   E-Mail-Adressen, Mitarbeiterliste mit erweiterten Informationen, Finanzübersicht und
    Freizeitstatistik. Jede andere Freizeitliste lässt sich dazunehmen, z. B. nur die
    Teilnehmerliste. Leere Listen werden nicht angehängt.
 4. **Betreff und Text** sind vorbereitet und lassen sich ändern. `{Anrede}` wird je Empfänger
@@ -33,7 +33,7 @@ Jede Person erhält eine eigene Mail mit einem PDF: Anschreiben mit dem Ablauf u
 Bescheinigung für die kostenfreie Beantragung bei der Meldebehörde. Wer noch ein gültiges
 Führungszeugnis hat, wird gebeten, rechtzeitig ein neues zu beantragen.
 
-Für Personen ohne Mailadresse gibt es **Anschreiben als PDF** zum Ausdrucken und Verschicken
+Für Personen ohne E-Mail-Adresse gibt es **Anschreiben als PDF** zum Ausdrucken und Verschicken
 per Post.
 
 Die Spalte **Zuletzt angefordert** zeigt, wann zuletzt eine Anforderung verschickt wurde.

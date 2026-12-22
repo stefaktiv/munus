@@ -129,7 +129,7 @@ ICS;
         $sitzung = Kalendereintrag::query()->where('uid', 'einzeln-1@example.org')->sole();
         $this->assertSame(['2027-03-04', '19:00:00', '21:30:00', 'Gemeindehaus', "Mit Haushalt\nund Wahlen", 50],
             [$sitzung->beginn_datum->toDateString(), $sitzung->beginn_zeit, $sitzung->ende_zeit, $sitzung->ort, $sitzung->beschreibung, $sitzung->typ]);
-        $this->assertSame([$max->id], $sitzung->personen()->pluck('personen.id')->all(), 'Gemeinsame Mailadressen ordnen nicht zu');
+        $this->assertSame([$max->id], $sitzung->personen()->pluck('personen.id')->all(), 'Gemeinsame E-Mail-Adressen ordnen nicht zu');
 
         $wochenende = Kalendereintrag::query()->where('titel', 'Wochenende')->sole();
         $this->assertTrue($wochenende->ganztaegig);

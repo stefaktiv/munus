@@ -139,7 +139,7 @@ class Newsletterabgleich
 
     public static function mehrfachHinweis(string $adresse, int $anzahl): string
     {
-        return "Die Mailadresse {$adresse} ist {$anzahl}-mal gespeichert. Bitte unter „Verwaltung → Dubletten“ im Reiter "
+        return "Die E-Mail-Adresse {$adresse} ist {$anzahl}-mal gespeichert. Bitte unter „Verwaltung → Dubletten“ im Reiter "
             .'„Kontaktdaten“ zusammenführen.';
     }
 

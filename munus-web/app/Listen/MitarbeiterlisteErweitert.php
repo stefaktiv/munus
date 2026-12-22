@@ -46,7 +46,7 @@ class MitarbeiterlisteErweitert extends MitarbeiterlisteGrundlage
             new Spalte('Geb.dat.', 1005, 'Geburtsdatum'),
             new Spalte('Anschrift', 4485, 'Anschrift'),
             new Spalte('Rufnummer', 1635, 'Telefon'),
-            new Spalte('Mailadresse', 3615, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 3615, 'E-Mail'),
         ];
     }
 

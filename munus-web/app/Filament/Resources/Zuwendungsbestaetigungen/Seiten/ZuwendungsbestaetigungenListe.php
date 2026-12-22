@@ -4,6 +4,7 @@ namespace App\Filament\Resources\Zuwendungsbestaetigungen\Seiten;
 
 use App\Buchhaltung\Zuwendungen;
 use App\Filament\Resources\Zuwendungsbestaetigungen\ZuwendungsbestaetigungResource;
+use App\Filament\Stammdaten\OhnePfad;
 use App\Models\Buchung;
 use App\Models\Verband;
 use App\Models\Zuwendungsbestaetigung;
@@ -25,6 +26,8 @@ use ZipArchive;
 
 class ZuwendungsbestaetigungenListe extends ListRecords
 {
+    use OhnePfad;
+
     protected static string $resource = ZuwendungsbestaetigungResource::class;
 
     /** Jahre mit Spenden, das laufende zuerst. @return array<int, int> */

@@ -101,7 +101,7 @@ class PersonenTest extends TestCase
         Livewire::test(PersonenListe::class)
             ->assertCanNotSeeTableRecords(Person::query()->get())
             ->assertSee('Bitte Suchkriterien eingeben')
-            ->filterTable('suche', ['nachname' => '*'])
+            ->set('suchfelder', ['nachname' => '*'])->call('personenSuchen')
             ->assertCanSeeTableRecords(Person::query()->where('anonymisiert', false)->get())
             ->assertCanNotSeeTableRecords([$anonym])
             ->assertSee('77777 Musterstadt')
@@ -162,7 +162,7 @@ class PersonenTest extends TestCase
         $this->assertTrue(Protokolleintrag::query()->where('tabelle', 'emailadresse_inhaber')->where('aktion', Protokolleintrag::ZUGEORDNET)
             ->where('hinweis', 'Gemeinde Nord Musterstadt: nord@example.org')->exists());
 
-        // Vorhandene Mailadresse zusätzlich zuordnen
+        // Vorhandene E-Mail-Adresse zusätzlich zuordnen
         $vorhanden = Emailadresse::query()->where('adresse', 'anna.beispiel@example.org')->firstOrFail();
         $komponente->callAction(TestAction::make(AttachAction::class)->table(), ['recordId' => $vorhanden->id])->assertHasNoFormErrors();
         $this->assertTrue($gemeinde->emailadressen()->whereKey($vorhanden->id)->exists());

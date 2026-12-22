@@ -102,12 +102,12 @@ class UebersichtTest extends TestCase
 
         Livewire::test(PersonenListe::class)
             ->assertCanNotSeeTableRecords([$max, $erika, $paul])->assertSee('Bitte Suchkriterien eingeben')
-            ->filterTable('suche', ['nachname' => 'mus'])->assertCanSeeTableRecords([$max, $erika])->assertCanNotSeeTableRecords([$paul])
-            ->filterTable('suche', ['geburtsdatum' => '1978'])->assertCanSeeTableRecords([$max])->assertCanNotSeeTableRecords([$erika, $paul])
-            ->filterTable('suche', ['geburtsdatum' => '23.09.'])->assertCanSeeTableRecords([$erika])->assertCanNotSeeTableRecords([$max])
-            ->filterTable('suche', ['geburtsdatum' => '01.02.2011'])->assertCanSeeTableRecords([$paul])->assertCanNotSeeTableRecords([$max])
-            ->filterTable('suche', ['id' => $paul->id])->assertCanSeeTableRecords([$paul])->assertCanNotSeeTableRecords([$max])
-            ->filterTable('suche', ['geburtsdatum' => 'kein Datum'])->assertCanNotSeeTableRecords([$max, $erika, $paul])->assertSee('Keine Person gefunden');
+            ->set('suchfelder', ['nachname' => 'mus'])->call('personenSuchen')->assertCanSeeTableRecords([$max, $erika])->assertCanNotSeeTableRecords([$paul])
+            ->set('suchfelder', ['geburtsdatum' => '1978'])->call('personenSuchen')->assertCanSeeTableRecords([$max])->assertCanNotSeeTableRecords([$erika, $paul])
+            ->set('suchfelder', ['geburtsdatum' => '23.09.'])->call('personenSuchen')->assertCanSeeTableRecords([$erika])->assertCanNotSeeTableRecords([$max])
+            ->set('suchfelder', ['geburtsdatum' => '01.02.2011'])->call('personenSuchen')->assertCanSeeTableRecords([$paul])->assertCanNotSeeTableRecords([$max])
+            ->assertDontSeeHtml('suchfelder.id')
+            ->set('suchfelder', ['geburtsdatum' => 'kein Datum'])->call('personenSuchen')->assertCanNotSeeTableRecords([$max, $erika, $paul])->assertSee('Keine Person gefunden');
     }
 
     public function test_personen_nach_gemeinde_filtern(): void

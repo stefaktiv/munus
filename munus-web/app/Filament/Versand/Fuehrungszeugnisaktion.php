@@ -17,7 +17,7 @@ use Symfony\Component\HttpFoundation\StreamedResponse;
 
 /**
  * Aktionen „Führungszeugnis per Mail anfordern“ (Recht „Führungszeugnisse: E-Mails versenden“)
- * und „Anschreiben als PDF“ (für Personen ohne Mailadresse, zum Ausdrucken).
+ * und „Anschreiben als PDF“ (für Personen ohne E-Mail-Adresse, zum Ausdrucken).
  */
 class Fuehrungszeugnisaktion
 {
@@ -79,7 +79,7 @@ class Fuehrungszeugnisaktion
             ? $mit->first()->name.' erhält eine Mail mit einem Anschreiben und der Bescheinigung für die kostenfreie Beantragung (PDF).'
             : $mit->count().' Personen erhalten je eine Mail mit einem Anschreiben und der Bescheinigung für die kostenfreie Beantragung (PDF).';
         if ($ohne->isNotEmpty()) {
-            $text .= ' Ohne Mailadresse (bitte das Anschreiben als PDF ausdrucken): '.$ohne->take(10)->map(fn ($e) => $e->name)->implode(', ')
+            $text .= ' Ohne E-Mail-Adresse (bitte das Anschreiben als PDF ausdrucken): '.$ohne->take(10)->map(fn ($e) => $e->name)->implode(', ')
                 .($ohne->count() > 10 ? ' …' : '').'.';
         }
         if (Fuehrungszeugnisanforderung::verband() === null) {

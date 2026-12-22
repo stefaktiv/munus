@@ -43,7 +43,7 @@ class GemeindeMitarbeiterKurz extends Gemeindeliste
             Spalte::nummer(),
             new Spalte('Name', 2600, 'Name'),
             new Spalte('Telefon', 1900, 'Telefon'),
-            new Spalte('Mailadresse', 3000, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 3000, 'E-Mail'),
             new Spalte('Funktionen', 6500, 'Funktionen'),
         ];
     }

@@ -27,7 +27,7 @@ use UnitEnum;
 
 /**
  * Recherche (Munus 1: Adresse, Email, Konto und Rufnummer suchen): Wem gehört eine Rufnummer,
- * Mailadresse, Adresse oder ein Konto? Lesen dürfen alle angemeldeten Benutzer, wie bei den
+ * E-Mail-Adresse, Adresse oder ein Konto? Lesen dürfen alle angemeldeten Benutzer, wie bei den
  * Stammdaten.
  */
 class Recherche extends Page implements HasTable
@@ -71,7 +71,7 @@ class Recherche extends Page implements HasTable
                     ->icons(['rufnummer' => Heroicon::OutlinedPhone, 'emailadresse' => Heroicon::OutlinedAtSymbol,
                         'adresse' => Heroicon::OutlinedHome, 'konto' => Heroicon::OutlinedBanknotes]),
                 TextInput::make('begriff')->label(fn (Get $get): string => match ($get('art')) {
-                    'emailadresse' => 'Mailadresse oder ein Teil davon',
+                    'emailadresse' => 'E-Mail-Adresse oder ein Teil davon',
                     'konto' => 'IBAN, Kontonummer oder Kontoinhaber',
                     default => 'Rufnummer (mit oder ohne Vorwahl)',
                 })->helperText(fn (Get $get): string => match ($get('art')) {

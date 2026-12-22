@@ -5,7 +5,7 @@ namespace Database\Seeders;
 use Illuminate\Database\Seeder;
 
 /**
- * Musterdaten für Entwicklung und Testumgebung. Nur erfundene Werte, Mailadressen nur
+ * Musterdaten für Entwicklung und Testumgebung. Nur erfundene Werte, E-Mail-Adressen nur
  * unter example.org.
  */
 class DatabaseSeeder extends Seeder

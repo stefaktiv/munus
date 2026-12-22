@@ -13,8 +13,37 @@ class PersonAnlegen extends CreateRecord
 {
     protected static string $resource = PersonResource::class;
 
+    /** Sitzung: Ort oder PLZ aus der Personensuche als Vorschlag für die erste Adresse */
+    public const ADRESSVORSCHLAG = 'personen.adressvorschlag';
+
     /** Gleiche Person schon vorhanden: Beim zweiten Klick auf „Anlegen“ wird trotzdem angelegt. */
     public ?string $dublettenHinweis = null;
+
+    /** Ort oder PLZ aus der Personensuche */
+    public ?string $ortVorschlag = null;
+
+    /** Vorbelegung aus der Personensuche („Person erstellen“) */
+    protected function fillForm(): void
+    {
+        $vorgabe = array_intersect_key(request()->query(), array_flip(['vorname', 'nachname', 'geburtsdatum', 'geschlecht']));
+        $vorgabe = array_filter(array_map(fn ($w): string => is_string($w) ? trim($w) : '', $vorgabe), fn (string $w): bool => $w !== '');
+        if (isset($vorgabe['geschlecht'])) {
+            $vorgabe['geschlecht'] = (int) $vorgabe['geschlecht'];
+        }
+        $this->ortVorschlag = is_string($ort = request()->query('ort')) && trim($ort) !== '' ? trim($ort) : null;
+
+        $this->callHook('beforeFill');
+        $this->form->fill();
+        $this->data = [...($this->data ?? []), ...$vorgabe];
+        $this->callHook('afterFill');
+    }
+
+    protected function afterCreate(): void
+    {
+        if ($this->ortVorschlag !== null) {
+            session([self::ADRESSVORSCHLAG => ['person_id' => $this->getRecord()->getKey(), 'ort' => $this->ortVorschlag]]);
+        }
+    }
 
     /** @param  array<string, mixed>  $daten */
     private function dublettenPruefen(array $daten): void

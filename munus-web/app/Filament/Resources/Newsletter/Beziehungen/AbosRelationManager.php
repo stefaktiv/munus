@@ -45,7 +45,7 @@ class AbosRelationManager extends RelationManager
         return $table
             ->modifyQueryUsing(fn (Builder $query) => $query->with('emailadresse'))
             ->columns([
-                TextColumn::make('emailadresse.adresse')->label('Mailadresse')->searchable(),
+                TextColumn::make('emailadresse.adresse')->label('E-Mail-Adresse')->searchable(),
                 TextColumn::make('inhaber')->label('Gehört zu')->wrap()
                     ->state(fn (Newsletterabo $abo): string => implode(', ', $abo->emailadresse?->inhaberliste() ?? []) ?: '–'),
                 IconColumn::make('emailadresse.newslettersperre')->label('Gesperrt')->boolean()
@@ -61,7 +61,7 @@ class AbosRelationManager extends RelationManager
             ->headerActions([
                 Action::make('hinzufuegen')->label('Abo hinzufügen')->icon(Heroicon::OutlinedPlus)
                     ->authorize(fn (): bool => (bool) auth()->user()?->darf('newsletter.versenden'))
-                    ->schema([TextInput::make('adresse')->label('Mailadresse')->email()->required()->maxLength(255)
+                    ->schema([TextInput::make('adresse')->label('E-Mail-Adresse')->email()->required()->maxLength(255)
                         ->helperText('Gibt es die Adresse noch nicht, wird sie ohne Inhaber angelegt. Bitte nur mit Einwilligung des Empfängers.')])
                     ->action(function (array $data): void {
                         /** @var Newsletter $newsletter */
@@ -79,7 +79,7 @@ class AbosRelationManager extends RelationManager
                         }
                         Notification::make()->success()->title('Abo eingetragen')->send();
                         if ($mails->count() > 1) {
-                            Notification::make()->warning()->persistent()->title('Mailadresse mehrfach gespeichert')
+                            Notification::make()->warning()->persistent()->title('E-Mail-Adresse mehrfach gespeichert')
                                 ->body(Newsletterabgleich::mehrfachHinweis((string) $data['adresse'], $mails->count()))->send();
                         }
                         if ($mails->contains(fn (Emailadresse $m): bool => (bool) $m->newslettersperre)) {

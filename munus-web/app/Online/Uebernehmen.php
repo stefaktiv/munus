@@ -14,7 +14,7 @@ use Illuminate\Validation\ValidationException;
 
 /**
  * Übernimmt eine Onlineanmeldung aus dem Eingangskorb (Stufe A3, Munus 1: Importmenü). Die Person
- * wird zugeordnet oder neu angelegt, Adresse, Mailadresse und Rufnummern werden zugeordnet oder
+ * wird zugeordnet oder neu angelegt, Adresse, E-Mail-Adresse und Rufnummern werden zugeordnet oder
  * ergänzt, dann entsteht die Anmeldung mit Gruppe und Optionen. Danach wird der Eintrag im
  * Eingangskorb gelöscht.
  */
@@ -132,7 +132,7 @@ class Uebernehmen
     }
 
     /**
-     * Adresse, Mailadresse und Rufnummern nach den Prüfschritten: schon vorhanden, zuordnen, neu
+     * Adresse, E-Mail-Adresse und Rufnummern nach den Prüfschritten: schon vorhanden, zuordnen, neu
      * anlegen oder nach Wahl (Munus 1: Reiter 3 bis 6 des Importmenüs).
      *
      * @param  array<string, array{0: array<string, mixed>, 1: mixed}>  $schritte

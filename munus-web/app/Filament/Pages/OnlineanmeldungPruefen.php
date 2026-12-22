@@ -145,7 +145,7 @@ class OnlineanmeldungPruefen extends Page
                         $live(TextInput::make('plz')->label('PLZ'))->columnSpan(['sm' => 2]),
                         $live(TextInput::make('ort')->label('Ort'))->columnSpan(['sm' => 3]),
                         TextInput::make('adresszusatz')->label('Adresszusatz')->columnSpan(['sm' => 6]),
-                        $live(TextInput::make('emailadresse')->label('Mailadresse')->email())->columnSpan(['sm' => 6]),
+                        $live(TextInput::make('emailadresse')->label('E-Mail-Adresse')->email())->columnSpan(['sm' => 6]),
                         ...$this->rufnummernfelder('telefon', 'Telefon'),
                         ...$this->rufnummernfelder('handy', 'Handy'),
                     ]),

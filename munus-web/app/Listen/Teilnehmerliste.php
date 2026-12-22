@@ -2,7 +2,7 @@
 
 namespace App\Listen;
 
-/** Munus 1: Bericht 1 „Teilnehmerliste“ (Standard ohne Mailadressen). */
+/** Munus 1: Bericht 1 „Teilnehmerliste“ (Standard ohne E-Mail-Adressen). */
 class Teilnehmerliste extends Freizeitliste
 {
     public static function nummer(): ?int

@@ -158,7 +158,7 @@ class Bausteine
     }
 
     /**
-     * Adressen, Rufnummern, Mailadressen und Konten als Reiter unter dem Formular.
+     * Adressen, Rufnummern, E-Mail-Adressen und Konten als Reiter unter dem Formular.
      *
      * @return list<class-string>
      */

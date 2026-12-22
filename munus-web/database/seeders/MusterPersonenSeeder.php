@@ -13,7 +13,7 @@ use Illuminate\Database\Seeder;
 
 /**
  * Erfundene Personen mit Kontaktdaten: Familie Muster teilt sich eine Adresse, dazu
- * Kontaktdaten einer Gemeinde und des Verbands. Mailadressen nur unter example.org,
+ * Kontaktdaten einer Gemeinde und des Verbands. E-Mail-Adressen nur unter example.org,
  * Rufnummern mit der erfundenen Vorwahl 07777, IBAN ist die übliche Beispiel-IBAN.
  */
 class MusterPersonenSeeder extends Seeder

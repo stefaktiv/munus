@@ -3,6 +3,7 @@
 namespace App\Filament\Resources\Newsletter\Seiten;
 
 use App\Filament\Resources\Newsletter\NewsletterResource;
+use App\Filament\Stammdaten\OhnePfad;
 use App\Online\Hochladen;
 use App\Online\OnlineFehler;
 use App\Online\Verbindung;
@@ -14,6 +15,8 @@ use Filament\Support\Icons\Heroicon;
 
 class NewsletterListe extends ListRecords
 {
+    use OhnePfad;
+
     protected static string $resource = NewsletterResource::class;
 
     protected function getHeaderActions(): array

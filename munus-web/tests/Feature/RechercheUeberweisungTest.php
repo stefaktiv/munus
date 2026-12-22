@@ -75,7 +75,7 @@ class RechercheUeberweisungTest extends TestCase
         $this->assertSame('1701234', Suche::rufnummerNormalisiert('0049 170 1234'));
         $this->assertFalse(Suche::ausreichend('rufnummer', ['begriff' => '12']));
 
-        // Mailadresse, auch für Gemeinden; ohne Beachtung der Groß- und Kleinschreibung
+        // E-Mail-Adresse, auch für Gemeinden; ohne Beachtung der Groß- und Kleinschreibung
         $this->assertSame(['Mustermann, Erika', 'Mustermann, Max'], $this->inhaber('emailadresse', ['begriff' => 'MUSTERMANN@example']));
         $zeile = collect(Suche::suchen('emailadresse', ['begriff' => 'gemeinde1']))->first();
         $this->assertSame('Gemeinde', $zeile['typ']);

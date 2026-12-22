@@ -111,7 +111,7 @@ class Onlineanmeldungen extends Page implements HasTable
                             ->send();
                         $mehrfach = array_values(array_unique([...$e['abos']['hinweise'], ...$e['sperren']['hinweise']]));
                         if ($mehrfach !== []) {
-                            Notification::make()->warning()->persistent()->title('Mailadressen mehrfach gespeichert')
+                            Notification::make()->warning()->persistent()->title('E-Mail-Adressen mehrfach gespeichert')
                                 ->body(implode("\n", $mehrfach))->send();
                         }
                         if (($e['listen']['probleme'] ?? []) !== []) {
@@ -126,7 +126,7 @@ class Onlineanmeldungen extends Page implements HasTable
             Action::make('eindeutige')->label('Eindeutige übernehmen')->icon(Heroicon::OutlinedCheckBadge)->color('gray')
                 ->visible(fn (): bool => Onlineanmeldung::query()->exists())
                 ->modalHeading('Eindeutige Anmeldungen übernehmen')
-                ->modalDescription(fn (): string => 'Übernommen werden alle Anmeldungen, bei denen jeder Prüfschritt ohne Entscheidung durchläuft (Person, Adresse, Mailadresse, Rufnummern) und keine Warnung besteht (z. B. Alter, Freizeitsperre). '
+                ->modalDescription(fn (): string => 'Übernommen werden alle Anmeldungen, bei denen jeder Prüfschritt ohne Entscheidung durchläuft (Person, Adresse, E-Mail-Adresse, Rufnummern) und keine Warnung besteht (z. B. Alter, Freizeitsperre). '
                     .'Zurzeit sind das '.$this->eindeutige()->count().'.')
                 ->schema([self::bestaetigungsfeld()])
                 ->fillForm(['bestaetigung' => true])

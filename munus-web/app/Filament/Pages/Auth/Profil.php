@@ -33,7 +33,7 @@ use Livewire\Features\SupportFileUploads\TemporaryUploadedFile;
 use SensitiveParameter;
 
 /**
- * Eigenes Profil: Name, Mailadresse, Signatur für Serienmails, Funktion und Unterschrift für
+ * Eigenes Profil: Name, E-Mail-Adresse, Signatur für Serienmails, Funktion und Unterschrift für
  * Anschreiben und Kennwort, dazu die Passkeys. Muss der Benutzer sein Kennwort ändern
  * (Startkennwort), ist das Kennwortfeld Pflicht und darf nicht dem bisherigen entsprechen.
  */
@@ -153,7 +153,7 @@ class Profil extends EditProfile
     protected function getEmailFormComponent(): Component
     {
         return TextInput::make('emailadresse')
-            ->label('Mailadresse')
+            ->label('E-Mail-Adresse')
             ->rule(new Mailadresse)
             ->required()
             ->maxLength(150)

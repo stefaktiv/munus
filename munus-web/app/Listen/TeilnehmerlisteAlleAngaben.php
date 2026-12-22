@@ -40,7 +40,7 @@ class TeilnehmerlisteAlleAngaben extends Freizeitliste
             new Spalte('Bundesland', 1605, 'Bundesland'),
             new Spalte('Vorwahl', 990, 'Vorwahl'),
             new Spalte('Rufnummer', 1245, 'Rufnummer'),
-            new Spalte('Mailadresse', 2670, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 2670, 'E-Mail'),
             new Spalte('Gruppe', 2085, 'Gruppe'),
             new Spalte('Offener Betrag', 1185, 'Offener Betrag', 'rechts'),
             new Spalte('Anmeldedatum', 1230, 'Anmeldedatum'),

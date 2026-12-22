@@ -13,16 +13,16 @@ class EmailadressenRelationManager extends KontaktdatenRelationManager
 {
     protected static string $relationship = 'emailadressen';
 
-    protected static ?string $title = 'Mailadressen';
+    protected static ?string $title = 'E-Mail-Adressen';
 
-    protected static ?string $modelLabel = 'Mailadresse';
+    protected static ?string $modelLabel = 'E-Mail-Adresse';
 
-    protected static ?string $pluralModelLabel = 'Mailadressen';
+    protected static ?string $pluralModelLabel = 'E-Mail-Adressen';
 
     protected function felder(): array
     {
         return [
-            TextInput::make('adresse')->label('Mailadresse')->rule(new Mailadresse)->required()->maxLength(255)->columnSpanFull(),
+            TextInput::make('adresse')->label('E-Mail-Adresse')->rule(new Mailadresse)->required()->maxLength(255)->columnSpanFull(),
             Fieldset::make('Art')->columnSpanFull()->columns(3)->schema([
                 Toggle::make('privat')->label('privat'),
                 Toggle::make('dienstlich')->label('dienstlich'),
@@ -33,7 +33,7 @@ class EmailadressenRelationManager extends KontaktdatenRelationManager
                 Toggle::make('sperre_mitarbeiteraktualisierung')->label('Keine Mitarbeiteraktualisierung'),
                 Toggle::make('sperre_geburtstagsmails')->label('Keine Geburtstagsmails'),
             ]),
-            Toggle::make('aktuell')->label('Mailadresse besteht noch')->default(true),
+            Toggle::make('aktuell')->label('E-Mail-Adresse besteht noch')->default(true),
             TextInput::make('hinweistext')->label('Hinweis')->maxLength(255)->columnSpanFull(),
         ];
     }
@@ -41,7 +41,7 @@ class EmailadressenRelationManager extends KontaktdatenRelationManager
     protected function spalten(): array
     {
         return [
-            TextColumn::make('adresse')->label('Mailadresse')
+            TextColumn::make('adresse')->label('E-Mail-Adresse')
                 ->url(fn (Emailadresse $record): string => 'mailto:'.$record->adresse)
                 ->description(fn (Emailadresse $record): ?string => $record->hinweistext),
             TextColumn::make('art')->label('Art')->badge()->color('gray')

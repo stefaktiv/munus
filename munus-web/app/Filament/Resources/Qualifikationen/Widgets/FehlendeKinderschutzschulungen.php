@@ -4,6 +4,7 @@ namespace App\Filament\Resources\Qualifikationen\Widgets;
 
 use App\Filament\Resources\Freizeiten\FreizeitResource;
 use App\Filament\Resources\Personen\PersonResource;
+use App\Filament\Stammdaten\Sprung;
 use App\Models\Anmeldung;
 use App\Models\Freizeit;
 use App\Models\Qualifikation;
@@ -42,6 +43,7 @@ class FehlendeKinderschutzschulungen extends TableWidget
                 TextColumn::make('erforderlich')->label('Erforderlich')->badge()->color('danger')
                     ->state(fn (Anmeldung $record): string => Kinderschutz::text($record)),
             ])
+            ->recordActions([Sprung::zurPerson()])
             ->emptyStateHeading('Alle Mitarbeiter kommender Freizeiten haben die geforderte Schulung')
             ->emptyStateDescription('Welche Schulungen genügen, steht unter „Einstellungen“.')
             ->paginated([10, 25, 50]);

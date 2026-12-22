@@ -12,6 +12,7 @@ use App\Filament\Resources\Anmeldungen\Seiten\AnmeldungenListe;
 use App\Filament\Resources\Freizeiten\FreizeitResource;
 use App\Filament\Resources\Personen\PersonResource;
 use App\Filament\Stammdaten\Bausteine;
+use App\Filament\Stammdaten\Sprung;
 use App\Filament\Versand\Bestaetigungsaktion;
 use App\Models\Anmeldung;
 use App\Models\Buchung;
@@ -421,6 +422,7 @@ class AnmeldungResource extends Resource
                     ->query(fn (Builder $query): Builder => $query->whereRaw(Teilnehmerkonto::offenSql().' < 0')),
             ])
             ->filtersFormColumns(2)
+            ->recordActions([Sprung::zurPerson()])
             ->recordUrl(fn (Anmeldung $record): string => self::getUrl('bearbeiten', ['record' => $record]))
             ->emptyStateHeading('Keine Anmeldungen gefunden')
             ->paginated([25, 50, 100])->defaultPaginationPageOption(25);

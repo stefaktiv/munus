@@ -32,7 +32,7 @@ use UnitEnum;
 
 /**
  * Serienmail (Munus 1: Newsletter-Modul): Empfänger wählen, Betreff und Text mit Platzhaltern,
- * Anhänge, Vorschau, Testmail an sich selbst, dann Einzelversand an alle mit Mailadresse.
+ * Anhänge, Vorschau, Testmail an sich selbst, dann Einzelversand an alle mit E-Mail-Adresse.
  * Recht „Newsletter und Versand“.
  *
  * @property-read Schema $form
@@ -68,10 +68,10 @@ class Serienmail extends Page
     {
         return $schema->statePath('data')->components([
             Section::make('Empfänger')->columns(2)->schema([
-                ...Empfaengerfelder::felder('Als Newsletter senden: Mailadressen mit Newslettersperre auslassen, Abmeldelink anfügen', true),
+                ...Empfaengerfelder::felder('Als Newsletter senden: E-Mail-Adressen mit Newslettersperre auslassen, Abmeldelink anfügen', true),
                 TextEntry::make('vorschau')->label('Ausgewählt')->columnSpanFull()
                     ->state(fn (Get $get): string => self::vorschau(Empfaengerfelder::liste($get)))
-                    ->hintActions([Action::make('etiketten')->label('Ohne Mailadresse als Etiketten drucken')->icon(Heroicon::OutlinedPrinter)
+                    ->hintActions([Action::make('etiketten')->label('Ohne E-Mail-Adresse als Etiketten drucken')->icon(Heroicon::OutlinedPrinter)
                         ->visible(fn (Get $get): bool => Drucken::canAccess()
                             && Empfaengerfelder::liste($get)->contains(fn (Empfaenger $e) => blank($e->email) && $e->typ === 'person'))
                         ->action(function (Get $get) {
@@ -80,8 +80,8 @@ class Serienmail extends Page
 
                             return redirect(Drucken::getUrl(['auswahl' => 1]));
                         }),
-                        Action::make('csv')->label('Mailadressen als CSV')->icon(Heroicon::OutlinedArrowDownTray)
-                            ->tooltip('Für ein Newsletterprogramm: Mailadresse, Anrede, Vorname, Nachname, Gemeinde')
+                        Action::make('csv')->label('E-Mail-Adressen als CSV')->icon(Heroicon::OutlinedArrowDownTray)
+                            ->tooltip('Für ein Newsletterprogramm: E-Mail-Adresse, Anrede, Vorname, Nachname, Gemeinde')
                             ->visible(fn (Get $get): bool => (bool) auth()->user()?->darf('adressen.exportieren')
                                 && Empfaengerfelder::liste($get)->contains(fn (Empfaenger $e) => filled($e->email)))
                             ->action(fn (Get $get): StreamedResponse => self::csv(Empfaengerfelder::liste($get))),
@@ -100,7 +100,7 @@ class Serienmail extends Page
     }
 
     /**
-     * Empfänger mit Mailadresse als CSV (Semikolon, UTF-8 mit BOM) für ein Newsletterprogramm
+     * Empfänger mit E-Mail-Adresse als CSV (Semikolon, UTF-8 mit BOM) für ein Newsletterprogramm
      * (Munus 1: Bericht „Newsletter Export“); jede Adresse nur einmal.
      *
      * @param  Collection<int, Empfaenger>  $liste
@@ -113,7 +113,7 @@ class Serienmail extends Page
         return response()->streamDownload(function () use ($zeilen): void {
             $handle = fopen('php://output', 'w');
             fwrite($handle, "\u{FEFF}");
-            fputcsv($handle, ['Mailadresse', 'Anrede', 'Vorname', 'Nachname', 'Name', 'Gemeinde'], ';', '"', '');
+            fputcsv($handle, ['E-Mail-Adresse', 'Anrede', 'Vorname', 'Nachname', 'Name', 'Gemeinde'], ';', '"', '');
             foreach ($zeilen as $e) {
                 fputcsv($handle, [$e->email, $e->anrede(), $e->vorname, $e->nachname, $e->name, $e->gemeinde], ';', '"', '');
             }
@@ -181,7 +181,7 @@ class Serienmail extends Page
         [$betreff, $html] = Versand::inhalt((string) ($this->data['betreff'] ?? ''), (string) ($this->data['text'] ?? ''),
             $this->benutzer()->signatur, $erster?->platzhalter() ?? [],
             Empfaengerauswahl::istNewsletter($this->auswahl()) ? ($erster?->email ?? $this->benutzer()->emailadresse) : null);
-        $an = $erster ? e($erster->name.' <'.$erster->email.'>') : 'kein Empfänger mit Mailadresse';
+        $an = $erster ? e($erster->name.' <'.$erster->email.'>') : 'kein Empfänger mit E-Mail-Adresse';
 
         return new HtmlString('<div class="text-sm"><p><strong>An:</strong> '.$an.'<br><strong>Betreff:</strong> '.e($betreff).'</p>'
             .'<hr style="margin:.75rem 0"><div class="prose max-w-none dark:prose-invert">'.$html.'</div></div>');
@@ -223,12 +223,12 @@ class Serienmail extends Page
         $ohne = $liste->filter(fn (Empfaenger $e) => blank($e->email));
         $doppelt = $liste->count() - $ohne->count() - $liste->filter(fn (Empfaenger $e) => filled($e->email))
             ->unique(fn (Empfaenger $e) => mb_strtolower((string) $e->email))->count();
-        $text = ($liste->count() - $ohne->count()).' Empfänger mit Mailadresse';
+        $text = ($liste->count() - $ohne->count()).' Empfänger mit E-Mail-Adresse';
         if ($doppelt > 0) {
-            $text .= " (davon {$doppelt} mit schon vorkommender Mailadresse; jede Adresse erhält die Mail nur einmal)";
+            $text .= " (davon {$doppelt} mit schon vorkommender E-Mail-Adresse; jede Adresse erhält die Mail nur einmal)";
         }
         if ($ohne->isNotEmpty()) {
-            $text .= ', '.$ohne->count().' ohne Mailadresse: '.$ohne->take(10)->map(fn (Empfaenger $e) => $e->name)->implode(', ')
+            $text .= ', '.$ohne->count().' ohne E-Mail-Adresse: '.$ohne->take(10)->map(fn (Empfaenger $e) => $e->name)->implode(', ')
                 .($ohne->count() > 10 ? ' …' : '');
         }
 

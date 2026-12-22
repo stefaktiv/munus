@@ -281,7 +281,7 @@ class OnlineanmeldungenTest extends TestCase
         $this->assertFalse(Person::query()->where('vorname', 'Tom')->exists());
         $this->assertFalse(OffeneVorgaengeWidget::onlineanmeldungenOffen());
 
-        // Nur Mia hat eine Mailadresse: Anmeldebestätigung mit Bestätigungslink
+        // Nur Mia hat eine E-Mail-Adresse: Anmeldebestätigung mit Bestätigungslink
         $versand = Mailversand::query()->sole();
         $empfaenger = $versand->empfaenger()->sole();
         $this->assertSame(MailversandEmpfaenger::GESENDET, $empfaenger->stand, 'Die Bestätigung geht sofort hinaus');
@@ -327,7 +327,7 @@ class OnlineanmeldungenTest extends TestCase
         $this->assertSame(Uebernahmepruefung::NEU, $pruefung->kontakt('emailadresse', null)['ergebnis']);
         $this->assertSame(Uebernahmepruefung::ZUORDNEN, $pruefung->kontakt('telefon', null)['ergebnis']);
 
-        // Ähnliche Treffer: andere Hausnummer, Mailadresse als Teil einer vorhandenen
+        // Ähnliche Treffer: andere Hausnummer, E-Mail-Adresse als Teil einer vorhandenen
         $eingang = $this->abholen($this->anmeldung(32, $this->erika(['Pers_Vorname' => 'Tim', 'Pers_Geburtsdatum' => '2014-01-01',
             'Anmeldung_Status_Person' => 100, 'Adr_Nr_von' => 3, 'Email_Adresse' => 'mustermann@example.org', 'Tel_Rufnummer' => '', 'Handy_Rufnummer' => ''])));
         $pruefung = new Uebernahmepruefung($eingang);
@@ -341,9 +341,9 @@ class OnlineanmeldungenTest extends TestCase
 
         try {
             app(Uebernehmen::class)->uebernehmen($eingang, null, ['adresse' => (string) $familie->id]);
-            $this->fail('Ohne Entscheidung zur Mailadresse keine Übernahme');
+            $this->fail('Ohne Entscheidung zur E-Mail-Adresse keine Übernahme');
         } catch (ValidationException $v) {
-            $this->assertStringContainsString('Mailadresse', collect($v->errors())->flatten()->first());
+            $this->assertStringContainsString('E-Mail-Adresse', collect($v->errors())->flatten()->first());
         }
         $uebernahme = app(Uebernehmen::class);
         $anmeldung = $uebernahme->uebernehmen($eingang, null, ['adresse' => (string) $familie->id, 'emailadresse' => 'neu']);
@@ -352,7 +352,7 @@ class OnlineanmeldungenTest extends TestCase
         $this->assertSame('mustermann@example.org', $tim->emailadressen()->sole()->adresse);
         $this->assertSame(Uebernehmen::QUELLE, $tim->adressen()->sole()->pivot->zuordnung_quelle);
         $this->assertContains('Person neu angelegt.', $uebernahme->meldungen);
-        $this->assertContains('Mailadresse neu angelegt.', $uebernahme->meldungen);
+        $this->assertContains('E-Mail-Adresse neu angelegt.', $uebernahme->meldungen);
     }
 
     public function test_vorhandenen_treffer_auf_der_pruefseite_waehlen(): void

@@ -9,6 +9,7 @@ use App\Filament\Buchhaltung\Loeschsperre;
 use App\Filament\Resources\Anmeldungen\AnmeldungResource;
 use App\Filament\Resources\Personen\Beziehungen\QualifikationenRelationManager;
 use App\Filament\Stammdaten\Bausteine;
+use App\Filament\Stammdaten\Sprung;
 use App\Filament\Versand\Bestaetigungsaktion;
 use App\Models\Anmeldung;
 use App\Models\Buchung;
@@ -18,6 +19,7 @@ use App\Models\Katalogwert;
 use App\Models\Person;
 use App\Models\Qualifikation;
 use App\Models\Ressource;
+use App\Qualifikationen\Kinderschutz;
 use App\Versand\Teilnahmezertifikat;
 use Closure;
 use Filament\Actions\Action;
@@ -47,9 +49,10 @@ use Illuminate\Support\Carbon;
 use Symfony\Component\HttpFoundation\StreamedResponse;
 
 /**
- * Teilnehmer und Mitarbeiter einer Freizeit (Munus 1: PersFZ). Bei der Freizeit heißt der
- * Reiter „Teilnehmer“ und ist nach Teilnehmern, Warteliste, Mitarbeitern und Absagen
- * unterteilt, bei der Person heißt er „Freizeiten“.
+ * Teilnehmer und Mitarbeiter einer Freizeit (Munus 1: PersFZ). Bei der Freizeit zeigt der
+ * Reiter „Teilnehmer“ nur Teilnehmer (und Begleitpersonen), unterteilt nach Angemeldeten,
+ * Warteliste und Absagen; die Mitarbeiter haben einen eigenen Reiter (MitarbeiterRelationManager).
+ * Bei der Person heißt der Reiter „Freizeiten“ und zeigt alle Anmeldungen.
  *
  * Neue Teilnehmer kommen auf die Warteliste, wenn kein Platz mehr frei ist. Passt das Alter
  * nicht, gibt es nur einen Hinweis.
@@ -62,9 +65,18 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
 
     protected static ?string $sortierung = null;
 
+    /** Bei der Freizeit: nur Mitarbeiter (eigener Reiter) statt nur Teilnehmer */
+    protected static bool $nurMitarbeiter = false;
+
     public static function getTitle(Model $ownerRecord, string $pageClass): string
     {
-        return $ownerRecord instanceof Freizeit ? 'Teilnehmer' : 'Freizeiten';
+        return $ownerRecord instanceof Freizeit ? (static::$nurMitarbeiter ? 'Mitarbeiter' : 'Teilnehmer') : 'Freizeiten';
+    }
+
+    /** Teilnehmer- bzw. Mitarbeiterreiter der Freizeit */
+    private function aufGruppeBeschraenken(Builder $query): Builder
+    {
+        return static::$nurMitarbeiter ? $query->mitarbeiter() : $query->teilnehmer();
     }
 
     private function beiFreizeit(): bool
@@ -91,7 +103,7 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
 
         return [
             Bausteine::katalogfeld('status', 'Als', Anmeldung::KATALOG_STATUS)->required()->live()
-                ->default(fn (): int => $this->activeTab === 'mitarbeiter' ? Anmeldung::STATUS_MITARBEITER : Anmeldung::STATUS_TEILNEHMER),
+                ->default(fn (): int => static::$nurMitarbeiter ? Anmeldung::STATUS_MITARBEITER : Anmeldung::STATUS_TEILNEHMER),
             DateTimePicker::make('angemeldet_am')->label('Angemeldet am')
                 ->seconds(false)->default(fn () => now()),
             CheckboxList::make('aufgaben')->label('Aufgaben')->columns(4)->columnSpanFull()
@@ -130,16 +142,29 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
     {
         $freizeit = $this->beiFreizeit() ? $this->getOwnerRecord() : null;
 
+        $mitarbeiterreiter = $freizeit instanceof Freizeit && static::$nurMitarbeiter;
+
         return [
             ...($freizeit instanceof Freizeit ? [
                 TextColumn::make('alter')->label('Alter')
                     ->state(fn (Anmeldung $record): ?int => $freizeit->alterBeiBeginn($record->person))
                     ->color(fn (Anmeldung $record): ?string => self::altersHinweis($freizeit, $record) ? 'warning' : null)
                     ->tooltip(fn (Anmeldung $record): ?string => self::altersHinweis($freizeit, $record) ? 'Alter passt nicht zur Freizeit' : null),
-                Bausteine::katalogspalte('person.geschlecht', 'Geschlecht', Person::KATALOG_GESCHLECHT),
             ] : []),
-            Bausteine::katalogspalte('status', 'Als', Anmeldung::KATALOG_STATUS)
-                ->description(fn (Anmeldung $record): ?string => implode(', ', $record->aufgabentexte()) ?: null),
+            ...($mitarbeiterreiter ? [
+                TextColumn::make('aufgaben_text')->label('Aufgaben')->wrap()->placeholder('–')
+                    ->state(fn (Anmeldung $record): ?string => implode(', ', $record->aufgabentexte()) ?: null),
+                TextColumn::make('zeitraum')->label('Dabei')->placeholder('ganze Zeit')
+                    ->state(fn (Anmeldung $record): ?string => self::zeitraumText($record)),
+                TextColumn::make('kinderschutz')->label('Kinderschutz')->badge()
+                    ->state(fn (Anmeldung $record): ?string => Kinderschutz::erforderlich($record) === [] ? null
+                        : (Kinderschutz::erfuellt($record) ? 'geschult' : 'fehlt'))
+                    ->color(fn (?string $state): string => $state === 'fehlt' ? 'danger' : 'success')
+                    ->tooltip(fn (Anmeldung $record): ?string => Kinderschutz::erforderlich($record) === [] ? null : 'Nötig: '.Kinderschutz::text($record)),
+            ] : [
+                Bausteine::katalogspalte('status', 'Als', Anmeldung::KATALOG_STATUS)
+                    ->description(fn (Anmeldung $record): ?string => implode(', ', $record->aufgabentexte()) ?: null),
+            ]),
             TextColumn::make('stand')->label('Stand')->badge()
                 ->state(fn (Anmeldung $record): string => Anmeldung::STAENDE[$record->stand()][0])
                 ->color(fn (Anmeldung $record): string => Anmeldung::STAENDE[$record->stand()][1])
@@ -164,6 +189,17 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
                 ->visible(fn (): bool => self::siehtBuchhaltung()),
             TextColumn::make('angemeldet_am')->label('Angemeldet')->dateTime('d.m.Y H:i')->sortable(),
         ];
+    }
+
+    /** Abweichender Zeitraum eines Mitarbeiters, z. B. „ab 12.07. 18:00“ oder „bis 14.07.“ */
+    private static function zeitraumText(Anmeldung $anmeldung): ?string
+    {
+        $format = fn ($zeit): string => $zeit->format($zeit->format('H:i') === '00:00' ? 'd.m.' : 'd.m. H:i');
+
+        return implode(' ', array_filter([
+            $anmeldung->spaetere_anreise ? 'ab '.$format($anmeldung->spaetere_anreise) : null,
+            $anmeldung->fruehere_abreise ? 'bis '.$format($anmeldung->fruehere_abreise) : null,
+        ])) ?: null;
     }
 
     private static function siehtBuchhaltung(): bool
@@ -237,6 +273,10 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
                     ->deselectRecordsAfterCompletion(),
             ]);
             $table->filters([
+                SelectFilter::make('geschlecht')->label('Geschlecht')
+                    ->options(fn (): array => Katalogwert::auswahl(Person::KATALOG_GESCHLECHT))
+                    ->query(fn (Builder $query, array $data): Builder => blank($data['value'] ?? null) ? $query
+                        : $query->whereHas('person', fn (Builder $p) => $p->where('geschlecht', (int) $data['value']))),
                 SelectFilter::make('gruppe')->label('Gruppe')
                     ->options(fn (): array => $this->getOwnerRecord()->gruppenliste()->pluck('titel', 'id')->all())
                     ->query(fn (Builder $query, array $data): Builder => blank($data['value'] ?? null) ? $query
@@ -253,6 +293,8 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
         $table->recordUrl($zurAnmeldung);
 
         return $table->modifyQueryUsing(fn (Builder $query) => $query->with(['person', 'freizeit', 'ressourcen'])
+            ->when($this->beiFreizeit(), fn (Builder $q) => $this->aufGruppeBeschraenken($q))
+            ->when($this->beiFreizeit() && static::$nurMitarbeiter, fn (Builder $q) => $q->with('person.qualifikationen'))
             ->when(self::siehtBuchhaltung(), fn (Builder $q) => $q->when($q->getQuery()->columns === null, fn (Builder $s) => $s->select('anmeldungen.*'))
                 ->selectRaw(Teilnehmerkonto::offenSql().' as offen_betrag'))
             ->reorder()->when($this->beiFreizeit(),
@@ -274,12 +316,16 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
             'mitarbeiter' => fn (Builder $query): Builder => $query->mitarbeiter()->gueltig(),
         ];
         $anzahl = fn (string $reiter): int => $filter[$reiter]($this->getOwnerRecord()->anmeldungen()->getQuery())->count();
+        $reiter = static::$nurMitarbeiter
+            ? ['mitarbeiter' => Tab::make('Angemeldet')->modifyQueryUsing($filter['mitarbeiter'])->badge($anzahl('mitarbeiter'))]
+            : [
+                'teilnehmer' => Tab::make('Teilnehmer')->modifyQueryUsing($filter['teilnehmer'])->badge($anzahl('teilnehmer')),
+                'warteliste' => Tab::make('Warteliste')->modifyQueryUsing($filter['warteliste'])
+                    ->badge($anzahl('warteliste'))->badgeColor('warning'),
+            ];
 
         return [
-            'teilnehmer' => Tab::make('Teilnehmer')->modifyQueryUsing($filter['teilnehmer'])->badge($anzahl('teilnehmer')),
-            'warteliste' => Tab::make('Warteliste')->modifyQueryUsing($filter['warteliste'])
-                ->badge($anzahl('warteliste'))->badgeColor('warning'),
-            'mitarbeiter' => Tab::make('Mitarbeiter')->modifyQueryUsing($filter['mitarbeiter'])->badge($anzahl('mitarbeiter')),
+            ...$reiter,
             'abgesagt' => Tab::make('Abgesagt und storniert')
                 ->modifyQueryUsing(fn (Builder $query): Builder => $query->where(fn (Builder $w) => $w->where('absage', true)->orWhere('stornierung', true))),
             'alle' => Tab::make('Alle'),
@@ -327,6 +373,7 @@ class AnmeldungenRelationManager extends VerknuepfungenRelationManager
     protected function zeilenaktionen(): array
     {
         return [
+            Sprung::zurPerson(),
             Action::make('oeffnen')->label('Öffnen')->iconButton()->icon(Heroicon::OutlinedArrowTopRightOnSquare)
                 ->url(fn (Anmeldung $record): string => AnmeldungResource::getUrl('bearbeiten', ['record' => $record])),
             ActionGroup::make([

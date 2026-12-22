@@ -69,7 +69,7 @@ class FreizeitmitarbeiterJahr extends Uebersichtsliste
             new Spalte('Nachname', 1800, 'Nachname'),
             new Spalte('Vorname', 1500, 'Vorname'),
             new Spalte('Telefon', 1900, 'Telefon'),
-            new Spalte('Mailadresse', 3000, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 3000, 'E-Mail'),
             new Spalte('Titel / Ort der Freizeit', 3800, 'Freizeit'),
             new Spalte('Beginn', 1150, 'Beginn'),
             new Spalte('Aufgaben', 2300, 'Aufgaben'),

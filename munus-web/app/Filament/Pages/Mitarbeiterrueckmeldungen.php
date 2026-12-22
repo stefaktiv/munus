@@ -3,8 +3,10 @@
 namespace App\Filament\Pages;
 
 use App\Filament\Resources\Personen\PersonResource;
+use App\Filament\Stammdaten\Sprung;
 use App\Models\Gemeinde;
 use App\Models\Mitarbeiterrueckmeldung;
+use App\Models\Person;
 use App\Models\PersonGemeinde;
 use App\Online\Mitarbeiteraktualisierung;
 use App\Online\OnlineFehler;
@@ -68,7 +70,7 @@ class Mitarbeiterrueckmeldungen extends Page implements HasTable
         return $schema->components([
             Text::make('Gemeindemitarbeiter bekommen eine Mail mit drei Links: Angaben aktuell, Angaben ändern, arbeitet nicht mehr mit. '
                 .'Bestätigungen und Abmeldungen übernimmt Munus beim Abholen selbst; gemeldete Änderungen stehen hier zur Prüfung. '
-                .'Mailadressen mit der Sperre „Keine Mitarbeiteraktualisierung“ werden nicht angeschrieben.'),
+                .'E-Mail-Adressen mit der Sperre „Keine Mitarbeiteraktualisierung“ werden nicht angeschrieben.'),
             EmbeddedTable::make(),
         ]);
     }
@@ -141,6 +143,7 @@ class Mitarbeiterrueckmeldungen extends Page implements HasTable
                 SelectFilter::make('status')->label('Antwort')->options(Mitarbeiterrueckmeldung::STATUS),
             ])
             ->recordActions([
+                Sprung::zurPerson(fn (Mitarbeiterrueckmeldung $record): ?Person => $record->personGemeinde?->person),
                 Action::make('pruefen')->label('Prüfen')->icon(Heroicon::OutlinedCheck)->button()
                     ->visible(fn (Mitarbeiterrueckmeldung $record): bool => $record->stand === Mitarbeiterrueckmeldung::OFFEN)
                     ->modalHeading(fn (Mitarbeiterrueckmeldung $record): string => 'Rückmeldung von '.($record->personGemeinde?->person?->name() ?? '?'))
@@ -150,7 +153,7 @@ class Mitarbeiterrueckmeldungen extends Page implements HasTable
                         Text::make(new HtmlString(self::gegenueberstellung($record))),
                         CheckboxList::make('bereiche')->label('Übernehmen')
                             ->options(array_intersect_key(Mitarbeiteraktualisierung::BEREICHE, Mitarbeiteraktualisierung::vergleich($record)))
-                            ->helperText('Geänderte Anschriften, Mailadressen und Rufnummern kommen als neue Kontaktdaten hinzu; die bisherigen gelten für die Person als nicht mehr aktuell, andere Inhaber behalten sie.'),
+                            ->helperText('Geänderte Anschriften, E-Mail-Adressen und Rufnummern kommen als neue Kontaktdaten hinzu; die bisherigen gelten für die Person als nicht mehr aktuell, andere Inhaber behalten sie.'),
                     ])
                     ->action(function (Mitarbeiterrueckmeldung $record, array $data): void {
                         try {

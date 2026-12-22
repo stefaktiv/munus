@@ -24,7 +24,7 @@ class TeilnehmerlisteAnmeldedatum extends Freizeitliste
             new Spalte('Geb.dat.', 1125, 'Geburtsdatum'),
             new Spalte('Straße, Nr.', 2490, 'Straße, Nr.'),
             new Spalte('PLZ, Ort', 2115, 'PLZ, Ort'),
-            new Spalte('Mailadresse', 3330, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 3330, 'E-Mail'),
             new Spalte('Anmeldung', 1320, 'Anmeldedatum'),
             new Spalte('Tage v. FZ', 975, 'Tage vor Freizeit', 'rechts'),
         ];

@@ -85,7 +85,7 @@ class TeilnehmerlisteGlobal extends Uebersichtsliste
             new Spalte('Straße, Nr.', 2200, 'Straße, Nr.'),
             new Spalte('PLZ, Ort', 2000, 'PLZ, Ort'),
             new Spalte('Rufnummer', 1800, 'Telefon'),
-            new Spalte('Mailadresse', 2800, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 2800, 'E-Mail'),
             new Spalte('Freizeiten', 2600, 'Freizeiten'),
         ];
     }

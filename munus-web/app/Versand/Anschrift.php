@@ -37,7 +37,7 @@ class Anschrift
             ->reorder()->orderByDesc($tabelle.'.geaendert_am')->orderByDesc($tabelle.'.id')->first();
     }
 
-    /** Aktuelle Mailadresse (zuletzt geändert), wahlweise ohne Newsletter- oder Geburtstagssperre. */
+    /** Aktuelle E-Mail-Adresse (zuletzt geändert), wahlweise ohne Newsletter- oder Geburtstagssperre. */
     public static function mailadresse(Model $inhaber, bool $newslettersperreBeachten = false, bool $geburtstagssperreBeachten = false): ?string
     {
         if (! method_exists($inhaber, 'emailadressen')) {

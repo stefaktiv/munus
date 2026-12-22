@@ -73,7 +73,7 @@ class Dubletten extends Page implements HasTable
                 ? 'Personen mit gleichem Geburtsdatum und gleichem Nachnamen oder Vornamen. Paare, die beide als Zwilling markiert sind oder als '
                     .'„kein Doppel“ geprüft wurden, erscheinen nicht. Beim Zusammenführen gehen Kontaktdaten, Zuordnungen, Anmeldungen, Buchungen '
                     .'und alles Weitere auf die bleibende Person über; die andere wird endgültig gelöscht.'
-                : 'Gleiche Adressen, Rufnummern, Mailadressen und Konten, die mehrfach gespeichert sind, und Kontaktdaten, die niemandem mehr '
+                : 'Gleiche Adressen, Rufnummern, E-Mail-Adressen und Konten, die mehrfach gespeichert sind, und Kontaktdaten, die niemandem mehr '
                     .'zugeordnet sind. Beim Zusammenführen bleibt der älteste Datensatz; alle Inhaber werden ihm zugeordnet.'),
             EmbeddedTable::make(),
         ]);

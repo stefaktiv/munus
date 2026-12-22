@@ -45,14 +45,14 @@ class Freizeitmail
             ->sortBy(fn (Anmeldung $a): string => mb_strtolower($a->person->nachname.' '.$a->person->vorname))->values();
     }
 
-    /** Auswahl der Empfänger: Anmeldung => „Name (Aufgaben) – Mailadresse“ @return array<int, string> */
+    /** Auswahl der Empfänger: Anmeldung => „Name (Aufgaben) – E-Mail-Adresse“ @return array<int, string> */
     public static function empfaengerOptionen(Freizeit $freizeit): array
     {
         return self::mitarbeiter($freizeit)->mapWithKeys(function (Anmeldung $a): array {
             $e = Empfaengerauswahl::person($a->person);
             $aufgaben = $a->aufgabentexte();
 
-            return [$a->id => $e->name.($aufgaben ? ' ('.implode(', ', $aufgaben).')' : '').' – '.($e->email ?? 'keine Mailadresse')];
+            return [$a->id => $e->name.($aufgaben ? ' ('.implode(', ', $aufgaben).')' : '').' – '.($e->email ?? 'keine E-Mail-Adresse')];
         })->all();
     }
 
@@ -194,7 +194,7 @@ class Freizeitmail
         return $freizeit->gruppenliste()->whereNotNull('person_id')->with('person')->get()
             ->filter(fn ($g): bool => $g->person !== null)
             ->mapWithKeys(fn ($g): array => [$g->id => $g->titel.' – '.$g->person->name()
-                .(Empfaengerauswahl::person($g->person)->email === null ? ' (keine Mailadresse)' : '')])->all();
+                .(Empfaengerauswahl::person($g->person)->email === null ? ' (keine E-Mail-Adresse)' : '')])->all();
     }
 
     /**

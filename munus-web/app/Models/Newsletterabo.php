@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Support\Carbon;
 
 /**
- * Abo eines Newsletters an einer Mailadresse (Munus 1: EmailNL). Ein beendetes Abo hat ein Ende.
+ * Abo eines Newsletters an einer E-Mail-Adresse (Munus 1: EmailNL). Ein beendetes Abo hat ein Ende.
  *
  * @property int $id
  * @property int $newsletter_id

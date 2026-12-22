@@ -64,7 +64,7 @@ class MitarbeiterlisteFuehrungszeugnisse extends MitarbeiterlisteGrundlage
             Spalte::nummer(),
             new Spalte('Nachname, Vorname', 2730, 'Name'),
             new Spalte('Geb.dat.', 1170, 'Geburtsdatum'),
-            new Spalte('Mailadresse', 4185, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 4185, 'E-Mail'),
             new Spalte("Führungszeugnis\nausgestellt am", 1995, 'Führungszeugnis vom'),
             new Spalte("Führungszeugnis\neingesehen durch", 4185, 'Eingesehen durch'),
         ];

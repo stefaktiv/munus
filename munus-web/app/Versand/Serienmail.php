@@ -44,7 +44,7 @@ class Serienmail
     }
 
     /**
-     * Legt den Versand mit allen Empfängern an, die eine Mailadresse haben (jede Adresse einmal).
+     * Legt den Versand mit allen Empfängern an, die eine E-Mail-Adresse haben (jede Adresse einmal).
      *
      * @param  array<string, mixed>  $auswahl  Daten der Empfängerauswahl
      * @param  list<array{name: string, mime: string, daten: string}>  $dateien
@@ -58,7 +58,7 @@ class Serienmail
     }
 
     /**
-     * Legt einen Versand an: nur Empfänger mit Mailadresse, jede Adresse einmal. Zusätzliche
+     * Legt einen Versand an: nur Empfänger mit E-Mail-Adresse, jede Adresse einmal. Zusätzliche
      * Platzhalter und Anhänge je Empfänger gehen über den Schlüssel des Empfängers (typ:id).
      *
      * @param  Collection<int, Empfaenger>  $empfaenger
@@ -72,7 +72,7 @@ class Serienmail
     {
         $empfaenger = self::mitMailadresse($empfaenger);
         if ($empfaenger->isEmpty()) {
-            throw ValidationException::withMessages(['kreis' => 'Keiner der ausgewählten Empfänger hat eine Mailadresse.']);
+            throw ValidationException::withMessages(['kreis' => 'Keiner der ausgewählten Empfänger hat eine E-Mail-Adresse.']);
         }
         [$name, $adresse] = self::absender();
 
@@ -103,7 +103,7 @@ class Serienmail
             'groesse' => strlen($datei['daten']), 'inhalt' => base64_encode($datei['daten'])]);
     }
 
-    /** Empfänger mit Mailadresse, jede Adresse einmal (ohne Groß-/Kleinschreibung). @param  Collection<int, Empfaenger>  $empfaenger @return Collection<int, Empfaenger> */
+    /** Empfänger mit E-Mail-Adresse, jede Adresse einmal (ohne Groß-/Kleinschreibung). @param  Collection<int, Empfaenger>  $empfaenger @return Collection<int, Empfaenger> */
     public static function mitMailadresse(Collection $empfaenger): Collection
     {
         return $empfaenger->filter(fn (Empfaenger $e) => filled($e->email))
@@ -135,7 +135,7 @@ class Serienmail
     }
 
     /**
-     * Betreff, HTML und Text für einen Empfänger. Bei Newslettern ($abmelden = Mailadresse des
+     * Betreff, HTML und Text für einen Empfänger. Bei Newslettern ($abmelden = E-Mail-Adresse des
      * Empfängers) folgt der Hinweis mit dem Abmeldelink.
      *
      * @param  array<string, string|null>  $werte

@@ -5,7 +5,7 @@ namespace App\Models;
 use App\Models\Pivots\EmailadresseInhaber;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
-/** Mailadresse (Munus 1: Emailadressen). */
+/** E-Mail-Adresse (Munus 1: Emailadressen). */
 class Emailadresse extends Kontaktdatum
 {
     public const ART = 'emailadresse';

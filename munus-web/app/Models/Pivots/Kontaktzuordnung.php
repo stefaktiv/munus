@@ -9,7 +9,7 @@ use Illuminate\Database\Eloquent\Relations\MorphPivot;
 use Illuminate\Database\Eloquent\Relations\Relation;
 
 /**
- * Zuordnung einer Adresse, Rufnummer, Mailadresse oder eines Kontos zu einem Inhaber
+ * Zuordnung einer Adresse, Rufnummer, E-Mail-Adresse oder eines Kontos zu einem Inhaber
  * (Person, Gemeinde, Verband, Jugendring, Organisation). Munus 1: PersAdr, PersTel,
  * PersEmail, PersKto.
  *

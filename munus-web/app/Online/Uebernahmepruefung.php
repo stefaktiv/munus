@@ -22,7 +22,7 @@ use Illuminate\Database\Eloquent\Collection;
 class Uebernahmepruefung
 {
     /** Kontaktdaten der Anmeldung: Schlüssel => Bezeichnung */
-    public const KONTAKTE = ['adresse' => 'Adresse', 'emailadresse' => 'Mailadresse', 'telefon' => 'Telefon', 'handy' => 'Handy'];
+    public const KONTAKTE = ['adresse' => 'Adresse', 'emailadresse' => 'E-Mail-Adresse', 'telefon' => 'Telefon', 'handy' => 'Handy'];
 
     /** Ergebnisse eines Schritts */
     public const LEER = 'leer';

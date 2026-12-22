@@ -90,7 +90,7 @@ class VerbandAdressliste extends Stammdatenliste
             new Spalte('Vorname', 1400, 'Vorname'),
             new Spalte('Anschrift', 2800, 'Anschrift'),
             new Spalte('Telefon', 1800, 'Telefon'),
-            new Spalte('Mailadresse', 2700, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 2700, 'E-Mail'),
             $zusatz,
             new Spalte('Gemeinde (Mitglied)', 2200, 'Gemeinde'),
         ]));

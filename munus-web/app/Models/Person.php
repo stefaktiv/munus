@@ -47,7 +47,7 @@ class Person extends Modell
     public const REITER = [
         'adressen' => ['Adressen', 'adressen'],
         'rufnummern' => ['Rufnummern', 'rufnummern'],
-        'emailadressen' => ['Mailadressen', 'emailadressen'],
+        'emailadressen' => ['E-Mail-Adressen', 'emailadressen'],
         'konten' => ['Konten', 'konten'],
         'gemeinden' => ['Gemeinden', 'personGemeinde'],
         'verbaende' => ['Verbände', 'personVerband'],

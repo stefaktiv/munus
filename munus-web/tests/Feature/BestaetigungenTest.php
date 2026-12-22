@@ -191,7 +191,7 @@ class BestaetigungenTest extends TestCase
         $this->assertSame(1, $versand->anhaenge()->where('mailversand_empfaenger_id', $empfaenger->id)->where('mime', 'application/pdf')->count());
         $this->assertTrue($max->fresh()->teilnahmebestaetigung);
         $this->assertFalse($max->fresh()->teilnahmebestaetigung_per_post);
-        $this->assertFalse($paul->fresh()->teilnahmebestaetigung); // ohne Mailadresse
+        $this->assertFalse($paul->fresh()->teilnahmebestaetigung); // ohne E-Mail-Adresse
     }
 
     public function test_brieftexte_bearbeiten(): void

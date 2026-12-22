@@ -41,7 +41,7 @@ use Webauthn\PublicKeyCredentialUserEntity;
  * und merkt sie sich in der Sitzung (höchstens fünf Minuten); der Browser fragt das Gerät und
  * schickt die signierte Antwort zurück, die hier geprüft wird. Der Passkey gilt nur für die
  * Domain, unter der er angelegt wurde. Die Geräte müssen den Benutzer selbst prüfen (Fingerabdruck, PIN o. Ä.);
- * Passkeys sind auffindbar, sodass man zur Anmeldung weder Mailadresse noch Kennwort eingibt.
+ * Passkeys sind auffindbar, sodass man zur Anmeldung weder E-Mail-Adresse noch Kennwort eingibt.
  */
 class Passkeys
 {
@@ -180,7 +180,7 @@ class Passkeys
         return $benutzer;
     }
 
-    /** Stabile, nicht sprechende Kennung des Benutzers für das Gerät (keine Mailadresse) */
+    /** Stabile, nicht sprechende Kennung des Benutzers für das Gerät (keine E-Mail-Adresse) */
     private static function benutzerkennung(Benutzer $benutzer): string
     {
         return hash_hmac('sha256', 'benutzer:'.$benutzer->id, (string) config('app.key'), true);

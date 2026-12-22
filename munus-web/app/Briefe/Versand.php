@@ -69,7 +69,7 @@ final class Versand
     }
 
     /**
-     * Legt einen Mailversand an: je Anmeldung mit Mailadresse eine Mail mit dem Brief als PDF.
+     * Legt einen Mailversand an: je Anmeldung mit E-Mail-Adresse eine Mail mit dem Brief als PDF.
      *
      * @param  Collection<int, Anmeldung>  $anmeldungen
      */
@@ -97,7 +97,7 @@ final class Versand
     {
         $anmeldungen = self::nachMailadresse($anmeldungen)['mit'];
         if ($anmeldungen->isEmpty()) {
-            throw ValidationException::withMessages(['anmeldungen' => 'Keine der ausgewählten Personen hat eine Mailadresse.']);
+            throw ValidationException::withMessages(['anmeldungen' => 'Keine der ausgewählten Personen hat eine E-Mail-Adresse.']);
         }
         $vorlage = Brieftext::fuer($schluessel);
         $mailtext = $vorlage->mailtext;
@@ -147,7 +147,7 @@ final class Versand
         return $versand;
     }
 
-    /** Mailadresse des Gruppenleiters (Person der Gruppe, in der die Anmeldung ist), falls vorhanden */
+    /** E-Mail-Adresse des Gruppenleiters (Person der Gruppe, in der die Anmeldung ist), falls vorhanden */
     public static function gruppenleiterMail(Anmeldung $anmeldung): ?string
     {
         $leiter = $anmeldung->ressourcen->firstWhere('kategorie', Ressource::KATEGORIE_GRUPPE)?->person;

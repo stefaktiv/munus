@@ -23,7 +23,7 @@ class Uebernahme extends Command
     protected $signature = 'munus:uebernahme
         {ordner : Ordner mit den SSMS-Datenskripten (*.sql)}
         {--nur-pruefen : Alles durchlaufen und berichten, aber nichts speichern}
-        {--verwalter= : Mailadresse des Benutzers, der danach die Rolle Verwaltung und ein Startkennwort bekommt}
+        {--verwalter= : E-Mail-Adresse des Benutzers, der danach die Rolle Verwaltung und ein Startkennwort bekommt}
         {--force : Ohne Rückfrage}';
 
     protected $description = 'Daten aus Munus 1 übernehmen (SSMS-Datenskripte)';
@@ -58,7 +58,7 @@ class Uebernahme extends Command
 
         if (! $nurPruefen) {
             if ($mitBenutzern && ! $verwalter) {
-                $this->error('Die Skripte enthalten Benutzer; die bisherigen werden ersetzt. Bitte mit --verwalter=<Mailadresse> angeben, wer danach die Verwaltung hat.');
+                $this->error('Die Skripte enthalten Benutzer; die bisherigen werden ersetzt. Bitte mit --verwalter=<E-Mail-Adresse> angeben, wer danach die Verwaltung hat.');
 
                 return self::FAILURE;
             }
@@ -72,7 +72,7 @@ class Uebernahme extends Command
         if (! $nurPruefen && $verwalter) {
             $kennwort = (string) $this->secret('Startkennwort für '.$verwalter.' (mindestens 8 Zeichen)');
             if (Validator::make(['k' => $kennwort, 'm' => $verwalter], ['k' => 'min:8', 'm' => 'email'])->fails()) {
-                $this->error('Mailadresse ungültig oder Kennwort zu kurz.');
+                $this->error('E-Mail-Adresse ungültig oder Kennwort zu kurz.');
 
                 return self::FAILURE;
             }

@@ -14,6 +14,7 @@ use App\Filament\Resources\Freizeiten\Seiten\FreizeitBearbeiten;
 use App\Filament\Resources\Freizeiten\Seiten\FreizeitenListe;
 use App\Filament\Stammdaten\Bausteine;
 use App\Filament\Verknuepfungen\AnmeldungenRelationManager;
+use App\Filament\Verknuepfungen\MitarbeiterRelationManager;
 use App\Filament\Versand\Sofortversand;
 use App\Models\Buchungskategorie;
 use App\Models\Freizeit;
@@ -319,7 +320,7 @@ class FreizeitResource extends Resource
 
     public static function getRelations(): array
     {
-        return [AnmeldungenRelationManager::class, GruppenRelationManager::class, OptionenRelationManager::class, DokumenteRelationManager::class, BuchungenRelationManager::class, KalkulationRelationManager::class, MailversaendeRelationManager::class];
+        return [AnmeldungenRelationManager::class, MitarbeiterRelationManager::class, GruppenRelationManager::class, OptionenRelationManager::class, DokumenteRelationManager::class, BuchungenRelationManager::class, KalkulationRelationManager::class, MailversaendeRelationManager::class];
     }
 
     public static function getPages(): array

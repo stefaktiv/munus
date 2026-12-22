@@ -47,7 +47,7 @@ class GemeindeMitarbeiter extends Gemeindeliste
             new Spalte('Straße, Nr.', 2600, 'Straße, Nr.'),
             new Spalte('PLZ, Ort', 2200, 'PLZ, Ort'),
             new Spalte('Telefon', 1900, 'Telefon'),
-            new Spalte('Mailadresse', 2800, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 2800, 'E-Mail'),
             new Spalte('Hinweis', 2000, 'Hinweis'),
         ];
     }

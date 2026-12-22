@@ -23,7 +23,7 @@ use Throwable;
  *   die Munus 1 statt einer Nummer gespeichert hat (Konfession, Bezirk, Ebene, Land), werden
  *   den Katalogwerten zugeordnet; unbekannte Klartexte werden als neuer Wert ergänzt.
  * - Benutzer bekommen ihre Rechte als Einzelrechte, aber kein Kennwort (Startkennwort setzt
- *   die Verwaltung). Ohne Mailadresse bleiben sie inaktiv.
+ *   die Verwaltung). Ohne E-Mail-Adresse bleiben sie inaktiv.
  * - Alles läuft in einer Transaktion; bei einem Fehler bleibt die Datenbank unverändert.
  *
  * - Verknüpfungen (PersGmd mit PersGmd_Mitarbeiter, PersVER, PersJUR, GmdJUR, OrgVerknüpfung,
@@ -272,7 +272,7 @@ class Uebernahme
             $mail = $mail !== null ? mb_strtolower($mail) : null;
             $gueltig = $mail !== null && filter_var($mail, FILTER_VALIDATE_EMAIL) && ! isset($vergeben[$mail]);
             if (! $gueltig) {
-                $this->bericht->hinweis("Benutzer ID {$id}: keine gültige oder eine doppelte Mailadresse, bleibt inaktiv");
+                $this->bericht->hinweis("Benutzer ID {$id}: keine gültige oder eine doppelte E-Mail-Adresse, bleibt inaktiv");
                 $mail = "ohne-mailadresse-{$id}@example.org";
             }
             $vergeben[$mail] = true;
@@ -508,7 +508,7 @@ class Uebernahme
         ], 'Tel');
 
         $this->uebertragen('Emailadressen', 'emailadressen', 'Email_ID', fn (array $z) => [
-            'adresse' => $this->text($z['Email_Adresse'] ?? null) ?? throw new Abweisung('keine Mailadresse'),
+            'adresse' => $this->text($z['Email_Adresse'] ?? null) ?? throw new Abweisung('keine E-Mail-Adresse'),
             'dienstlich' => $this->ja($z['Email_Dienstlich'] ?? 0),
             'privat' => $this->ja($z['Email_Privat'] ?? 0),
             'verbandsadresse' => $this->ja($z['Email_VER'] ?? 0),

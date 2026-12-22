@@ -265,7 +265,7 @@ abstract class Freizeitliste extends Liste
 
     /**
      * Alle Angaben zu einer Anmeldung, wie sie die Berichte von Munus 1 verwenden. Adresse,
-     * Rufnummer (ohne Fax) und Mailadresse sind jeweils die zuletzt zugeordneten aktuellen.
+     * Rufnummer (ohne Fax) und E-Mail-Adresse sind jeweils die zuletzt zugeordneten aktuellen.
      *
      * @return array<string, mixed>
      */

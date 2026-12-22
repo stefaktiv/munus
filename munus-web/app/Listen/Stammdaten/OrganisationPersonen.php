@@ -45,7 +45,7 @@ class OrganisationPersonen extends Stammdatenliste
             new Spalte('Straße, Nr.', 2400, 'Straße, Nr.'),
             new Spalte('PLZ, Ort', 2100, 'PLZ, Ort'),
             new Spalte('Telefon', 1800, 'Telefon'),
-            new Spalte('Mailadresse', 2700, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 2700, 'E-Mail'),
             new Spalte('Art / Funktion', 2300, 'Art'),
         ];
     }

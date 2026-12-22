@@ -32,7 +32,7 @@ class EmpfaengerRelationManager extends RelationManager
             ->defaultSort('id')
             ->columns([
                 TextColumn::make('name')->label('Name')->searchable(),
-                TextColumn::make('adresse')->label('Mailadresse')->searchable()
+                TextColumn::make('adresse')->label('E-Mail-Adresse')->searchable()
                     ->description(fn ($record): ?string => $record->kopie_an ? 'Kopie an '.$record->kopie_an : null),
                 TextColumn::make('stand')->label('Stand')->badge()
                     ->formatStateUsing(fn (string $state): string => MailversandEmpfaenger::STAENDE[$state][0] ?? $state)

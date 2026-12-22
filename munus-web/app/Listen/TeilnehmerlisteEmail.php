@@ -12,7 +12,7 @@ class TeilnehmerlisteEmail extends Freizeitliste
 
     public static function titel(): string
     {
-        return 'Teilnehmerliste mit Mailadressen';
+        return 'Teilnehmerliste mit E-Mail-Adressen';
     }
 
     public function spalten(): array
@@ -25,7 +25,7 @@ class TeilnehmerlisteEmail extends Freizeitliste
             new Spalte('Straße, Nr.', 2625, 'Straße, Nr.'),
             new Spalte('PLZ, Ort', 2220, 'PLZ, Ort'),
             new Spalte('Rufnummer', 1815, 'Telefon'),
-            new Spalte('Mailadresse', 3555, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 3555, 'E-Mail'),
         ];
     }
 }

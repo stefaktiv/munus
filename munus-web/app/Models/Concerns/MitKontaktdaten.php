@@ -15,7 +15,7 @@ use App\Models\Rufnummer;
 use Illuminate\Database\Eloquent\Relations\MorphToMany;
 
 /**
- * Adressen, Rufnummern, Mailadressen und Konten eines Inhabers (Person, Gemeinde, Verband,
+ * Adressen, Rufnummern, E-Mail-Adressen und Konten eines Inhabers (Person, Gemeinde, Verband,
  * Jugendring, Organisation).
  */
 trait MitKontaktdaten

@@ -3,6 +3,7 @@
 namespace App\Filament\Resources\Fuehrungszeugnisse;
 
 use App\Filament\Resources\Fuehrungszeugnisse\Seiten\FuehrungszeugnisseVerwalten;
+use App\Filament\Stammdaten\Sprung;
 use App\Filament\Versand\Fuehrungszeugnisaktion;
 use App\Models\Fuehrungszeugnis;
 use App\Models\Person;
@@ -88,7 +89,7 @@ class FuehrungszeugnisResource extends Resource
                     ->searchable(['nachname', 'vorname']),
                 ...self::spalten(),
             ])
-            ->recordActions(self::zeilenaktionen())
+            ->recordActions([Sprung::zurPerson(), ...self::zeilenaktionen()])
             ->toolbarActions([Fuehrungszeugnisaktion::sammel(fn (Collection $records): Collection => $records->map(fn (Fuehrungszeugnis $f) => $f->person))])
             ->emptyStateHeading('Keine Führungszeugnisse');
     }

@@ -189,7 +189,7 @@ class FreizeitBearbeiten extends EditRecord
             ->schema(fn (EditRecord $livewire): array => [
                 CheckboxList::make('empfaenger')->label('Empfänger')->required()
                     ->options(Freizeitmail::empfaengerOptionen($livewire->getRecord()))
-                    ->disableOptionWhen(fn (string $label): bool => str_ends_with($label, '– keine Mailadresse'))
+                    ->disableOptionWhen(fn (string $label): bool => str_ends_with($label, '– keine E-Mail-Adresse'))
                     ->helperText('Mitarbeiter der Freizeit; vorausgewählt sind die Freizeitleiter.')
                     ->validationMessages(['required' => 'Bitte mindestens einen Empfänger auswählen.']),
                 Select::make('listen')->label('Listen (als PDF)')->multiple()->required()->native(false)
@@ -229,14 +229,14 @@ class FreizeitBearbeiten extends EditRecord
             ->modalHeading('Teilnehmerliste je Gruppe an den Gruppenleiter')->modalSubmitActionLabel('Senden')->modalWidth('3xl')
             ->fillForm(fn (EditRecord $livewire): array => [
                 'gruppen' => array_keys(array_filter(Freizeitmail::gruppenMitLeiter($livewire->getRecord()),
-                    fn (string $label): bool => ! str_ends_with($label, '(keine Mailadresse)'))),
+                    fn (string $label): bool => ! str_ends_with($label, '(keine E-Mail-Adresse)'))),
                 'betreff' => mb_substr('Teilnehmerliste Deiner Gruppe für '.Freizeitmail::bezeichnung($livewire->getRecord()), 0, 200),
                 'text' => Freizeitmail::gruppentext($livewire->getRecord()),
             ])
             ->schema(fn (EditRecord $livewire): array => [
                 CheckboxList::make('gruppen')->label('Gruppen')->required()
                     ->options(Freizeitmail::gruppenMitLeiter($livewire->getRecord()))
-                    ->disableOptionWhen(fn (string $label): bool => str_ends_with($label, '(keine Mailadresse)'))
+                    ->disableOptionWhen(fn (string $label): bool => str_ends_with($label, '(keine E-Mail-Adresse)'))
                     ->helperText('Jeder Gruppenleiter erhält die Liste seiner Gruppe als PDF; Gruppen ohne Mitglieder entfallen.')
                     ->validationMessages(['required' => 'Bitte mindestens eine Gruppe auswählen.']),
                 TextInput::make('betreff')->label('Betreff')->required()->maxLength(200),

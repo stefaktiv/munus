@@ -4,6 +4,7 @@ namespace App\Filament\Resources\Freizeitoptionen\Beziehungen;
 
 use App\Filament\Anmeldungen\Anmeldungsaktionen;
 use App\Filament\Resources\Anmeldungen\AnmeldungResource;
+use App\Filament\Stammdaten\Sprung;
 use App\Listen\Ausgabe;
 use App\Listen\OptionPersonenliste;
 use App\Models\Anmeldung;
@@ -120,7 +121,7 @@ class PersonenRelationManager extends RelationManager
                     ->query(fn (Builder $query, array $data) => filled($data['value'] ?? null) ? $query->mitStand($data['value']) : $query),
             ])
             ->headerActions([self::listenaktion()])
-            ->recordActions([Anmeldungsaktionen::option($option)])
+            ->recordActions([Sprung::zurPerson(), Anmeldungsaktionen::option($option)])
             ->emptyStateHeading('Keine Anmeldungen')
             ->emptyStateDescription('Die Freizeit hat noch keine gültigen Anmeldungen.')
             ->paginated([25, 50, 100, 'all'])->defaultPaginationPageOption(50);

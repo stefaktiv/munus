@@ -173,11 +173,11 @@ darunter die Prüfschritte mit ihrem Ergebnis:
 - Schritte ohne Angabe erscheinen nicht.
 - **Person:** genau eine gleiche Person ohne ähnliche → zugeordnet; keine → neu; sonst Auswahl
   (mit Verweis auf die Person).
-- **Adresse, Mailadresse, Telefon, Handy:** zuerst die gleichen Einträge (Straßennamen mit
+- **Adresse, E-Mail-Adresse, Telefon, Handy:** zuerst die gleichen Einträge (Straßennamen mit
   „str.“ oder „pl.“ werden ausgeschrieben), dann wie in Munus 1 die Alternativsuche: bei
   Adressen gleiche Straße im selben Ort mit anderer Hausnummer, Straße und Ort vertauscht,
   gleiche Straße und Nummer mit anderer PLZ oder anderem Ort, andere Schreibweise der Straße
-  (Wortstamm ohne „straße“, „weg“ usw.); bei Mailadressen und Rufnummern Einträge, die die
+  (Wortstamm ohne „straße“, „weg“ usw.); bei E-Mail-Adressen und Rufnummern Einträge, die die
   Angabe enthalten. Jeder Treffer nennt, bei wem er gespeichert ist.
 - **Umzug:** Hat eine vorhandene Person andere aktuelle Adressen, kennzeichnet „Umzug“
   (vorausgewählt) sie als nicht mehr aktuell; ausgeschaltet bleiben sie zusätzlich aktuell.
@@ -201,7 +201,7 @@ Bei der Übernahme:
   und legt sie sonst an. Beim Gruppenleiter wird er als Leiter eingetragen und die online
   angelegte Gruppe mit `ressourcen_update.php` der Gruppe in Munus zugeordnet; beim nächsten
   Hochladen der Freizeit ersetzt die Gruppe aus Munus sie.
-- Auf Wunsch (vorausgewählt, wenn eine Mailadresse angegeben ist) geht gleich die passende
+- Auf Wunsch (vorausgewählt, wenn eine E-Mail-Adresse angegeben ist) geht gleich die passende
   Bestätigung per Mail hinaus (Anmeldebestätigung, Warteliste, Mitarbeiter usw.) mit Vermerk.
 - Danach fasst eine Meldung zusammen, was geschehen ist (Person neu oder zugeordnet, Kontaktdaten,
   Warteliste, Mail), mit Verweisen auf Freizeit und Person. **Übernehmen und nächste** öffnet
@@ -233,7 +233,7 @@ Jeder Newsletter enthält am Ende einen Abmeldelink und die Kopfzeilen `List-Uns
 eine eigene Schaltfläche zum Abmelden und verlangen das bei Massenmails.
 
 Der Link führt auf `newsletterabmeldung.php?ea=<Adresse>&s=<Signatur>`. Die Signatur bildet Munus
-je Mailadresse mit dem gemeinsamen Schlüssel (`MUNUS_ONLINE_SCHLUESSEL` bzw.
+je E-Mail-Adresse mit dem gemeinsamen Schlüssel (`MUNUS_ONLINE_SCHLUESSEL` bzw.
 `$VER_HMAC_Schluessel`); sie läuft nicht ab. Der Aufruf des Links zeigt nur die Schaltfläche
 „Abmelden“ und ändert nichts, denn Virenscanner und Vorschauen rufen Links in Mails von selbst
 auf. Erst die Schaltfläche oder der Mailanbieter (POST) trägt die Sperre ein, ohne weitere Eingabe

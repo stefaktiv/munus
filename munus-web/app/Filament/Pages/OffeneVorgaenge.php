@@ -6,6 +6,7 @@ use App\Briefe\Schreiben;
 use App\Buchhaltung\Teilnehmerkonto;
 use App\Filament\Aktionen\Ueberweisungsaktion;
 use App\Filament\Resources\Freizeiten\FreizeitResource;
+use App\Filament\Stammdaten\Sprung;
 use App\Filament\Versand\Bestaetigungsaktion;
 use App\Freizeiten\OffeneVorgaenge as Vorgaenge;
 use App\Models\Anmeldung;
@@ -139,6 +140,7 @@ class OffeneVorgaenge extends Page implements HasTable
                     ->query(fn (Builder $q): Builder => $q->where('anmeldungen.angemeldet_am', '<', today()->subDays(14))),
             ])
             ->recordActions([
+                Sprung::zurPerson(),
                 Action::make('oeffnen')->label('Freizeit')->icon(Heroicon::OutlinedArrowTopRightOnSquare)->color('gray')
                     ->url(fn (Anmeldung $a): string => FreizeitResource::getUrl('edit', ['record' => $a->freizeit_id])),
             ])

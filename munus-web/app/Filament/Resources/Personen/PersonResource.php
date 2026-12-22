@@ -47,7 +47,7 @@ use Illuminate\Database\Eloquent\Model;
 use UnitEnum;
 
 /**
- * Personen (Munus 1: Personen) mit Adressen, Rufnummern, Mailadressen und Konten.
+ * Personen (Munus 1: Personen) mit Adressen, Rufnummern, E-Mail-Adressen und Konten.
  * Religion und Krankheiten werden verschlüsselt gespeichert; danach kann man nicht suchen.
  * Sichtbar sind sie nur mit den Rechten „personen.religion“ bzw. „personen.sensibel“; ohne
  * Recht fehlen die Felder im Formular und bleiben beim Speichern unverändert.

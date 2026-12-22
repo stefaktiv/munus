@@ -54,7 +54,7 @@ final class Personenimport
         'ort' => 'Ort',
         'telefon' => 'Telefon',
         'mobil' => 'Mobilnummer',
-        'email' => 'Mailadresse',
+        'email' => 'E-Mail-Adresse',
         'hinweistext' => 'Hinweistext',
     ];
 
@@ -218,7 +218,7 @@ final class Personenimport
             if (filter_var($roh['email'], FILTER_VALIDATE_EMAIL)) {
                 $daten['email'] = mb_strtolower($roh['email']);
             } else {
-                $hinweise[] = "Mailadresse „{$roh['email']}“ ungültig, wird nicht übernommen";
+                $hinweise[] = "E-Mail-Adresse „{$roh['email']}“ ungültig, wird nicht übernommen";
             }
         }
 

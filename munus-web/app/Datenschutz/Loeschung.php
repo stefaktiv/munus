@@ -19,17 +19,19 @@ use Illuminate\Validation\ValidationException;
  *
  * - Daten reduzieren: Solange Buchungen oder Zuwendungsbestätigungen der Person in der
  *   gesetzlichen Aufbewahrungsfrist liegen, bleiben Name, Adressen und Konten. Gelöscht wird
- *   alles andere: Mailadressen, Rufnummern, Zuordnungen, Beziehungen, Führungszeugnisse,
+ *   alles andere: E-Mail-Adressen, Rufnummern, Zuordnungen, Beziehungen, Führungszeugnisse,
  *   Qualifikationen, Verknüpfungen mit Kalendereinträgen, Krankheiten, Hinweistexte und weitere
  *   Angaben zur Person.
  * - Anonymisieren: erst nach Ablauf der Aufbewahrungsfrist. Zusätzlich entfallen Name, Adressen
  *   und Konten; das Geburtsdatum wird auf den Monatsersten gesetzt. Anmeldungen, Buchungen und
- *   Qualifikationen bleiben für Statistik und Buchhaltung. Die Religion bleibt.
- * - Endgültig löschen: nur ohne Buchungen und Zuwendungsbestätigungen.
+ *   die Gemeindemitarbeit (ohne Hinweistexte und Rückmeldungen) bleiben für Statistik und
+ *   Buchhaltung. Die Religion bleibt. Sinnvoll nur, wenn es solche Daten gibt (fuerStatistik()).
+ * - Endgültig löschen: nur ohne Buchungen und Zuwendungsbestätigungen; ohne Daten für die
+ *   Statistik der Normalfall statt des Anonymisierens.
  *
  * In allen Stufen werden Kontaktdaten nur gelöscht, wenn sie keinem anderen Inhaber gehören, und
  * die Protokolleinträge mit den gelöschten Angaben entfernt. Im Versandprotokoll werden
- * Mailadresse (und beim Anonymisieren der Name) ersetzt. Ein neuer Protokolleintrag hält ohne
+ * E-Mail-Adresse (und beim Anonymisieren der Name) ersetzt. Ein neuer Protokolleintrag hält ohne
  * Inhalte fest, was geschehen ist.
  */
 final class Loeschung
@@ -99,6 +101,18 @@ final class Loeschung
         return self::aufbewahrungBis($person) !== null;
     }
 
+    /**
+     * Bleibt nach dem Anonymisieren etwas für Statistik oder Buchhaltung? Anmeldungen zu Freizeiten
+     * (Teilnehmer und Mitarbeiter), Buchungen, Zuwendungsbestätigungen oder Gemeindemitarbeit.
+     * Ohne all das wird die Person besser gleich endgültig gelöscht.
+     */
+    public static function fuerStatistik(Person $person): bool
+    {
+        return DB::table('anmeldungen')->where('person_id', $person->id)->exists()
+            || DB::table('person_gemeinde')->where('person_id', $person->id)->exists()
+            || self::hatBuchhaltung($person);
+    }
+
     /** Löscht alles, was nicht steuerrelevant ist. */
     public static function reduzieren(Person $person): void
     {
@@ -122,7 +136,7 @@ final class Loeschung
                 .'die bis '.$bis->format('d.m.Y').' aufbewahrt werden müssen. Bis dahin lassen sich nur die übrigen Daten löschen.']);
         }
         DB::transaction(function () use ($person): void {
-            $entfernt = self::grunddatenLoeschen($person, array_keys(self::KONTAKTE));
+            $entfernt = self::grunddatenLoeschen($person, array_keys(self::KONTAKTE), true);
             DB::table('personen')->where('id', $person->id)->update([
                 'nachname' => self::NAME, 'vorname' => null, 'geburtsdatum' => $person->geburtsdatum?->copy()->startOfMonth(),
                 'anonymisiert' => true, 'anonymisiert_am' => now(), 'geaendert_am' => now(), 'geaendert_von' => Auth::id(),
@@ -158,12 +172,15 @@ final class Loeschung
     }
 
     /**
-     * Gemeinsamer Teil aller Stufen. Liefert die entfernten Datensätze je Tabelle.
+     * Gemeinsamer Teil aller Stufen. Liefert die entfernten (oder geleerten) Datensätze je Tabelle;
+     * deren Protokolleinträge werden danach entfernt. Mit $gemeindenBehalten (Anonymisieren) bleibt
+     * die Gemeindemitarbeit mit Zeiträumen und Aufgaben für die Statistik; Hinweistexte, Quelle,
+     * Rückmeldelink und Rückmeldungen entfallen.
      *
      * @param  list<string>  $kontaktarten
      * @return array<string, list<int>>
      */
-    private static function grunddatenLoeschen(Person $person, array $kontaktarten): array
+    private static function grunddatenLoeschen(Person $person, array $kontaktarten, bool $gemeindenBehalten = false): array
     {
         $entfernt = [];
         foreach ($kontaktarten as $art) {
@@ -172,6 +189,9 @@ final class Loeschung
             $entfernt[$zuordnung] = $zeilen->pluck('id')->all();
             DB::table($zuordnung)->whereIn('id', $entfernt[$zuordnung])->delete();
             $verwaist = $zeilen->pluck($art.'_id')->filter(fn ($k): bool => ! DB::table($zuordnung)->where($art.'_id', $k)->exists())->values()->all();
+            if ($tabelle === 'emailadressen') {
+                self::mailadressenAusProtokoll(DB::table('emailadressen')->whereIn('id', $verwaist)->pluck('adresse')->all());
+            }
             DB::table($tabelle)->whereIn('id', $verwaist)->delete();
             $entfernt[$tabelle] = $verwaist;
         }
@@ -179,7 +199,19 @@ final class Loeschung
         $gemeinden = DB::table('person_gemeinde')->where('person_id', $person->id)->pluck('id');
         $entfernt['person_gemeinde_aufgaben'] = DB::table('person_gemeinde_aufgaben')->whereIn('person_gemeinde_id', $gemeinden)->pluck('id')->all();
         $entfernt['mitarbeiterrueckmeldungen'] = DB::table('mitarbeiterrueckmeldungen')->whereIn('person_gemeinde_id', $gemeinden)->pluck('id')->all();
+        if ($gemeindenBehalten) {
+            DB::table('mitarbeiterrueckmeldungen')->whereIn('id', $entfernt['mitarbeiterrueckmeldungen'])->delete();
+            DB::table('person_gemeinde')->whereIn('id', $gemeinden)->update(['hinweistext' => null, 'quelle' => null,
+                'rueckmeldecode' => null, 'aktualisierung_angefragt_am' => null, 'aktualisierung_bestaetigt_am' => null]);
+            // nicht mehr in aktuellen Listen der Gemeinde
+            DB::table('person_gemeinde')->whereIn('id', $gemeinden)->where('inaktuell', false)->update(['inaktuell' => true, 'inaktuell_seit' => now()->toDateString()]);
+            DB::table('person_gemeinde_aufgaben')->whereIn('person_gemeinde_id', $gemeinden)->update(['inaktuell' => true]);
+            $entfernt['person_gemeinde'] = $gemeinden->all();
+        }
         foreach (self::VERKNUEPFUNGEN as $tabelle => $spalten) {
+            if ($gemeindenBehalten && $tabelle === 'person_gemeinde') {
+                continue;
+            }
             $abfrage = DB::table($tabelle)->where(function ($q) use ($spalten, $person): void {
                 foreach ($spalten as $spalte) {
                     $q->orWhere($spalte, $person->id);
@@ -234,6 +266,23 @@ final class Loeschung
         }
     }
 
+    /**
+     * Zusätzliche Sicherung: Entfernt jeden Protokolleintrag, der eine der gelöschten E-Mail-Adressen
+     * enthält, gleich zu welcher Tabelle. Nur Adressen, die keinem anderen Inhaber mehr gehören;
+     * die Einträge zu einer gemeinsamen Adresse bleiben beim anderen Inhaber.
+     *
+     * @param  list<string>  $adressen
+     */
+    private static function mailadressenAusProtokoll(array $adressen): void
+    {
+        $maske = fn (string $text): string => '%'.addcslashes($text, '\\%_').'%';
+        foreach (array_filter($adressen, fn ($a): bool => is_string($a) && trim($a) !== '') as $adresse) {
+            $imJson = substr((string) json_encode($adresse), 1, -1);
+            Protokolleintrag::query()->where(fn ($q) => $q->where('hinweis', 'like', $maske($adresse))
+                ->orWhere('aenderungen', 'like', $maske($imJson))->orWhere('aenderungen', 'like', $maske($adresse)))->delete();
+        }
+    }
+
     private static function vermerken(Person $person, string $hinweis): void
     {
         Protokolleintrag::query()->create([
@@ -243,9 +292,10 @@ final class Loeschung
     }
 
     /**
-     * Papierkorb: Personen, die seit 30 Tagen gelöscht sind, werden endgültig gelöscht. Mit
-     * Buchungen werden sie anonymisiert oder, solange die Aufbewahrungsfrist läuft, auf die
-     * steuerrelevanten Daten reduziert und nach Ablauf der Frist anonymisiert.
+     * Papierkorb: Personen, die seit 30 Tagen gelöscht sind, werden endgültig gelöscht. Mit Daten
+     * für die Statistik (Anmeldungen, Gemeindemitarbeit, Buchungen) werden sie anonymisiert oder,
+     * solange die Aufbewahrungsfrist läuft, auf die steuerrelevanten Daten reduziert und nach
+     * Ablauf der Frist anonymisiert.
      *
      * @return array{geloescht: int, anonymisiert: int, reduziert: int}
      */
@@ -256,10 +306,10 @@ final class Loeschung
             ->where('geloescht_am', '<=', now()->subDays(self::PAPIERKORB_TAGE))
             ->orderBy('id')->each(function (Person $person) use (&$ergebnis): void {
                 $bis = self::aufbewahrungBis($person);
-                if ($bis === null) {
+                if ($bis === null && ! self::fuerStatistik($person)) {
                     self::endgueltigLoeschen($person);
                     $ergebnis['geloescht']++;
-                } elseif ($bis->isPast()) {
+                } elseif ($bis === null || $bis->isPast()) {
                     self::anonymisieren($person);
                     $ergebnis['anonymisiert']++;
                 } elseif ($person->daten_reduziert_am === null) {

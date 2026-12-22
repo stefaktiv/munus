@@ -11,7 +11,9 @@ use App\Datenschutz\Personenbrief;
 use App\Datenschutz\Zusammenfuehren;
 use App\Filament\Pages\Datenschutz;
 use App\Filament\Pages\Dubletten;
+use App\Filament\Resources\Personen\PersonResource;
 use App\Filament\Resources\Personen\Seiten\PersonAnlegen;
+use App\Filament\Resources\Personen\Seiten\PersonBearbeiten;
 use App\Models\Adresse;
 use App\Models\Anmeldung;
 use App\Models\Benutzer;
@@ -123,7 +125,8 @@ class DatenschutzTest extends TestCase
         $mutter->adressen()->attach($adresse);
         $lena->emailadressen()->attach($mail = Emailadresse::query()->create(['adresse' => 'lena@example.org']));
         $lena->rufnummern()->attach($telefon = Rufnummer::query()->create(['vorwahl' => '0777', 'rufnummer' => '12345']));
-        PersonGemeinde::query()->create(['person_id' => $lena->id, 'gemeinde_id' => Gemeinde::query()->firstOrFail()->id]);
+        $mitarbeit = PersonGemeinde::query()->create(['person_id' => $lena->id, 'gemeinde_id' => Gemeinde::query()->firstOrFail()->id,
+            'mitglied' => true, 'mitglied_seit' => '2020-01-01', 'hinweistext' => 'Leitet den Hauskreis', 'quelle' => 'Gemeindebrief']);
         PersonBeziehung::query()->create(['person_id' => $lena->id, 'bezugsperson_id' => $mutter->id, 'beziehung' => 201]);
         Fuehrungszeugnis::query()->create(['person_id' => $lena->id, 'ausgestellt_am' => '2026-01-10']);
         $anmeldung = Anmeldung::query()->create(['person_id' => $lena->id, 'freizeit_id' => $this->freizeit('2025-07-01', '2025-07-10')->id,
@@ -150,7 +153,14 @@ class DatenschutzTest extends TestCase
         $this->assertTrue($mutter->adressen()->whereKey($adresse->id)->exists(), 'Gemeinsame Adresse bleibt bei der Mutter.');
         $this->assertFalse(Emailadresse::query()->whereKey($mail->id)->exists());
         $this->assertFalse(Rufnummer::query()->whereKey($telefon->id)->exists());
-        $this->assertSame(0, $lena->personGemeinde()->count());
+        // Gemeindemitarbeit bleibt für die Statistik, ohne Hinweistext und nicht mehr aktuell
+        $mitarbeit = $mitarbeit->fresh();
+        $this->assertNotNull($mitarbeit);
+        $this->assertTrue($mitarbeit->mitglied);
+        $this->assertSame('2020-01-01', $mitarbeit->mitglied_seit->toDateString());
+        $this->assertNull($mitarbeit->hinweistext);
+        $this->assertNull($mitarbeit->quelle);
+        $this->assertTrue($mitarbeit->inaktuell);
         $this->assertSame(0, PersonBeziehung::query()->where('bezugsperson_id', $lena->id)->orWhere('person_id', $lena->id)->count());
         $this->assertSame(0, Fuehrungszeugnis::query()->where('person_id', $lena->id)->count());
         $this->assertNull($anmeldung->fresh()->hinweistext);
@@ -160,10 +170,50 @@ class DatenschutzTest extends TestCase
         $this->assertCount(1, $eintraege);
         $this->assertSame('Person anonymisiert', $eintraege->first()->hinweis);
         $this->assertFalse(Protokolleintrag::query()->where('tabelle', 'emailadressen')->where('datensatz_id', $mail->id)->exists());
-        $alles = Protokolleintrag::query()->get()->map(fn (Protokolleintrag $e): string => json_encode($e->aenderungen).' '.$e->hinweis)->implode("\n");
-        $this->assertStringNotContainsString('Lena', $alles);
-        $this->assertStringNotContainsString('Vegetarisch', $alles);
-        $this->assertStringNotContainsString('lena@example.org', $alles);
+        foreach (['Lena', 'Vegetarisch', 'lena@example.org'] as $text) {
+            $this->assertSame([], $this->protokollMit($text), "„{$text}“ steht noch im Protokoll.");
+        }
+    }
+
+    /**
+     * Protokolleinträge, die den Text enthalten, als „Tabelle Nummer Aktion: Hinweis“, damit ein
+     * Fehlschlag zeigt, welcher Eintrag stehen geblieben ist.
+     *
+     * @return list<string>
+     */
+    private function protokollMit(string $text): array
+    {
+        return Protokolleintrag::query()->orderBy('id')->get()
+            ->filter(fn (Protokolleintrag $e): bool => str_contains(json_encode($e->aenderungen).' '.$e->hinweis, $text))
+            ->map(fn (Protokolleintrag $e): string => "{$e->tabelle} {$e->datensatz_id} {$e->aktion}: {$e->hinweis}")
+            ->values()->all();
+    }
+
+    public function test_anonymisieren_entfernt_mailadresse_aus_allen_protokolleintraegen(): void
+    {
+        $lena = $this->person('Lena', 'Muster');
+        $mutter = $this->person('Erika', 'Muster');
+        $lena->emailadressen()->attach(Emailadresse::query()->create(['adresse' => 'lena_m@example.org']));
+        $familie = Emailadresse::query()->create(['adresse' => 'familie@example.org']);
+        $lena->emailadressen()->attach($familie);
+        $mutter->emailadressen()->attach($familie);
+        // Einträge, die nicht an der E-Mail-Adresse oder ihrer Zuordnung hängen
+        foreach (['Versand an lena_m@example.org', 'Versand an familie@example.org'] as $hinweis) {
+            Protokolleintrag::query()->create(['zeitpunkt' => now(), 'aktion' => Protokolleintrag::GEAENDERT,
+                'tabelle' => 'mailversand', 'datensatz_id' => 999, 'aenderungen' => null, 'hinweis' => $hinweis]);
+        }
+        Protokolleintrag::query()->create(['zeitpunkt' => now(), 'aktion' => Protokolleintrag::GEAENDERT,
+            'tabelle' => 'sonstiges', 'datensatz_id' => 998, 'aenderungen' => ['adresse' => ['neu' => 'lena_m@example.org']], 'hinweis' => null]);
+        // ähnliche Adresse: der Unterstrich ist im Suchmuster kein Platzhalter
+        Protokolleintrag::query()->create(['zeitpunkt' => now(), 'aktion' => Protokolleintrag::GEAENDERT,
+            'tabelle' => 'sonstiges', 'datensatz_id' => 997, 'aenderungen' => null, 'hinweis' => 'Versand an lenaxm@example.org']);
+
+        Loeschung::anonymisieren($lena);
+
+        $this->assertSame([], $this->protokollMit('lena_m@example.org'));
+        $this->assertNotSame([], $this->protokollMit('familie@example.org'), 'Die gemeinsame Adresse gehört weiter der Mutter.');
+        $this->assertTrue($mutter->emailadressen()->whereKey($familie->id)->exists());
+        $this->assertNotSame([], $this->protokollMit('lenaxm@example.org'));
     }
 
     public function test_aufbewahrungsfrist_erlaubt_nur_reduzieren(): void
@@ -208,17 +258,20 @@ class DatenschutzTest extends TestCase
         $this->buchung($frist, '2025-03-01');
         $frist->emailadressen()->attach(Emailadresse::query()->create(['adresse' => 'frist@example.org']));
         $frisch = $this->person('Frisch');
+        $leer = $this->person('Leer');
         Anmeldung::query()->create(['person_id' => $ohne->id, 'freizeit_id' => $this->freizeit('2026-07-01', '2026-07-10')->id]);
 
         // Mit Buchungen in der EÜR lässt sich eine Person in der Oberfläche nicht löschen; hier direkt
-        foreach ([$ohne, $alt, $frist] as $p) {
+        foreach ([$ohne, $alt, $frist, $leer] as $p) {
             DB::table('personen')->where('id', $p->id)->update(['geloescht_am' => '2026-11-01 08:00:00']);
         }
         $frisch->delete();
 
-        $this->assertSame(['geloescht' => 1, 'anonymisiert' => 1, 'reduziert' => 1], Loeschung::papierkorbAufraeumen());
-        $this->assertFalse(Person::query()->withTrashed()->whereKey($ohne->id)->exists());
-        $this->assertSame(0, Anmeldung::query()->where('person_id', $ohne->id)->count());
+        $this->assertSame(['geloescht' => 1, 'anonymisiert' => 2, 'reduziert' => 1], Loeschung::papierkorbAufraeumen());
+        $this->assertFalse(Person::query()->withTrashed()->whereKey($leer->id)->exists());
+        // mit Anmeldung, aber ohne Buchungen: anonymisiert, die Anmeldung bleibt für die Statistik
+        $this->assertTrue(Person::query()->withTrashed()->findOrFail($ohne->id)->anonymisiert);
+        $this->assertSame(1, Anmeldung::query()->where('person_id', $ohne->id)->count());
         $this->assertTrue(Person::query()->withTrashed()->findOrFail($alt->id)->anonymisiert);
         $frist = Person::query()->withTrashed()->findOrFail($frist->id);
         $this->assertSame('Frist', $frist->vorname);
@@ -413,6 +466,43 @@ class DatenschutzTest extends TestCase
 
         $seite->call('create')->assertHasNoFormErrors();
         $this->assertSame(2, Person::query()->count());
+    }
+
+    public function test_ohne_daten_fuer_die_statistik_endgueltig_loeschen_statt_anonymisieren(): void
+    {
+        $leer = $this->alt($this->person('Leer'));
+        $teilnehmer = $this->person('Teilnehmer');
+        $anmeldung = Anmeldung::query()->create(['person_id' => $teilnehmer->id, 'freizeit_id' => $this->freizeit('2012-07-01', '2012-07-10')->id]);
+        DB::table('anmeldungen')->where('id', $anmeldung->id)->update(['angelegt_am' => '2012-03-01']);
+        $this->alt($teilnehmer);
+        $mitarbeiter = $this->alt($this->person('Mitarbeiter'));
+        PersonGemeinde::query()->create(['person_id' => $mitarbeiter->id, 'gemeinde_id' => Gemeinde::query()->firstOrFail()->id, 'inaktuell' => true]);
+        $this->alt($mitarbeiter);
+
+        $this->assertFalse(Loeschung::fuerStatistik($leer));
+        $this->assertTrue(Loeschung::fuerStatistik($teilnehmer));
+        $this->assertTrue(Loeschung::fuerStatistik($mitarbeiter));
+
+        $seite = Livewire::test(Datenschutz::class)->assertCanSeeTableRecords([$leer, $teilnehmer, $mitarbeiter])
+            ->assertActionHasLabel(TestAction::make('anonymisieren')->table($leer), 'Endgültig löschen')
+            ->assertActionHasLabel(TestAction::make('anonymisieren')->table($teilnehmer), 'Anonymisieren');
+        $seite->callAction(TestAction::make('anonymisieren')->table($leer))->assertNotified('Endgültig gelöscht');
+        $this->assertFalse(Person::query()->withTrashed()->whereKey($leer->id)->exists());
+
+        $andere = $this->alt($this->person('Andere'));
+        $seite->callTableBulkAction('anonymisierenSammel', [$teilnehmer, $mitarbeiter, $andere])
+            ->assertNotified('2 Personen anonymisiert, eine Person endgültig gelöscht');
+        $this->assertTrue($teilnehmer->fresh()->anonymisiert);
+        $this->assertSame(1, Anmeldung::query()->where('person_id', $teilnehmer->id)->count());
+        $this->assertTrue($mitarbeiter->fresh()->anonymisiert);
+        $this->assertSame(1, $mitarbeiter->personGemeinde()->count());
+        $this->assertFalse(Person::query()->withTrashed()->whereKey($andere->id)->exists());
+
+        // bei der Person: danach zurück zur Personenliste
+        $einzeln = $this->person('Einzeln');
+        Livewire::test(PersonBearbeiten::class, ['record' => $einzeln->getRouteKey()])
+            ->callAction('anonymisieren')->assertRedirect(PersonResource::getUrl('index'));
+        $this->assertFalse(Person::query()->withTrashed()->whereKey($einzeln->id)->exists());
     }
 
     public function test_infoschreiben_als_pdf_und_mail(): void

@@ -92,9 +92,6 @@
     .fi-topbar-nav-groups .fi-topbar-item-icon { display: none; }
     .fi-topbar-start, .fi-topbar-end { flex-shrink: 0; }
     .fi-topbar .fi-global-search-field { max-width: 12rem; }
-    /* Personen: der Filterbereich ist die Suchmaske */
-    .fi-resource-personen.fi-resource-list-records-page .fi-ta-filters-heading { font-size: 0; }
-    .fi-resource-personen.fi-resource-list-records-page .fi-ta-filters-heading::before { content: "Personensuche"; font-size: 1rem; }
     /* Übernahme einer Onlineanmeldung: Angaben und Prüfschritte */
     .munus-anmeldedaten { display: grid; grid-template-columns: auto 1fr; gap: .25rem 1rem; font-size: .875rem; }
     .munus-anmeldedaten dt { color: rgb(107 114 128); }

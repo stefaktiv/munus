@@ -45,7 +45,7 @@ return [
     'doesnt_contain' => '„:attribute“ darf keinen der folgenden Werte enthalten: :values.',
     'doesnt_end_with' => '„:attribute“ darf nicht auf :values enden.',
     'doesnt_start_with' => '„:attribute“ darf nicht mit :values beginnen.',
-    'email' => '„:attribute“ muss eine gültige Mailadresse sein.',
+    'email' => '„:attribute“ muss eine gültige E-Mail-Adresse sein.',
     'encoding' => '„:attribute“ muss in :encoding kodiert sein.',
     'ends_with' => '„:attribute“ muss auf :values enden.',
     'enum' => 'Der gewählte Wert für „:attribute“ ist ungültig.',
@@ -174,7 +174,7 @@ return [
             'min' => 'Das Kennwort muss mindestens :min Zeichen lang sein.',
         ],
         'data.emailadresse' => [
-            'unique' => 'Diese Mailadresse ist schon einem anderen Benutzer zugeordnet.',
+            'unique' => 'Diese E-Mail-Adresse ist schon einem anderen Benutzer zugeordnet.',
         ],
     ],
 

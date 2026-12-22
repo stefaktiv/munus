@@ -179,7 +179,7 @@ class OffeneVorgaengeTest extends TestCase
         $this->assertStringContainsString('Gruppenleiter Erika Mustermann abgeben', Bestaetigung::erstellen($paul->fresh(), Schreiben::ANMELDUNG)->formular['rueckgabe']);
         $this->assertStringContainsString('"Gruppe","Jungschar Nord"', $this->text($paul, Schreiben::FREIZEITTICKET));
 
-        // Paul hat keine eigene Mailadresse; Max bekommt die Mail, Erika eine Kopie.
+        // Paul hat keine eigene E-Mail-Adresse; Max bekommt die Mail, Erika eine Kopie.
         $max = $this->anmelden('Max');
         AnmeldungRessource::query()->create(['anmeldung_id' => $max->id, 'ressource_id' => $gruppe->id]);
         $this->assertSame('erika.mustermann@example.org', Versand::gruppenleiterMail($max->fresh()));

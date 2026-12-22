@@ -19,7 +19,7 @@ use Illuminate\Support\Facades\DB;
  * - Personen: gleiches Geburtsdatum und gleicher Nachname oder Vorname; ohne anonymisierte,
  *   gelöschte, Paare, die beide als Zwilling markiert sind, und Paare, die als „kein Doppel“
  *   geprüft sind.
- * - Kontaktdaten: gleiche Adresse, Rufnummer, Mailadresse oder IBAN in mehreren Datensätzen;
+ * - Kontaktdaten: gleiche Adresse, Rufnummer, E-Mail-Adresse oder IBAN in mehreren Datensätzen;
  *   außerdem Kontaktdaten ohne Inhaber.
  */
 final class Dubletten
@@ -28,7 +28,7 @@ final class Dubletten
     public const KONTAKTARTEN = [
         'adresse' => [Adresse::class, 'Adressen', ['strasse', 'hausnummer_von', 'hausnummer_bis', 'hausnummer_zusatz', 'plz', 'ort', 'zusatz']],
         'rufnummer' => [Rufnummer::class, 'Rufnummern', ['landesvorwahl', 'vorwahl', 'rufnummer', 'durchwahl']],
-        'emailadresse' => [Emailadresse::class, 'Mailadressen', ['adresse']],
+        'emailadresse' => [Emailadresse::class, 'E-Mail-Adressen', ['adresse']],
         'konto' => [Konto::class, 'Konten', ['iban']],
     ];
 
@@ -144,7 +144,7 @@ final class Dubletten
     }
 
     /**
-     * Beim Zusammenführen von Mailadressen: Sperren gelten weiter, wenn eine der Adressen sie
+     * Beim Zusammenführen von E-Mail-Adressen: Sperren gelten weiter, wenn eine der Adressen sie
      * hatte; Newsletterabos gehen auf die bleibende Adresse über (ein laufendes Abo geht vor).
      *
      * @param  list<int>  $ids
@@ -169,7 +169,7 @@ final class Dubletten
         }
     }
 
-    /** Kontaktdaten ohne Inhaber (Mailadressen mit Newsletterabo zählen nicht dazu) @return list<int> */
+    /** Kontaktdaten ohne Inhaber (E-Mail-Adressen mit Newsletterabo zählen nicht dazu) @return list<int> */
     public static function verwaist(string $art): array
     {
         [$klasse] = self::KONTAKTARTEN[$art];

@@ -54,7 +54,7 @@ class Gruppenleiterliste extends Freizeitliste
             new Spalte('Alter', 780, 'Alter', 'rechts'),
             new Spalte('Gr. ID', 855, 'Gruppen-ID', 'rechts'),
             new Spalte('Gruppe', 4125, 'Gruppe'),
-            new Spalte('Mailadresse', 4695, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 4695, 'E-Mail'),
         ];
     }
 }

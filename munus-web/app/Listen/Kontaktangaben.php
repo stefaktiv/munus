@@ -11,7 +11,7 @@ use Illuminate\Database\Eloquent\Relations\MorphToMany;
 
 /**
  * Aktuelle Kontaktdaten für Listen: jeweils die zuletzt zugeordnete aktuelle Adresse,
- * Rufnummer (ohne Fax) und Mailadresse, wie in den Berichten von Munus 1.
+ * Rufnummer (ohne Fax) und E-Mail-Adresse, wie in den Berichten von Munus 1.
  */
 class Kontaktangaben
 {

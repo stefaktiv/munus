@@ -6,6 +6,7 @@ use App\Filament\Resources\Personen\Beziehungen\QualifikationenRelationManager;
 use App\Filament\Resources\Personen\PersonResource;
 use App\Filament\Resources\Qualifikationen\Seiten\QualifikationenVerwalten;
 use App\Filament\Stammdaten\Bausteine;
+use App\Filament\Stammdaten\Sprung;
 use App\Models\Person;
 use App\Models\Qualifikation;
 use BackedEnum;
@@ -78,6 +79,7 @@ class QualifikationResource extends Resource
             ])
             ->filters([Bausteine::katalogfilter('art', 'Qualifikation', Qualifikation::KATALOG_ART)])
             ->recordActions([
+                Sprung::zurPerson(),
                 ViewAction::make()->iconButton()->hidden(fn (Qualifikation $record): bool => (bool) auth()->user()?->can('update', $record)),
                 EditAction::make()->iconButton(),
                 DeleteAction::make()->iconButton(),

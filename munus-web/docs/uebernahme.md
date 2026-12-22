@@ -35,7 +35,7 @@ php artisan munus:uebernahme /pfad/zu/den/skripten --nur-pruefen
 
 Dann übernehmen. Weil die Benutzer aus Munus 1 die bisherigen ersetzen, wird ein Benutzer
 für die Verwaltung angegeben; er bekommt die Rolle „Verwaltung“ und ein Startkennwort, das
-der Befehl abfragt (gibt es die Mailadresse unter den übernommenen Benutzern nicht, wird
+der Befehl abfragt (gibt es die E-Mail-Adresse unter den übernommenen Benutzern nicht, wird
 sie neu angelegt):
 
 ```bash
@@ -56,7 +56,7 @@ php artisan munus:uebernahme /pfad/zu/den/skripten --verwalter=name@example.org
   Wert ergänzt und im Bericht genannt; bitte danach in der Katalogverwaltung prüfen.
 - **Erwachsenenverband** einer Gemeinde: VER_ID oder Name bzw. Kürzel des Verbands.
 - **Benutzer** bekommen ihre Rechte aus Munus 1 als Einzelrechte, aber kein Kennwort.
-  Ohne gültige Mailadresse bleiben sie inaktiv. Die Startkennwörter vergibt die Verwaltung
+  Ohne gültige E-Mail-Adresse bleiben sie inaktiv. Die Startkennwörter vergibt die Verwaltung
   unter „Benutzer“.
 - **Personen:** Religion und Krankheiten werden verschlüsselt, Status 300 wird zu
   „anonymisiert“. Ohne Nachname wird „(ohne Nachname)“ eingetragen.

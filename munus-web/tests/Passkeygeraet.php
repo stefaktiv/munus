@@ -32,7 +32,9 @@ class Passkeygeraet
         $this->benutzerkennung = self::dekodieren($optionen['user']['id']);
         $client = $this->clientdaten('webauthn.create', $optionen['challenge'], $herkunft);
         $ec = openssl_pkey_get_details($this->schluessel)['ec'];
-        $coseSchluessel = self::cbor([1 => 2, 3 => -7, -1 => 1, -2 => ['bytes' => $ec['x']], -3 => ['bytes' => $ec['y']]]);
+        // OpenSSL lässt führende Nullbytes weg; COSE verlangt je 32 Bytes
+        $koordinate = fn (string $wert): string => str_pad($wert, 32, "\0", STR_PAD_LEFT);
+        $coseSchluessel = self::cbor([1 => 2, 3 => -7, -1 => 1, -2 => ['bytes' => $koordinate($ec['x'])], -3 => ['bytes' => $koordinate($ec['y'])]]);
         $authData = hash('sha256', $optionen['rp']['id'], true).chr(0x45).pack('N', $this->zaehler)
             .str_repeat("\0", 16).pack('n', strlen($this->kennung)).$this->kennung.$coseSchluessel;
         $objekt = self::cbor(['fmt' => 'none', 'attStmt' => [], 'authData' => ['bytes' => $authData]]);

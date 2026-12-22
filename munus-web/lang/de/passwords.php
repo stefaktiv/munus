@@ -5,5 +5,5 @@ return [
     'sent' => 'Der Link zum Zurücksetzen des Kennworts wurde per Mail verschickt.',
     'throttled' => 'Bitte warten Sie, bevor Sie es erneut versuchen.',
     'token' => 'Der Link zum Zurücksetzen des Kennworts ist ungültig oder abgelaufen.',
-    'user' => 'Zu dieser Mailadresse gibt es keinen Benutzer.',
+    'user' => 'Zu dieser E-Mail-Adresse gibt es keinen Benutzer.',
 ];

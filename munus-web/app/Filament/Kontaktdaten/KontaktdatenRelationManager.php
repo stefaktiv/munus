@@ -13,8 +13,11 @@ use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
 use Filament\Resources\RelationManagers\RelationManager;
+use Filament\Schemas\Components\Group;
 use Filament\Schemas\Components\Section;
+use Filament\Schemas\Components\Text;
 use Filament\Schemas\Schema;
+use Filament\Support\Enums\FontWeight;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
@@ -23,7 +26,7 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 
 /**
- * Gemeinsame Grundlage für Adressen, Rufnummern, Mailadressen und Konten eines Inhabers.
+ * Gemeinsame Grundlage für Adressen, Rufnummern, E-Mail-Adressen und Konten eines Inhabers.
  *
  * Ein Kontaktdatum kann mehreren Inhabern gehören (z. B. eine Adresse der ganzen Familie).
  * „Neu“ legt es an und ordnet es zu, „Vorhandene zuordnen“ verbindet ein bestehendes.
@@ -38,6 +41,9 @@ abstract class KontaktdatenRelationManager extends RelationManager
     /** Felder des Kontaktdatums im Formular. @return array<int, mixed> */
     abstract protected function felder(): array;
 
+    /** Grammatisches Geschlecht der Bezeichnung: f (die Adresse) oder n (das Konto) */
+    protected static string $geschlecht = 'f';
+
     /** Spalten des Kontaktdatums in der Liste. @return array<int, mixed> */
     abstract protected function spalten(): array;
 
@@ -47,9 +53,14 @@ abstract class KontaktdatenRelationManager extends RelationManager
     public function form(Schema $schema): Schema
     {
         return $schema->columns(2)->components([
-            Section::make(static::$modelLabel)->columns(2)->columnSpanFull()
-                ->description(fn (?Model $record): ?string => $this->hinweisMehrereInhaber($record))
-                ->schema($this->felder()),
+            Section::make()->columns(2)->columnSpanFull()
+                ->schema([...$this->felder(),
+                    Group::make([
+                        Text::make(fn (?Model $record): ?string => $this->hinweisMehrereInhaber($record))->color('gray'),
+                        Text::make('Änderungen '.(static::$geschlecht === 'n' ? 'am ' : 'an der ').static::$modelLabel.' gelten für alle.')
+                            ->color('danger')->weight(FontWeight::Medium),
+                    ])->dense()->columnSpanFull()->visible(fn (?Model $record): bool => $this->hinweisMehrereInhaber($record) !== null),
+                ]),
             Section::make('Zuordnung')->columns(2)->columnSpanFull()
                 ->description('Gilt nur für '.$this->inhaberBezeichnung().'.')
                 ->schema(static::zuordnungsfelder()),
@@ -127,14 +138,20 @@ abstract class KontaktdatenRelationManager extends RelationManager
             ? '„'.$inhaber->protokollhinweis().'“' : 'diesen Inhaber';
     }
 
+    /** „Diese Adresse ist noch mit folgenden Personen verknüpft: …“ */
     private function hinweisMehrereInhaber(?Model $record): ?string
     {
         if (! $record instanceof Kontaktdatum) {
             return null;
         }
-        $weitere = $record->inhaberliste($this->getOwnerRecord());
+        $weitere = $record->inhabereintraege($this->getOwnerRecord());
+        if ($weitere === []) {
+            return null;
+        }
+        $nurPersonen = collect($weitere)->every(fn (array $i): bool => $i['typ'] === 'person');
+        $namen = array_map(fn (array $i): string => $nurPersonen ? $i['name'] : $i['art'].': '.$i['name'], $weitere);
 
-        return $weitere === [] ? null
-            : 'Gehört auch zu '.implode('; ', $weitere).'. Änderungen gelten für alle.';
+        return (static::$geschlecht === 'n' ? 'Dieses ' : 'Diese ').static::$modelLabel.' ist noch mit folgenden '
+            .($nurPersonen ? 'Personen' : 'Inhabern').' verknüpft: '.implode('; ', $namen);
     }
 }

@@ -14,7 +14,7 @@ class GesamtlisteEmail extends TeilnehmerlisteEmail
 
     public static function titel(): string
     {
-        return 'Gesamtliste mit Mailadressen';
+        return 'Gesamtliste mit E-Mail-Adressen';
     }
 
     public static function gruppe(): string

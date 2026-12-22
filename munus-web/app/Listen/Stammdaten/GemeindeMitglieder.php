@@ -39,7 +39,7 @@ class GemeindeMitglieder extends Gemeindeliste
             new Spalte('Straße, Nr.', 2500, 'Straße, Nr.'),
             new Spalte('PLZ, Ort', 2100, 'PLZ, Ort'),
             new Spalte('Telefon', 1800, 'Telefon'),
-            new Spalte('Mailadresse', 2700, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 2700, 'E-Mail'),
             new Spalte('Mitgl.', 700, 'Mitglied'),
             new Spalte('Freund', 700, 'Freundesliste'),
             new Spalte('Besuch', 700, 'Besucher'),

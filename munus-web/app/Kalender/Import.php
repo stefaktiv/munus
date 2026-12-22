@@ -31,7 +31,7 @@ use Throwable;
  * - ICS-Dateien (aus Outlook, Google, Apple und anderen) statt Outlook-Automatisierung und
  *   PST-Dateien: Titel, Beginn, Ende, ganztägig, Ort, Beschreibung, Serien mit Ausnahmen
  *   (geänderte Termine als Einzeltermin mit Ausnahme), die erste Kategorie als Typ und
- *   Teilnehmer, deren Mailadresse genau einer Person gehört.
+ *   Teilnehmer, deren E-Mail-Adresse genau einer Person gehört.
  *
  * Termine, die es schon gibt (gleiche Kennung, ohne Kennung gleicher Beginn und Titel), werden
  * übersprungen; der Import lässt sich also wiederholen. Typen, die es im Katalog 45 noch nicht
@@ -476,7 +476,7 @@ final class Import
         return [$felder, null];
     }
 
-    /** Mailadresse (klein) => IDs der Personen, denen sie gehört @return array<string, list<int>> */
+    /** E-Mail-Adresse (klein) => IDs der Personen, denen sie gehört @return array<string, list<int>> */
     private static function mailadressen(): array
     {
         $liste = [];

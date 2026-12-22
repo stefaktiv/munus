@@ -6,7 +6,7 @@ use Closure;
 use Illuminate\Contracts\Validation\ValidationRule;
 
 /**
- * Mailadresse wie in Munus 1 (Emailadresse_prüfen): keine Leerzeichen, Kommas, Semikolons,
+ * E-Mail-Adresse wie in Munus 1 (Emailadresse_prüfen): keine Leerzeichen, Kommas, Semikolons,
  * Umlaute, „&“ oder „*“, genau ein „@“ und ein Punkt im Teil nach dem „@“. Dazu die Prüfung von
  * PHP, damit nur Adressen gespeichert werden, an die sich auch senden lässt.
  */
@@ -29,7 +29,7 @@ class Mailadresse implements ValidationRule
     public function validate(string $attribute, mixed $value, Closure $fail): void
     {
         if ($value !== null && $value !== '' && ! self::gueltig((string) $value)) {
-            $fail('Bitte eine gültige Mailadresse eingeben, z. B. max.mustermann@example.org (ohne Leerzeichen, Kommas und Umlaute).');
+            $fail('Bitte eine gültige E-Mail-Adresse eingeben, z. B. max.mustermann@example.org (ohne Leerzeichen, Kommas und Umlaute).');
         }
     }
 }

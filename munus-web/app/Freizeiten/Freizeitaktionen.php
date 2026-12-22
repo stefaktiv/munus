@@ -239,10 +239,10 @@ class Freizeitaktionen
 
     /**
      * Mail an die Personen der Anmeldungen vorbereiten (wartet im Versandprotokoll auf das
-     * Senden). Personen ohne Mailadresse werden übergangen.
+     * Senden). Personen ohne E-Mail-Adresse werden übergangen.
      *
      * @param  Collection<int, Anmeldung>  $anmeldungen
-     * @return array{0: Mailversand, 1: list<string>} Versand und Namen ohne Mailadresse
+     * @return array{0: Mailversand, 1: list<string>} Versand und Namen ohne E-Mail-Adresse
      */
     public static function hinweisAnlegen(Freizeit $freizeit, Collection $anmeldungen, string $betreff, string $text, string $anlass, Benutzer $benutzer): array
     {

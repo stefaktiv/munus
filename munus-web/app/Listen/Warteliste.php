@@ -39,7 +39,7 @@ class Warteliste extends Freizeitliste
             new Spalte('Vorname', 1440, 'Vorname'),
             new Spalte('Geb.dat.', 1365, 'Geburtsdatum'),
             new Spalte("Straße, Nr.\nPLZ, Ort", 3195, 'Anschrift'),
-            new Spalte('Mailadresse', 3915, 'E-Mail'),
+            new Spalte('E-Mail-Adresse', 3915, 'E-Mail'),
             new Spalte('Anmeldung', 1200, 'Anmeldedatum'),
             new Spalte('Tage v. FZ', 1200, 'Tage vor Freizeit', 'rechts'),
         ];
