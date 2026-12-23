@@ -30,7 +30,7 @@ use UnitEnum;
 
 /**
  * Termine einlesen (Munus 1: Termine aus Excel und aus Outlook einlesen): ICS-Dateien aus
- * Outlook, Google oder Apple sowie Excel- und CSV-Listen im Format von Munus 1. Erst wird alles
+ * Outlook, Google oder Apple sowie CSV-Listen im Format von Munus 1. Erst wird alles
  * geprüft und angezeigt, dann eingelesen. Recht: „Daten ändern“.
  */
 class Kalenderimport extends Page
@@ -82,14 +82,13 @@ class Kalenderimport extends Page
 
         return $schema->statePath('data')->components([
             Section::make('1. Datei')->schema([
-                Text::make('ICS-Datei (aus Outlook, Google, Apple oder einem anderen Kalender exportiert) oder eine Excel- bzw. CSV-Liste '
+                Text::make('ICS-Datei (aus Outlook, Google, Apple oder einem anderen Kalender exportiert) oder eine CSV-Liste '
                     .'wie in Munus 1 mit den Spalten Datum, Wochentag, Typ, Personen-IDs, Titel und Beschreibung. Termine, die schon im '
                     .'Kalender stehen, werden übersprungen; der Import lässt sich also wiederholen.'),
                 FileUpload::make('upload')->label('Datei')->storeFiles(false)->live()->maxSize(20480)
-                    ->acceptedFileTypes(['text/calendar', 'text/csv', 'text/plain', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
-                        'application/vnd.ms-excel', 'application/zip', 'application/octet-stream'])
+                    ->acceptedFileTypes(['text/calendar', 'text/csv', 'text/plain', 'application/vnd.ms-excel', 'application/octet-stream'])
                     ->afterStateUpdated(fn ($state) => $this->dateiGewaehlt($state))
-                    ->hintAction(Action::make('vorlage')->label('Excel-Vorlage herunterladen')->icon(Heroicon::OutlinedDocumentArrowDown)
+                    ->hintAction(Action::make('vorlage')->label('Vorlage herunterladen')->icon(Heroicon::OutlinedDocumentArrowDown)
                         ->action(fn (): StreamedResponse => self::vorlage())),
             ]),
             Section::make('2. Optionen')->columns(2)->visible(fn (): bool => $this->datei !== null)->schema([
@@ -137,7 +136,7 @@ class Kalenderimport extends Page
         $this->ergebnis = [];
         $endung = mb_strtolower($datei->getClientOriginalExtension());
         if (! in_array($endung, Import::ENDUNGEN, true)) {
-            Notification::make()->danger()->title('Bitte eine ICS-Datei, eine Excel-Datei (XLSX) oder eine CSV-Datei wählen.')->send();
+            Notification::make()->danger()->title('Bitte eine ICS-Datei oder eine CSV-Datei wählen.')->send();
 
             return;
         }
@@ -258,7 +257,7 @@ class Kalenderimport extends Page
         $this->geprueft = null;
     }
 
-    /** Vorlage für die Excel-Liste wie in Munus 1 (CSV, Semikolon, UTF-8) */
+    /** Vorlage für die CSV-Liste wie in Munus 1 (CSV, Semikolon, UTF-8) */
     public static function vorlage(): StreamedResponse
     {
         return response()->streamDownload(function (): void {

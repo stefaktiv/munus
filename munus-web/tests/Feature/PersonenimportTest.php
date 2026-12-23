@@ -19,9 +19,6 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
 use Livewire\Livewire;
-use OpenSpout\Common\Entity\Row;
-use OpenSpout\Common\Entity\Style\Style;
-use OpenSpout\Writer\XLSX\Writer;
 use RuntimeException;
 use Tests\TestCase;
 
@@ -192,21 +189,16 @@ class PersonenimportTest extends TestCase
         $this->assertNull(Importzuordnung::ausFormular(['ziel' => 'gemeinde', 'gemeinde_id' => null]));
     }
 
-    public function test_xlsx_mit_datumszellen(): void
+    public function test_nur_csv(): void
     {
-        $pfad = tempnam(sys_get_temp_dir(), 'imp').'.xlsx';
-        $schreiber = new Writer;
-        $schreiber->openToFile($pfad);
-        $schreiber->addRow(Row::fromValues(['Name', 'Vorname', 'Geburtstag']));
-        $schreiber->addRow(Row::fromValues(['Muster', 'Max', new \DateTimeImmutable('2011-06-07')], (new Style)->setFormat('dd.mm.yyyy')));
-        $schreiber->close();
-
-        $gelesen = Personenimport::lesen($pfad, 'liste.xlsx');
-        @unlink($pfad);
-        $this->assertSame([['Muster', 'Max', '2011-06-07']], $gelesen['zeilen']);
-
-        $this->expectException(RuntimeException::class);
-        Personenimport::lesen($pfad, 'liste.pdf');
+        foreach (['liste.xlsx', 'liste.pdf'] as $name) {
+            try {
+                Personenimport::lesen(__FILE__, $name);
+                $this->fail($name.' wurde gelesen');
+            } catch (RuntimeException $e) {
+                $this->assertStringContainsString('Bitte eine CSV-Datei wählen', $e->getMessage());
+            }
+        }
     }
 
     public function test_seite_mit_upload_und_import(): void

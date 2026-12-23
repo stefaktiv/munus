@@ -17,12 +17,12 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
 use OpenSpout\Reader\CSV\Options as CsvOptionen;
 use OpenSpout\Reader\CSV\Reader as CsvLeser;
-use OpenSpout\Reader\XLSX\Reader as XlsxLeser;
 use RuntimeException;
 use Throwable;
 
 /**
- * Import von Personen aus Excel oder CSV (Munus 1: Formular „Excelimport“ mit fester Vorlage).
+ * Import von Personen aus einer CSV-Datei (Munus 1: Formular „Excelimport“ mit fester Vorlage; in
+ * Excel „Speichern unter … CSV“).
  * Statt der festen Vorlage werden die Spalten zugeordnet; Überschriften wie in Munus 1
  * (Pers_Nachname, Adr_PLZ …) oder gängige Bezeichnungen werden erkannt.
  *
@@ -78,7 +78,7 @@ final class Personenimport
     private ?array $vornamen = null;
 
     /**
-     * Liest die erste Tabelle einer XLSX- oder CSV-Datei: erste Zeile Überschriften.
+     * Liest eine CSV-Datei: erste Zeile Überschriften.
      *
      * @return array{kopf: list<string>, zeilen: list<list<string|null>>}
      */
@@ -90,10 +90,8 @@ final class Personenimport
             $optionen->FIELD_DELIMITER = self::trennzeichen($pfad);
             $optionen->ENCODING = self::istUtf8($pfad) ? 'UTF-8' : 'Windows-1252';
             $leser = new CsvLeser($optionen);
-        } elseif ($endung === 'xlsx') {
-            $leser = new XlsxLeser;
         } else {
-            throw new RuntimeException('Bitte eine Excel-Datei (XLSX) oder eine CSV-Datei wählen.');
+            throw new RuntimeException('Bitte eine CSV-Datei wählen (in Excel: „Speichern unter“, Dateityp CSV).');
         }
 
         $kopf = null;

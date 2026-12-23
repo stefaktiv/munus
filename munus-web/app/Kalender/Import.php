@@ -15,7 +15,6 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
 use OpenSpout\Reader\CSV\Options as CsvOptionen;
 use OpenSpout\Reader\CSV\Reader as CsvLeser;
-use OpenSpout\Reader\XLSX\Reader as XlsxLeser;
 use RuntimeException;
 use Sabre\VObject\Component\VCalendar;
 use Sabre\VObject\Component\VEvent;
@@ -25,7 +24,7 @@ use Throwable;
 /**
  * Termine in den Kalender einlesen (Munus 1: Kalender_Excelimport und Kalender_Outlookimport).
  *
- * - Excel oder CSV im Format von Munus 1: Spalten Datum, Wochentag, Typ, Personen-IDs, Titel,
+ * - CSV im Format von Munus 1 (aus Excel als CSV gespeichert): Spalten Datum, Wochentag, Typ, Personen-IDs, Titel,
  *   Beschreibung. Zeilen vor dem ersten gültigen Datum gelten als Überschriften. Die Termine sind
  *   ganztägig; ein Fehler in der Datei verhindert den ganzen Import.
  * - ICS-Dateien (aus Outlook, Google, Apple und anderen) statt Outlook-Automatisierung und
@@ -43,7 +42,7 @@ final class Import
 
     public const HOECHSTENS = 5000;
 
-    public const ENDUNGEN = ['ics', 'xlsx', 'csv'];
+    public const ENDUNGEN = ['ics', 'csv'];
 
     /**
      * Ein Termin aus der Datei.
@@ -64,8 +63,8 @@ final class Import
         $endung = mb_strtolower(pathinfo($dateiname, PATHINFO_EXTENSION));
         $termine = match ($endung) {
             'ics' => self::ics((string) file_get_contents($pfad), $optionen),
-            'xlsx', 'csv' => self::tabelle($pfad, $endung),
-            default => throw new RuntimeException('Bitte eine ICS-Datei, eine Excel-Datei (XLSX) oder eine CSV-Datei wählen.'),
+            'csv' => self::tabelle($pfad),
+            default => throw new RuntimeException('Bitte eine ICS-Datei oder eine CSV-Datei wählen.'),
         };
         if ($termine === []) {
             throw new RuntimeException('Die Datei enthält keine Termine.');
@@ -193,21 +192,17 @@ final class Import
     }
 
     /**
-     * Excel oder CSV im Format von Munus 1.
+     * CSV-Liste im Format von Munus 1 (aus Excel als CSV gespeichert).
      *
      * @return list<array<string, mixed>>
      */
-    private static function tabelle(string $pfad, string $endung): array
+    private static function tabelle(string $pfad): array
     {
-        if ($endung === 'csv') {
-            $optionen = new CsvOptionen;
-            $inhalt = (string) file_get_contents($pfad, length: 4096);
-            $optionen->FIELD_DELIMITER = substr_count($inhalt, ';') >= substr_count($inhalt, ',') ? ';' : ',';
-            $optionen->ENCODING = mb_check_encoding($inhalt, 'UTF-8') ? 'UTF-8' : 'Windows-1252';
-            $leser = new CsvLeser($optionen);
-        } else {
-            $leser = new XlsxLeser;
-        }
+        $optionen = new CsvOptionen;
+        $inhalt = (string) file_get_contents($pfad, length: 4096);
+        $optionen->FIELD_DELIMITER = substr_count($inhalt, ';') >= substr_count($inhalt, ',') ? ';' : ',';
+        $optionen->ENCODING = mb_check_encoding($inhalt, 'UTF-8') ? 'UTF-8' : 'Windows-1252';
+        $leser = new CsvLeser($optionen);
         $vorhandenePersonen = [];
         $termine = [];
         $kopf = true;

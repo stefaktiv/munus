@@ -36,7 +36,7 @@ use Throwable;
 use UnitEnum;
 
 /**
- * Personen aus Excel oder CSV importieren (Munus 1: „Excelimport“; Recht „Daten importieren“).
+ * Personen aus einer CSV-Datei importieren (Munus 1: „Excelimport“; Recht „Daten importieren“).
  * Ablauf: Datei wählen, Spalten zuordnen, auf Wunsch einer Gemeinde oder Organisation zuordnen,
  * Vorschau prüfen, importieren.
  *
@@ -93,10 +93,10 @@ class Personenimport extends Page
 
         return $schema->statePath('data')->components([
             Section::make('1. Datei')->schema([
-                Text::make('Excel-Datei (XLSX) oder CSV-Datei: in der ersten Zeile die Überschriften, darunter je Person eine Zeile. '
+                Text::make('CSV-Datei (in Excel: „Speichern unter“, Dateityp CSV): in der ersten Zeile die Überschriften, darunter je Person eine Zeile. '
                     .'Personen, die es mit gleichem Namen und Geburtsdatum schon gibt, werden nicht angelegt.'),
                 FileUpload::make('upload')->label('Datei')->storeFiles(false)->live()->maxSize(10240)
-                    ->acceptedFileTypes(['text/csv', 'text/plain', 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet', 'application/vnd.ms-excel', 'application/zip', 'application/octet-stream'])
+                    ->acceptedFileTypes(['text/csv', 'text/plain', 'application/vnd.ms-excel', 'application/octet-stream'])
                     ->afterStateUpdated(fn ($state) => $this->dateiGewaehlt($state))
                     ->hintAction(Action::make('vorlage')->label('Vorlage herunterladen')->icon(Heroicon::OutlinedDocumentArrowDown)
                         ->action(fn (): StreamedResponse => self::vorlage())),

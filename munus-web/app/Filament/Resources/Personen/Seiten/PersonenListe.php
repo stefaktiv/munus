@@ -56,7 +56,7 @@ class PersonenListe extends ListRecords
     public const SUCHFELDER = ['vorname', 'nachname', 'geburtsdatum', 'geschlecht'];
 
     /** Weitere Filter hinter dem Filtersymbol (die Zielgruppe folgt darunter) */
-    private const WEITERE_FILTER = ['ort', 'gemeinde', 'verband', 'anonymisiert', 'trashed'];
+    private const WEITERE_FILTER = ['ort', 'gemeinde', 'verband', 'trashed'];
 
     /** Eingabe in der Suchmaske */
     public array $suchfelder = [];
@@ -148,8 +148,9 @@ class PersonenListe extends ListRecords
             ->deferFilters()
             ->persistFiltersInSession()
             ->persistSearchInSession()
+            // anonymisierte Personen sind leere Hüllen für die Statistik und tauchen in der Suche nicht auf
             ->modifyQueryUsing(fn (Builder $query): Builder => ! $this->suchkriterienGesetzt() ? $query->whereRaw('1 = 0')
-                : self::suchen($query, $this->gesucht)->when(filled($this->gesucht['geschlecht'] ?? null),
+                : self::suchen($query->where('anonymisiert', false), $this->gesucht)->when(filled($this->gesucht['geschlecht'] ?? null),
                     fn (Builder $q) => $q->where('geschlecht', $this->gesucht['geschlecht'])))
             ->emptyStateHeading(fn (): string => $this->suchkriterienGesetzt() ? 'Keine Person gefunden' : 'Bitte Suchkriterien eingeben')
             ->emptyStateDescription(fn (): ?string => $this->suchkriterienGesetzt() ? null

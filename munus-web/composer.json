@@ -89,7 +89,8 @@
         "audit": {
             "ignore": {
                 "PKSA-4hy6-m98j-dz9f": "Versionsbereich der Meldung fehlerhaft (trifft jede Version); Laravel 13.46.0 ist nach der Behebung in 13.27.0. Ausnahme vom 10.12.2026, entfernen, sobald berichtigt.",
-                "PKSA-8qx3-n5y5-vvnd": "Versionsbereich der Meldung fehlerhaft (trifft jede Version); Fehler betrifft Laravel 11 und 12.0. Ausnahme vom 10.12.2026, entfernen, sobald berichtigt."
+                "PKSA-8qx3-n5y5-vvnd": "Versionsbereich der Meldung fehlerhaft (trifft jede Version); Fehler betrifft Laravel 11 und 12.0. Ausnahme vom 10.12.2026, entfernen, sobald berichtigt.",
+                "PKSA-fzw3-cjhk-3239": "openspout: Fehler nur in den Lesern für ODS und XLSX; Munus liest nur CSV und schreibt XLSX. Behoben ab 5.16.1, Filament 5 verlangt aber openspout 4. Ausnahme vom 23.12.2026, entfernen, sobald Filament openspout 5 zulässt."
             }
         },
         "allow-plugins": {

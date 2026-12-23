@@ -39,7 +39,6 @@ use Filament\Schemas\Components\Utilities\Set;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\TextColumn;
-use Filament\Tables\Filters\TernaryFilter;
 use Filament\Tables\Table;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Collection;
@@ -87,8 +86,7 @@ class PersonResource extends Resource
             Section::make('Person')->columns(3)->columnSpanFull()->schema([
                 TextInput::make('vorname')->label('Vorname')->maxLength(50),
                 TextInput::make('nachname')->label('Nachname')->required()->maxLength(100),
-                Bausteine::katalogfeld('geschlecht', 'Geschlecht', Person::KATALOG_GESCHLECHT)->required()
-                    ->helperText('Falls nicht bekannt: „unbekannt“ wählen.'),
+                Bausteine::katalogfeld('geschlecht', 'Geschlecht', Person::KATALOG_GESCHLECHT)->required(),
                 TextInput::make('weitere_vornamen')->label('Weitere Vornamen')->maxLength(50),
                 TextInput::make('rufname')->label('Rufname')->maxLength(50),
                 TextInput::make('geburtsname')->label('Geburtsname')->maxLength(50),
@@ -170,8 +168,6 @@ class PersonResource extends Resource
                     fn (): array => Gemeinde::query()->orderBy('name')->orderBy('ort')->get()->mapWithKeys(fn (Gemeinde $g): array => [$g->id => $g->bezeichnung()])->all()),
                 Bausteine::verknuepfungsfilter('verband', 'Verband', 'personVerband',
                     fn (): array => Verband::query()->orderBy('name')->pluck('name', 'id')->all()),
-                TernaryFilter::make('anonymisiert')->label('Anonymisierte')->default(false)
-                    ->trueLabel('Nur anonymisierte')->falseLabel('Ohne anonymisierte')->placeholder('Alle'),
                 Bausteine::geloeschtfilter(),
             ])
             ->recordActions(Bausteine::zeilenaktionen())
