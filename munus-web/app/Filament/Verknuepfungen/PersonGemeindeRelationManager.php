@@ -4,15 +4,23 @@ namespace App\Filament\Verknuepfungen;
 
 use App\Filament\Pages\Mitarbeiterrueckmeldungen;
 use App\Filament\Stammdaten\Bausteine;
+use App\Models\Gemeinde;
 use App\Models\PersonGemeinde;
 use App\Models\PersonGemeindeAufgabe;
 use App\Online\Mitarbeiteraktualisierung;
+use App\Online\Uebersichtsblatt;
+use Filament\Actions\Action;
 use Filament\Forms\Components\Repeater;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
+use Filament\Notifications\Notification;
 use Filament\Schemas\Components\Fieldset;
 use Filament\Support\Icons\Heroicon;
 use Filament\Tables\Columns\TextColumn;
+use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Support\Collection;
+use Symfony\Component\HttpFoundation\StreamedResponse;
 
 /**
  * Person in einer Gemeinde: bei der Person als Reiter „Gemeinden“, bei der Gemeinde als
@@ -82,8 +90,60 @@ class PersonGemeindeRelationManager extends VerknuepfungenRelationManager
                 ->schema(Mitarbeiterrueckmeldungen::mailfelder())
                 ->fillForm(['betreff' => Mitarbeiteraktualisierung::BETREFF, 'text' => Mitarbeiteraktualisierung::TEXT])
                 ->action(fn (PersonGemeinde $record, array $data) => Mitarbeiterrueckmeldungen::anfragen(collect([$record->loadMissing(['person', 'gemeinde'])]), $data)),
+            Action::make('uebersichtsblatt')->label('Übersichtsblatt (PDF)')->iconButton()->icon(Heroicon::OutlinedDocumentText)->color('gray')
+                ->tooltip('Übersichtsblatt der Gemeindemitarbeit zum Ausdrucken, z. B. für Mitarbeiter ohne E-Mail-Adresse')
+                ->hidden(fn (PersonGemeinde $record): bool => $record->inaktuell || (bool) $record->person?->anonymisiert)
+                ->action(fn (PersonGemeinde $record) => self::blaetter(collect([$record->loadMissing(['person', 'gemeinde'])]))),
             ...parent::zeilenaktionen(),
         ];
+    }
+
+    public function table(Table $table): Table
+    {
+        $table = parent::table($table);
+        if (! $this->getOwnerRecord() instanceof Gemeinde) {
+            return $table;
+        }
+
+        return $table->headerActions([...array_values($table->getHeaderActions()),
+            Action::make('uebersichtsblaetter')->label('Übersichtsblätter')->icon(Heroicon::OutlinedDocumentText)->color('gray')
+                ->modalHeading('Übersichtsblätter der Gemeindemitarbeit')->modalSubmitActionLabel('PDF erstellen')
+                ->modalDescription('Ein Brief je Mitarbeiter mit den gespeicherten Angaben und Platz für Korrekturen. Ist die Onlinekomponente eingerichtet, '
+                    .'kommt ein QR-Code zum Ändern dazu; die Rückmeldung erscheint dann unter „Mitarbeiterrückmeldungen“.')
+                ->schema([
+                    Toggle::make('ohne_mail')->label('Nur Mitarbeiter ohne E-Mail-Adresse')->default(true),
+                    Toggle::make('mit_aufgabe')->label('Nur mit laufender Aufgabe')->default(true),
+                ])
+                ->action(function (array $data) {
+                    $zuordnungen = PersonGemeinde::query()->with(['person', 'gemeinde'])
+                        ->where('gemeinde_id', $this->getOwnerRecord()->getKey())->where('inaktuell', false)
+                        ->when($data['mit_aufgabe'] ?? true, fn (Builder $q) => $q->whereHas('aufgaben', fn (Builder $a) => $a->where('inaktuell', false)))
+                        ->get()
+                        ->filter(fn (PersonGemeinde $z): bool => $z->person !== null && ! (($data['ohne_mail'] ?? true) && Mitarbeiteraktualisierung::mailadresse($z->person) !== null))
+                        ->sortBy(fn (PersonGemeinde $z): string => $z->person->nachname.' '.$z->person->vorname)->values();
+
+                    return self::blaetter($zuordnungen);
+                }),
+        ]);
+    }
+
+    /** @param  Collection<int, PersonGemeinde>  $zuordnungen */
+    private static function blaetter(Collection $zuordnungen): ?StreamedResponse
+    {
+        $ergebnis = app(Uebersichtsblatt::class)->erstellen($zuordnungen, auth()->user(),
+            mitQr: (bool) auth()->user()?->darf('daten.aendern'));
+        if ($ergebnis['pdf'] === null) {
+            Notification::make()->warning()->title('Kein Übersichtsblatt erstellt')->body('Keine passende aktuelle Gemeindemitarbeit gefunden.')->send();
+
+            return null;
+        }
+        if ($ergebnis['ohne_qr'] !== []) {
+            Notification::make()->warning()->title('Ohne QR-Code')
+                ->body('Die Onlinekomponente war nicht erreichbar; ohne QR-Code: '.implode(', ', $ergebnis['ohne_qr']))->send();
+        }
+        $pdf = $ergebnis['pdf'];
+
+        return response()->streamDownload(fn () => print ($pdf), Uebersichtsblatt::dateiname($zuordnungen), ['Content-Type' => 'application/pdf']);
     }
 
     /** @param  array<string, mixed>  $zustand */

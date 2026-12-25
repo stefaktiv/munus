@@ -2,6 +2,7 @@
 
 namespace App\Filament\Pages;
 
+use App\Buchhaltung\Hibiscus;
 use App\Datenschutz\Aussonderung;
 use App\Datenschutz\Loeschung;
 use App\Filament\Stammdaten\Sprung;
@@ -28,6 +29,7 @@ use Filament\Schemas\Components\Actions;
 use Filament\Schemas\Components\EmbeddedSchema;
 use Filament\Schemas\Components\Form;
 use Filament\Schemas\Components\Section;
+use Filament\Schemas\Components\Text;
 use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Schema;
 use Filament\Support\Icons\Heroicon;
@@ -143,6 +145,26 @@ class Einstellungen extends Page
                     Select::make('entfernen_tage')->label('Vergangene Freizeiten entfernen')->required()->selectablePlaceholder(false)
                         ->options(Aufraeumen::FRISTEN)
                         ->helperText('Munus nimmt Freizeiten so lange nach ihrem Ende automatisch aus der Onlinekomponente (täglich).'),
+                ]),
+            Section::make('Hibiscus')
+                ->description('Bankumsätze direkt aus der Datenbank von Hibiscus holen (Seite „Umsätze“). Die Zugangsdaten stehen in der .env '
+                    .'(HIBISCUS_DB_HOST, HIBISCUS_DB_DATABASE, HIBISCUS_DB_USERNAME, HIBISCUS_DB_PASSWORD), nicht in Munus.')
+                ->schema([
+                    Text::make(fn (): string => Hibiscus::eingerichtet()
+                        ? 'Angebunden: Datenbank „'.config('database.connections.'.Hibiscus::VERBINDUNG.'.database').'“ auf '
+                            .config('database.connections.'.Hibiscus::VERBINDUNG.'.host').'.'
+                        : 'Nicht angebunden.'),
+                    Actions::make([
+                        Action::make('hibiscusPruefen')->label('Verbindung prüfen')->icon(Heroicon::OutlinedSignal)->color('gray')
+                            ->visible(fn (): bool => Hibiscus::eingerichtet())
+                            ->action(function (): void {
+                                try {
+                                    Notification::make()->success()->title('Hibiscus')->body(Hibiscus::pruefen())->send();
+                                } catch (\RuntimeException $fehler) {
+                                    Notification::make()->danger()->title('Hibiscus')->persistent()->body($fehler->getMessage())->send();
+                                }
+                            }),
+                    ])->key('hibiscusknoepfe'),
                 ]),
             Section::make('Datenschutz')
                 ->description('Personen, die so lange nicht geändert wurden und auch sonst keine Aktivität haben, erscheinen unter „Datenschutz“ zur Aussonderung. '

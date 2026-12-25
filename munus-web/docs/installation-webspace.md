@@ -62,6 +62,7 @@ In der `.env` eintragen:
 | `SESSION_SECURE_COOKIE` | `true` |
 | `MAIL_MAILER`, `MAIL_HOST`, `MAIL_PORT`, `MAIL_USERNAME`, `MAIL_PASSWORD`, `MAIL_FROM_ADDRESS` | SMTP für den Mailversand (`MAIL_MAILER=smtp`) |
 | `MUNUS_ONLINE_ADRESSE`, `MUNUS_ONLINE_SCHLUESSEL` | Onlinekomponente (optional, [`onlinekomponente.md`](onlinekomponente.md)) |
+| `HIBISCUS_DB_HOST`, `HIBISCUS_DB_DATABASE`, `HIBISCUS_DB_USERNAME`, `HIBISCUS_DB_PASSWORD` | Datenbank von Hibiscus für „Umsätze aus Hibiscus holen“ (optional, nur Leserecht auf `konto` und `umsatz`) |
 
 Passkeys (Anmeldung ohne Kennwort über Windows Hello, Fingerabdruck oder Handy; einzurichten im
 Profil) gehen nur über https und gelten nur für die Domain, unter der sie angelegt wurden. Zieht

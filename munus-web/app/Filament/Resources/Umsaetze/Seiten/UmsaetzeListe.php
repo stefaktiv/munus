@@ -2,6 +2,7 @@
 
 namespace App\Filament\Resources\Umsaetze\Seiten;
 
+use App\Buchhaltung\Hibiscus;
 use App\Buchhaltung\Kontoauszug;
 use App\Filament\Resources\Buchungen\BuchungResource;
 use App\Filament\Resources\Umsaetze\UmsatzResource;
@@ -81,6 +82,28 @@ class UmsaetzeListe extends ListRecords
                             $auszug->doppelt > 0 ? ($auszug->doppelt === 1 ? '1 Umsatz war schon vorhanden.' : "{$auszug->doppelt} Umsätze waren schon vorhanden.") : '',
                             $auszug->uebergangen > 0 ? ($auszug->uebergangen === 1 ? '1 Umsatz wurde nicht eingelesen:' : "{$auszug->uebergangen} Umsätze wurden nicht eingelesen:") : '',
                             ...$auszug->hinweise,
+                        ])))->send();
+                }),
+            Action::make('hibiscus')->label('Umsätze aus Hibiscus holen')->icon(Heroicon::OutlinedArrowDownTray)->color('gray')
+                ->visible(fn (): bool => Hibiscus::eingerichtet() && (bool) auth()->user()?->can('create', Umsatz::class))
+                ->requiresConfirmation()->modalIcon(Heroicon::OutlinedArrowDownTray)->modalHeading('Umsätze aus Hibiscus holen')
+                ->modalDescription('Munus holt die neuen Umsätze aller Konten, die als Bankverbindung mit „Onlinebanking“ angelegt sind. '
+                    .'Vormerkbuchungen und schon übernommene Umsätze werden übersprungen.')
+                ->modalSubmitActionLabel('Holen')
+                ->action(function (): void {
+                    try {
+                        $abruf = (new Hibiscus)->abholen();
+                    } catch (RuntimeException $fehler) {
+                        Notification::make()->danger()->title('Nicht abgeholt')->persistent()->body($fehler->getMessage())->send();
+
+                        return;
+                    }
+                    Notification::make()->success()->title('Umsätze aus Hibiscus')->persistent()
+                        ->body(implode(' ', array_filter([
+                            $abruf->eingelesen === 0 ? 'Keine neuen Umsätze.' : ($abruf->eingelesen === 1 ? '1 Umsatz übernommen.' : "{$abruf->eingelesen} Umsätze übernommen."),
+                            $abruf->doppelt > 0 ? ($abruf->doppelt === 1 ? '1 Umsatz war schon vorhanden.' : "{$abruf->doppelt} Umsätze waren schon vorhanden.") : '',
+                            $abruf->uebergangen > 0 ? ($abruf->uebergangen === 1 ? '1 Umsatz wurde nicht übernommen:' : "{$abruf->uebergangen} Umsätze wurden nicht übernommen:") : '',
+                            ...$abruf->hinweise,
                         ])))->send();
                 }),
             CreateAction::make()->label('Umsatz erfassen')->modalHeading('Umsatz erfassen')->modalSubmitActionLabel('Speichern')->createAnother(false)

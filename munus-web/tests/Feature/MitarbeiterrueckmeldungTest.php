@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Filament\Pages\Mitarbeiterrueckmeldungen;
+use App\Filament\Resources\Gemeinden\Seiten\GemeindeBearbeiten;
 use App\Filament\Resources\Personen\Seiten\PersonBearbeiten;
 use App\Filament\Verknuepfungen\PersonGemeindeRelationManager;
 use App\Mail\SerienmailNachricht;
@@ -16,6 +17,7 @@ use App\Models\PersonGemeinde;
 use App\Models\Rolle;
 use App\Models\Rufnummer;
 use App\Online\Mitarbeiteraktualisierung;
+use App\Online\Uebersichtsblatt;
 use Database\Seeders\MusterPersonenSeeder;
 use Database\Seeders\MusterStammdatenSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -190,6 +192,42 @@ class MitarbeiterrueckmeldungTest extends TestCase
             ->assertHasNoTableActionErrors();
         Mail::assertSent(SerienmailNachricht::class, fn (SerienmailNachricht $m): bool => str_contains($m->klartext, 'persgmdrueckmeldung.php'));
         Mail::assertSentCount(2);
+    }
+
+    public function test_uebersichtsblatt_mit_qr_code(): void
+    {
+        $blatt = Uebersichtsblatt::blatt($this->zuordnung->load(['person', 'gemeinde']), null);
+        $this->assertSame('Musterstraße 1', $blatt['angaben']['Straße, Nr.']);
+        $this->assertSame('77777 Musterstadt', $blatt['angaben']['PLZ, Ort']);
+        $this->assertSame('max@example.org', $blatt['angaben']['E-Mail-Adresse']);
+        $this->assertStringContainsString('12345', $blatt['angaben']['Telefon']);
+        $this->assertNull($blatt['qr']);
+
+        // an der Person: ein Blatt mit QR-Code, die Abfrage ist hochgeladen
+        Livewire::test(PersonGemeindeRelationManager::class, ['ownerRecord' => $this->person, 'pageClass' => PersonBearbeiten::class])
+            ->callTableAction('uebersichtsblatt', $this->zuordnung)->assertFileDownloaded('uebersichtsblatt-gemeindemitarbeit-mustermann-max.pdf');
+        $this->assertContains('persgmdeintragen.php', array_column($this->aufrufe, 0));
+        $this->assertNotNull($this->zuordnung->refresh()->rueckmeldecode);
+        $this->assertDatabaseHas('protokoll', ['tabelle' => 'personen', 'datensatz_id' => $this->person->id,
+            'hinweis' => Uebersichtsblatt::SCHREIBEN.' als PDF mit QR-Code']);
+
+        // an der Gemeinde: Max hat eine E-Mail-Adresse und fehlt deshalb, Erika ohne E-Mail-Adresse bekommt ein Blatt
+        $gemeinde = $this->zuordnung->gemeinde;
+        $erika = Person::query()->create(['nachname' => 'Musterfrau', 'vorname' => 'Erika', 'geschlecht' => 20]);
+        $ohne = PersonGemeinde::query()->create(['person_id' => $erika->id, 'gemeinde_id' => $gemeinde->id]);
+        $ohne->aufgaben()->create(['art' => 10, 'funktion' => 10100]);
+        $seite = Livewire::test(PersonGemeindeRelationManager::class, ['ownerRecord' => $gemeinde, 'pageClass' => GemeindeBearbeiten::class]);
+        $seite->callTableAction('uebersichtsblaetter', data: ['ohne_mail' => true, 'mit_aufgabe' => true])
+            ->assertFileDownloaded('uebersichtsblatt-gemeindemitarbeit-musterfrau-erika.pdf');
+        $seite->callTableAction('uebersichtsblaetter', data: ['ohne_mail' => false, 'mit_aufgabe' => true])
+            ->assertFileDownloaded('uebersichtsblatt-gemeindemitarbeit-2-personen.pdf');
+
+        // ohne Onlinekomponente: Blatt ohne QR-Code
+        config(['munus.online.adresse' => null]);
+        $ergebnis = app(Uebersichtsblatt::class)->erstellen(collect([$ohne->load(['person', 'gemeinde'])]), $this->benutzer);
+        $this->assertSame(1, $ergebnis['anzahl']);
+        $this->assertStringStartsWith('%PDF', (string) $ergebnis['pdf']);
+        $this->assertDatabaseHas('protokoll', ['datensatz_id' => $erika->id, 'hinweis' => Uebersichtsblatt::SCHREIBEN.' als PDF']);
     }
 
     private static function knoten(int $id, int $zuordnungId, string $code, int $status, string $zusatz = ''): string

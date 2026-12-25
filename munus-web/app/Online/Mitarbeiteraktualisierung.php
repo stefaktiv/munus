@@ -507,6 +507,14 @@ class Mitarbeiteraktualisierung
         }
     }
 
+    /** Aktuelle Anschrift der Person (dieselbe, die hochgeladen wird) */
+    public static function adresse(Person $person): ?Adresse
+    {
+        $kontakt = self::kontakt($person->adressen(), 'adressen');
+
+        return $kontakt === null ? null : Adresse::query()->find($kontakt->id);
+    }
+
     /** Aktuelle E-Mail-Adresse der Person (dieselbe, an die Serienmails gehen) */
     public static function mailadresse(Person $person): ?Emailadresse
     {
@@ -525,7 +533,7 @@ class Mitarbeiteraktualisierung
     }
 
     /** Aktuelle Telefon- und Handynummer (Faxnummern zählen nicht) @return array{telefon: Rufnummer|null, handy: Rufnummer|null} */
-    private static function rufnummern(Person $person): array
+    public static function rufnummern(Person $person): array
     {
         $zuordnung = $person->rufnummern()->getTable();
         $alle = $person->rufnummern()->wherePivot('inaktuell', false)->where('rufnummern.aktuell', true)

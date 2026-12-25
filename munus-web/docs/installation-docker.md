@@ -33,6 +33,7 @@ Einen Ordner anlegen, z. B. `docker/munus` auf der NAS, und hineinlegen:
 | `DB_KENNWORT`, `DB_ROOT_KENNWORT` | zwei lange Zufallskennwörter für die Datenbank (nur hier gespeichert) |
 | `MAIL_…` | SMTP für Serienmails und Bestätigungen; `MAIL_MAILER=smtp` setzen. Ohne SMTP landen Mails nur im Protokoll. |
 | `MUNUS_ONLINE_…` | Verbindung zur Onlinekomponente (optional) |
+| `HIBISCUS_DB_…` | Datenbank von Hibiscus für „Umsätze aus Hibiscus holen“ (optional, nur Leserecht auf `konto` und `umsatz`) |
 
 Die `.env` enthält Kennwörter: nicht weitergeben und nicht in ein Repository legen.
 

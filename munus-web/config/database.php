@@ -101,6 +101,21 @@ return [
             'engine' => null,
         ],
 
+        // Datenbank von Hibiscus (Onlinebanking mit Jameica), nur lesen; leer = nicht angebunden
+        'hibiscus' => [
+            'driver' => env('HIBISCUS_DB_CONNECTION', 'mysql') === 'mariadb' ? 'mariadb' : 'mysql',
+            'host' => env('HIBISCUS_DB_HOST', env('DB_HOST', '127.0.0.1')),
+            'port' => env('HIBISCUS_DB_PORT', '3306'),
+            'database' => env('HIBISCUS_DB_DATABASE'),
+            'username' => env('HIBISCUS_DB_USERNAME'),
+            'password' => env('HIBISCUS_DB_PASSWORD', ''),
+            'charset' => 'utf8mb4',
+            'collation' => 'utf8mb4_unicode_ci',
+            'prefix' => '',
+            'strict' => false,
+            'engine' => null,
+        ],
+
         'pgsql' => [
             'driver' => 'pgsql',
             'url' => env('DB_URL'),
