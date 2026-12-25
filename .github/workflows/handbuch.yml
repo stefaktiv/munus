@@ -1,0 +1,55 @@
+# Handbuch zu Munus 2: baut bei jeder Änderung im Ordner handbuch/ die Website (Zensical) und
+# das PDF (WeasyPrint) und stellt beides auf GitHub Pages bereit.
+# Einmalig nötig: Settings → Pages → Build and deployment → Source „GitHub Actions“.
+name: handbuch
+
+on:
+  push:
+    branches: [main]
+    paths: ['handbuch/**', '.github/workflows/handbuch.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  bauen:
+    name: Website und PDF bauen
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: handbuch
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Schrift und Bibliotheken für WeasyPrint
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-liberation libpango-1.0-0 libpangoft2-1.0-0
+      - name: Pakete
+        run: pip install -r anforderungen.txt
+      - name: PDF
+        run: python werkzeuge/pdf.py . docs/Handbuch_Munus.pdf "$(TZ=Europe/Berlin date +%d.%m.%Y)"
+      - name: Website
+        run: zensical build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: handbuch/site
+
+  bereitstellen:
+    name: Auf GitHub Pages bereitstellen
+    needs: bauen
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.bereitstellung.outputs.page_url }}
+    steps:
+      - id: bereitstellung
+        uses: actions/deploy-pages@v5

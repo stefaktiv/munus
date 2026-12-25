@@ -1,0 +1,7 @@
+# Pakete zum Bauen des Handbuchs (Website und PDF)
+zensical==0.1.6
+markdown>=3.8
+pymdown-extensions>=10.14
+beautifulsoup4>=4.12
+pillow>=11
+weasyprint>=65

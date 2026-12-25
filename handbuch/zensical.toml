@@ -1,0 +1,87 @@
+# Handbuch zu Munus 2 (Webanwendung)
+# Bauen:     zensical build   (Ergebnis in site/, nicht ins Repository)
+# Vorschau:  zensical serve
+# Beschreibung und Regeln: README.md
+
+[project]
+site_name = "Munus – Handbuch"
+site_description = "Handbuch zu Munus, der freien Verwaltung für Gemeinden, Verbände und christliche Jugendarbeit"
+site_url = "https://stefaktiv.github.io/munus/"
+docs_dir = "docs"
+site_dir = "site"
+copyright = "Munus ist freie Software unter der GNU Affero General Public License, Version 3."
+extra_css = ["stylesheets/munus.css"]
+
+# Reihenfolge der Kapitel.
+nav = [
+  { "Start" = "index.md" },
+  { "Teil A: Arbeiten mit Munus" = [
+    "anwender/index.md",
+    "anwender/erste-schritte.md",
+    "anwender/personen.md",
+    "anwender/stammdaten.md",
+    "anwender/kalender.md",
+    "anwender/freizeiten.md",
+    "anwender/anmeldungen.md",
+    "anwender/versand.md",
+    "anwender/offene-vorgaenge.md",
+    "anwender/onlineanmeldungen.md",
+    "anwender/fuehrungszeugnisse.md",
+    "anwender/buchhaltung.md",
+    "anwender/zuwendungen.md",
+    "anwender/datenschutz.md",
+  ] },
+  { "Teil B: Für Administratoren" = [
+    "administratoren/index.md",
+    "administratoren/nas.md",
+    "administratoren/webspace.md",
+    "administratoren/einrichtung.md",
+    "administratoren/onlinekomponente.md",
+    "administratoren/kataloge.md",
+    "administratoren/sichern.md",
+    "administratoren/zentraldatei.md",
+    "administratoren/uebernahme.md",
+    "administratoren/fehler.md",
+  ] },
+  { "Anhang" = "anhang.md" },
+]
+
+[project.theme]
+language = "de"
+# Keine Schriften von Google laden (Datenschutz): Systemschriften verwenden.
+font = false
+logo = "bilder/munus-symbol.png"
+favicon = "bilder/munus-symbol.png"
+features = [
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+scheme = "default"
+primary = "custom"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.details = {}
+pymdownx.keys = {}
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true
+
+[project.extra]
+# Kein englischer Hinweis „Made with …“ im Fuß
+generator = false

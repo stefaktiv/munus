@@ -1,0 +1,28 @@
+/* Farben nach dem Munus-Logo (Gold) */
+:root {
+  --md-primary-fg-color: #8a6420;
+  --md-primary-fg-color--light: #b8862b;
+  --md-primary-fg-color--dark: #6b4d17;
+  --md-accent-fg-color: #b8862b;
+}
+
+/* Bildschirmfotos mit feinem Rahmen */
+.md-typeset img.bild {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+/* Widmung im Vorwort */
+.md-typeset .widmung {
+  text-align: center;
+  font-style: italic;
+  margin: 2em 0;
+}
+
+/* Logo auf der Startseite */
+.md-typeset .logo-start {
+  display: block;
+  margin: 1em auto 2em;
+  max-width: 220px;
+}

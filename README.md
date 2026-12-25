@@ -24,6 +24,13 @@ gegeneinander austauschbar. Daten aus munus-access lassen sich in munus-web übe
 Fertige Pakete stehen unter *Releases* (`munus-web-<Version>.zip`), das Container-Abbild unter
 `ghcr.io/stefaktiv/munus-web`.
 
+## Handbuch
+
+Das Handbuch zu munus-web steht unter <https://stefaktiv.github.io/munus/>, auch als
+[PDF](https://stefaktiv.github.io/munus/Handbuch_Munus.pdf). Die Quellen liegen im Ordner
+[`handbuch/`](handbuch/). Das Handbuch zu munus-access ist
+[`munus-access/docs/Handbuch_Munus.docx`](munus-access/docs/Handbuch_Munus.docx).
+
 ## munus-access
 
 Installation und Inbetriebnahme beschreibt [`munus-access/README.md`](munus-access/README.md).
